@@ -1,0 +1,211 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-11-29",
+ "collecties": {
+  "paarden": {
+   "mindset-es-2017": {
+    "dek": {
+     "dekgeld": "€ 1.500 excl. btw",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Dekgeld volgens prijslijst seizoen 2026 (eindigt 15 augustus 2026). Verzendkosten en exportcertificaten niet inbegrepen. Niet drachtig: 50% korting op dekking in 2027 mits tijdig gemeld.",
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Mindset-ES-Aganix-du-Seigneur-x-Kannan-GFE",
+     "bron": {
+      "naam": "VDL Stud dekvoorwaarden",
+      "url": "https://www.vdlstud.com/en/dekvoorwaarden"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "vdl-mattias-2017": {
+    "dek": {
+     "dekgeld": "€ 1.500 excl. btw",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Dekgeld volgens prijslijst seizoen 2026 (eindigt 15 augustus 2026). Verzendkosten en exportcertificaten niet inbegrepen. Diepvries enkel als de hengst op wedstrijd is.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Mattias-Comme-Il-Faut-x-Catoki",
+     "bron": {
+      "naam": "VDL Stud dekvoorwaarden",
+      "url": "https://www.vdlstud.com/en/dekvoorwaarden"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "276441411517916": {
+    "dek": {
+     "dekgeld": "Diepvries € 2.000; ICSI € 1.000",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Prijzen van de stationpagina; seizoen en beschikbaarheid worden niet vermeld. Ook ICSI-sperma wordt aangeboden.",
+     "station": "Studfarm Zangersheide",
+     "url": "https://www.zangersheide.com/en/stallions/untouched-lb-z",
+     "bron": {
+      "naam": "Zangersheide hengstenpagina",
+      "url": "https://www.zangersheide.com/en/stallions/untouched-lb-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "duplexx": {
+    "dek": {
+     "dekgeld": "$ 1.500",
+     "toelichting": "Dekgeld volgens de pagina van Superior Equine Sires; soort sperma, seizoen en beschikbaarheid worden niet vermeld.",
+     "station": "Superior Equine Sires",
+     "url": "https://www.superiorequinesires.com/duplexx",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://www.superiorequinesires.com/duplexx"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "charino-ps-2015": {
+    "dek": {
+     "dekgeld": "€ 1.000 inseminatiegeld + € 1.000 dracht-geld, excl. btw; splitsing volgens dekvoorwaarden §4",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Prijzen uit de shop van Schockemöhle (Mühlen, Duitsland); seizoen en beschikbaarheid worden niet vermeld.",
+     "station": "Schockemöhle Stud",
+     "url": "https://shop.schockemoehle.com/en/Charino-PS/DE418185006815",
+     "bron": {
+      "naam": "Schockemöhle shop",
+      "url": "https://shop.schockemoehle.com/en/Charino-PS/DE418185006815"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "impress-k-van-t-kattenheye-z-2015": {
+    "dek": {
+     "dekgeld": "€ 300 + € 1.300 bij dracht op 1 oktober met levend veulengarantie; bevroren met dekgarantie € 1.600",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Pagina heeft een bestelknop voor sperma; seizoen, btw-vermelding en beschikbaarheid worden niet genoemd.",
+     "station": "Harries Molders",
+     "url": "https://www.harriesmolders.com/nl/paarden/details/impress-k-van-t-kattenheye-z",
+     "bron": {
+      "naam": "Harries Molders",
+      "url": "https://www.harriesmolders.com/nl/paarden/details/impress-k-van-t-kattenheye-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "uno-i-2015": {
+    "dek": {
+     "dekgeld": "€ 850 excl. btw, onbeperkte pogingen diepvries, 1 merrie per seizoen; € 550 excl. btw terug als niet drachtig eind september",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Gegevens van het portaal Elite Stallions; seizoen en stationnaam worden niet vermeld.",
+     "url": "https://elitestallions.co.uk/stallion/Uno%20I",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/Uno%20I"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "catch-2013": {
+    "dek": {
+     "dekgeld": "€ 350 + € 400 bij dracht + € 100 veulengeld, of € 350 + € 700 bij dracht (excl. btw)",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Diepvriessperma voor fokkers. Hengst in 2022 naar Amerika verkocht. Jaar van de dekgeldinfo niet vermeld.",
+     "station": "Holsteiner Verband Hengsthaltung",
+     "url": "https://holsteiner-verband.de/en/hengsthaltung/hengste/horse/catch",
+     "bron": {
+      "naam": "Holsteiner Verband",
+      "url": "https://holsteiner-verband.de/en/hengsthaltung/hengste/horse/catch"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "dexter-de-kerglenn-2013": {
+    "dek": {
+     "dekgeld": "€ 3.500 (diepgevroren sperma)",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beperkt",
+     "toelichting": "Beperkt beschikbaar in Belgie en Nederland; tot nu toe beperkt ingezet. Pagina noemt geen jaartal.",
+     "station": "Smolders Sporthorses B.V.",
+     "url": "https://www.harriesmolders.com/en/horses/details/dexter-de-kerglenn",
+     "bron": {
+      "naam": "Harrie Smolders",
+      "url": "https://www.harriesmolders.com/en/horses/details/dexter-de-kerglenn"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   },
+   "impressive-vdl-2013": {
+    "dek": {
+     "dekgeld": "€ 1.000",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Diepgevroren sperma te bestellen via de website van VDL Stud. Geen voorraad of seizoen vermeld.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Impressive-Douglas-x-Contender",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://www.vdlstud.com/en/paarden/Impressive-Douglas-x-Contender"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-29"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "back-gammon": "niet_gevonden",
+  "mindset-es-2017": "gevonden",
+  "vdl-mattias-2017": "gevonden",
+  "056015z55766716": "niet_gevonden",
+  "276441411517916": "gevonden",
+  "duplexx": "gevonden",
+  "imagination-van-t-winkenshof-2016": "niet_gevonden",
+  "la-costa-es-2016": "niet_gevonden",
+  "quick-flupke-van-de-lentamel-2016": "niet_gevonden",
+  "quickly-v-d-kruishoeve-2016": "niet_gevonden",
+  "charino-ps-2015": "gevonden",
+  "impress-k-van-t-kattenheye-z-2015": "gevonden",
+  "uno-i-2015": "gevonden",
+  "056002w00314699": "niet_gevonden",
+  "056015z55506614": "niet_gevonden",
+  "minute-man-2014": "niet_gevonden",
+  "origi-d-o-2014": "niet_gevonden",
+  "oxford-vd-middelstede": "niet_gevonden",
+  "point-break-2014": "niet_gevonden",
+  "caesar-z-2013": "niet_gevonden",
+  "catch-2013": "gevonden",
+  "del-arko-d-henvet-2013": "niet_gevonden",
+  "delstar-mail-2013": "niet_gevonden",
+  "dexter-de-kerglenn-2013": "gevonden",
+  "impressive-vdl-2013": "gevonden"
+ }
+}
