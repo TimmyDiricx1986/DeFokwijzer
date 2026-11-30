@@ -20,4 +20,5 @@ De echte site (fokwijzer.onrender.com) is vanuit de cloud niet bereikbaar. Daaro
 - Enkel echte paarden uit de database; testgegevens (zoals een vaccinatie in het testdossier) enkel als voorbeeld van hoe een functie werkt, zonder er iets over te beweren.
 - Niet lang stilstaan bij onderdelen die breder zijn dan het scherm; de stamboom mag opzij geveegd worden.
 - Datumvelden staan in Belgische notatie (opname.js zet LANG=nl_BE).
+- Account maken tonen: `POST /__uitloggen` op de nabouw en de pagina herladen (zie `dagen/2026-11-30.js`); Account maken en Inloggen zijn nagebootst en loggen altijd in als het testaccount.
 - Geen voice-over: die spreekt Timmy zelf in (vaste zinnen in `claude/marketing-klankbeeld.md`); zet de muziek dan op 20 tot 30%.
