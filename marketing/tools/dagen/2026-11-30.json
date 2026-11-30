@@ -1,0 +1,14 @@
+{
+  "frames": "/home/claude/frames-2026-11-30",
+  "scenes": [
+    {"id": "s1", "tekst": "Je eigen Fokwijzer? Kijk mee."},
+    {"id": "s2", "tekst": "1. Maak een gratis account"},
+    {"id": "s3", "tekst": "2. Kies Fokwijzer-profiel"},
+    {"id": "s4", "tekst": "3. Zet je eerste merrie in je stal"},
+    {"id": "s5", "tekst": "4. Tik op Combineer"}
+  ],
+  "eindbeeld": "marketing/2026-11-30/tiktok-cover.png",
+  "eind_s": 4,
+  "uit": "marketing/2026-11-30/fokwijzer-tiktok-2026-11-30.mp4",
+  "deuntje": true
+}

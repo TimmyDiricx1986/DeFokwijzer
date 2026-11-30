@@ -21,6 +21,7 @@ for f in sorted(glob.glob(os.path.join(IMP, "*.json"))):
             if isinstance(doc, dict): DOCS.setdefault(coll, {})[i] = doc
 import copy
 BEGIN = copy.deepcopy(DOCS)
+INGELOGD = [True]  # /__uitloggen zet het testaccount uitgelogd (voor opnames van Account maken)
 USER = {"id": 1, "naam": "Demo Fokker", "email": "demo@fokwijzer.test", "rol": "paardenbeheerder", "aanvraag": None, "partner": False}
 class H(http.server.SimpleHTTPRequestHandler):
     def __init__(s, *a, **k): super().__init__(*a, directory=PUB, **k)
@@ -35,7 +36,7 @@ class H(http.server.SimpleHTTPRequestHandler):
     def path_(s): return urllib.parse.urlparse(s.path).path
     def do_GET(s):
         p = s.path_()
-        if p == "/api/me": return s.js({"gebruiker": USER, "registratie": True, "ai": False, "taken": {"verwerking": False, "veilingmeester": False}})
+        if p == "/api/me": return s.js({"gebruiker": USER if INGELOGD[0] else None, "registratie": True, "ai": False, "taken": {"verwerking": False, "veilingmeester": False}})
         if p == "/api/mail/status": return s.js({"ingesteld": True, "email": "", "actief": False})
         if p == "/api/stream":
             s.send_response(200); s.send_header("Content-Type", "text/event-stream"); s.end_headers()
@@ -58,9 +59,12 @@ class H(http.server.SimpleHTTPRequestHandler):
             return s.js({"id": m[2], "ok": True})
         s.js({"ok": True})
     def do_POST(s):
-        s.body()
+        b = s.body()
         if s.path_() == "/__reset":  # testaccount leegmaken voor een nieuwe opname
-            DOCS.clear(); DOCS.update(copy.deepcopy(BEGIN)); return s.js({"ok": True})
+            DOCS.clear(); DOCS.update(copy.deepcopy(BEGIN)); INGELOGD[0] = True; return s.js({"ok": True})
+        if s.path_() == "/__uitloggen": INGELOGD[0] = False; return s.js({"ok": True})
+        if s.path_() in ("/api/auth/register", "/api/auth/login"):  # nagebootst: altijd het testaccount, niets wordt bewaard
+            INGELOGD[0] = True; return s.js({"ok": True})
         if s.path_() == "/api/stat": s.send_response(204); s.end_headers(); return
         s.js({"ok": True})
     def do_DELETE(s):
