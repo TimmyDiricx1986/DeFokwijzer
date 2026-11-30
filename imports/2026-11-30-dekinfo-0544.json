@@ -1,0 +1,160 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-11-30",
+ "collecties": {
+  "paarden": {
+   "q-breitling-ls-2006": {
+    "dek": {
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Volgens de pagina van Team Nijhof alleen beschikbaar als diepvriessperma. Dekgeld niet vermeld, jaar onbekend.",
+     "station": "Team Nijhof",
+     "url": "https://www.team-nijhof.nl/en/?p=9391",
+     "bron": {
+      "naam": "Team Nijhof",
+      "url": "https://www.team-nijhof.nl/en/?p=9391"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   },
+   "cocktail-de-talma": {
+    "dek": {
+     "dekgeld": "Technisch € 400 + veulengeld € 950, excl. btw (HT)",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Dekgeld en diepvriessperma volgens France-Etalons. Seizoen en beschikbaarheid niet vermeld.",
+     "station": "Haras de Talma",
+     "url": "https://france-etalons.com/en/stallions/COCKTAIL DE TALMA-groomy-21993",
+     "bron": {
+      "naam": "France-Etalons",
+      "url": "https://france-etalons.com/en/stallions/COCKTAIL DE TALMA-groomy-21993"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   },
+   "056015z55828911": {
+    "dek": {
+     "dekgeld": "€ 1.400; volledig bedrag pas na geboorte van een levend veulen in 2027",
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Nieuw bij Studfarm Zangersheide voor dekseizoen 2026, bij zijn vader Aganix du Seigneur Z.",
+     "station": "Studfarm Zangersheide",
+     "url": "https://www.zangersheide.com/en/news/5-grand-prix-stallion-akarad-hero-z-to-zangersheide",
+     "bron": {
+      "naam": "Zangersheide nieuws",
+      "url": "https://www.zangersheide.com/en/news/5-grand-prix-stallion-akarad-hero-z-to-zangersheide"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   },
+   "brantzau-2011": {
+    "dek": {
+     "dekgeld": "€ 1.000",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Volgens VDL Stud staat de hengst in Duitsland. Vers sperma uiterlijk een dag van tevoren voor 09.30 uur bestellen. Seizoen niet vermeld.",
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Brantzau-Baloubet-du-Rouet-x-Carthago",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/paarden/Brantzau-Baloubet-du-Rouet-x-Carthago"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   },
+   "glenfiddich-2011": {
+    "dek": {
+     "dekgeld": "€ 900",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Diepvriessperma te bestellen via VDL Stud. Seizoen niet vermeld.",
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Glenfiddich-Bacardi-x-Corrado-I",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/paarden/Glenfiddich-Bacardi-x-Corrado-I"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   },
+   "528003201006671": {
+    "dek": {
+     "dekgeld": "€ 1.200 (€ 300 + € 900)",
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Beschikbaar vanaf 13 maart 2026. Vader Baltic VDL.",
+     "station": "Studfarm Zangersheide",
+     "url": "https://www.zangersheide.com/en/news/ben-maher-s-faltic-hb-z-joins-studfarm-zangersheide-for-the-2026-breeding-season",
+     "bron": {
+      "naam": "Zangersheide nieuws",
+      "url": "https://www.zangersheide.com/en/news/ben-maher-s-faltic-hb-z-joins-studfarm-zangersheide-for-the-2026-breeding-season"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   },
+   "528003200901003": {
+    "dek": {
+     "dekgeld": "Vers € 1.200 (Breed now - pay in 2025); diepvries € 1.200; ICSI € 600",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Pagina noemt geen dekseizoen, wel 'Breed now - pay in 2025' en 'New in this season's catalogue'. Vader Berlin, geboren 13-03-2009.",
+     "station": "Zangersheide",
+     "url": "https://www.zangersheide.com/en/stallions/extra-z",
+     "bron": {
+      "naam": "Zangersheide",
+      "url": "https://www.zangersheide.com/en/stallions/extra-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-11-30"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "ilias-2008": "niet_gevonden",
+  "q-breitling-ls-2006": "gevonden",
+  "nadal-hero-db-2013": "niet_gevonden",
+  "claritino-z-2012": "niet_gevonden",
+  "cocktail-de-talma": "gevonden",
+  "crack-balou-2012": "niet_gevonden",
+  "malibu-z-2012": "niet_gevonden",
+  "mr-idol-s-2012": "niet_gevonden",
+  "056015z55828911": "gevonden",
+  "25000111553687t": "niet_gevonden",
+  "528003201107888": "niet_gevonden",
+  "brantzau-2011": "gevonden",
+  "glenfiddich-2011": "gevonden",
+  "latour-vdm-2011": "niet_gevonden",
+  "056002w00297395": "niet_gevonden",
+  "056007000e48257": "niet_gevonden",
+  "25000110711735j": "niet_gevonden",
+  "528003201006671": "gevonden",
+  "adagio-de-talma-2010": "niet_gevonden",
+  "kafka-van-de-heffinck-2010": "niet_gevonden",
+  "ken-van-orchid-2010": "niet_gevonden",
+  "pilothago-dxb-2010": "niet_gevonden",
+  "056002w00290846": "niet_gevonden",
+  "056002w00291706": "niet_gevonden",
+  "528003200901003": "gevonden"
+ }
+}
