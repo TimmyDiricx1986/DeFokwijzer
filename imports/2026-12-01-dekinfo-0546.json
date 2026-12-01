@@ -1,0 +1,262 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-01",
+ "collecties": {
+  "paarden": {
+   "jardonnay-vdl-2014": {
+    "dek": {
+     "dekgeld": "€ 900,- (diepvries)",
+     "sperma": [
+      "diepvries"
+     ],
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Jardonnay-Kannan-x-Indoctro",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/paarden/Jardonnay-Kannan-x-Indoctro"
+     },
+     "toelichting": "Sperma bestellen via shop.equinem.com. Seizoen niet vermeld op de pagina.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "bel015z55724909": {
+    "dek": {
+     "dekgeld": "€350 + btw, plus €750 + btw bij dracht, plus €100 + btw veulengeld; of €350 + btw plus €1.050 + btw bij dracht",
+     "sperma": [
+      "diepvries",
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "station": "Holsteiner Verband Hengsthaltung",
+     "url": "https://holsteiner-verband.de/en/hengsthaltung/hengste/horse/turbo-z",
+     "bron": {
+      "naam": "Holsteiner Verband Hengsthaltung",
+      "url": "https://holsteiner-verband.de/en/hengsthaltung/hengste/horse/turbo-z"
+     },
+     "toelichting": "Pagina meldt beschikbaar op alle stations van de Holsteiner Verband Hengsthaltung. Seizoen niet vermeld. Soort sperma op de pagina niet geheel eenduidig (diepvries en vers genoemd).",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "jaguar-van-paemel-2009": {
+    "dek": {
+     "dekgeld": "Vers gekoeld $2.000 incl. LFG, 2 doses per merrie; diepvries $1.000 per dosis (8 rietjes), 2 doses per merrie, geen LFG",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "station": "Santa Lucia Farm",
+     "url": "https://www.chronofhorse.com/classifieds/jaguar-van-paemel/",
+     "bron": {
+      "naam": "Chronicle of the Horse classifieds",
+      "url": "https://www.chronofhorse.com/classifieds/jaguar-van-paemel/"
+     },
+     "toelichting": "Advertentie zonder datum of seizoen. Vers gekoeld enkel beschikbaar in USA en Canada. Extra veulen uit het sperma kost extra dekgeld. Speciale tarieven mogelijk voor Hunter Derby- en Grand Prix-springmerries.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "vigo-cece-2009": {
+    "dek": {
+     "dekgeld": "€3.000 excl. btw per ICSI-behandeling",
+     "beschikbaar": "beperkt",
+     "url": "https://www.france-etalons.com/en/stallions/VIGO CECE-groomy-15846/",
+     "bron": {
+      "naam": "France Etalons",
+      "url": "https://www.france-etalons.com/en/stallions/VIGO CECE-groomy-15846/"
+     },
+     "toelichting": "Enkel via ICSI, beperkt aantal sessies per jaar bij partnercentra: Avantea (Italie), Embryotools (Spanje), Genetech (Duitsland en Engeland), Equiception (Nederland). Seizoen niet vermeld.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "528003200809399": {
+    "dek": {
+     "dekgeld": "€1.400 (diepvries); €700 (ICSI)",
+     "sperma": [
+      "diepvries"
+     ],
+     "station": "Zangersheide",
+     "url": "https://www.zangersheide.com/en/stallions/darry-lou-z",
+     "bron": {
+      "naam": "Zangersheide",
+      "url": "https://www.zangersheide.com/en/stallions/darry-lou-z"
+     },
+     "toelichting": "Diepvries geschikt voor ICSI. Beschikbaarheid en seizoen niet vermeld op de pagina.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "chacco-lover-2008": {
+    "dek": {
+     "dekgeld": "€1.200 excl. btw (gekoeld); optioneel €175 excl. btw voor chilled courier en health papers",
+     "sperma": [
+      "vers"
+     ],
+     "station": "Ludger Beerbaum",
+     "url": "https://www.elitestallions.co.uk/stallion/Chacco%20Lover",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Chacco%20Lover"
+     },
+     "toelichting": "Pagina meldt dat hengsten momenteel enkel te bekijken zijn ('restricted to Browsing at this time'). Terugbetaling €900 excl. btw als merrie voor eind september niet drachtig is. Seizoen niet vermeld.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "chat-botte-du-ruisseau-z-2008": {
+    "dek": {
+     "dekgeld": "£750 excl. btw (diepvries)",
+     "sperma": [
+      "diepvries"
+     ],
+     "station": "Stallion AI Services",
+     "url": "https://www.stallionai.co.uk/animals/stallion/chat-botte-du-ruisseau-z",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/chat-botte-du-ruisseau-z"
+     },
+     "toelichting": "Pagina meldt momenteel geen voorraad voor het geselecteerde leverland; contact opnemen met het team. Seizoen niet vermeld.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "dakar-vdl-2008": {
+    "dek": {
+     "dekgeld": "€ 1.000,-",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Dakar-Cardento-x-Nimmerdor",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/paarden/Dakar-Cardento-x-Nimmerdor"
+     },
+     "toelichting": "Sperma bestellen via Order semen-link. Beschikbaarheid en seizoen niet vermeld op de pagina.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "dallas-vdl-2008": {
+    "dek": {
+     "dekgeld": "€ 1.250,- (diepvries)",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beperkt",
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Dallas-Douglas-x-Heartbreaker",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/paarden/Dallas-Douglas-x-Heartbreaker"
+     },
+     "toelichting": "VDL Stud meldde op 25 februari 2024 het overlijden van Dallas; enkel diepvries. Pagina toont nog dekgeld en een Order semen-link. Seizoen niet vermeld.",
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "durango-vdl-2008": {
+    "dek": {
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Hengst verkocht naar de VS; volgens VDL Stud is diepvriessperma nog beschikbaar voor fokkers. Dekgeld staat niet op de pagina (verwijzing naar prijslijst).",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Durango-Zirocco-Blue-x-Lux",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/nl/nieuws/Durango-VDL-sold-to-USA"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "h-m-chilli-willi-2008": {
+    "dek": {
+     "dekgeld": "€1.500 voor 3 rietjes diepvriessperma, excl. 5,5% btw",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Online reservering open vanaf 1 februari. Pagina vermeldt vader Casall en leeftijd 18 jaar; seizoen niet genoemd.",
+     "station": "Groupe France Élevage",
+     "url": "https://gfeweb.com/en/stallions-liste/chilli-willi-holsteiner-warmblut-bay,89.html",
+     "bron": {
+      "naam": "Groupe France Élevage",
+      "url": "https://gfeweb.com/en/stallions-liste/chilli-willi-holsteiner-warmblut-bay,89.html"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "nevados-s-2008": {
+    "dek": {
+     "dekgeld": "€1.100 excl. btw bij drachtige merrie (betaalbaar 01/10/2024) of €1.250 excl. btw bij levensvatbaar veulen; diepvries €250 excl. btw technische kost",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beperkt",
+     "toelichting": "Info van 2024 (betaaldatum 01/10/2024 in voorwaarden). Pagina staat onder In memoriam; vermeldt vers, diepvries en ICSI (€1.000). Techn. kost vers €200 excl. btw.",
+     "station": "Gregory Wathelet",
+     "url": "https://www.gregorywathelet.com/en/Horses/In-memoriam/Nevados-S.html",
+     "bron": {
+      "naam": "Gregory Wathelet",
+      "url": "https://www.gregorywathelet.com/en/Horses/In-memoriam/Nevados-S.html"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   },
+   "sandokan-2008": {
+    "dek": {
+     "dekgeld": "€800 excl. btw (diepvries, 1 merrie, 1 dekseizoen); courier en gezondheidspapieren €175 excl. btw extra",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Pagina meldt dat hengsten momenteel alleen te bekijken zijn (Browsing). Bij niet drachtig voor eind september 50% krediet; bij eerste AI op of na 1 juli 100%. Jaar niet vermeld.",
+     "station": "Deckstation Schockemöhle",
+     "url": "https://elitestallions.co.uk/stallion/Sandokan",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/Sandokan"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-01"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "jardonnay-vdl-2014": "gevonden",
+  "bel015z55724909": "gevonden",
+  "chaclot-2009": "niet_gevonden",
+  "coeur-de-cachas-2009": "niet_gevonden",
+  "diamante-2009": "niet_gevonden",
+  "jaguar-van-paemel-2009": "gevonden",
+  "vigo-cece-2009": "gevonden",
+  "276441411903408": "niet_gevonden",
+  "528003200809399": "gevonden",
+  "chacco-lover-2008": "gevonden",
+  "chat-botte-du-ruisseau-z-2008": "gevonden",
+  "dakar-vdl-2008": "gevonden",
+  "dallas-vdl-2008": "gevonden",
+  "durango-vdl-2008": "gevonden",
+  "gemini-cl-xx-2008": "niet_gevonden",
+  "h-m-chilli-willi-2008": "gevonden",
+  "iron-man-van-t-meulenhof-2008": "niet_gevonden",
+  "nevados-s-2008": "gevonden",
+  "sandokan-2008": "gevonden",
+  "ulyss-morinda-2008": "niet_gevonden",
+  "univers-theod-2008": "niet_gevonden",
+  "upsilon-2008": "niet_gevonden",
+  "urano-de-cartigny": "niet_gevonden",
+  "056015z55501707": "niet_gevonden",
+  "25000107361844u": "niet_gevonden"
+ }
+}
