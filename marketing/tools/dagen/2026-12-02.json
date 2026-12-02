@@ -1,0 +1,13 @@
+{
+  "frames": "/home/claude/frames-2026-12-02",
+  "scenes": [
+    {"id": "s1", "tekst": "Wat je schrift of Excel niet kan"},
+    {"id": "s2", "tekst": "1. Typ de naam: afstamming komt vanzelf"},
+    {"id": "s3", "tekst": "2. Echo's en vaccins staan klaar"},
+    {"id": "s4", "tekst": "3. Inteelt per hengst, vóór je dekt"}
+  ],
+  "eindbeeld": "marketing/2026-12-02/tiktok-cover.png",
+  "eind_s": 4,
+  "uit": "marketing/2026-12-02/fokwijzer-tiktok-2026-12-02.mp4",
+  "deuntje": true
+}
