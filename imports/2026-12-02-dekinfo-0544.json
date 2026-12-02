@@ -1,0 +1,179 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-02",
+ "collecties": {
+  "paarden": {
+   "cartello-vdl": {
+    "dek": {
+     "dekgeld": "€ 2.000 excl. btw, plus € 175 excl. btw voor gekoelde koerier en gezondheidspapieren; € 1.700 excl. btw terug als merrie eind september niet drachtig is",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Portaalpagina Elite Stallions (niet gedateerd) meldt: 'restricted to Browsing at this time'. Onbeperkte pogingen voor één genoemde merrie per dekseizoen.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Cartello"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "cassini-gold-2007": {
+    "dek": {
+     "dekgeld": "€ 1.000 excl. btw, plus € 175 excl. btw voor gekoelde koerier en gezondheidspapieren; € 750 excl. btw terug als merrie eind september niet drachtig is",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Portaalpagina Elite Stallions (niet gedateerd) meldt: 'restricted to Browsing at this time'.",
+     "station": "Team Nijhof",
+     "url": "https://www.team-nijhof.nl",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Cassini Gold"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "chacco-s-son-i-2007": {
+    "dek": {
+     "dekgeld": "€ 1.500 excl. btw, plus € 175 excl. btw voor gekoelde koerier en gezondheidspapieren; € 1.200 excl. btw terug als merrie eind september niet drachtig is",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Portaalpagina Elite Stallions (niet gedateerd) meldt: 'restricted to Browsing at this time'. Onbeperkte pogingen met gekoeld of diepvriessperma voor één genoemde merrie per dekseizoen.",
+     "station": "Rene Tebbel",
+     "url": "https://www.elitestallions.co.uk/stallion/Chacco%27s%20Son%20I",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Chacco%27s%20Son%20I"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "con-quidam-rb-2006": {
+    "dek": {
+     "dekgeld": "2000 (munt en voorwaarden niet op de pagina vermeld, verwijst naar Conditions & Price list)",
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Pagina meldt 'Now available with fresh semen'. Standing stud.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Con-Quidam-RB-Quinar-x-Cardino",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://www.vdlstud.com/en/paarden/Con-Quidam-RB-Quinar-x-Cardino"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "glasgow-van-t-merelsnest-2006": {
+    "dek": {
+     "dekgeld": "€ 1.500 (Nederland), excl. btw, verzendkosten en exportcertificaten",
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Dekseizoen 2026 eindigt 15 augustus 2026. Dekgeld volledig vooraf betalen. Niet drachtig: bij dierenartsverklaring voor 1 oktober 2026 in 2027 50% korting. Hengst is uit de sport gehaald en blijft fokken bij VDL Stud.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Glasgow-van-t-Merelsnest-Nabab-de-Reve-x-Darco/",
+     "bron": {
+      "naam": "VDL Stud dekvoorwaarden 2026",
+      "url": "https://www.vdlstud.com/en/dekvoorwaarden"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "billy-mexico-2005": {
+    "dek": {
+     "dekgeld": "$ 2.000 vers (2 year LFG), $ 1.000 per dosis diepvries",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Vers beschikbaar in 2026 in periodes: 13-24 april, 11-22 mei, 8-19 juni, 6-17 juli. Info van seizoen 2026.",
+     "station": "Spy Coast Farm (Lexington, KY)",
+     "url": "https://kwpn-na.org/stallion/billy-mexico/",
+     "bron": {
+      "naam": "KWPN-NA",
+      "url": "https://kwpn-na.org/stallion/billy-mexico/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "cornet-s-prinz-2005": {
+    "dek": {
+     "dekgeld": "Boekingskosten € 350 + € 1.100 bij drachtigheid, excl. 5,5% btw",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Online reserveren kan vanaf 1 februari. Pagina noemt hem zoon van Cornet Obolensky.",
+     "station": "Groupe France Elevage (Falaise, Frankrijk)",
+     "url": "https://gfeweb.com/en/stallions-liste/cornet-prinz-westfalen-riding-horse-bay,77.html",
+     "bron": {
+      "naam": "Groupe France Elevage",
+      "url": "https://gfeweb.com/en/stallions-liste/cornet-prinz-westfalen-riding-horse-bay,77.html"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   },
+   "falaise-de-muze-2005": {
+    "dek": {
+     "dekgeld": "€ 1.200",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Standing stud bij VDL Stud, sperma te bestellen via de pagina. Seizoen niet vermeld.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Falaise-de-Muze-Wandor-van-de-Mispelaere-x-Nabab-de-Reve",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://www.vdlstud.com/en/paarden/Falaise-de-Muze-Wandor-van-de-Mispelaere-x-Nabab-de-Reve"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-02"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "boyfriend-du-seigneur": "niet_gevonden",
+  "california-w-z-2007": "niet_gevonden",
+  "cartello-vdl": "gevonden",
+  "cassini-gold-2007": "gevonden",
+  "chacco-s-son-i-2007": "gevonden",
+  "chupamint-2007": "niet_gevonden",
+  "tea-star-d-oyale-2007": "niet_gevonden",
+  "telstar-de-la-pomme-2007": "niet_gevonden",
+  "056007000a40815": "niet_gevonden",
+  "25000106239450n": "niet_gevonden",
+  "banagro-m": "niet_gevonden",
+  "bentley-van-de-kapel": "niet_gevonden",
+  "bernini-2006": "niet_gevonden",
+  "chin-champ": "niet_gevonden",
+  "con-quidam-rb-2006": "gevonden",
+  "e-t-cryozootech-z-cl-2006": "niet_gevonden",
+  "gaillard-de-la-pomme-2006": "niet_gevonden",
+  "game-boy-d-10": "niet_gevonden",
+  "glasgow-van-t-merelsnest-2006": "gevonden",
+  "gold-fever-van-t-heike-2006": "niet_gevonden",
+  "azteca-vdl-2005": "niet_gevonden",
+  "billy-mexico-2005": "gevonden",
+  "cornet-s-prinz-2005": "gevonden",
+  "falaise-de-muze-2005": "gevonden",
+  "faldiano-2005": "niet_gevonden"
+ }
+}
