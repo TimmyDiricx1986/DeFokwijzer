@@ -1,0 +1,185 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-03",
+ "collecties": {
+  "paarden": {
+   "le-blue-diamond-van-t-ruytershof-2011": {
+    "dek": {
+     "dekgeld": "€ 1.100 voor bevroren sperma met dekgarantie (€ 300 kosten en € 900 bij dracht op 1 oktober)",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Jaar van de info niet vermeld. Elite Stallions vermeldt ook € 1.200 excl. btw voor max. drie pogingen met diepvries (Lovsta Stutteri), daar alleen te bekijken.",
+     "station": "Harries Molders",
+     "url": "https://www.harriesmolders.com/nl/paarden/details/le-blue-diamond-van-t-ruytershof",
+     "bron": {
+      "naam": "Harries Molders",
+      "url": "https://www.harriesmolders.com/nl/paarden/details/le-blue-diamond-van-t-ruytershof"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "monte-bellini-2002": {
+    "dek": {
+     "dekgeld": "€ 1.000 excl. btw; gevroren sperma met gezondheidspapieren € 175 excl. btw extra",
+     "toelichting": "Jaar van de info niet vermeld. Eén dekseizoen; bij drachtcontrole voor eind september wordt € 700 excl. btw terugbetaald. Pagina meldt dat hengsten alleen te bekijken zijn.",
+     "station": "Ludger Beerbaum",
+     "url": "https://www.elitestallions.co.uk/stallion/Monte%20Bellini",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Monte%20Bellini"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "ready-boy-des-forets-2005": {
+    "dek": {
+     "dekgeld": "Technisch: € 400 HT; veulen: € 600 HT (excl. btw)",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beperkt",
+     "toelichting": "Jaar van de info niet vermeld. Diepvriessperma; een gerelateerd artikel meldt dat de hengst is overleden.",
+     "station": "IFCE (eigenaar)",
+     "url": "https://france-etalons.com/en/stallions/READY BOY DES FORETS-groomy-15451",
+     "bron": {
+      "naam": "France Etalons",
+      "url": "https://france-etalons.com/en/stallions/READY BOY DES FORETS-groomy-15451"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "vatson-sitte-2005": {
+    "dek": {
+     "dekgeld": "£ 1.340",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Jaar van de info niet vermeld. Gekoeld sperma (EU Chilled Import) via Stallion AI.",
+     "station": "Hengststation Völz",
+     "url": "https://www.stallionai.co.uk/animals/stallion/vatson-sitte",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/vatson-sitte"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "cooper-van-de-heffinck-2004": {
+    "dek": {
+     "dekgeld": "€ 1.000 excl. btw, onbeperkte pogingen binnen het seizoen op één merrie; € 750 excl. btw terug bij niet-drachtig voor eind september",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Jaar van de info niet vermeld. Gekoeld sperma. Pagina meldt dat hengsten alleen te bekijken zijn.",
+     "station": "Team Nijhof",
+     "url": "https://elitestallions.co.uk/stallion/Cooper van de Heffinck",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/Cooper van de Heffinck"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "frh-quaid-2004": {
+    "dek": {
+     "dekgeld": "$ 700 (eerder $ 800)",
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Jaar van de info en soort sperma niet vermeld. Pagina meldt dat sperma op voorraad is en besteld kan worden.",
+     "station": "Superior Equine Sires, Inc.",
+     "url": "https://superiorequinesires.com/quaid",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://superiorequinesires.com/quaid"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "qlassic-bois-margot-2004": {
+    "dek": {
+     "dekgeld": "€ 350 bij bestelling + € 1.150 bij dracht, excl. btw",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Beschikbaar bij alle stations van de Holsteiner Verband Hengsthaltung GmbH. Pagina noemt geen seizoen.",
+     "station": "Holsteiner Verband Hengsthaltung GmbH",
+     "url": "https://www.holsteiner-verband.de/en/hengsthaltung/hengste/horse/qlassic-bois-margot-sf",
+     "bron": {
+      "naam": "Holsteiner Verband Hengsthaltung",
+      "url": "https://www.holsteiner-verband.de/en/hengsthaltung/hengste/horse/qlassic-bois-margot-sf"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "sterrehof-s-cayetano-z-2004": {
+    "dek": {
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beperkt",
+     "seizoen": "2023",
+     "toelichting": "Info van 2023. Hengst gestopt met sport; diepvriessperma volgens artikel van 24-11-2023 nog beschikbaar bij Holstud. Geen dekgeld vermeld.",
+     "station": "Sterrehof Stud, Nunspeet",
+     "url": "https://equnews.com/international-2/farewell-to-stoeterij-sterrehofs-cayetano-z",
+     "bron": {
+      "naam": "EquNews",
+      "url": "https://equnews.com/international-2/farewell-to-stoeterij-sterrehofs-cayetano-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   },
+   "cristallo-i-2003": {
+    "dek": {
+     "dekgeld": "€ 1.300 (TG) + 7% btw",
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Pagina noemt geen seizoen of soort sperma. 'TG' wordt niet uitgelegd. Pagina bevat hengstencatalogus 2026.",
+     "station": "Gestüt Gut Neuenhof",
+     "url": "https://www.gestuet-neuenhof.de/en/?p=4955",
+     "bron": {
+      "naam": "Gestüt Gut Neuenhof",
+      "url": "https://www.gestuet-neuenhof.de/en/?p=4955"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-03"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "lavallino-ter-klomp-2011": "niet_gevonden",
+  "le-blue-diamond-van-t-ruytershof-2011": "gevonden",
+  "light-on-2002": "niet_gevonden",
+  "monte-bellini-2002": "gevonden",
+  "for-fashion-2005": "niet_gevonden",
+  "ready-boy-des-forets-2005": "gevonden",
+  "vatson-sitte-2005": "gevonden",
+  "cooper-van-de-heffinck-2004": "gevonden",
+  "edjaz-van-t-merelsnest": "niet_gevonden",
+  "firth-of-lorne-2004": "niet_gevonden",
+  "frh-quaid-2004": "gevonden",
+  "levistan": "niet_gevonden",
+  "pacino-2004": "niet_gevonden",
+  "qlassic-bois-margot-2004": "gevonden",
+  "quickly-de-kreisker-2004": "niet_gevonden",
+  "sterrehof-s-cayetano-z-2004": "gevonden",
+  "zento-2004": "niet_gevonden",
+  "056002w00215270": "niet_gevonden",
+  "acolord-2003": "niet_gevonden",
+  "carmargue-2003": "niet_gevonden",
+  "carrico-2003": "niet_gevonden",
+  "castelino-van-de-helle-2003": "niet_gevonden",
+  "colmani-2003": "niet_gevonden",
+  "cristallo-i-2003": "gevonden",
+  "diabeau-van-de-heffinck-2003": "niet_gevonden"
+ }
+}
