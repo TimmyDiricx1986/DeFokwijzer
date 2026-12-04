@@ -1,0 +1,114 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-04",
+ "collecties": {
+  "paarden": {
+   "centadel-2002": {
+    "dek": {
+     "beschikbaar": "niet",
+     "toelichting": "Pagina toont de hengst als 'Archived' met de vermelding 'semen not available'. Geen dekgeld of seizoen vermeld.",
+     "station": "Superior Equine Sires",
+     "url": "https://superiorequinesires.com/centadel",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://superiorequinesires.com/centadel"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-04"
+    }
+   },
+   "londontime-2002": {
+    "dek": {
+     "dekgeld": "$ 960 (vermeld als 'Price')",
+     "toelichting": "Pagina vermeldt geen sperma-soort, beschikbaarheid of seizoen. Contact: Superior Equine Sires, Temecula, CA.",
+     "station": "Superior Equine Sires",
+     "url": "https://www.superiorequinesires.com/londontime",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://www.superiorequinesires.com/londontime"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-04"
+    }
+   },
+   "perigueux-2002": {
+    "dek": {
+     "dekgeld": "$ 1.650 (vermeld als 'Price')",
+     "toelichting": "Pagina vermeldt geen sperma-soort, beschikbaarheid of seizoen. Contact: Superior Equine Sires, Temecula, CA.",
+     "station": "Superior Equine Sires",
+     "url": "https://superiorequinesires.com/perigueux",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://superiorequinesires.com/perigueux"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-04"
+    }
+   },
+   "quality-time-tn-2002": {
+    "dek": {
+     "dekgeld": "€ 1.250 excl. btw, verzend-, dierenarts- en gezondheidspapierkosten",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Vermeld in tabel 'Frozen' op de pagina Stud fees 2026 van Team Nijhof.",
+     "station": "Team Nijhof",
+     "url": "https://www.team-nijhof.nl/en/paarden/quality-time-tn",
+     "bron": {
+      "naam": "Team Nijhof stud fees 2026",
+      "url": "https://www.team-nijhof.nl/en/studfees/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-04"
+    }
+   },
+   "donthargos": {
+    "dek": {
+     "dekgeld": "€ 1.200 excl. btw, onbeperkte pogingen op één genoemde merrie in één seizoen; € 900 terug als merrie na eind september niet drachtig is",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Prijs voor diepvriessperma volgens Elite Stallions. Pagina vermeldt geen jaartal en geen expliciete beschikbaarheid; hengsten waren er enkel te bekijken, niet te bestellen.",
+     "station": "De Wiemselbach",
+     "url": "https://www.elitestallions.co.uk/stallion/Donthargos",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Donthargos"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-04"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "dark-de-la-hart-2003": "niet_gevonden",
+  "doc-van-de-kokerij-2003": "niet_gevonden",
+  "pommeau-du-heup-2003": "niet_gevonden",
+  "276431312312702": "niet_gevonden",
+  "528003200210472": "niet_gevonden",
+  "camilo-ls-la-silla-2002": "niet_gevonden",
+  "carabas-vd-wateringhoeve": "niet_gevonden",
+  "centadel-2002": "gevonden",
+  "london-2002": "niet_gevonden",
+  "londontime-2002": "gevonden",
+  "perigueux-2002": "gevonden",
+  "quality-time-tn-2002": "gevonden",
+  "sisley-de-la-tour-vidal-2002": "niet_gevonden",
+  "viento-uno-w-2002": "niet_gevonden",
+  "vittorio": "niet_gevonden",
+  "carolus-i": "niet_gevonden",
+  "caretano-z": "niet_gevonden",
+  "lys-de-darmen": "niet_gevonden",
+  "mr-blue": "niet_gevonden",
+  "quastor": "niet_gevonden",
+  "renville": "niet_gevonden",
+  "armitage": "niet_gevonden",
+  "donthargos": "gevonden",
+  "furioso-xx": "niet_gevonden",
+  "matador": "niet_gevonden"
+ }
+}
