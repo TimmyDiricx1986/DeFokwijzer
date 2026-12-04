@@ -1,0 +1,14 @@
+{
+  "frames": "/home/claude/frames-2026-12-04",
+  "scenes": [
+    {"id": "s1", "tekst": "3 weken De Fokwijzer in 30 seconden"},
+    {"id": "s2", "tekst": "Week 1: een gratis wikigids, met bron"},
+    {"id": "s3", "tekst": "Week 2: je stal en merriedossier"},
+    {"id": "s4", "tekst": "Combineer: score en inteelt"},
+    {"id": "s5", "tekst": "Week 3: deel je stal met één link"}
+  ],
+  "eindbeeld": "marketing/2026-12-04/tiktok-cover.png",
+  "eind_s": 4,
+  "uit": "marketing/2026-12-04/fokwijzer-tiktok-2026-12-04.mp4",
+  "deuntje": true
+}
