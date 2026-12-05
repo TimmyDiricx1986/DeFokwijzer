@@ -1,0 +1,122 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-05",
+ "collecties": {
+  "paarden": {
+   "candy-de-nantuel": {
+    "dek": {
+     "dekgeld": "EUR 350 excl. btw, plus EUR 1.500 excl. btw bij drachtigheid; extra verzendkosten",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Beschikbaar bij alle stations van de Holsteiner Verband Hengsthaltung; pagina noemt 'this breeding season' zonder jaartal. Optielijst noemt diepvries, tekst noemt ook vers. Vader Luidam.",
+     "station": "Holsteiner Verband Hengsthaltung GmbH",
+     "url": "https://holsteiner-verband.de/en/hengsthaltung/hengste/horse/candy-de-nantuel",
+     "bron": {
+      "naam": "Holsteiner Verband Hengsthaltung",
+      "url": "https://holsteiner-verband.de/en/hengsthaltung/hengste/horse/candy-de-nantuel"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-05"
+    }
+   },
+   "dorian-grey-tn-z": {
+    "dek": {
+     "dekgeld": "EUR 1.100",
+     "toelichting": "Pagina van Team Nijhof noemt enkel het dekgeld; soort sperma, beschikbaarheid en seizoen staan er niet. Vader vermeld als Dominator Z.",
+     "station": "Team Nijhof (Geesteren)",
+     "url": "https://www.team-nijhof.nl/en/?p=18520",
+     "bron": {
+      "naam": "Team Nijhof",
+      "url": "https://www.team-nijhof.nl/en/?p=18520"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-05"
+    }
+   },
+   "new-pleasure-vdl": {
+    "dek": {
+     "dekgeld": "EUR 1.000",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Pagina vermeldt 'Standing stud' en linkt naar bestelpagina voor sperma; beschikbaarheid en seizoen niet vermeld. Vader For Pleasure.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/New-Pleasure-VDL-For-Pleasure-x-Diamant-de-Semilly",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://www.vdlstud.com/en/paarden/New-Pleasure-VDL-For-Pleasure-x-Diamant-de-Semilly"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-05"
+    }
+   },
+   "tartufo-de-muze": {
+    "dek": {
+     "dekgeld": "EUR 1250 excl. btw voor 3 pogingen op 1 merrie in 1 dekseizoen; EUR 1000 excl. btw terug bij niet drachtig; koerier en papieren gekoeld EUR 175 excl. btw",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Voorwaarden noemen gekoeld of ingevroren sperma. Pagina meldt 'restricted to Browsing at this time'. Vader Chacco Blue, moeder Azuela de Muze (v Heartbreaker).",
+     "station": "Stal de Muze",
+     "url": "https://elitestallions.co.uk/stallion/Tartufo de Muze",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/Tartufo de Muze"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-05"
+    }
+   },
+   "canabis-z": {
+    "dek": {
+     "dekgeld": "EUR 1000 excl. btw, verzend-, dierenarts- en gezondheidspapierkosten; EUR 250 excl. kosten bij niet drachtig (attest voor 1 okt 2026)",
+     "sperma": [
+      "diepvries"
+     ],
+     "seizoen": "2026",
+     "toelichting": "Staat in de tabel Frozen van de dekgeldpagina van Team Nijhof. Vader Contender.",
+     "station": "Team Nijhof",
+     "url": "https://www.team-nijhof.nl/en/paarden/canabis-z",
+     "bron": {
+      "naam": "Team Nijhof dekgelden",
+      "url": "https://www.team-nijhof.nl/en/studfees/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-05"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "coriano-z": "niet_gevonden",
+  "roman": "niet_gevonden",
+  "calido": "niet_gevonden",
+  "candy-de-nantuel": "gevonden",
+  "caritano-z": "niet_gevonden",
+  "consul": "niet_gevonden",
+  "dorian-grey-tn-z": "gevonden",
+  "ferdinand": "niet_gevonden",
+  "frustra-ii": "niet_gevonden",
+  "jus-de-pomme": "niet_gevonden",
+  "lucky-boy-xx": "niet_gevonden",
+  "new-pleasure-vdl": "gevonden",
+  "notaris": "niet_gevonden",
+  "phosph-or": "niet_gevonden",
+  "randel-z": "niet_gevonden",
+  "tartufo-de-muze": "gevonden",
+  "airplane": "niet_gevonden",
+  "alcatraz": "niet_gevonden",
+  "aloube-z": "niet_gevonden",
+  "amour-du-bois": "niet_gevonden",
+  "caesar-ter-linden": "niet_gevonden",
+  "canabis-z": "gevonden",
+  "cartani": "niet_gevonden",
+  "dayton-sitte": "niet_gevonden",
+  "le-mioche-xx": "niet_gevonden"
+ }
+}
