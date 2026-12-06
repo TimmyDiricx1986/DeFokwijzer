@@ -1,0 +1,51 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-06",
+ "collecties": {
+  "paarden": {
+   "amadeo-van-t-vossenhof-z": {
+    "dek": {
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Beschikbaar voor Ierse fokkers bij Coolballyshan Stud in 2026 (nieuwsbericht 30 jan 2026). Dekgeld en soort sperma worden niet vermeld.",
+     "station": "Coolballyshan Stud",
+     "url": "https://www.theirishfield.ie/news-amadeo-to-stand-at-coolballyshan-902413",
+     "bron": {
+      "naam": "The Irish Field",
+      "url": "https://www.theirishfield.ie/news-amadeo-to-stand-at-coolballyshan-902413"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-06"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "night-and-day-xx": "niet_gevonden",
+  "lord-calando": "niet_gevonden",
+  "paradox-i": "niet_gevonden",
+  "quasimodo-z": "niet_gevonden",
+  "rhythm-k-van-t-kattenheye": "niet_gevonden",
+  "ronald": "niet_gevonden",
+  "abdullah": "niet_gevonden",
+  "adonis-xx": "niet_gevonden",
+  "akteur": "niet_gevonden",
+  "amadeo-van-t-vossenhof-z": "gevonden",
+  "apalatin": "niet_gevonden",
+  "avontuur": "niet_gevonden",
+  "balous-bellini": "niet_gevonden",
+  "calvin-z": "niet_gevonden",
+  "capitol-ii": "niet_gevonden",
+  "cascavelle": "niet_gevonden",
+  "casco": "niet_gevonden",
+  "darwin-z": "niet_gevonden",
+  "doemitz-i": "niet_gevonden",
+  "don-carlos": "niet_gevonden",
+  "enfant-terrible-xx": "niet_gevonden",
+  "erdball-xx": "niet_gevonden",
+  "fanatiker": "niet_gevonden",
+  "fax-i": "niet_gevonden",
+  "fernando": "niet_gevonden"
+ }
+}
