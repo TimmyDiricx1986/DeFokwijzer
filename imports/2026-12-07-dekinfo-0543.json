@@ -1,0 +1,69 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-07",
+ "collecties": {
+  "paarden": {
+   "george-z": {
+    "dek": {
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2020",
+     "toelichting": "Info van 2020. Artikel van 3 april 2020 meldt dat George Z beschikbaar is voor vers sperma. Dekgeld niet vermeld.",
+     "bron": {
+      "naam": "EQUNEWS Stallion Spotlight George Z",
+      "url": "https://equnews.com/article/inspiration/stallion-spotlight-george-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-07"
+    }
+   },
+   "goodtimes": {
+    "dek": {
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Hengstenpagina vermeldt diepvriessperma met bestelmogelijkheid. Dekgeld staat niet op de pagina (verwijzing naar aparte prijslijst en voorwaarden).",
+     "station": "VDL Stud",
+     "url": "https://vdlstud.com/en/paarden/Goodtimes-Nimmerdor-x-Caletto-I",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/paarden/Goodtimes-Nimmerdor-x-Caletto-I"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-07"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "skippy-ii": "niet_gevonden",
+  "cruising": "niet_gevonden",
+  "foerster": "niet_gevonden",
+  "george-z": "gevonden",
+  "gepard": "niet_gevonden",
+  "goldstern": "niet_gevonden",
+  "goliath-ii-z": "niet_gevonden",
+  "goodtimes": "gevonden",
+  "granit": "niet_gevonden",
+  "hors-la-loi-ii": "niet_gevonden",
+  "in-chala-a": "niet_gevonden",
+  "invincible": "niet_gevonden",
+  "kanshebber": "niet_gevonden",
+  "kantje-s-ronaldo": "niet_gevonden",
+  "lancer-ii": "niet_gevonden",
+  "landetto": "niet_gevonden",
+  "larimar": "niet_gevonden",
+  "legaat": "niet_gevonden",
+  "levi-vdl": "niet_gevonden",
+  "lopshorn": "niet_gevonden",
+  "mac-dara-91": "niet_gevonden",
+  "maloubet-de-pleville": "niet_gevonden",
+  "manchester-van-t-paradijs": "niet_gevonden",
+  "mexico": "niet_gevonden",
+  "opium-jw-van-de-moerhoeve": "niet_gevonden"
+ }
+}
