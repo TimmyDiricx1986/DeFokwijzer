@@ -1,0 +1,14 @@
+{
+  "frames": "/home/claude/frames-2026-12-07",
+  "scenes": [
+    {"id": "s1", "tekst": "Staat je merrie er niet in?"},
+    {"id": "s2", "tekst": "1. Typ de naam in Mijn stal"},
+    {"id": "s3", "tekst": "2. Laat het automatisch opzoeken"},
+    {"id": "s4", "tekst": "3. De data-agent zoekt het op"},
+    {"id": "s5", "tekst": "Liever zelf? Zelf invullen"}
+  ],
+  "eindbeeld": "marketing/2026-12-07/tiktok-cover.png",
+  "eind_s": 4,
+  "uit": "marketing/2026-12-07/fokwijzer-tiktok-2026-12-07.mp4",
+  "deuntje": true
+}
