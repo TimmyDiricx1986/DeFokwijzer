@@ -1,0 +1,14 @@
+{
+  "frames": "/home/claude/frames-2026-12-09",
+  "scenes": [
+    {"id": "s1", "tekst": "Dekseizoen in februari? Begin nu."},
+    {"id": "s2", "tekst": "1. Zet een controle klaar"},
+    {"id": "s3", "tekst": "2. Volg haar conditie op"},
+    {"id": "s4", "tekst": "3. Vaccins op schema"},
+    {"id": "s5", "tekst": "Alles als herinnering"}
+  ],
+  "eindbeeld": "marketing/2026-12-09/tiktok-cover.png",
+  "eind_s": 4,
+  "uit": "marketing/2026-12-09/fokwijzer-tiktok-2026-12-09.mp4",
+  "deuntje": true
+}
