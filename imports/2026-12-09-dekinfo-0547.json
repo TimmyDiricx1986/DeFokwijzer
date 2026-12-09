@@ -1,0 +1,50 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-09",
+ "collecties": {
+  "paarden": {
+   "air-king": {
+    "dek": {
+     "dekgeld": "€ 900 excl. btw (€ 300 bij eerste dekking + € 600 bij drachtige merrie); transport en NVWA-papieren extra",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "WFFS-vrij. Seizoensjaar niet vermeld op de pagina.",
+     "station": "Hengsthouderij van Olst",
+     "url": "https://www.vanolsthorses.com/paarden/air-king/?lang=en",
+     "bron": {
+      "naam": "Hengsthouderij van Olst",
+      "url": "https://www.vanolsthorses.com/paarden/air-king/?lang=en"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-09"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "raphael": "niet_gevonden",
+  "damiro-b": "niet_gevonden",
+  "pantheon-xx": "niet_gevonden",
+  "ramino": "niet_gevonden",
+  "sheyenne-de-baugy": "niet_gevonden",
+  "weingau": "niet_gevonden",
+  "wisconsin": "niet_gevonden",
+  "abernant-xx": "niet_gevonden",
+  "ableger-i": "niet_gevonden",
+  "acorado": "niet_gevonden",
+  "adrian-xx": "niet_gevonden",
+  "afrikaner-xx": "niet_gevonden",
+  "air-king": "gevonden",
+  "codexco": "niet_gevonden",
+  "tornedo-fcs": "niet_gevonden",
+  "weinstern": "niet_gevonden",
+  "abglanz": "niet_gevonden",
+  "afayoon-xx": "niet_gevonden",
+  "aga-khan-z": "niet_gevonden",
+  "ad-unaniem": "niet_gevonden"
+ }
+}
