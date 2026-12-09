@@ -1,0 +1,1905 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-09",
+ "collecties": {
+  "paarden": {
+   "blue-angel-xx": {
+    "naam": "Blue Angel xx",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sherry xx, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "caerlaverlock-xx": {
+    "naam": "Caerlaverlock xx",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Hyperion xx",
+     "m": "Blue Angel xx"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sherry xx, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "hyperion-xx": {
+    "naam": "Hyperion xx",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sherry xx, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "lily-marlene-xx": {
+    "naam": "Lily Marlene xx",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sherry xx, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "migoli-xx": {
+    "naam": "Migoli xx",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sherry xx, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "remy-martin-xx": {
+    "naam": "Remy Martin xx",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Migoli xx",
+     "m": "Lily Marlene xx"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sherry xx, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "freluche-1971": {
+    "naam": "Freluche",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Exploit de Roulard",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/20983-exploit-de-roulard/4",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1971,
+    "stamboek": "SF",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "irene-du-bois-1974": {
+    "naam": "Irene du Bois",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Exploit de Roulard",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/20983-exploit-de-roulard/4",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1974,
+    "stamboek": "SF",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "lanlaire-1977": {
+    "naam": "Lanlaire",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Et Hop",
+     "m": "Freluche"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Exploit de Roulard",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/20983-exploit-de-roulard/4",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1977,
+    "stamboek": "SF",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "matador-du-bois-1978": {
+    "naam": "Matador du Bois",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Quastor",
+     "m": "Irene du Bois"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Exploit de Roulard",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/20983-exploit-de-roulard/4",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1978,
+    "stamboek": "SF",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "gradonna-van-de-spitshoeve": {
+    "naam": "Gradonna van de Spitshoeve",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Evita SG Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "new-look-d-eversem": {
+    "naam": "New Look d'Eversem",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Sire Nor Mand",
+     "m": "Gradonna van de Spitshoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Evita SG Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "sire-nor-mand": {
+    "naam": "Sire Nor Mand",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Evita SG Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "archipelia": {
+    "naam": "Archipelia",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Argentan I",
+     "m": "Weinbrise"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sissi, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "weinbrise": {
+    "naam": "Weinbrise",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sissi, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "antonie": {
+    "naam": "Antonie",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Firth of Lorne, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "catania": {
+    "naam": "Catania",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Calypso II",
+     "m": "Antonie"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Firth of Lorne, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "jenlah-des-yvers": {
+    "naam": "Jenlah des Yvers",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Arpege Pierreville",
+     "m": "Vieja"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Soudaine du Montet, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vieja": {
+    "naam": "Vieja",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Soudaine du Montet, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ajax-1901": {
+    "naam": "Ajax",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Flying Fox"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Teddy (horse)",
+      "url": "https://en.wikipedia.org/wiki/Teddy_(horse)",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1901,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "rondeau-1900": {
+    "naam": "Rondeau",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Bay Ronald"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Teddy (horse)",
+      "url": "https://en.wikipedia.org/wiki/Teddy_(horse)",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1900,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "heather": {
+    "naam": "Heather",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Notaris"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Banagro M, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "julieta-1994": {
+    "naam": "Julieta",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Brantzau",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/517292-brantzau/5",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1994,
+    "stamboek": "Holst",
+    "opmerking": "Geboortejaar en stamboek volgens de Hippomundo-stamboompagina van Brantzau; ouders daar niet duidelijk, dus niet ingevuld.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "niveau-i": {
+    "naam": "Niveau I",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Tamara XIII, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "worden-1949": {
+    "naam": "Worden",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Julio Mariner",
+      "url": "https://en.wikipedia.org/wiki/Julio_Mariner",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 1949,
+    "opmerking": "Vader van Set Free, moeder van Julio Mariner xx (positie mv op de kaart).",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tiekarla-v": {
+    "naam": "Tiekarla V",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Corland"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Glamour Girl Tiekarla, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tinkerbel-hero-z-2011": {
+    "naam": "Tinkerbel Hero Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Tinka's Boy",
+     "m": "Imke van 't Roosakker"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Tinkerbel Hero Z",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/599252-tinkerbel-hero-z_/7",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 2011,
+    "stamboek": "Z",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tolivia-vdl-2000": {
+    "naam": "Tolivia VDL",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Corrado I",
+     "m": "Nolivia"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, Tolivia VDL",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/510651-tolivia-vdl",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 2000,
+    "stamboek": "KWPN",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "touch-of-class-lux-z": {
+    "naam": "Touch of Class Lux Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Lux Z",
+     "m": "Cantate Touch",
+     "vv": "Lord Calando",
+     "vm": "Apocalypte Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Lausanne JPS, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "treliver-decanter": {
+    "naam": "Treliver Decanter",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Diamante, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tres-orange": {
+    "naam": "Très Orange",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Debuche, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tulana-2000": {
+    "naam": "Tulana",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Hemmingway",
+     "m": "Nulana",
+     "vv": "Leandro",
+     "vm": "Marle",
+     "mv": "Burggraaf",
+     "mm": "Julana"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, Dana Blue (ouders van Tulana)",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/518028-dana-blue",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 2000,
+    "stamboek": "KWPN",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ubor-van-de-nieuwe-heide": {
+    "naam": "Ubor van de Nieuwe Heide",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Banana Moon v/h Rozendaelhof, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "udine-i": {
+    "naam": "Udine I",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Lerano",
+     "m": "My Dream",
+     "vv": "Lord",
+     "vm": "Varette",
+     "mv": "Calido I"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van GK Finette, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ugobak-des-baleines-2008": {
+    "naam": "Ugobak des Baleines",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Atoucha van 't Zorgvliet",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Heartbreaker",
+     "mm": "Tridentina"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom Ugobak des Baleines",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/527679-ugobak-des-baleines/7",
+      "datum": "2026-12-09"
+     }
+    ],
+    "geboortejaar": 2008,
+    "stamboek": "SF",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "uniek-v-d-to-jo-pe-hoeve": {
+    "naam": "Uniek v.d. To-Jo-Pe Hoeve",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Calvados",
+     "m": "Awiana",
+     "vv": "Uriel",
+     "vm": "Gold Rose",
+     "mv": "Amor",
+     "mm": "Siana"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Aganix van de To-Jo-Pe Hoeve Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "unke-v": {
+    "naam": "Unke V",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Rembrandt",
+     "m": "Jamina",
+     "mv": "Thuswin xx",
+     "mm": "Eufa"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Jakina, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "up-to-you": {
+    "naam": "Up To You",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Calvaro",
+     "m": "Olisca",
+     "vv": "Caletto",
+     "vm": "Rixa",
+     "mv": "Olisco",
+     "mm": "Je te donne II"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Petrus de Brandegem, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "urenice-de-baugy": {
+    "naam": "Urenice de Baugy",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Herenice de Baugy, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "urgande-b": {
+    "naam": "Urgande B",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Quito de Baussy, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "urielle-i": {
+    "naam": "Urielle I",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Askari",
+     "vv": "Acord II",
+     "vm": "Elypse I"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Canturia, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ursula-de-l-eaugrenee": {
+    "naam": "Ursula de l'Eaugrenee",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Inducteur",
+     "m": "Olivette de l'Eaugrenee"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Steffi van Schuttershof, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "utareusa": {
+    "naam": "Utareusa",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Calvados",
+     "m": "Brigitte",
+     "vv": "Uriel",
+     "vm": "Gold Rose",
+     "mv": "Le Mexico",
+     "mm": "Terusa"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Etoulon VDL, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vaduz": {
+    "naam": "Vaduz",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Quo Vados I"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Coeur de Cachas, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "valencia-va": {
+    "naam": "Valencia VA",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Quintero",
+     "m": "Z-Libera",
+     "vv": "Quantum",
+     "vm": "Ibara",
+     "mv": "Libero H",
+     "mm": "Osterblume"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Chovalie Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "valeva": {
+    "naam": "Valeva",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Oleva, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vamara": {
+    "naam": "Vamara",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Maximus",
+     "m": "Vase"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Courage 11, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vanity": {
+    "naam": "Vanity",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Fidelity v/d Wouwerse Velden, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vega": {
+    "naam": "Vega",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Heartbreaker",
+     "m": "Hardy",
+     "vv": "Nimmerdor",
+     "vm": "Bacarole",
+     "mv": "Boreas",
+     "mm": "Wardy"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Rachel, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "egotistin": {
+    "naam": "Egotistin",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Hh Azur, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "generous": {
+    "naam": "Generous",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Zandigo",
+     "m": "Carola"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Hh Azur, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "silvio": {
+    "naam": "Silvio",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Hh Azur, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "sir-lui-vd-zuuthoeve": {
+    "naam": "Sir Lui Vd Zuuthoeve",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Silvio",
+     "m": "Egotistin"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Hh Azur, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "zandigo": {
+    "naam": "Zandigo",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Hh Azur, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "casino-royale-k": {
+    "naam": "Casino Royale K",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "FS Champion de Luxe",
+     "m": "Raffaela K"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van St.Pr. Cascada Royale, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "pippi-langstrumpf": {
+    "naam": "Pippi Langstrumpf",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Rendezvous",
+     "m": "Philine"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van St.Pr. Cascada Royale, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "raffaela-k": {
+    "naam": "Raffaela K",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van St.Pr. Cascada Royale, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "rendezvous": {
+    "naam": "Rendezvous",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van St.Pr. Cascada Royale, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ciance": {
+    "naam": "Ciance",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Athlet Z",
+     "m": "Weriance"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Siance, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "conteur": {
+    "naam": "Conteur",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Contender",
+     "m": "Ofarim"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Siance, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "weriance": {
+    "naam": "Weriance",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Siance, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "biejelza": {
+    "naam": "Biejelza",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Tabelle Dingeshof Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "noisette-van-orshof": {
+    "naam": "Noisette van Orshof",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Tabelle Dingeshof Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "warengo-v-h-dingeshof": {
+    "naam": "Warengo v/h Dingeshof",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Burggraaf",
+     "m": "Noisette van Orshof"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Tabelle Dingeshof Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "j-pandora": {
+    "naam": "J.Pandora",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Pilot",
+     "m": "Walzerliebe"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sunrise, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "walzerliebe": {
+    "naam": "Walzerliebe",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sunrise, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "kinnette-van-de-heffinck": {
+    "naam": "Kinnette van de Heffinck",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Bentley van de Heffinck, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "upsilon-van-de-heffinck": {
+    "naam": "Upsilon van de Heffinck",
+    "geslacht": "hengst",
+    "stamboom": {
+     "m": "Ovanna van de Heffinck"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Bentley van de Heffinck, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "cayenne-van-de-helle-z": {
+    "naam": "Cayenne van de Helle Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Symphatica v/h Akenhof, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "fregate-d-elle": {
+    "naam": "Fregate d'Elle",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Souris d'Elle, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "hela-de-saintho": {
+    "naam": "Hela de Saintho",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Starsky de Brix, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "liancara": {
+    "naam": "Liancara",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Cantus",
+     "m": "Zancara"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Siancara VDL, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "utah-v": {
+    "naam": "Utah V",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Lux Z",
+     "m": "Bermuda"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Tennessee V Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "thunder-gesmeray": {
+    "naam": "Thunder Gesmeray",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grimoire d'Elphen, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tigre-rouge": {
+    "naam": "Tigre Rouge",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Eglantine, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tlaloc-la-silla": {
+    "naam": "Tlaloc la Silla",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Quidam de Revel",
+     "m": "Loripierre",
+     "vv": "Foudre de Guerre",
+     "vm": "Floralie",
+     "mv": "Jalisco B",
+     "mm": "Dirka"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van HH Rebozo, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tornade-du-prelet": {
+    "naam": "Tornade du Prelet",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Fuego du Prelet, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tracery": {
+    "naam": "Tracery",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Rock Sand"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cottage, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "traeumerin": {
+    "naam": "Träumerin",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Landgraf I",
+     "m": "Osterblume",
+     "vv": "Ladykiller xx",
+     "vm": "Warthburg"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Athletico I, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "tsunami-de-hus": {
+    "naam": "Tsunami de Hus",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Del 'Arko d'Henvet, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "u-cassina": {
+    "naam": "U-Cassina",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Cassini I",
+     "m": "Nena",
+     "vv": "Capitol I",
+     "vm": "Wisma",
+     "mv": "Carthago",
+     "mm": "Waage II"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Caressini, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ucific-vdl": {
+    "naam": "Ucific VDL",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Raphael"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Boraya VDL, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ufalke": {
+    "naam": "Ufalke",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Hemmingway",
+     "m": "Falke",
+     "mv": "Voltaire"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Bfalke, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ulenda": {
+    "naam": "Ulenda",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Joyau d'Or A"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Ideal de la Loge, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "ulrieke-v-d-mispelaere": {
+    "naam": "Ulrieke v.d. Mispelaere",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Skippy II",
+     "m": "Heidie vh Sparrenhof",
+     "vv": "Galoubet A",
+     "vm": "Gascogne",
+     "mv": "Lugano van la Roche",
+     "mm": "Valentina"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Diabeau van de Heffinck, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "unika": {
+    "naam": "Unika",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Beach Boy",
+     "m": "Unique",
+     "vv": "Zeus",
+     "vm": "Sefane",
+     "mv": "Onyx",
+     "mm": "Monique-Utopia"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Arko III, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "unschuld-j-et-f-champblanc": {
+    "naam": "Unschuld J et F Champblanc",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Chicago Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cordial, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "upswing": {
+    "naam": "Upswing",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Hors la Loi II",
+     "m": "Marthago",
+     "vv": "Papillon Rouge",
+     "vm": "Ariane du Plessis II",
+     "mv": "Carthago Z",
+     "mm": "Aline"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Charlie la Loi Z, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "urgada-de-kreisker": {
+    "naam": "Urgada de Kreisker",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Briseis d'Helby",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Laudanum xx",
+     "mm": "Nika du Nevada"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Dubai du Cèdre, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "uria-eria-de-la-salm": {
+    "naam": "Uria Eria de la Salm",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Argentinus"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Espoir des Merisiers, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "urloffine": {
+    "naam": "Urloffine",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Orlof",
+     "m": "Malinda"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Esprit, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "utah-van-erpekom": {
+    "naam": "Utah van Erpekom",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Ulyss Morinda, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "utopie-van-de-heffinck": {
+    "naam": "Utopie van de Heffinck",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Diamant de Semilly"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Kafka van de Heffinck, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "valarnike": {
+    "naam": "Valarnike",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Heartbreaker",
+     "m": "Audi's Reflection",
+     "vv": "Nimmerdor",
+     "vm": "Bacarole",
+     "mv": "Monaco",
+     "mm": "Larnike"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Clear Heart, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "valentina-ii": {
+    "naam": "Valentina II",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Merano",
+     "m": "Perdita"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Caesario, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "valkyrie-de-talma": {
+    "naam": "Valkyrie de Talma",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Reggae de Talma"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Enya de Talma, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "van-meta": {
+    "naam": "Van Meta",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Quick Star",
+     "m": "Lady-Meta",
+     "vv": "Galoubet A",
+     "vm": "Stella",
+     "mv": "Voltaire",
+     "mm": "Cemeta"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Kannan JR, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vankara-du-lozon": {
+    "naam": "Vankara du Lozon",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Paloma du Lozon",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Baloubet du Rouet",
+     "mm": "Glamour Rouge"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Fahrenheit des Cometes, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   },
+   "vega-iii": {
+    "naam": "Vega III",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Contender"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Casolo, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-09"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "verrijken": true,
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-09"
+   }
+  },
+  "systeem": {
+   "voorouders": {
+    "laatste_run": "2026-12-09T06:30:00Z",
+    "kandidaten_totaal": 433,
+    "toegevoegd": 99,
+    "met_online_bron": 12,
+    "enkel_uit_kaarten": 87,
+    "alias": 1,
+    "nog_te_doen": 333,
+    "samenvatting": "Achtendertigste run: 99 nieuwe voorouders toegevoegd met record_status te_controleren, waarvan 12 met een online bron en 87 enkel uit kaarten (op verrijken). 1 alias (Ulricke van 't Paradijs bij Ulricke van 't Paradys); 333 kandidaten volgen in volgende runs."
+   }
+  }
+ }
+}
