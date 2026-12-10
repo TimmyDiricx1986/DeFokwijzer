@@ -1,0 +1,52 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-10",
+ "collecties": {
+  "paarden": {
+   "fs-champion-de-luxe": {
+    "dek": {
+     "dekgeld": "€ 750 excl. btw, onbeperkte pogingen op één merrie per seizoen; € 400 excl. btw terug bij niet drachtig voor eind september",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Gekoeld transport en papieren € 175 excl. btw. Site meldt dat hengsten momenteel enkel te bekijken zijn (browsing).",
+     "station": "Ferienhof Stuecker",
+     "url": "https://elitestallions.co.uk/stallion/FS%20Champion%20De%20Luxe",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/FS%20Champion%20De%20Luxe"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-10"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "ugobak-des-baleines-2008": "niet_gevonden",
+  "arpege-pierreville": "niet_gevonden",
+  "fs-champion-de-luxe": "gevonden",
+  "goldfinger": "niet_gevonden",
+  "pit-i": "niet_gevonden",
+  "romeo": "niet_gevonden",
+  "abendsport": "niet_gevonden",
+  "abner": "niet_gevonden",
+  "aktion-pur-z": "niet_gevonden",
+  "aladin": "niet_gevonden",
+  "albaner": "niet_gevonden",
+  "alcala": "niet_gevonden",
+  "alcanar-xx": "niet_gevonden",
+  "aldatus-z": "niet_gevonden",
+  "alex": "niet_gevonden",
+  "alfa-d-elle": "niet_gevonden",
+  "all-at-once": "niet_gevonden",
+  "allegreto": "niet_gevonden",
+  "almjaeger-i": "niet_gevonden",
+  "almox-j-prints": "niet_gevonden",
+  "altist": "niet_gevonden",
+  "amarpour-xx": "niet_gevonden",
+  "amateur-i": "niet_gevonden",
+  "ambassador-iv": "niet_gevonden"
+ }
+}
