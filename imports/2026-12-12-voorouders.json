@@ -1,0 +1,348 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-12",
+ "collecties": {
+  "paarden": {
+   "rahel": {
+    "naam": "Rahel",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Mephisto",
+     "m": "Hellebarde"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Zarah, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "awiana": {
+    "naam": "Awiana",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Amor",
+     "m": "Siana"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Uniek v.d. To-Jo-Pe Hoeve, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "heidie-vh-sparrenhof": {
+    "naam": "Heidie vh Sparrenhof",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Lugano van la Roche",
+     "m": "Valentina"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Ulrieke v.d. Mispelaere, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "wizzard": {
+    "naam": "Wizzard",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Lavito",
+     "m": "L.Coradin",
+     "vv": "Lavaletto",
+     "vm": "Gala II",
+     "mv": "Corrado I",
+     "mm": "Prinzessin"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Uriko, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "l-coradin": {
+    "naam": "L.Coradin",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Corrado I",
+     "m": "Prinzessin"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Wizzard, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "lavito": {
+    "naam": "Lavito",
+    "naam_varianten": [],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Lavaletto",
+     "m": "Gala II"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Wizzard, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "adlerhorst": {
+    "naam": "Adlerhorst",
+    "naam_varianten": [],
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Adlersturm, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "flugbiene": {
+    "naam": "Flugbiene",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Adlersturm, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "cosa-nostra": {
+    "naam": "Cosa Nostra",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Capitol I",
+     "m": "Valeska III"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van W-Carmella, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "valeska-iii": {
+    "naam": "Valeska III",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cosa Nostra, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "hummel-i": {
+    "naam": "Hummel I",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Cantus",
+     "m": "Tarnika"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Villimey, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "tarnika": {
+    "naam": "Tarnika",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Hummel I, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "kadall-1992": {
+    "naam": "Kadall",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "geboortejaar": 1992,
+    "stamboek": "KWPN",
+    "stamboom": {
+     "v": "Ramiro Z",
+     "m": "Fabiola",
+     "vv": "Raimond",
+     "vm": "Valine",
+     "mv": "Man in the Moon xx",
+     "mm": "Wippel"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom van Vuelta",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/587062-vuelta_/5",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Gegevens uit de Hippomundo-stamboom van Vuelta (dochter); de stamboom komt overeen met de kaarten.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12"
+   },
+   "iliona-v-h-carelshof-1985": {
+    "naam": "Iliona v/h Carelshof",
+    "naam_varianten": [
+     "Iliona vh Carelshof"
+    ],
+    "geslacht": "merrie",
+    "geboortejaar": 1985,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Attack Z",
+     "m": "Eleonore"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, stamboom van Vuelta",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/587062-vuelta_/5",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Moeder van Parco (1992); gegevens uit de Hippomundo-stamboom van Vuelta.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12"
+   },
+   "waldamme": {
+    "naam": "Waldamme",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Damokles",
+     "m": "Waldfee"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Walide, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   },
+   "damokles": {
+    "naam": "Damokles",
+    "naam_varianten": [],
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Waldamme, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-12"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-12",
+    "verrijken": true
+   }
+  },
+  "systeem": {
+   "voorouders": {
+    "laatste_run": "2026-12-12T06:30:00Z",
+    "kandidaten_totaal": 220,
+    "toegevoegd": 16,
+    "met_online_bron": 2,
+    "enkel_uit_kaarten": 14,
+    "alias": 0,
+    "nog_te_doen": 204,
+    "samenvatting": "16 nieuwe voorouders toegevoegd met record_status te_controleren: 2 met Hippomundo-bron (Kadall, Iliona v/h Carelshof) en 14 enkel uit kaarten. 84 kandidaten konden niet opgezocht worden omdat de zoekopdrachten geen bruikbare inhoud gaven; zij volgen met de rest (204) in volgende runs."
+   }
+  }
+ }
+}
