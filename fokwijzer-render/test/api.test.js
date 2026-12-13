@@ -530,3 +530,25 @@ test("bezoekers per uur", async () => {
   const l = await fetch(base + "/api/stats?uren=24");
   assert.equal(l.status, 401);
 });
+
+test("app (PWA): manifest, service worker en offline-pagina", async () => {
+  const sw = await fetch(base + "/sw.js");
+  assert.equal(sw.status, 200);
+  assert.equal(sw.headers.get("cache-control"), "no-cache", "sw.js niet lang cachen");
+  assert.match(await sw.text(), /const VERSIE = "[0-9a-f]{12}"/);
+  const m = await fetch(base + "/manifest.webmanifest");
+  assert.equal(m.status, 200);
+  assert.match(m.headers.get("content-type") || "", /manifest\+json|application\/json/);
+  const man = await m.json();
+  assert.equal(man.display, "standalone");
+  assert.equal(man.icons.length, 3);
+  for (const i of man.icons) assert.equal((await fetch(base + i.src)).status, 200, i.src);
+  const csp = (await fetch(base + "/")).headers.get("content-security-policy") || "";
+  assert.match(csp, /worker-src 'self'/);
+  assert.match(csp, /manifest-src 'self'/);
+  const off = await fetch(base + "/offline.html");
+  assert.match(await off.text(), /Opnieuw proberen/);
+  const html = await (await fetch(base + "/")).text();
+  assert.match(html, /<link rel="manifest" href="\/manifest.webmanifest">/);
+  assert.match(html, /apple-touch-icon/);
+});

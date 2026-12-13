@@ -129,11 +129,14 @@ def main():
     shutil.copy(SRC / "fokwijzer-api.js", PUB / "fokwijzer-api.js")
     for f in ["i18n.js", "i18n-en.js"]:
         shutil.copy(SRC / f, PUB / f)
-    for f in ["robots.txt", "favicon.png"]:
+    for f in ["robots.txt", "favicon.png", "manifest.webmanifest", "offline.js", "pwa.js"]:
         shutil.copy(SRC / f, PUB / f)
-    for f in ["privacy.html", "over.html", "404.html"]:
+    shutil.copytree(SRC / "icons", PUB / "icons")
+    for f in ["privacy.html", "over.html", "404.html", "offline.html"]:
         page = (SRC / f).read_text(encoding="utf-8")
-        page = rep(page, "</head>", I18N + "</head>")
+        page = rep(page, "</head>", PWA_HEAD + I18N + "</head>")
+        if f != "offline.html":
+            page = rep(page, "</body>", '<script src="/pwa.js"></script>\n</body>')
         (PUB / f).write_text(page, encoding="utf-8")
     (PUB / ".well-known").mkdir()
     shutil.copy(SRC / "security.txt", PUB / ".well-known" / "security.txt")
@@ -146,9 +149,7 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>De Fokwijzer</title>
 <meta name="description" content="De Fokwijzer: een wikigids voor en door paardenfokkers. Zoek springpaarden, vergelijk combinaties, bekijk stamlijnen en veilingprijzen.">
-<meta name="theme-color" content="#2F5A3A">
-<link rel="icon" href="/favicon.png" type="image/png">
-<link rel="stylesheet" href="/fonts/fonts.css">
+{PWA_HEAD}<link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/app.css">
 <link rel="alternate" hreflang="nl" href="/?lang=nl">
 <link rel="alternate" hreflang="en" href="/?lang=en">
@@ -157,14 +158,35 @@ def main():
 {body}
 <script src="/fokwijzer-api.js"></script>
 <script src="/app.js"></script>
+<script src="/pwa.js"></script>
 </body>
 </html>
 """
     page = versioned(page)
     (PUB / "index.html").write_text(page, encoding="utf-8")
-    for f in ["privacy.html", "over.html", "404.html"]:
+    for f in ["privacy.html", "over.html", "404.html", "offline.html"]:
         (PUB / f).write_text(versioned((PUB / f).read_text(encoding="utf-8")), encoding="utf-8")
+    build_sw()
     print("Klaar: public/ opgebouwd.")
+
+
+def build_sw():
+    """Service worker: versie = hash van alle bestanden, en de lijst van bestanden die vooraf in de cache gaan."""
+    import hashlib, json
+    vooraf = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"]
+    for f in ["index.html", "offline.html"]:
+        for m in re.finditer(r'(?:src|href)="(/[^"]+\.(?:css|js)(?:\?v=[0-9a-f]+)?)"', (PUB / f).read_text(encoding="utf-8")):
+            if m.group(1) not in vooraf:
+                vooraf.append(m.group(1))
+    vooraf += ["/fonts/" + p.name for p in sorted((PUB / "fonts").glob("*-latin-*.woff2"))]
+    h = hashlib.sha256()
+    for p in sorted(PUB.rglob("*")):
+        if p.is_file():
+            h.update(str(p.relative_to(PUB)).encode()); h.update(p.read_bytes())
+    sw = (SRC / "sw.js").read_text(encoding="utf-8")
+    sw = rep(sw, "__VERSIE__", h.hexdigest()[:12])
+    sw = rep(sw, "__VOORAF__", json.dumps(vooraf))
+    (PUB / "sw.js").write_text(sw, encoding="utf-8")
 
 
 def versioned(html):
@@ -176,11 +198,23 @@ def versioned(html):
             return m.group(0)
         v = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
         return f'{m.group(1)}{m.group(2)}?v={v}"'
-    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css))"', sub, html)
+    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js))"', sub, html)
 
 
 # Taalkeuze: vóór de pagina geladen, zodat Engelse bezoekers geen Nederlandse tekst zien flitsen.
 I18N = '<script src="/i18n-en.js"></script>\n<script src="/i18n.js"></script>\n'
+# App (PWA): manifest, iconen en de instellingen voor iPhone; op elke pagina.
+PWA_HEAD = """<meta name="theme-color" content="#1E4639">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/favicon.png" type="image/png">
+<link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Fokwijzer">
+<meta name="application-name" content="Fokwijzer">
+"""
 
 FONTS = [("spectral-sc", "Spectral SC", [500, 600, 700]), ("bitter", "Bitter", [500, 600, 700]), ("source-sans-3", "Source Sans 3", [400, 600, 700]), ("ibm-plex-mono", "IBM Plex Mono", [400, 500])]
 RANGES = {

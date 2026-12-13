@@ -1,0 +1,75 @@
+/* Service worker van De Fokwijzer.
+   - Statische bestanden (CSS, JS, iconen, lettertypes): eerst de cache.
+   - Pagina's: eerst het netwerk, anders de cache, anders de offline-pagina.
+   - Openbare lijsten (paarden, veilingen, adviezen, fokkersprofielen): eerst het netwerk, anders de cache,
+     zodat eerder bekeken paarden offline te zien zijn. Deze lijsten zijn voor iedereen gelijk.
+   - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
+     verslagen, ...), links uit mails, en alle verzoeken die geen GET zijn.
+   Een nieuwe versie wacht tot de gebruiker op "Vernieuwen" klikt. */
+const VERSIE = "6eacc0c36ee8";
+const STATISCH = "fw-statisch-" + VERSIE;
+const PAGINAS = "fw-paginas-" + VERSIE;
+const DATA = "fw-data-" + VERSIE;
+const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=0073d28fa1", "/app.css?v=267dc6347b", "/i18n-en.js?v=d8e6a12868", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=4975713f9e", "/app.js?v=d03ead6a8b", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/bitter-latin-500-normal.woff2", "/fonts/bitter-latin-600-normal.woff2", "/fonts/bitter-latin-700-normal.woff2", "/fonts/bitter-latin-ext-500-normal.woff2", "/fonts/bitter-latin-ext-600-normal.woff2", "/fonts/bitter-latin-ext-700-normal.woff2", "/fonts/ibm-plex-mono-latin-400-normal.woff2", "/fonts/ibm-plex-mono-latin-500-normal.woff2", "/fonts/ibm-plex-mono-latin-ext-400-normal.woff2", "/fonts/ibm-plex-mono-latin-ext-500-normal.woff2", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
+const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html"];
+const OPENBARE_LIJSTEN = ["/api/c/paarden", "/api/c/veilingen", "/api/c/council", "/api/c/fokkers"];
+
+self.addEventListener("install", (e) => {
+  e.waitUntil(caches.open(STATISCH).then((c) => c.addAll(VOORAF)));
+});
+
+self.addEventListener("activate", (e) => {
+  e.waitUntil((async () => {
+    const houden = new Set([STATISCH, PAGINAS, DATA]);
+    for (const k of await caches.keys()) if (k.startsWith("fw-") && !houden.has(k)) await caches.delete(k);
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener("message", (e) => {
+  if (e.data && e.data.type === "VERNIEUWEN") self.skipWaiting();
+});
+
+const statisch = (p) => /^\/(fonts|icons)\//.test(p) || /\.(css|js|woff2?|png|svg|webp|ico|webmanifest)$/.test(p);
+
+async function cacheEerst(req) {
+  const c = await caches.open(STATISCH);
+  const hit = await c.match(req);
+  if (hit) return hit;
+  const res = await fetch(req);
+  if (res.ok && res.type === "basic") c.put(req, res.clone());
+  return res;
+}
+
+async function netwerkEerst(req, naam, offline) {
+  const c = await caches.open(naam);
+  try {
+    const res = await fetch(req);
+    if (res.ok && res.status === 200 && res.type === "basic") c.put(req, res.clone());
+    return res;
+  } catch (err) {
+    const hit = (await c.match(req)) || (await c.match(req, { ignoreSearch: true }));
+    if (hit) return hit;
+    if (offline) return (await caches.match("/offline.html", { ignoreSearch: true })) || Response.error();
+    throw err;
+  }
+}
+
+self.addEventListener("fetch", (e) => {
+  const req = e.request;
+  if (req.method !== "GET") return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
+  const p = url.pathname;
+  if (p === "/sw.js") return;
+  if (p.startsWith("/api/")) {
+    if (OPENBARE_LIJSTEN.includes(p) && !url.search) e.respondWith(netwerkEerst(req, DATA, false));
+    return;
+  }
+  if (req.mode === "navigate") {
+    if (PAGINA_PADEN.includes(p)) e.respondWith(netwerkEerst(req, PAGINAS, true));
+    else e.respondWith(fetch(req).catch(async () => (await caches.match("/offline.html", { ignoreSearch: true })) || Response.error()));
+    return;
+  }
+  if (statisch(p)) e.respondWith(cacheEerst(req));
+});

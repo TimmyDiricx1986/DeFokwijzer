@@ -49,6 +49,8 @@ app.use(helmet({
       "img-src": ["'self'", "data:"],
       "font-src": ["'self'"],
       "connect-src": ["'self'"],
+      "worker-src": ["'self'"],
+      "manifest-src": ["'self'"],
       "object-src": ["'none'"],
       "base-uri": ["'none'"],
       "form-action": ["'self'"],
@@ -530,7 +532,8 @@ app.use(express.static(PUB, {
   index: "index.html",
   dotfiles: "deny",
   setHeaders(res, file) {
-    if (file.endsWith(".html")) res.setHeader("Cache-Control", "no-cache");
+    // De service worker en het manifest altijd opnieuw controleren, zodat een nieuwe versie meteen gevonden wordt.
+    if (file.endsWith(".html") || /[\\/]sw\.js$/.test(file) || file.endsWith(".webmanifest")) res.setHeader("Cache-Control", "no-cache");
     else if (/[\\/]fonts[\\/]/.test(file)) res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
     else res.setHeader("Cache-Control", "public, max-age=300");
   },
