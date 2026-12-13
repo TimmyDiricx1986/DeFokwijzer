@@ -1,0 +1,50 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-13",
+ "collecties": {
+  "paarden": {
+   "cabrio-van-de-heffinck": {
+    "dek": {
+     "beschikbaar": "niet",
+     "toelichting": "Pagina van Superior Equine Sires staat als gearchiveerd met de vermelding dat sperma niet beschikbaar is. Dekgeld wordt niet meer getoond. Pagina noemt vader Cassini I, geboortejaar 2002.",
+     "station": "Superior Equine Sires",
+     "url": "https://superiorequinesires.com/cabrio-van-de-heffinck",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://superiorequinesires.com/cabrio-van-de-heffinck"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-13"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "adlerhorst": "niet_gevonden",
+  "attack-z": "niet_gevonden",
+  "brule-tout": "niet_gevonden",
+  "buenaventura-xx": "niet_gevonden",
+  "buisson-ardent-xx": "niet_gevonden",
+  "buisson-d-or-xx": "niet_gevonden",
+  "burberry": "niet_gevonden",
+  "c-khatou-s": "niet_gevonden",
+  "c-m-darkness": "niet_gevonden",
+  "cabdula-du-tillard": "niet_gevonden",
+  "cabrio-van-de-heffinck": "gevonden",
+  "caerlaverlock-xx": "niet_gevonden",
+  "calibat": "niet_gevonden",
+  "calypso-starman": "niet_gevonden",
+  "camillus": "niet_gevonden",
+  "camiros": "niet_gevonden",
+  "campary-h": "niet_gevonden",
+  "campione-z": "niet_gevonden",
+  "canezaro": "niet_gevonden",
+  "canto": "niet_gevonden",
+  "captain": "niet_gevonden",
+  "cardinal-xx": "niet_gevonden",
+  "cardino": "niet_gevonden",
+  "carento": "niet_gevonden",
+  "carinjo-hdc": "niet_gevonden"
+ }
+}
