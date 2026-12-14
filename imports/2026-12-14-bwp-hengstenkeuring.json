@@ -1,0 +1,3293 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-14",
+ "alleen_ontbrekende": true,
+ "collecties": {
+  "paarden": {
+   "balou-van-de-watering": {
+    "naam": "Balou van de Watering",
+    "naam_varianten": [
+     "BALOU VAN DE WATERING"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Baloubet du Rouet",
+     "mv": "Kannan"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 1, rubriek BWP springen), fokker VAN AERT HUUB. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "barthes-van-t-meulenhof": {
+    "naam": "Barthes van 't Meulenhof",
+    "naam_varianten": [
+     "BARTHES VAN 'T MEULENHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Bamako de Muze",
+     "mv": "Achill-Libero H"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 2, rubriek BWP springen), fokker VERMEULEN JIMMY. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bono-jw-de-muze": {
+    "naam": "Bono JW de Muze",
+    "naam_varianten": [
+     "BONO JW DE MUZE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Bamako de Muze",
+     "mv": "Chacco-Blue"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 3, rubriek BWP springen), fokker JW STABLES bvba & JORIS DE BRABANDER- STAL DE MUZE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boris-vd-bisschop": {
+    "naam": "Boris vd Bisschop",
+    "naam_varianten": [
+     "BORIS VD BISSCHOP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Candy de Nantuel",
+     "mv": "Emerald van 't Ruytershof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 4, rubriek BWP springen), fokker STAL DEN BISSCHOP. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bento-a": {
+    "naam": "Bento-A",
+    "naam_varianten": [
+     "BENTO-A"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Carrera VDL",
+     "mv": "Gitano"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 5, rubriek BWP springen), fokker AERTS LUC. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "blue-point": {
+    "naam": "Blue Point",
+    "naam_varianten": [
+     "BLUE POINT"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chacco-Blue",
+     "mv": "Carthago"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 6, rubriek BWP springen), fokker HUBERT HAMERLINCK & PETER DE BRABANDER. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "black-jack-dc": {
+    "naam": "Black Jack DC",
+    "naam_varianten": [
+     "BLACK JACK DC"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chacco-Blue",
+     "mv": "Darco"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 7, rubriek BWP springen), fokker DE COOMAN RUDY. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "balotelli-v": {
+    "naam": "Balotelli V",
+    "naam_varianten": [
+     "BALOTELLI V"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chaccothage Blue PS",
+     "mv": "Heartbreaker"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 8, rubriek BWP springen), fokker GERT VERMEIREN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "baco-van-t-hoogeinde": {
+    "naam": "Baco van 't Hoogeinde",
+    "naam_varianten": [
+     "BACO VAN 'T HOOGEINDE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chaclot",
+     "mv": "Echo van 't Spieveld"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 9, rubriek BWP springen), fokker STAL 'T HOOGEINDE BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "baroudeur-d-emma": {
+    "naam": "Baroudeur d' Emma",
+    "naam_varianten": [
+     "BAROUDEUR D' EMMA"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Check In",
+     "mv": "Flamenco de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 10, rubriek BWP springen), fokker STAL VOERMAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "braveheart-de-regor": {
+    "naam": "Braveheart de Regor",
+    "naam_varianten": [
+     "BRAVEHEART DE REGOR"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chin Chin",
+     "mv": "Bamako de Muze"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 11, rubriek BWP springen), fokker DE REGOR BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bushido-de-regor": {
+    "naam": "Bushido de Regor",
+    "naam_varianten": [
+     "BUSHIDO DE REGOR"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chin Chin",
+     "mv": "Quidam de Revel II Z (kloon)"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 12, rubriek BWP springen), fokker DE REGOR BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "black-jack-111": {
+    "naam": "Black Jack 111",
+    "naam_varianten": [
+     "BLACK JACK 111"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "C-Jay Z",
+     "mv": "Oscar CG"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 13, rubriek BWP springen), fokker STUD 111 VICTOR THEEUWES. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "biaritz-j-b": {
+    "naam": "Biaritz J&B",
+    "naam_varianten": [
+     "BIARITZ J&B"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "C-Jay Z",
+     "mv": "Dieu Merci van T&L Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 14, rubriek BWP springen), fokker PAARDENHANDEL JAN MEES. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "b-jay-van-de-roosten": {
+    "naam": "B-Jay van de Roosten",
+    "naam_varianten": [
+     "B-JAY VAN DE ROOSTEN"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "C-Jay Z",
+     "mv": "Nashville van de Kleinheide"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 15, rubriek BWP springen), fokker STAL DE ROOSTEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "brabi-jw-de-muze": {
+    "naam": "Brabi JW de Muze",
+    "naam_varianten": [
+     "BRABI JW DE MUZE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Comme il Faut",
+     "mv": "Diamant de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 16, rubriek BWP springen), fokker JW STABLES bvba & JORIS DE BRABANDER- STAL DE MUZE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "barollo-memo-de-bitho": {
+    "naam": "Barollo Memo de Bitho",
+    "naam_varianten": [
+     "BAROLLO MEMO DE BITHO"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Contagio Z",
+     "mv": "Cornet Obolensky"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 17, rubriek BWP springen), fokker HAVERMANS - SCHOTANUS LUDWIG en HILDE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "billy-idol-van-t-suybrouck": {
+    "naam": "Billy Idol van 't Suybrouck",
+    "naam_varianten": [
+     "BILLY IDOL VAN 'T SUYBROUCK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Conthalou",
+     "mv": "Toulon"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 18, rubriek BWP springen), fokker VERCAMMEN BART. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bon-ami-van-t-roelhof": {
+    "naam": "Bon Ami van 't Roelhof",
+    "naam_varianten": [
+     "BON AMI VAN 'T ROELHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Cornado I",
+     "mv": "Emerald van 't Ruytershof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 19, rubriek BWP springen), fokker STAL 'T ROELHOF. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "beckham-van-t-zaveleinde": {
+    "naam": "Beckham van 't Zaveleinde",
+    "naam_varianten": [
+     "BECKHAM VAN 'T ZAVELEINDE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Cornado II",
+     "mv": "Stakkato"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 20, rubriek BWP springen), fokker COLMAN MARC. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bandiet-lb": {
+    "naam": "Bandiet LB",
+    "naam_varianten": [
+     "BANDIET LB"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Corydon van T&L",
+     "mv": "Kannan"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 21, rubriek BWP springen), fokker BRUTSAERT LIEVEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boaz-vd-bisschop": {
+    "naam": "Boaz vd Bisschop",
+    "naam_varianten": [
+     "BOAZ VD BISSCHOP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Cumano BD",
+     "mv": "Radco d'Houtveld"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 22, rubriek BWP springen), fokker STAL DEN BISSCHOP. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boy-vd-bisschop": {
+    "naam": "Boy vd Bisschop",
+    "naam_varianten": [
+     "BOY VD BISSCHOP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "mv": "Kannan"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 23, rubriek BWP springen), fokker STAL DEN BISSCHOP. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "big-boss-t": {
+    "naam": "Big Boss T",
+    "naam_varianten": [
+     "BIG BOSS T"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "El Torreo de Muze",
+     "mv": "Elvis ter Putte"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 24, rubriek BWP springen), fokker NV STAL T / KAMIEL TROUBLEYN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "balthazar-d-ona-van-de-roosten": {
+    "naam": "Balthazar 'd Ona van de Roosten",
+    "naam_varianten": [
+     "BALTHAZAR 'D ONA VAN DE ROOSTEN"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "mv": "Pegase van 't Ruytershof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 25, rubriek BWP springen), fokker ILS LENAERTS / 'T EIKENHOF. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "berlin-c": {
+    "naam": "Berlin C",
+    "naam_varianten": [
+     "BERLIN C"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Parco"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 26, rubriek BWP springen), fokker LANSLOTS CYRIEL. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "borsalino-eh": {
+    "naam": "Borsalino EH",
+    "naam_varianten": [
+     "BORSALINO EH"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Vigo d'Arsouilles"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 27, rubriek BWP springen), fokker EURO HORSE BV / AXEL VERLOOY BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bailey-vd-bisschop": {
+    "naam": "Bailey vd Bisschop",
+    "naam_varianten": [
+     "BAILEY VD BISSCHOP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Radco d'Houtveld"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 28, rubriek BWP springen), fokker Stal De Bisschop / Glenn Praet. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "braveheart-eh": {
+    "naam": "Braveheart EH",
+    "naam_varianten": [
+     "BRAVEHEART EH"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Va-Vite"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 29, rubriek BWP springen), fokker EURO HORSE BV / AXEL VERLOOY BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "beau-gosse-d-edouard-joly-m-b": {
+    "naam": "Beau Gosse d'Edouard Joly M.B.",
+    "naam_varianten": [
+     "BEAU GOSSE D'EDOUARD JOLY M.B."
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Nabab de Rêve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 30, rubriek BWP springen), fokker DE BAERE JEAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bartolito-van-kattebeek": {
+    "naam": "Bartolito van Kattebeek",
+    "naam_varianten": [
+     "BARTOLITO VAN KATTEBEEK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "mv": "Darco"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 31, rubriek BWP springen), fokker THEUNIS DIRK. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "benz-dc": {
+    "naam": "Benz DC",
+    "naam_varianten": [
+     "BENZ DC"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "mv": "Diamant de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 32, rubriek BWP springen), fokker DE BRUYCKER LEEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bowie-van-den-dries": {
+    "naam": "Bowie van den Dries",
+    "naam_varianten": [
+     "BOWIE VAN DEN DRIES"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "mv": "Diamant de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 33, rubriek BWP springen), fokker VAN AKEN GUY. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "believe-van-de-kruishoeve": {
+    "naam": "Believe van de Kruishoeve",
+    "naam_varianten": [
+     "BELIEVE VAN DE KRUISHOEVE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Extreme d'Emma Z",
+     "mv": "Fantomas de Muze"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 34, rubriek BWP springen), fokker POLFLIET THOMAS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "big-boss-tklp-vd-heffinck": {
+    "naam": "Big Boss TKLP vd Heffinck",
+    "naam_varianten": [
+     "BIG BOSS TKLP VD HEFFINCK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Feromas van Beek Z",
+     "mv": "Kafka van de Heffinck"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 35, rubriek BWP springen), fokker VAN DE HEFFINCK BVBA. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bombay-h": {
+    "naam": "Bombay H",
+    "naam_varianten": [
+     "BOMBAY H"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Foncetti vd Heffinck",
+     "mv": "El Barone 111 Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 36, rubriek BWP springen), fokker HENS MATTHIAS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bon-ton-de-regor": {
+    "naam": "Bon Ton de Regor",
+    "naam_varianten": [
+     "BON TON DE REGOR"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "For Pleasure",
+     "mv": "Cento"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 37, rubriek BWP springen), fokker DE REGOR BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "be-happy-jc": {
+    "naam": "Be Happy JC",
+    "naam_varianten": [
+     "BE HAPPY JC"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Happy Landais",
+     "mv": "Olala de Buissy"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 38, rubriek BWP springen), fokker HUYBRECHTS JURGEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "barolo-jw": {
+    "naam": "Barolo JW",
+    "naam_varianten": [
+     "BAROLO JW"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Heartbreaker",
+     "mv": "Diamant de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 39, rubriek BWP springen), fokker JW STABLES & STAL MERTENS bvba. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "barello-jw": {
+    "naam": "Barello JW",
+    "naam_varianten": [
+     "BARELLO JW"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Heartbreaker",
+     "mv": "Diamant de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 40, rubriek BWP springen), fokker JW STABLES & STAL MERTENS bvba. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bossa-nova-de-muze": {
+    "naam": "Bossa Nova de Muze",
+    "naam_varianten": [
+     "BOSSA NOVA DE MUZE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Kasanova de la Pomme",
+     "mv": "Mosito van het Hellehof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 41, rubriek BWP springen), fokker DE BRABANDER - STAL DE MUZE BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bolt-van-t-ruytershof": {
+    "naam": "Bolt van 't Ruytershof",
+    "naam_varianten": [
+     "BOLT VAN 'T RUYTERSHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Kasanova de la Pomme",
+     "mv": "Comme il Faut"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 42, rubriek BWP springen), fokker STAL 'T RUYTERSHOF BVBA. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boss-van-t-ruytershof": {
+    "naam": "Boss van 't Ruytershof",
+    "naam_varianten": [
+     "BOSS VAN 'T RUYTERSHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Kasanova de la Pomme",
+     "mv": "Mosito van het Hellehof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 43, rubriek BWP springen), fokker STAL 'T RUYTERSHOF BVBA. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bently-dc": {
+    "naam": "Bently DC",
+    "naam_varianten": [
+     "BENTLY DC"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Kasanova de la Pomme",
+     "mv": "Comme il Faut"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 44, rubriek BWP springen), fokker DE BRUYCKER LEEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boccaccio-van-t-klavertje-vier": {
+    "naam": "Boccaccio van 't Klavertje Vier",
+    "naam_varianten": [
+     "BOCCACCIO VAN 'T KLAVERTJE VIER"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mosito van het Hellehof",
+     "mv": "Carmena Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 45, rubriek BWP springen), fokker BOSMAN - VAN DUYSE JO en CHRISTEL. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "baccardi-van-het-leliehof": {
+    "naam": "Baccardi van het Leliehof",
+    "naam_varianten": [
+     "BACCARDI VAN HET LELIEHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mosito van het Hellehof",
+     "mv": "Thunder van de Zuuthoeve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 46, rubriek BWP springen), fokker STAL HET LELIEHOF. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bugatti-van-t-klavertje-vier": {
+    "naam": "Bugatti van 't Klavertje Vier",
+    "naam_varianten": [
+     "BUGATTI VAN 'T KLAVERTJE VIER"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mosito van het Hellehof",
+     "mv": "Vigo d'Arsouilles"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 47, rubriek BWP springen), fokker BOSMAN-VAN DUYSE en JORIS DE BRABANDER. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "benetton-de-la-vie": {
+    "naam": "Benetton de la Vie",
+    "naam_varianten": [
+     "BENETTON DE LA VIE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mosito van het Hellehof",
+     "mv": "Baloubet du Rouet"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 48, rubriek BWP springen), fokker HARAS DE LA VIE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "barry-white-van-t-keikelhof": {
+    "naam": "Barry White van 't Keikelhof",
+    "naam_varianten": [
+     "BARRY WHITE VAN'T KEIKELHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mylord Carthago",
+     "mv": "Cornet Obolensky"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 49, rubriek BWP springen), fokker HEMELAER CHARLOTTE & FREDERICK. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "benettor-van-loheky": {
+    "naam": "Benettor van Loheky",
+    "naam_varianten": [
+     "BENETTOR VAN LOHEKY"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mylord Carthago",
+     "mv": "Nixon van 't Meulenhof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 50, rubriek BWP springen), fokker LOHEKY BV/ DE RYCKER ISABEL. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "banderas-b-van-het-hellehof": {
+    "naam": "Banderas B van het Hellehof",
+    "naam_varianten": [
+     "BANDERAS B VAN HET HELLEHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mylord Carthago",
+     "mv": "Nabab de Rêve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 51, rubriek BWP springen), fokker BATEN KAROLIEN & DE BRABANDER - STAL DE MUZE BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "banditos-d-emma": {
+    "naam": "Banditos d' Emma",
+    "naam_varianten": [
+     "BANDITOS D' EMMA"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Naxcel V",
+     "mv": "Leandro VG"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 52, rubriek BWP springen), fokker STAL VOERMAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "billund-v": {
+    "naam": "Billund V",
+    "naam_varianten": [
+     "BILLUND V"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Naxcel V",
+     "mv": "Calvaro Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 53, rubriek BWP springen), fokker GERT VERMEIREN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bolle-jan-vdk": {
+    "naam": "Bolle Jan VDK",
+    "naam_varianten": [
+     "BOLLE JAN VDK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Piece of Cake M",
+     "mv": "Valdi van t' Roosakker"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 54, rubriek BWP springen), fokker VERDONCK DANNY. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "beatle-van-t-koningsbos": {
+    "naam": "Beatle van 't Koningsbos",
+    "naam_varianten": [
+     "BEATLE VAN 'T KONINGSBOS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Replay van 't Paradijs",
+     "mv": "Chacoon Blue"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 55, rubriek BWP springen), fokker STAL KONINGSBOS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bravour-royal-v-d-emma": {
+    "naam": "Bravour Royal V d'Emma",
+    "naam_varianten": [
+     "BRAVOUR ROYAL V D'EMMA"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Spitfire V",
+     "mv": "Nabab de Rêve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 56, rubriek BWP springen), fokker STAL VOERMAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "baloe": {
+    "naam": "Baloe",
+    "naam_varianten": [
+     "BALOE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Stromboli de Messitert",
+     "mv": "Solid Gold Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 57, rubriek BWP springen), fokker Hendrix - Lefever Bart en Kobe. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bel-ami-de-kwakenbeek": {
+    "naam": "Bel-Ami de Kwakenbeek",
+    "naam_varianten": [
+     "BEL-AMI DE KWAKENBEEK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Sunday JM",
+     "mv": "Quidam de Revel"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 58, rubriek BWP springen), fokker HENDRICKX JOS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "big-daddy-van-het-bokt": {
+    "naam": "Big Daddy van het Bokt",
+    "naam_varianten": [
+     "BIG DADDY VAN HET BOKT"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Taalex",
+     "mv": "Jarnac"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 59, rubriek BWP springen), fokker DHONDT STEVEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "babasco-van-loheky": {
+    "naam": "Babasco van Loheky",
+    "naam_varianten": [
+     "BABASCO VAN LOHEKY"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Tabasco 111 ST",
+     "mv": "Nervoso"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 60, rubriek BWP springen), fokker LOHEKY BV/ DE RYCKER ISABEL. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "brutus-van-bertheim": {
+    "naam": "Brutus van Bertheim",
+    "naam_varianten": [
+     "BRUTUS VAN BERTHEIM"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Tartufo de Muze",
+     "mv": "Camus"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 61, rubriek BWP springen), fokker WEYMIENS WILFRIED. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "blitz-van-het-gagelhof": {
+    "naam": "Blitz van het Gagelhof",
+    "naam_varianten": [
+     "BLITZ VAN HET GAGELHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Tiger van 't Ruytershof",
+     "mv": "Democraat"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 62, rubriek BWP springen), fokker VEELHAVER MATTHIAS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bas-d-emma": {
+    "naam": "Bas d'Emma",
+    "naam_varianten": [
+     "BAS D'EMMA"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Tiger van 't Ruytershof",
+     "mv": "Flamenco de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 63, rubriek BWP springen), fokker STAL VOERMAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bowy-mds": {
+    "naam": "Bowy MDS",
+    "naam_varianten": [
+     "BOWY MDS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Toby van de Barlebuis",
+     "mv": "Calido I"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 64, rubriek BWP springen), fokker DE SCHUTTER MARLEEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bas-vd-bisschop": {
+    "naam": "Bas vd Bisschop",
+    "naam_varianten": [
+     "BAS VD BISSCHOP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ube vd Bisschop",
+     "mv": "United Touch S"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 65, rubriek BWP springen), fokker STAL DEN BISSCHOP. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bumba-vd-bisschop": {
+    "naam": "Bumba vd Bisschop",
+    "naam_varianten": [
+     "BUMBA VD BISSCHOP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ube vd Bisschop",
+     "mv": "United Touch S"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 66, rubriek BWP springen), fokker STAL DEN BISSCHOP. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "barcelone-de-muze": {
+    "naam": "Barcelone de Muze",
+    "naam_varianten": [
+     "BARCELONE DE MUZE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Uelo de Muze",
+     "mv": "Mosito van het Hellehof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 67, rubriek BWP springen), fokker DE BEULE LAURIANE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bono-van-de-kruishoeve": {
+    "naam": "Bono van de Kruishoeve",
+    "naam_varianten": [
+     "BONO VAN DE KRUISHOEVE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ultra Flip de Muze",
+     "mv": "Gino H"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 68, rubriek BWP springen), fokker POLFLIET THOMAS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bolero-van-t-meulenhof": {
+    "naam": "Bolero van 't Meulenhof",
+    "naam_varianten": [
+     "BOLERO VAN 'T MEULENHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ultra Flip de Muze",
+     "mv": "Pegase van 't Ruytershof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 69, rubriek BWP springen), fokker VERMEULEN - DE WINTER. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boston-van-t-ruytershof": {
+    "naam": "Boston van 't Ruytershof",
+    "naam_varianten": [
+     "BOSTON VAN 'T RUYTERSHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ultra Star JM",
+     "mv": "Levisto Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 70, rubriek BWP springen), fokker STAL 'T RUYTERSHOF BVBA. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bonheur-van-de-pitsemburg": {
+    "naam": "Bonheur van de Pitsemburg",
+    "naam_varianten": [
+     "BONHEUR VAN DE PITSEMBURG"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ultra Star JM",
+     "mv": "Nonstop"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 71, rubriek BWP springen), fokker PITSEMBURG VENTURES Comm V. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boston-van-de-zeshoek": {
+    "naam": "Boston van de Zeshoek",
+    "naam_varianten": [
+     "BOSTON VAN DE ZESHOEK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Un Baron van de Zeshoek",
+     "mv": "Bamako de Muze"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 72, rubriek BWP springen), fokker MERCKX PAUL. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "braveaux-de-la-liniere": {
+    "naam": "Braveaux de la Liniere",
+    "naam_varianten": [
+     "BRAVEAUX DE LA LINIERE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Uncle Joe van 't Meulenhof",
+     "mv": "Mosito van het Hellehof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 73, rubriek BWP springen), fokker LISSENS JEROEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boss-vd-donkhoeve": {
+    "naam": "Boss vd Donkhoeve",
+    "naam_varianten": [
+     "BOSS VD DONKHOEVE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Unicum vd Donkhoeve",
+     "mv": "Verdi"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 74, rubriek BWP springen), fokker DE DONK NV / GUSTAAF QUINTELIER. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "basil-van-t-klein-holland": {
+    "naam": "Basil van 't Klein Holland",
+    "naam_varianten": [
+     "BASIL VAN 'T KLEIN HOLLAND"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Unicum vd Donkhoeve",
+     "mv": "Malito de Reve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 75, rubriek BWP springen), fokker VAN CUTSEM - VANDENNEUCKER JENS & INEZ. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "beethoven-van-den-dael": {
+    "naam": "Beethoven van den Dael",
+    "naam_varianten": [
+     "BEETHOVEN VAN DEN DAEL"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Unicum vd Donkhoeve",
+     "mv": "Costello T Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 76, rubriek BWP springen), fokker DEKENS FREDERIK en ERIC. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bas-van-de-kantweg": {
+    "naam": "Bas van de Kantweg",
+    "naam_varianten": [
+     "BAS VAN DE KANTWEG"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Uranus van 't Zorgvliet",
+     "mv": "Air Jordan Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 77, rubriek BWP springen), fokker SNOEYS ACHILLE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "addo-chacco-de-tilia": {
+    "naam": "Addo Chacco de Tilia",
+    "naam_varianten": [
+     "ADDO CHACCO DE TILIA"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Breemeersen Adorado",
+     "mv": "Chacco-Blue"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 78, rubriek BWP springen), fokker VERLINDEN KATRIJN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "about-godot-van-het-euverenbos": {
+    "naam": "About Godot van het Euverenbos",
+    "naam_varianten": [
+     "ABOUT GODOT VAN HET EUVERENBOS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chacoon Blue",
+     "mv": "Kashmir van Schuttershof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 79, rubriek BWP springen), fokker DAEM CHRISTIAAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "all-risk-ch": {
+    "naam": "All Risk CH",
+    "naam_varianten": [
+     "ALL RISK CH"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Cote d'Or Z",
+     "mv": "Kannan"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 80, rubriek BWP springen), fokker CAVALLINI BVBA KELLY PIEK. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "adjudant-van-de-pereboom": {
+    "naam": "Adjudant van de Pereboom",
+    "naam_varianten": [
+     "ADJUDANT VAN DE PEREBOOM"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "mv": "Randel Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 81, rubriek BWP springen), fokker STORME - DEHAEMERS MARLEEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "achilles-optimus": {
+    "naam": "Achilles Optimus",
+    "naam_varianten": [
+     "ACHILLES OPTIMUS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Arko"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 82, rubriek BWP springen), fokker AGRO BREEDING. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "aglianico-di-fer": {
+    "naam": "Aglianico di Fer",
+    "naam_varianten": [
+     "AGLIANICO DI FER"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Baloubet du Rouet"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 132, rubriek BWP springen), fokker JAN MERTENS HORSES BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "arno-van-het-oud-maesland": {
+    "naam": "Arno van het Oud Maesland",
+    "naam_varianten": [
+     "ARNO VAN HET OUD MAESLAND"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "I'm Special de Muze",
+     "mv": "Cicero Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 83, rubriek BWP springen), fokker HANDSCHOEWERKER MARC. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "ares-van-t-ruytershof": {
+    "naam": "Ares van 't Ruytershof",
+    "naam_varianten": [
+     "ARES VAN 'T RUYTERSHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mosito van het Hellehof",
+     "mv": "Minute Man"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 84, rubriek BWP springen), fokker STAL 'T RUYTERSHOF BVBA. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "apollo-van-t-swillenhof": {
+    "naam": "Apollo van 't Swillenhof",
+    "naam_varianten": [
+     "APOLLO VAN 'T SWILLENHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Riesling van de Gaathoeve",
+     "mv": "Kasanova de la Pomme"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 85, rubriek BWP springen), fokker VAN EYCK JOZEF. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "akhiliato-domm": {
+    "naam": "Akhiliato DoMM",
+    "naam_varianten": [
+     "AKHILIATO DoMM"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "mv": "Echo van 't Spieveld"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 86, rubriek BWP springen), fokker DREAM OF MM COMM.V.. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "washington": {
+    "naam": "Washington",
+    "naam_varianten": [
+     "WASHINGTON"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Conthargos",
+     "mv": "Cicero Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 87, rubriek BWP springen), fokker CAVALLINI BVBA KELLY PIEK. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "willy-vdp": {
+    "naam": "Willy VDP",
+    "naam_varianten": [
+     "WILLY VDP"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Mosito van het Hellehof",
+     "mv": "Dulf van den Bisschop"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 88, rubriek BWP springen), fokker WIM VAN DE PUTTE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "archifou-yt-z": {
+    "naam": "Archifou YT Z",
+    "naam_varianten": [
+     "ARCHIFOU YT Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Aganix du Seigneur Z",
+     "mv": "Cicero Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 89, rubriek niet-BWP springen), fokker TERRY VAN DINGENEN SPORTHORSES BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "bombastic-vd-donkhoeve-z": {
+    "naam": "Bombastic vd Donkhoeve Z",
+    "naam_varianten": [
+     "BOMBASTIC VD DONKHOEVE Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Boston VDL",
+     "mv": "Global Express"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 90, rubriek niet-BWP springen), fokker DE DONK NV / GUSTAAF QUINTELIER. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "catch-me-van-t-zorgvliet-z": {
+    "naam": "Catch Me van 't Zorgvliet Z",
+    "naam_varianten": [
+     "CATCH ME VAN 'T ZORGVLIET Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chacfly PS",
+     "mv": "Dominator 2000 Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 91, rubriek niet-BWP springen), fokker BRAECKEVELT JERRY. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "contigo-van-t-bergske-z": {
+    "naam": "Contigo van 't Bergske Z",
+    "naam_varianten": [
+     "CONTIGO VAN 'T BERGSKE Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Contagio Z",
+     "mv": "Vigo d'Arsouilles"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 92, rubriek niet-BWP springen), fokker STAL 'T BERGSKE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "cockpit-e": {
+    "naam": "Cockpit E",
+    "naam_varianten": [
+     "COCKPIT E"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Cornet's Carpaccio",
+     "mv": "Carrico"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 93, rubriek niet-BWP springen), fokker EGGERS GBR LARS & DIRK. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "dom-perignon-v-d-bleukhoeve-z": {
+    "naam": "Dom Pérignon v/d Bleukhoeve Z",
+    "naam_varianten": [
+     "DOM PÉRIGNON V/D BLEUKHOEVE Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Sea Coast Don't Touch Tiji Hero",
+     "mv": "Nekton"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 94, rubriek niet-BWP springen), fokker ONSIA WILLEM. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "donnan-rb-z": {
+    "naam": "Donnan RB Z",
+    "naam_varianten": [
+     "DONNAN RB Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Sea Coast Don't Touch Tiji Hero",
+     "mv": "Kannan"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 95, rubriek niet-BWP springen), fokker BOGAERTS RUDDY. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "donthaya-hs-z": {
+    "naam": "Donthaya HS Z",
+    "naam_varianten": [
+     "DONTHAYA HS Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Donthargos",
+     "mv": "Numero Uno"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 96, rubriek niet-BWP springen), fokker VAN DER VEKEN WARD & VERHAERT ANKE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "deauville-van-ter-bos-z": {
+    "naam": "Deauville van ter Bos Z",
+    "naam_varianten": [
+     "DEAUVILLE VAN TER BOS Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Dourkhan Hero Z",
+     "mv": "Mosito van het Hellehof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 97, rubriek niet-BWP springen), fokker DEMASURE GEERT. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "eldan-new-seasons-z": {
+    "naam": "Eldan New Seasons Z",
+    "naam_varianten": [
+     "ELDAN NEW SEASONS Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Eldorado van de Zeshoek",
+     "mv": "Diamant de Semilly"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 98, rubriek niet-BWP springen), fokker NEW SEASONS FARMS BV - MEEUWISSEN ARIE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "eberhofer-z": {
+    "naam": "Eberhofer Z",
+    "naam_varianten": [
+     "EBERHOFER Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "Con Air"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 99, rubriek niet-BWP springen), fokker ZAPP MARKUS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "ermibeau-j-l-z": {
+    "naam": "Ermibeau J&L Z",
+    "naam_varianten": [
+     "ERMIBEAU J&L Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "mv": "Vigo d'Arsouilles"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 100, rubriek niet-BWP springen), fokker STAL J&L JONAS. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "fratellino-dh-z": {
+    "naam": "Fratellino DH Z",
+    "naam_varianten": [
+     "FRATELLINO DH Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Foncetti vd Heffinck",
+     "mv": "Comme il Faut"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 101, rubriek niet-BWP springen), fokker DE DWERSE HAGEN BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "las-vegas-vg-z": {
+    "naam": "Las Vegas VG Z",
+    "naam_varianten": [
+     "LAS VEGAS VG Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Leandro VG",
+     "mv": "Action-Breaker"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 102, rubriek niet-BWP springen), fokker STAL VAN GORP BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "one-million-lande": {
+    "naam": "One Million Lande",
+    "naam_varianten": [
+     "ONE MILLION LANDE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Million Dollar van het Schaeck",
+     "mv": "Casall"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 103, rubriek niet-BWP springen), fokker RENAULT VINCENT. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "orion-van-het-netehof": {
+    "naam": "Orion van het Netehof",
+    "naam_varianten": [
+     "ORION VAN HET NETEHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Pegase van 't Ruytershof",
+     "mv": "Aktion Pur Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 104, rubriek niet-BWP springen), fokker STAL HET NETEHOF BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "uggiano-di-fer-vd-natushoeve-z": {
+    "naam": "Uggiano di Fer vd Natushoeve Z",
+    "naam_varianten": [
+     "UGGIANO DI FER VD NATUSHOEVE Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "United Touch S",
+     "mv": "Cicero Z van Paemel"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 105, rubriek niet-BWP springen), fokker De Natushoeve + Jan Mertens Horses. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "uranium-st-z": {
+    "naam": "Uranium ST Z",
+    "naam_varianten": [
+     "URANIUM ST Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Uricas van de Kattevennen",
+     "mv": "Heartbreaker"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 106, rubriek niet-BWP springen), fokker LILIYA SURZHENKO AND STOETERIJ TRONTINGEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "belmondo-dh-z": {
+    "naam": "Belmondo DH Z",
+    "naam_varianten": [
+     "BELMONDO DH Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Balou du Reventon Z",
+     "mv": "Nixon van 't Meulenhof"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 107, rubriek niet-BWP springen), fokker DE DWERSE HAGEN BV. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "chacco-gan-ps-z": {
+    "naam": "Chacco-Gan PS Z",
+    "naam_varianten": [
+     "CHACCO-GAN PS Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chacco-Blue",
+     "mv": "Malito de Reve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 108, rubriek niet-BWP springen), fokker WOODLAND'S INTERNATIONAL SALES BV & SCHOCKEMÖHLE. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "chaccilliano-domm-z": {
+    "naam": "Chaccilliano DoMM Z",
+    "naam_varianten": [
+     "CHACCILLIANO DOMM Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Chacco-Blue",
+     "mv": "Lord Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 109, rubriek niet-BWP springen), fokker DREAM OF MM COMM.V.. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "el-guapo-vd-katten-eeck-z": {
+    "naam": "El Guapo vd Katten Eeck Z",
+    "naam_varianten": [
+     "EL GUAPO VD KATTEN EECK Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "mv": "Nabab de Rêve"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 111, rubriek niet-BWP springen), fokker STAL & PAARDENFOKKERIJ POPPE BVBA. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "oreo-van-t-ameldonk-z": {
+    "naam": "Oreo van 't Ameldonk Z",
+    "naam_varianten": [
+     "OREO VAN 'T AMELDONK Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Orak d'Hamwyck",
+     "mv": "Amadeo van 't Vossenhof Z"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 112, rubriek niet-BWP springen), fokker BOMERE BART. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "charmeur-of-colors-z": {
+    "naam": "Charmeur of Colors Z",
+    "naam_varianten": [
+     "CHARMEUR OF COLORS Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "K.I Checkter",
+     "mv": "Zirocco Blue VDL"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 113, rubriek niet-BWP springen), fokker RITS STEFAN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "europe-ter-linden-z": {
+    "naam": "Europe ter Linden Z",
+    "naam_varianten": [
+     "EUROPE TER LINDEN Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "mv": "H&M Chilli Willi"
+    },
+    "opmerking": "Deelnemer BWP-hengstenkeuring (catalogusnummer 114, rubriek niet-BWP springen), fokker VAN POUCKE DIRK HOEVE TER LINDEN. De deelnemerslijst geeft enkel vader, moedervader en fokker; moeder en geboortejaar nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (deelnemers)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "achill-libero-h": {
+    "naam": "Achill-Libero H",
+    "naam_varianten": [
+     "ACHILL-LIBERO H"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Barthes van 't Meulenhof). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "quidam-de-revel-ii-z-kloon": {
+    "naam": "Quidam de Revel II Z (kloon)",
+    "naam_varianten": [
+     "QUIDAM DE REVEL II Z (CLONE)"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Bushido de Regor). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "c-jay-z": {
+    "naam": "C-Jay Z",
+    "naam_varianten": [
+     "C-JAY Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Black Jack 111, Biaritz J&B, B-Jay van de Roosten). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "oscar-cg": {
+    "naam": "Oscar CG",
+    "naam_varianten": [
+     "OSCAR CG"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Black Jack 111). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "nashville-van-de-kleinheide": {
+    "naam": "Nashville van de Kleinheide",
+    "naam_varianten": [
+     "NASHVILLE VAN DE KLEINHEIDE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij B-Jay van de Roosten). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "radco-d-houtveld": {
+    "naam": "Radco d'Houtveld",
+    "naam_varianten": [
+     "RADCO D'HOUTVELD"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Boaz vd Bisschop, Bailey vd Bisschop). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "va-vite": {
+    "naam": "Va-Vite",
+    "naam_varianten": [
+     "VA-VITE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Braveheart EH). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "extreme-d-emma-z": {
+    "naam": "Extreme d'Emma Z",
+    "naam_varianten": [
+     "EXTREME D'EMMA Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Believe van de Kruishoeve). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "feromas-van-beek-z": {
+    "naam": "Feromas van Beek Z",
+    "naam_varianten": [
+     "FEROMAS VAN BEEK Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Big Boss TKLP vd Heffinck). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "foncetti-vd-heffinck": {
+    "naam": "Foncetti vd Heffinck",
+    "naam_varianten": [
+     "FONCETTI VD HEFFINCK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Bombay H, Fratellino DH Z). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "olala-de-buissy": {
+    "naam": "Olala de Buissy",
+    "naam_varianten": [
+     "OLALA DE BUISSY"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Be Happy JC). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "carmena-z": {
+    "naam": "Carmena Z",
+    "naam_varianten": [
+     "CARMENA Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Boccaccio van 't Klavertje Vier). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "valdi-van-t-roosakker": {
+    "naam": "Valdi van t' Roosakker",
+    "naam_varianten": [
+     "VALDI VAN T' ROOSAKKER"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Bolle Jan VDK). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "stromboli-de-messitert": {
+    "naam": "Stromboli de Messitert",
+    "naam_varianten": [
+     "STROMBOLI DE MESSITERT"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Baloe). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "taalex": {
+    "naam": "Taalex",
+    "naam_varianten": [
+     "TAALEX"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Big Daddy van het Bokt). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "tabasco-111-st": {
+    "naam": "Tabasco 111 ST",
+    "naam_varianten": [
+     "TABASCO 111 ST"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Babasco van Loheky). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "nervoso": {
+    "naam": "Nervoso",
+    "naam_varianten": [
+     "NERVOSO"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Babasco van Loheky). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "camus": {
+    "naam": "Camus",
+    "naam_varianten": [
+     "CAMUS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Brutus van Bertheim). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "democraat": {
+    "naam": "Democraat",
+    "naam_varianten": [
+     "DEMOCRAAT"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Blitz van het Gagelhof). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "toby-van-de-barlebuis": {
+    "naam": "Toby van de Barlebuis",
+    "naam_varianten": [
+     "TOBY VAN DE BARLEBUIS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Bowy MDS). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "uelo-de-muze": {
+    "naam": "Uelo de Muze",
+    "naam_varianten": [
+     "UELO DE MUZE"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Barcelone de Muze). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "un-baron-van-de-zeshoek": {
+    "naam": "Un Baron van de Zeshoek",
+    "naam_varianten": [
+     "UN BARON VAN DE ZESHOEK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Boston van de Zeshoek). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "uncle-joe-van-t-meulenhof": {
+    "naam": "Uncle Joe van 't Meulenhof",
+    "naam_varianten": [
+     "UNCLE JOE VAN'T MEULENHOF"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Braveaux de la Liniere). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "verdi": {
+    "naam": "Verdi",
+    "naam_varianten": [
+     "Vanquidam-M",
+     "VERDI (EX VANQUIDAM-M)"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Boss vd Donkhoeve). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "costello-t-z": {
+    "naam": "Costello T Z",
+    "naam_varianten": [
+     "COSTELLO T Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Beethoven van den Dael). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "breemeersen-adorado": {
+    "naam": "Breemeersen Adorado",
+    "naam_varianten": [
+     "BREEMEERSEN ADORADO"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Addo Chacco de Tilia). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "cote-d-or-z": {
+    "naam": "Cote d'Or Z",
+    "naam_varianten": [
+     "COTE D'OR Z"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij All Risk CH). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "arko": {
+    "naam": "Arko",
+    "naam_varianten": [
+     "ARKO"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Achilles Optimus). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "boston-vdl": {
+    "naam": "Boston VDL",
+    "naam_varianten": [
+     "BOSTON VDL"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Bombastic vd Donkhoeve Z). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "global-express": {
+    "naam": "Global Express",
+    "naam_varianten": [
+     "GLOBAL EXPRESS"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Bombastic vd Donkhoeve Z). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "cornet-s-carpaccio": {
+    "naam": "Cornet's Carpaccio",
+    "naam_varianten": [
+     "Collins Z",
+     "CORNET'S CARPACCIO (= COLLINS Z)"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij Cockpit E). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "million-dollar-van-het-schaeck": {
+    "naam": "Million Dollar van het Schaeck",
+    "naam_varianten": [
+     "MILLION DOLLAR VAN HET SCHAECK"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als vader op de deelnemerslijst van de BWP-hengstenkeuring (bij One Million Lande). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   },
+   "zirocco-blue-vdl": {
+    "naam": "Zirocco Blue VDL",
+    "naam_varianten": [
+     "ZIROCCO BLUE VDL"
+    ],
+    "geslacht": "hengst",
+    "stamboom": {},
+    "opmerking": "Staat als moedervader op de deelnemerslijst van de BWP-hengstenkeuring (bij Charmeur of Colors Z). Geboortejaar, stamboek en afstamming nog aan te vullen.",
+    "bronnen": [
+     {
+      "naam": "BWP-hengstenkeuring, deelnemerslijst",
+      "url": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+      "datum": "2026-12-14"
+     }
+    ],
+    "record_status": "te_controleren",
+    "verrijken": true,
+    "herkomst": "BWP-hengstenkeuring (vaders en moedervaders)",
+    "bijgewerkt": "2026-12-14"
+   }
+  }
+ }
+}
