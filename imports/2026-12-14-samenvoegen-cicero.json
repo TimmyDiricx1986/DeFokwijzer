@@ -1,0 +1,12 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-14",
+ "samenvoegen": [
+  {
+   "houden": "cicero-z-van-paemel-2000",
+   "weg": "cicero-z",
+   "naam_varianten_erbij": ["Cicero Z"],
+   "reden": "Dubbel record (bevestigd door de beheerder): Cicero Z en Cicero Z van Paemel, beide 2000."
+  }
+ ]
+}
