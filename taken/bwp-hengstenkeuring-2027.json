@@ -1,0 +1,1200 @@
+{
+ "omschrijving": "BWP-hengstenkeuring 2027 (Azelhof Lier, 7-10 januari 2027): moeders van de keuringshengsten en afstamming van vaders/moedervaders aanvullen",
+ "deelnemerslijst": "https://www.belgian-warmblood.com/nl/bwp-hengstenkeuring/deelnemers",
+ "keuringshengsten": [
+  {
+   "id": "balou-van-de-watering",
+   "naam": "Balou van de Watering",
+   "catalogusnummer": "1",
+   "rubriek": "BWP springen",
+   "v": "Baloubet du Rouet",
+   "mv": "Kannan",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "barthes-van-t-meulenhof",
+   "naam": "Barthes van 't Meulenhof",
+   "catalogusnummer": "2",
+   "rubriek": "BWP springen",
+   "v": "Bamako de Muze",
+   "mv": "Achill-Libero H",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bono-jw-de-muze",
+   "naam": "Bono JW de Muze",
+   "catalogusnummer": "3",
+   "rubriek": "BWP springen",
+   "v": "Bamako de Muze",
+   "mv": "Chacco-Blue",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boris-vd-bisschop",
+   "naam": "Boris vd Bisschop",
+   "catalogusnummer": "4",
+   "rubriek": "BWP springen",
+   "v": "Candy de Nantuel",
+   "mv": "Emerald van 't Ruytershof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bento-a",
+   "naam": "Bento-A",
+   "catalogusnummer": "5",
+   "rubriek": "BWP springen",
+   "v": "Carrera VDL",
+   "mv": "Gitano",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "blue-point",
+   "naam": "Blue Point",
+   "catalogusnummer": "6",
+   "rubriek": "BWP springen",
+   "v": "Chacco-Blue",
+   "mv": "Carthago",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "black-jack-dc",
+   "naam": "Black Jack DC",
+   "catalogusnummer": "7",
+   "rubriek": "BWP springen",
+   "v": "Chacco-Blue",
+   "mv": "Darco",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "balotelli-v",
+   "naam": "Balotelli V",
+   "catalogusnummer": "8",
+   "rubriek": "BWP springen",
+   "v": "Chaccothage Blue PS",
+   "mv": "Heartbreaker",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "baco-van-t-hoogeinde",
+   "naam": "Baco van 't Hoogeinde",
+   "catalogusnummer": "9",
+   "rubriek": "BWP springen",
+   "v": "Chaclot",
+   "mv": "Echo van 't Spieveld",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "baroudeur-d-emma",
+   "naam": "Baroudeur d' Emma",
+   "catalogusnummer": "10",
+   "rubriek": "BWP springen",
+   "v": "Check In",
+   "mv": "Flamenco de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "braveheart-de-regor",
+   "naam": "Braveheart de Regor",
+   "catalogusnummer": "11",
+   "rubriek": "BWP springen",
+   "v": "Chin Chin",
+   "mv": "Bamako de Muze",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bushido-de-regor",
+   "naam": "Bushido de Regor",
+   "catalogusnummer": "12",
+   "rubriek": "BWP springen",
+   "v": "Chin Chin",
+   "mv": "Quidam de Revel II Z (kloon)",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "black-jack-111",
+   "naam": "Black Jack 111",
+   "catalogusnummer": "13",
+   "rubriek": "BWP springen",
+   "v": "C-Jay Z",
+   "mv": "Oscar CG",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "biaritz-j-b",
+   "naam": "Biaritz J&B",
+   "catalogusnummer": "14",
+   "rubriek": "BWP springen",
+   "v": "C-Jay Z",
+   "mv": "Dieu Merci van T&L Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "b-jay-van-de-roosten",
+   "naam": "B-Jay van de Roosten",
+   "catalogusnummer": "15",
+   "rubriek": "BWP springen",
+   "v": "C-Jay Z",
+   "mv": "Nashville van de Kleinheide",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "brabi-jw-de-muze",
+   "naam": "Brabi JW de Muze",
+   "catalogusnummer": "16",
+   "rubriek": "BWP springen",
+   "v": "Comme il Faut",
+   "mv": "Diamant de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "barollo-memo-de-bitho",
+   "naam": "Barollo Memo de Bitho",
+   "catalogusnummer": "17",
+   "rubriek": "BWP springen",
+   "v": "Contagio Z",
+   "mv": "Cornet Obolensky",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "billy-idol-van-t-suybrouck",
+   "naam": "Billy Idol van 't Suybrouck",
+   "catalogusnummer": "18",
+   "rubriek": "BWP springen",
+   "v": "Conthalou",
+   "mv": "Toulon",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bon-ami-van-t-roelhof",
+   "naam": "Bon Ami van 't Roelhof",
+   "catalogusnummer": "19",
+   "rubriek": "BWP springen",
+   "v": "Cornado I",
+   "mv": "Emerald van 't Ruytershof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "beckham-van-t-zaveleinde",
+   "naam": "Beckham van 't Zaveleinde",
+   "catalogusnummer": "20",
+   "rubriek": "BWP springen",
+   "v": "Cornado II",
+   "mv": "Stakkato",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bandiet-lb",
+   "naam": "Bandiet LB",
+   "catalogusnummer": "21",
+   "rubriek": "BWP springen",
+   "v": "Corydon van T&L",
+   "mv": "Kannan",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boaz-vd-bisschop",
+   "naam": "Boaz vd Bisschop",
+   "catalogusnummer": "22",
+   "rubriek": "BWP springen",
+   "v": "Cumano BD",
+   "mv": "Radco d'Houtveld",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boy-vd-bisschop",
+   "naam": "Boy vd Bisschop",
+   "catalogusnummer": "23",
+   "rubriek": "BWP springen",
+   "v": "Diamant de Semilly",
+   "mv": "Kannan",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "big-boss-t",
+   "naam": "Big Boss T",
+   "catalogusnummer": "24",
+   "rubriek": "BWP springen",
+   "v": "El Torreo de Muze",
+   "mv": "Elvis ter Putte",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "balthazar-d-ona-van-de-roosten",
+   "naam": "Balthazar 'd Ona van de Roosten",
+   "catalogusnummer": "25",
+   "rubriek": "BWP springen",
+   "v": "Elvis ter Putte",
+   "mv": "Pegase van 't Ruytershof",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "berlin-c",
+   "naam": "Berlin C",
+   "catalogusnummer": "26",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Parco",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "borsalino-eh",
+   "naam": "Borsalino EH",
+   "catalogusnummer": "27",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Vigo d'Arsouilles",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bailey-vd-bisschop",
+   "naam": "Bailey vd Bisschop",
+   "catalogusnummer": "28",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Radco d'Houtveld",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "braveheart-eh",
+   "naam": "Braveheart EH",
+   "catalogusnummer": "29",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Va-Vite",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "beau-gosse-d-edouard-joly-m-b",
+   "naam": "Beau Gosse d'Edouard Joly M.B.",
+   "catalogusnummer": "30",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Nabab de Rêve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bartolito-van-kattebeek",
+   "naam": "Bartolito van Kattebeek",
+   "catalogusnummer": "31",
+   "rubriek": "BWP springen",
+   "v": "Ermitage Kalone",
+   "mv": "Darco",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "benz-dc",
+   "naam": "Benz DC",
+   "catalogusnummer": "32",
+   "rubriek": "BWP springen",
+   "v": "Ermitage Kalone",
+   "mv": "Diamant de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bowie-van-den-dries",
+   "naam": "Bowie van den Dries",
+   "catalogusnummer": "33",
+   "rubriek": "BWP springen",
+   "v": "Ermitage Kalone",
+   "mv": "Diamant de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "believe-van-de-kruishoeve",
+   "naam": "Believe van de Kruishoeve",
+   "catalogusnummer": "34",
+   "rubriek": "BWP springen",
+   "v": "Extreme d'Emma Z",
+   "mv": "Fantomas de Muze",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "big-boss-tklp-vd-heffinck",
+   "naam": "Big Boss TKLP vd Heffinck",
+   "catalogusnummer": "35",
+   "rubriek": "BWP springen",
+   "v": "Feromas van Beek Z",
+   "mv": "Kafka van de Heffinck",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bombay-h",
+   "naam": "Bombay H",
+   "catalogusnummer": "36",
+   "rubriek": "BWP springen",
+   "v": "Foncetti vd Heffinck",
+   "mv": "El Barone 111 Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bon-ton-de-regor",
+   "naam": "Bon Ton de Regor",
+   "catalogusnummer": "37",
+   "rubriek": "BWP springen",
+   "v": "For Pleasure",
+   "mv": "Cento",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "be-happy-jc",
+   "naam": "Be Happy JC",
+   "catalogusnummer": "38",
+   "rubriek": "BWP springen",
+   "v": "Happy Landais",
+   "mv": "Olala de Buissy",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "barolo-jw",
+   "naam": "Barolo JW",
+   "catalogusnummer": "39",
+   "rubriek": "BWP springen",
+   "v": "Heartbreaker",
+   "mv": "Diamant de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "barello-jw",
+   "naam": "Barello JW",
+   "catalogusnummer": "40",
+   "rubriek": "BWP springen",
+   "v": "Heartbreaker",
+   "mv": "Diamant de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bossa-nova-de-muze",
+   "naam": "Bossa Nova de Muze",
+   "catalogusnummer": "41",
+   "rubriek": "BWP springen",
+   "v": "Kasanova de la Pomme",
+   "mv": "Mosito van het Hellehof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bolt-van-t-ruytershof",
+   "naam": "Bolt van 't Ruytershof",
+   "catalogusnummer": "42",
+   "rubriek": "BWP springen",
+   "v": "Kasanova de la Pomme",
+   "mv": "Comme il Faut",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boss-van-t-ruytershof",
+   "naam": "Boss van 't Ruytershof",
+   "catalogusnummer": "43",
+   "rubriek": "BWP springen",
+   "v": "Kasanova de la Pomme",
+   "mv": "Mosito van het Hellehof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bently-dc",
+   "naam": "Bently DC",
+   "catalogusnummer": "44",
+   "rubriek": "BWP springen",
+   "v": "Kasanova de la Pomme",
+   "mv": "Comme il Faut",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boccaccio-van-t-klavertje-vier",
+   "naam": "Boccaccio van 't Klavertje Vier",
+   "catalogusnummer": "45",
+   "rubriek": "BWP springen",
+   "v": "Mosito van het Hellehof",
+   "mv": "Carmena Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "baccardi-van-het-leliehof",
+   "naam": "Baccardi van het Leliehof",
+   "catalogusnummer": "46",
+   "rubriek": "BWP springen",
+   "v": "Mosito van het Hellehof",
+   "mv": "Thunder van de Zuuthoeve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bugatti-van-t-klavertje-vier",
+   "naam": "Bugatti van 't Klavertje Vier",
+   "catalogusnummer": "47",
+   "rubriek": "BWP springen",
+   "v": "Mosito van het Hellehof",
+   "mv": "Vigo d'Arsouilles",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "benetton-de-la-vie",
+   "naam": "Benetton de la Vie",
+   "catalogusnummer": "48",
+   "rubriek": "BWP springen",
+   "v": "Mosito van het Hellehof",
+   "mv": "Baloubet du Rouet",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "barry-white-van-t-keikelhof",
+   "naam": "Barry White van 't Keikelhof",
+   "catalogusnummer": "49",
+   "rubriek": "BWP springen",
+   "v": "Mylord Carthago",
+   "mv": "Cornet Obolensky",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "benettor-van-loheky",
+   "naam": "Benettor van Loheky",
+   "catalogusnummer": "50",
+   "rubriek": "BWP springen",
+   "v": "Mylord Carthago",
+   "mv": "Nixon van 't Meulenhof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "banderas-b-van-het-hellehof",
+   "naam": "Banderas B van het Hellehof",
+   "catalogusnummer": "51",
+   "rubriek": "BWP springen",
+   "v": "Mylord Carthago",
+   "mv": "Nabab de Rêve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "banditos-d-emma",
+   "naam": "Banditos d' Emma",
+   "catalogusnummer": "52",
+   "rubriek": "BWP springen",
+   "v": "Naxcel V",
+   "mv": "Leandro VG",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "billund-v",
+   "naam": "Billund V",
+   "catalogusnummer": "53",
+   "rubriek": "BWP springen",
+   "v": "Naxcel V",
+   "mv": "Calvaro Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bolle-jan-vdk",
+   "naam": "Bolle Jan VDK",
+   "catalogusnummer": "54",
+   "rubriek": "BWP springen",
+   "v": "Piece of Cake M",
+   "mv": "Valdi van t' Roosakker",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "beatle-van-t-koningsbos",
+   "naam": "Beatle van 't Koningsbos",
+   "catalogusnummer": "55",
+   "rubriek": "BWP springen",
+   "v": "Replay van 't Paradijs",
+   "mv": "Chacoon Blue",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bravour-royal-v-d-emma",
+   "naam": "Bravour Royal V d'Emma",
+   "catalogusnummer": "56",
+   "rubriek": "BWP springen",
+   "v": "Spitfire V",
+   "mv": "Nabab de Rêve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "baloe",
+   "naam": "Baloe",
+   "catalogusnummer": "57",
+   "rubriek": "BWP springen",
+   "v": "Stromboli de Messitert",
+   "mv": "Solid Gold Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bel-ami-de-kwakenbeek",
+   "naam": "Bel-Ami de Kwakenbeek",
+   "catalogusnummer": "58",
+   "rubriek": "BWP springen",
+   "v": "Sunday JM",
+   "mv": "Quidam de Revel",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "big-daddy-van-het-bokt",
+   "naam": "Big Daddy van het Bokt",
+   "catalogusnummer": "59",
+   "rubriek": "BWP springen",
+   "v": "Taalex",
+   "mv": "Jarnac",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "babasco-van-loheky",
+   "naam": "Babasco van Loheky",
+   "catalogusnummer": "60",
+   "rubriek": "BWP springen",
+   "v": "Tabasco 111 ST",
+   "mv": "Nervoso",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "brutus-van-bertheim",
+   "naam": "Brutus van Bertheim",
+   "catalogusnummer": "61",
+   "rubriek": "BWP springen",
+   "v": "Tartufo de Muze",
+   "mv": "Camus",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "blitz-van-het-gagelhof",
+   "naam": "Blitz van het Gagelhof",
+   "catalogusnummer": "62",
+   "rubriek": "BWP springen",
+   "v": "Tiger van 't Ruytershof",
+   "mv": "Democraat",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bas-d-emma",
+   "naam": "Bas d'Emma",
+   "catalogusnummer": "63",
+   "rubriek": "BWP springen",
+   "v": "Tiger van 't Ruytershof",
+   "mv": "Flamenco de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bowy-mds",
+   "naam": "Bowy MDS",
+   "catalogusnummer": "64",
+   "rubriek": "BWP springen",
+   "v": "Toby van de Barlebuis",
+   "mv": "Calido I",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "bas-vd-bisschop",
+   "naam": "Bas vd Bisschop",
+   "catalogusnummer": "65",
+   "rubriek": "BWP springen",
+   "v": "Ube vd Bisschop",
+   "mv": "United Touch S",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bumba-vd-bisschop",
+   "naam": "Bumba vd Bisschop",
+   "catalogusnummer": "66",
+   "rubriek": "BWP springen",
+   "v": "Ube vd Bisschop",
+   "mv": "United Touch S",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "barcelone-de-muze",
+   "naam": "Barcelone de Muze",
+   "catalogusnummer": "67",
+   "rubriek": "BWP springen",
+   "v": "Uelo de Muze",
+   "mv": "Mosito van het Hellehof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bono-van-de-kruishoeve",
+   "naam": "Bono van de Kruishoeve",
+   "catalogusnummer": "68",
+   "rubriek": "BWP springen",
+   "v": "Ultra Flip de Muze",
+   "mv": "Gino H",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bolero-van-t-meulenhof",
+   "naam": "Bolero van 't Meulenhof",
+   "catalogusnummer": "69",
+   "rubriek": "BWP springen",
+   "v": "Ultra Flip de Muze",
+   "mv": "Pegase van 't Ruytershof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boston-van-t-ruytershof",
+   "naam": "Boston van 't Ruytershof",
+   "catalogusnummer": "70",
+   "rubriek": "BWP springen",
+   "v": "Ultra Star JM",
+   "mv": "Levisto Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bonheur-van-de-pitsemburg",
+   "naam": "Bonheur van de Pitsemburg",
+   "catalogusnummer": "71",
+   "rubriek": "BWP springen",
+   "v": "Ultra Star JM",
+   "mv": "Nonstop",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "boston-van-de-zeshoek",
+   "naam": "Boston van de Zeshoek",
+   "catalogusnummer": "72",
+   "rubriek": "BWP springen",
+   "v": "Un Baron van de Zeshoek",
+   "mv": "Bamako de Muze",
+   "moeder_gevonden": true
+  },
+  {
+   "id": "braveaux-de-la-liniere",
+   "naam": "Braveaux de la Liniere",
+   "catalogusnummer": "73",
+   "rubriek": "BWP springen",
+   "v": "Uncle Joe van 't Meulenhof",
+   "mv": "Mosito van het Hellehof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "boss-vd-donkhoeve",
+   "naam": "Boss vd Donkhoeve",
+   "catalogusnummer": "74",
+   "rubriek": "BWP springen",
+   "v": "Unicum vd Donkhoeve",
+   "mv": "Verdi",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "basil-van-t-klein-holland",
+   "naam": "Basil van 't Klein Holland",
+   "catalogusnummer": "75",
+   "rubriek": "BWP springen",
+   "v": "Unicum vd Donkhoeve",
+   "mv": "Malito de Reve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "beethoven-van-den-dael",
+   "naam": "Beethoven van den Dael",
+   "catalogusnummer": "76",
+   "rubriek": "BWP springen",
+   "v": "Unicum vd Donkhoeve",
+   "mv": "Costello T Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bas-van-de-kantweg",
+   "naam": "Bas van de Kantweg",
+   "catalogusnummer": "77",
+   "rubriek": "BWP springen",
+   "v": "Uranus van 't Zorgvliet",
+   "mv": "Air Jordan Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "addo-chacco-de-tilia",
+   "naam": "Addo Chacco de Tilia",
+   "catalogusnummer": "78",
+   "rubriek": "BWP springen",
+   "v": "Breemeersen Adorado",
+   "mv": "Chacco-Blue",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "about-godot-van-het-euverenbos",
+   "naam": "About Godot van het Euverenbos",
+   "catalogusnummer": "79",
+   "rubriek": "BWP springen",
+   "v": "Chacoon Blue",
+   "mv": "Kashmir van Schuttershof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "all-risk-ch",
+   "naam": "All Risk CH",
+   "catalogusnummer": "80",
+   "rubriek": "BWP springen",
+   "v": "Cote d'Or Z",
+   "mv": "Kannan",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "adjudant-van-de-pereboom",
+   "naam": "Adjudant van de Pereboom",
+   "catalogusnummer": "81",
+   "rubriek": "BWP springen",
+   "v": "Elvis ter Putte",
+   "mv": "Randel Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "achilles-optimus",
+   "naam": "Achilles Optimus",
+   "catalogusnummer": "82",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Arko",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "aglianico-di-fer",
+   "naam": "Aglianico di Fer",
+   "catalogusnummer": "132",
+   "rubriek": "BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Baloubet du Rouet",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "arno-van-het-oud-maesland",
+   "naam": "Arno van het Oud Maesland",
+   "catalogusnummer": "83",
+   "rubriek": "BWP springen",
+   "v": "I'm Special de Muze",
+   "mv": "Cicero Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "ares-van-t-ruytershof",
+   "naam": "Ares van 't Ruytershof",
+   "catalogusnummer": "84",
+   "rubriek": "BWP springen",
+   "v": "Mosito van het Hellehof",
+   "mv": "Minute Man",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "apollo-van-t-swillenhof",
+   "naam": "Apollo van 't Swillenhof",
+   "catalogusnummer": "85",
+   "rubriek": "BWP springen",
+   "v": "Riesling van de Gaathoeve",
+   "mv": "Kasanova de la Pomme",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "akhiliato-domm",
+   "naam": "Akhiliato DoMM",
+   "catalogusnummer": "86",
+   "rubriek": "BWP springen",
+   "v": "Cornet Obolensky",
+   "mv": "Echo van 't Spieveld",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "washington",
+   "naam": "Washington",
+   "catalogusnummer": "87",
+   "rubriek": "BWP springen",
+   "v": "Conthargos",
+   "mv": "Cicero Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "willy-vdp",
+   "naam": "Willy VDP",
+   "catalogusnummer": "88",
+   "rubriek": "BWP springen",
+   "v": "Mosito van het Hellehof",
+   "mv": "Dulf van den Bisschop",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "archifou-yt-z",
+   "naam": "Archifou YT Z",
+   "catalogusnummer": "89",
+   "rubriek": "niet-BWP springen",
+   "v": "Aganix du Seigneur Z",
+   "mv": "Cicero Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "bombastic-vd-donkhoeve-z",
+   "naam": "Bombastic vd Donkhoeve Z",
+   "catalogusnummer": "90",
+   "rubriek": "niet-BWP springen",
+   "v": "Boston VDL",
+   "mv": "Global Express",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "catch-me-van-t-zorgvliet-z",
+   "naam": "Catch Me van 't Zorgvliet Z",
+   "catalogusnummer": "91",
+   "rubriek": "niet-BWP springen",
+   "v": "Chacfly PS",
+   "mv": "Dominator 2000 Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "contigo-van-t-bergske-z",
+   "naam": "Contigo van 't Bergske Z",
+   "catalogusnummer": "92",
+   "rubriek": "niet-BWP springen",
+   "v": "Contagio Z",
+   "mv": "Vigo d'Arsouilles",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "cockpit-e",
+   "naam": "Cockpit E",
+   "catalogusnummer": "93",
+   "rubriek": "niet-BWP springen",
+   "v": "Cornet's Carpaccio",
+   "mv": "Carrico",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "dom-perignon-v-d-bleukhoeve-z",
+   "naam": "Dom Pérignon v/d Bleukhoeve Z",
+   "catalogusnummer": "94",
+   "rubriek": "niet-BWP springen",
+   "v": "Sea Coast Don't Touch Tiji Hero",
+   "mv": "Nekton",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "donnan-rb-z",
+   "naam": "Donnan RB Z",
+   "catalogusnummer": "95",
+   "rubriek": "niet-BWP springen",
+   "v": "Sea Coast Don't Touch Tiji Hero",
+   "mv": "Kannan",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "donthaya-hs-z",
+   "naam": "Donthaya HS Z",
+   "catalogusnummer": "96",
+   "rubriek": "niet-BWP springen",
+   "v": "Donthargos",
+   "mv": "Numero Uno",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "deauville-van-ter-bos-z",
+   "naam": "Deauville van ter Bos Z",
+   "catalogusnummer": "97",
+   "rubriek": "niet-BWP springen",
+   "v": "Dourkhan Hero Z",
+   "mv": "Mosito van het Hellehof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "eldan-new-seasons-z",
+   "naam": "Eldan New Seasons Z",
+   "catalogusnummer": "98",
+   "rubriek": "niet-BWP springen",
+   "v": "Eldorado van de Zeshoek",
+   "mv": "Diamant de Semilly",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "eberhofer-z",
+   "naam": "Eberhofer Z",
+   "catalogusnummer": "99",
+   "rubriek": "niet-BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "Con Air",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "ermibeau-j-l-z",
+   "naam": "Ermibeau J&L Z",
+   "catalogusnummer": "100",
+   "rubriek": "niet-BWP springen",
+   "v": "Ermitage Kalone",
+   "mv": "Vigo d'Arsouilles",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "fratellino-dh-z",
+   "naam": "Fratellino DH Z",
+   "catalogusnummer": "101",
+   "rubriek": "niet-BWP springen",
+   "v": "Foncetti vd Heffinck",
+   "mv": "Comme il Faut",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "las-vegas-vg-z",
+   "naam": "Las Vegas VG Z",
+   "catalogusnummer": "102",
+   "rubriek": "niet-BWP springen",
+   "v": "Leandro VG",
+   "mv": "Action-Breaker",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "one-million-lande",
+   "naam": "One Million Lande",
+   "catalogusnummer": "103",
+   "rubriek": "niet-BWP springen",
+   "v": "Million Dollar van het Schaeck",
+   "mv": "Casall",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "orion-van-het-netehof",
+   "naam": "Orion van het Netehof",
+   "catalogusnummer": "104",
+   "rubriek": "niet-BWP springen",
+   "v": "Pegase van 't Ruytershof",
+   "mv": "Aktion Pur Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "uggiano-di-fer-vd-natushoeve-z",
+   "naam": "Uggiano di Fer vd Natushoeve Z",
+   "catalogusnummer": "105",
+   "rubriek": "niet-BWP springen",
+   "v": "United Touch S",
+   "mv": "Cicero Z van Paemel",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "uranium-st-z",
+   "naam": "Uranium ST Z",
+   "catalogusnummer": "106",
+   "rubriek": "niet-BWP springen",
+   "v": "Uricas van de Kattevennen",
+   "mv": "Heartbreaker",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "belmondo-dh-z",
+   "naam": "Belmondo DH Z",
+   "catalogusnummer": "107",
+   "rubriek": "niet-BWP springen",
+   "v": "Balou du Reventon Z",
+   "mv": "Nixon van 't Meulenhof",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "chacco-gan-ps-z",
+   "naam": "Chacco-Gan PS Z",
+   "catalogusnummer": "108",
+   "rubriek": "niet-BWP springen",
+   "v": "Chacco-Blue",
+   "mv": "Malito de Reve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "chaccilliano-domm-z",
+   "naam": "Chaccilliano DoMM Z",
+   "catalogusnummer": "109",
+   "rubriek": "niet-BWP springen",
+   "v": "Chacco-Blue",
+   "mv": "Lord Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "el-guapo-vd-katten-eeck-z",
+   "naam": "El Guapo vd Katten Eeck Z",
+   "catalogusnummer": "111",
+   "rubriek": "niet-BWP springen",
+   "v": "Elvis ter Putte",
+   "mv": "Nabab de Rêve",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "oreo-van-t-ameldonk-z",
+   "naam": "Oreo van 't Ameldonk Z",
+   "catalogusnummer": "112",
+   "rubriek": "niet-BWP springen",
+   "v": "Orak d'Hamwyck",
+   "mv": "Amadeo van 't Vossenhof Z",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "charmeur-of-colors-z",
+   "naam": "Charmeur of Colors Z",
+   "catalogusnummer": "113",
+   "rubriek": "niet-BWP springen",
+   "v": "K.I Checkter",
+   "mv": "Zirocco Blue VDL",
+   "moeder_gevonden": false
+  },
+  {
+   "id": "europe-ter-linden-z",
+   "naam": "Europe ter Linden Z",
+   "catalogusnummer": "114",
+   "rubriek": "niet-BWP springen",
+   "v": "Emerald van 't Ruytershof",
+   "mv": "H&M Chilli Willi",
+   "moeder_gevonden": false
+  }
+ ],
+ "vaders_moedervaders": [
+  {
+   "id": "achill-libero-h",
+   "naam": "Achill-Libero H",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "quidam-de-revel-ii-z-kloon",
+   "naam": "Quidam de Revel II Z (kloon)",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "c-jay-z",
+   "naam": "C-Jay Z",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "oscar-cg",
+   "naam": "Oscar CG",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "nashville-van-de-kleinheide",
+   "naam": "Nashville van de Kleinheide",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "radco-d-houtveld",
+   "naam": "Radco d'Houtveld",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "va-vite",
+   "naam": "Va-Vite",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "extreme-d-emma-z",
+   "naam": "Extreme d'Emma Z",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "feromas-van-beek-z",
+   "naam": "Feromas van Beek Z",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "foncetti-vd-heffinck",
+   "naam": "Foncetti vd Heffinck",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "olala-de-buissy",
+   "naam": "Olala de Buissy",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "carmena-z",
+   "naam": "Carmena Z",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "valdi-van-t-roosakker",
+   "naam": "Valdi van t' Roosakker",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "stromboli-de-messitert",
+   "naam": "Stromboli de Messitert",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "taalex",
+   "naam": "Taalex",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "tabasco-111-st",
+   "naam": "Tabasco 111 ST",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "nervoso",
+   "naam": "Nervoso",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "camus",
+   "naam": "Camus",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "democraat",
+   "naam": "Democraat",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "toby-van-de-barlebuis",
+   "naam": "Toby van de Barlebuis",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "uelo-de-muze",
+   "naam": "Uelo de Muze",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "un-baron-van-de-zeshoek",
+   "naam": "Un Baron van de Zeshoek",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "uncle-joe-van-t-meulenhof",
+   "naam": "Uncle Joe van 't Meulenhof",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "verdi",
+   "naam": "Verdi",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "costello-t-z",
+   "naam": "Costello T Z",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "breemeersen-adorado",
+   "naam": "Breemeersen Adorado",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "cote-d-or-z",
+   "naam": "Cote d'Or Z",
+   "afstamming_gevonden": true
+  },
+  {
+   "id": "arko",
+   "naam": "Arko",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "boston-vdl",
+   "naam": "Boston VDL",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "global-express",
+   "naam": "Global Express",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "cornet-s-carpaccio",
+   "naam": "Cornet's Carpaccio",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "million-dollar-van-het-schaeck",
+   "naam": "Million Dollar van het Schaeck",
+   "afstamming_gevonden": false
+  },
+  {
+   "id": "zirocco-blue-vdl",
+   "naam": "Zirocco Blue VDL",
+   "afstamming_gevonden": false
+  }
+ ],
+ "laatst_gecontroleerd": "2026-12-14"
+}
