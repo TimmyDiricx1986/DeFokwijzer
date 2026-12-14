@@ -1,0 +1,482 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-14",
+ "collecties": {
+  "paarden": {
+   "boston-van-de-zeshoek": {
+    "stamboom": {
+     "m": "Bijou van de Zeshoek Z",
+     "mm": "Kjenta Ourai"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00341055",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Fokkerijdag Moerbeke 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Fokkerijdag%20Moerbeke%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-25)."
+   },
+   "b-jay-van-de-roosten": {
+    "stamboom": {
+     "m": "Udette van de Roosten",
+     "mm": "Laterma"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00341548",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Antwerps Veulenkampioenschap 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Antwerps%20Veulenkampioenschap%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-03-15)."
+   },
+   "balthazar-d-ona-van-de-roosten": {
+    "stamboom": {
+     "m": "Una Bella Donna van de Roosten",
+     "mm": "Ona van de Helle"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00341615",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Antwerps Veulenkampioenschap 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Antwerps%20Veulenkampioenschap%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-04-19)."
+   },
+   "bento-a": {
+    "stamboom": {
+     "m": "Umanka-A",
+     "mm": "Gamanka-A"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00341006",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Antwerps Veulenkampioenschap 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Antwerps%20Veulenkampioenschap%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-03)."
+   },
+   "bonheur-van-de-pitsemburg": {
+    "stamboom": {
+     "m": "Losandra van de Pitsemburg",
+     "mm": "W Albright van de Meir"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00340630",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Antwerps Veulenkampioenschap 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Antwerps%20Veulenkampioenschap%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-13)."
+   },
+   "be-happy-jc": {
+    "stamboom": {
+     "m": "L'Etoile",
+     "mm": "Tres Classe de Buissy X"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00340443",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Antwerps Veulenkampioenschap 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Antwerps%20Veulenkampioenschap%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-29)."
+   },
+   "believe-van-de-kruishoeve": {
+    "stamboom": {
+     "m": "Nette van de Kruishoeve"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00340107",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Fokkerijdag Moerbeke 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Fokkerijdag%20Moerbeke%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-03)."
+   },
+   "bowy-mds": {
+    "stamboom": {
+     "m": "Iloena",
+     "mm": "Ratina"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00340407",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Fokkerijdag Zuid-Oost-Vlaanderen 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-06/Zuid_oost_vlaanderen_cataloog_1.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-04-17)."
+   },
+   "bushido-de-regor": {
+    "stamboom": {
+     "m": "Obeisse de Regor",
+     "mm": "Kerly de Regor"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00341801",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Showdag Jonge Belgische Springpaarden Hoogstraten 2026",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2026-03/showdag%20Hoogstraten_cataloog.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-05)."
+   },
+   "bon-ton-de-regor": {
+    "stamboom": {
+     "m": "Centa de Muze",
+     "mm": "Walloon de Muze"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00341803",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Showdag Jonge Belgische Springpaarden Hoogstraten 2026",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2026-03/showdag%20Hoogstraten_cataloog.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-05-28)."
+   },
+   "berlin-c": {
+    "stamboom": {
+     "m": "Carina",
+     "mm": "Werda"
+    },
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "ueln": "056002W00343793",
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Showdag Jonge Belgische Springpaarden Hoogstraten 2026",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2026-03/showdag%20Hoogstraten_cataloog.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder volgens BWP-cataloog (geboren 2024-06-11)."
+   },
+   "uncle-joe-van-t-meulenhof": {
+    "stamboom": {
+     "v": "Libero H",
+     "m": "Carthina Z",
+     "mv": "Carthago"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten",
+      "url": "https://www.belgian-warmblood.com/en/stallions",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 10-08-2020 (BWP-hengstenlijst).",
+    "geboortejaar": 2020,
+    "stamboek": "BWP"
+   },
+   "breemeersen-adorado": {
+    "stamboom": {
+     "v": "Acorado I",
+     "m": "Gluecksfee",
+     "mv": "Glueckgriff"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten (niet actueel)",
+      "url": "https://www.belgian-warmblood.com/en/stallions?Show=NietActueel",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 26-05-2002 (BWP-hengstenlijst).",
+    "geboortejaar": 2002
+   },
+   "cote-d-or-z": {
+    "stamboom": {
+     "v": "Carambole",
+     "m": "Daimonds Billy",
+     "mv": "Diamant de Semilly"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten (niet actueel)",
+      "url": "https://www.belgian-warmblood.com/en/stallions?Show=NietActueel",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 24-04-2016 (BWP-hengstenlijst).",
+    "geboortejaar": 2016,
+    "stamboek": "Zangersheide"
+   },
+   "extreme-d-emma-z": {
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "m": "Joujou d'Emma",
+     "mv": "Flamenco de Semilly",
+     "vv": "Catoki",
+     "vm": "Bellaventure Kalone",
+     "mm": "Spike v/d Riethoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten (niet actueel)",
+      "url": "https://www.belgian-warmblood.com/en/stallions?Show=NietActueel",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "BWP, hengstenfiche Extreme d'Emma Z",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2022-04/082%20Extreme%20dEmma%20Z.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 13-04-2019.",
+    "geboortejaar": 2019,
+    "stamboek": "Zangersheide",
+    "ueln": "056015Z55885119"
+   },
+   "feromas-van-beek-z": {
+    "stamboom": {
+     "v": "Fantomas de Muze",
+     "m": "Cerona van Beek",
+     "mv": "Tangelo van de Zuuthoeve",
+     "vv": "Sandro Boy",
+     "vm": "Cordula de Laubry",
+     "mm": "Osiris"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten (niet actueel)",
+      "url": "https://www.belgian-warmblood.com/en/stallions?Show=NietActueel",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "BWP, hengstenfiche Feromas van Beek Z",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2022-04/129%20Feromas%20van%20Beek%20Z.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 20-04-2012.",
+    "geboortejaar": 2012,
+    "stamboek": "Zangersheide"
+   },
+   "foncetti-vd-heffinck": {
+    "stamboom": {
+     "v": "For Pleasure",
+     "m": "Concetta",
+     "mv": "Concetto"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten",
+      "url": "https://www.belgian-warmblood.com/en/stallions",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 07-05-2014 (BWP-hengstenlijst).",
+    "geboortejaar": 2014,
+    "stamboek": "Westfalen",
+    "ueln": "276441410370514"
+   },
+   "tabasco-111-st": {
+    "stamboom": {
+     "v": "El Barone 111 Z",
+     "m": "Eileen 111",
+     "mv": "Action-Breaker",
+     "mm": "Lizette"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten",
+      "url": "https://www.belgian-warmblood.com/en/stallions",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "BWP, hengstenpagina Tabasco 111 ST",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/tabasco-111-st",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 17-06-2019.",
+    "geboortejaar": 2019,
+    "stamboek": "BWP"
+   },
+   "un-baron-van-de-zeshoek": {
+    "stamboom": {
+     "v": "El Barone 111 Z",
+     "m": "Quibelle van de Zeshoek",
+     "mv": "El Torreo de Muze",
+     "mm": "Galina van de Zeshoek"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten",
+      "url": "https://www.belgian-warmblood.com/en/stallions",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "BWP, hengstenpagina Un Baron van de Zeshoek",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/un-baron-van-de-zeshoek",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 26-03-2020.",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "ueln": "056002W00325838"
+   },
+   "radco-d-houtveld": {
+    "stamboom": {
+     "v": "Darco",
+     "m": "L'Atome",
+     "mv": "Larome"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten",
+      "url": "https://www.belgian-warmblood.com/NL/hengsten",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Ook bekend als HH Radco. Geboren 20-04-2001.",
+    "geboortejaar": 2001,
+    "stamboek": "sBs"
+   },
+   "toby-van-de-barlebuis": {
+    "stamboom": {
+     "v": "Amadeo van 't Vossenhof Z",
+     "m": "Petronella van de Barlebuis"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, cataloog Fokkerijdag Zuid-Oost-Vlaanderen 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-06/Zuid_oost_vlaanderen_cataloog_1.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Ouders uit de stamboom van zoon Bowy MDS in de BWP-cataloog.",
+    "stamboek": "BWP",
+    "ueln": "056002W00321966"
+   },
+   "stromboli-de-messitert": {
+    "stamboom": {
+     "v": "Nixon van 't Meulenhof"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, hengstenpagina Nixon van 't Meulenhof (nakomelingen)",
+      "url": "https://www.belgian-warmblood.com/en/stallion/nixon-van-t-meulenhof",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Geboren 12-04-2018 volgens de nakomelingenlijst van Nixon van 't Meulenhof.",
+    "geboortejaar": 2018
+   },
+   "oscar-cg": {
+    "stamboom": {
+     "v": "Der Senaat 111",
+     "m": "Donna"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP-nieuws: Open Kampioenschap Vrij Springen Zuid-Oost-Vlaanderen",
+      "url": "https://www.belgian-warmblood.com/nl/nieuws/familie-veldeman-en-eddy-trossaert-leveren-de-kampioenen-tijdens-het-open-kampioenschap-vrij",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "Hippomundo: Oscar Drum 111 Z",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/893708-oscar-drum-111-z_/6",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Ouders volgens BWP-nieuws, geboortejaar volgens Hippomundo.",
+    "geboortejaar": 2014,
+    "stamboek": "BWP"
+   },
+   "c-jay-z": {
+    "stamboom": {
+     "v": "Cumano",
+     "m": "Gigi van het Daalhof",
+     "mv": "Kashmir van Schuttershof"
+    },
+    "bronnen": [
+     {
+      "naam": "Abdel Said Stables: C-Jay Z",
+      "url": "https://abdelsaid.com/stallions/c-jay-z",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "Harrie Smolders Stables: C-Jay Z",
+      "url": "https://www.harriesmolders.com/en/horses/details/c-jay-z",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "BWP, cataloog Antwerps Veulenkampioenschap 2024",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2024-07/Cataloog%20Antwerps%20Veulenkampioenschap%202024.pdf",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Ouders volgens de hengstenhouders (dekstation); UELN uit BWP-cataloog.",
+    "geboortejaar": 2017,
+    "stamboek": "Zangersheide",
+    "ueln": "056015Z55601617"
+   },
+   "va-vite": {
+    "stamboom": {
+     "v": "Heartbreaker",
+     "m": "Rapsody DH",
+     "vv": "Nimmerdor",
+     "vm": "Bacarole",
+     "mv": "Clinton",
+     "mm": "Melody"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo: Va-Vite",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/65443-va-vite/7",
+      "datum": "2026-12-14"
+     },
+     {
+      "naam": "Hippomundo: Val de Vauxelles Z",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/586033-val-de-vauxelles-z/6",
+      "datum": "2026-12-14"
+     }
+    ],
+    "opmerking_toevoeging": "Ook bekend als Vavite. Afstamming volgens Hippomundo (commerciële bron).",
+    "geboortejaar": 2002,
+    "stamboek": "KWPN"
+   }
+  }
+ }
+}
