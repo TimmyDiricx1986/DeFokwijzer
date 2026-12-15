@@ -4,29 +4,42 @@
  "datum": "2026-12-15",
  "collecties": {
   "paarden": {
-   "blandford-1919": {
+   "ibrahim-1952": {
     "stamboom": {
-     "v": "Swynford",
-     "m": "Blanche"
+     "mv": "Porte Bonheur"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Blandford",
-      "url": "https://www.wikidata.org/entity/Q4925007",
+      "naam": "Wikidata, Ibrahim",
+      "url": "https://www.wikidata.org/entity/Q3147477",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "hoist-the-flag-xx-1968": {
+   "quito-de-baussy-1982": {
     "stamboom": {
-     "mv": "War Admiral"
+     "mv": "Prince du Cy"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Hoist The Flag",
-      "url": "https://www.wikidata.org/entity/Q5877808",
+      "naam": "Wikidata, Quito de Baussy",
+      "url": "https://www.wikidata.org/entity/Q3414722",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "sandro-boy-1993": {
+    "stamboom": {
+     "mv": "Grannus"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Sandro Boy",
+      "url": "https://www.wikidata.org/entity/Q2221206",
       "datum": "2026-12-15"
      }
     ],
@@ -61,56 +74,29 @@
     "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "ibrahim-1952": {
+   "hoist-the-flag-xx-1968": {
     "stamboom": {
-     "mv": "Porte Bonheur"
+     "mv": "War Admiral"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Ibrahim",
-      "url": "https://www.wikidata.org/entity/Q3147477",
+      "naam": "Wikidata, Hoist The Flag",
+      "url": "https://www.wikidata.org/entity/Q5877808",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "sandro-boy-1993": {
+   "blandford-1919": {
     "stamboom": {
-     "mv": "Grannus"
+     "v": "Swynford",
+     "m": "Blanche"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Sandro Boy",
-      "url": "https://www.wikidata.org/entity/Q2221206",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "quito-de-baussy-1982": {
-    "stamboom": {
-     "mv": "Prince du Cy"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Quito de Baussy",
-      "url": "https://www.wikidata.org/entity/Q3414722",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "majestic-prince-xx-1966": {
-    "stamboom": {
-     "mv": "Royal Charger"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Majestic Prince",
-      "url": "https://www.wikidata.org/entity/Q1032366",
+      "naam": "Wikidata, Blandford",
+      "url": "https://www.wikidata.org/entity/Q4925007",
       "datum": "2026-12-15"
      }
     ],
@@ -149,36 +135,75 @@
     "geboortejaar": 1913,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "double-life-xx": {
+   "tracery": {
     "stamboom": {
-     "m": "Saint Joan",
-     "mv": "Willbrook"
+     "m": "Topiary",
+     "mv": "Orme"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Double Life",
-      "url": "https://www.wikidata.org/entity/Q61978414",
+      "naam": "Wikidata, Tracery",
+      "url": "https://www.wikidata.org/entity/Q17027108",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
-    "geboortejaar": 1926,
+    "geboortejaar": 1909,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "black-duchess": {
-    "stamboom": {
-     "m": "Black Corrie",
-     "mv": "Sterling"
-    },
+   "dollar-du-murier": {
+    "stamboom": {},
     "bronnen": [
      {
-      "naam": "Wikidata, Black Duchess",
-      "url": "https://www.wikidata.org/entity/Q61987110",
+      "naam": "Wikidata, Dollar du Mûrier",
+      "url": "https://www.wikidata.org/entity/Q17177327",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
-    "geboortejaar": 1886,
+    "geboortejaar": 1991,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "prince-bio-xx": {
+    "stamboom": {
+     "m": "Biologie"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Prince Bio",
+      "url": "https://www.wikidata.org/entity/Q17361607",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1941,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "jus-de-pomme": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Jus de Pomme",
+      "url": "https://www.wikidata.org/entity/Q20723405",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1986,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "flipper-d-elle-1993": {
+    "stamboom": {
+     "mv": "Jalisco B"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Flipper d'Elle",
+      "url": "https://www.wikidata.org/entity/Q20724637",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "nika-du-nevada-1979": {
@@ -462,6 +487,68 @@
     "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
+   "double-life-xx": {
+    "stamboom": {
+     "m": "Saint Joan",
+     "mv": "Willbrook"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Double Life",
+      "url": "https://www.wikidata.org/entity/Q61978414",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1926,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "black-duchess": {
+    "stamboom": {
+     "m": "Black Corrie",
+     "mv": "Sterling"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Black Duchess",
+      "url": "https://www.wikidata.org/entity/Q61987110",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1886,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "majestic-prince-xx-1966": {
+    "stamboom": {
+     "mv": "Royal Charger"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Majestic Prince",
+      "url": "https://www.wikidata.org/entity/Q1032366",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "papillon-rouge-1981": {
+    "stamboom": {
+     "v": "Jalisco B",
+     "m": "Verboise",
+     "mv": "Centaure du Bois"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Papillon Rouge",
+      "url": "https://www.wikidata.org/entity/Q21427740",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
    "girl-d-elbe": {
     "stamboom": {},
     "bronnen": [
@@ -529,20 +616,6 @@
      {
       "naam": "Wikidata, Rondeau",
       "url": "https://www.wikidata.org/entity/Q55079357",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "malito-de-reve-2000": {
-    "stamboom": {
-     "mv": "Muguet du Manoir"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Malito de Rêve",
-      "url": "https://www.wikidata.org/entity/Q62603149",
       "datum": "2026-12-15"
      }
     ],
@@ -622,105 +695,6 @@
     "geboortejaar": 2000,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "tracery": {
-    "stamboom": {
-     "m": "Topiary",
-     "mv": "Orme"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Tracery",
-      "url": "https://www.wikidata.org/entity/Q17027108",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1909,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "dollar-du-murier": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Dollar du Mûrier",
-      "url": "https://www.wikidata.org/entity/Q17177327",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1991,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "prince-bio-xx": {
-    "stamboom": {
-     "m": "Biologie"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Prince Bio",
-      "url": "https://www.wikidata.org/entity/Q17361607",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1941,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "jus-de-pomme": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Jus de Pomme",
-      "url": "https://www.wikidata.org/entity/Q20723405",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1986,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "flipper-d-elle-1993": {
-    "stamboom": {
-     "mv": "Jalisco B"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Flipper d'Elle",
-      "url": "https://www.wikidata.org/entity/Q20724637",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "jumpy-de-kreisker-1997": {
-    "stamboom": {
-     "mv": "Muguet du Manoir"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Jumpy de Kreisker",
-      "url": "https://www.wikidata.org/entity/Q105925412",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "irradiate-xx-1966": {
-    "stamboom": {
-     "mv": "Ambiorix"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Irradiate",
-      "url": "https://www.wikidata.org/entity/Q107546738",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
    "galliard-xx-1880": {
     "stamboom": {
      "v": "Galopin",
@@ -750,6 +724,941 @@
     ],
     "verrijken_weg": false,
     "geboortejaar": 1960,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "plein-d-espoirs": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Plein d'Espoirs",
+      "url": "https://www.wikidata.org/entity/Q67392766",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1937,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "muguet-du-manoir": {
+    "stamboom": {
+     "mv": "Rantzau"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Muguet du Manoir",
+      "url": "https://www.wikidata.org/entity/Q67479332",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "camera": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Caméra",
+      "url": "https://www.wikidata.org/entity/Q67587846",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1968,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "sancha-ls": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Sancha LS",
+      "url": "https://www.wikidata.org/entity/Q76511910",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2003,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "air-jordan-z": {
+    "stamboom": {
+     "m": "Mandoline"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Air Jordan",
+      "url": "https://www.wikidata.org/entity/Q76562360",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "neika-du-talus": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Neika du Talus",
+      "url": "https://www.wikidata.org/entity/Q76833542",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2001,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "sisi-de-la-cour": {
+    "stamboom": {
+     "mv": "Starter"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Sisi de la Cour",
+      "url": "https://www.wikidata.org/entity/Q76877613",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1984,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "ramzes-aa-1937": {
+    "stamboom": {
+     "mv": "532 Shagya X-3"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Ramzes",
+      "url": "https://www.wikidata.org/entity/Q77035386",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "fetiche-du-pas": {
+    "stamboom": {
+     "mv": "Almé Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Fétiche du Pas",
+      "url": "https://www.wikidata.org/entity/Q78743099",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1993,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "malito-de-reve-2000": {
+    "stamboom": {
+     "mv": "Muguet du Manoir"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Malito de Rêve",
+      "url": "https://www.wikidata.org/entity/Q62603149",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "cicave-du-talus": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Cicave du Talus",
+      "url": "https://www.wikidata.org/entity/Q111025823",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2012,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "felicitas": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Felicitas",
+      "url": "https://www.wikidata.org/entity/Q111320007",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1969,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "et-hop-x-1970": {
+    "stamboom": {
+     "v": "Pancho II",
+     "m": "Tob de Fondelyn",
+     "mv": "Karikal IV"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Et Hop",
+      "url": "https://www.wikidata.org/entity/Q111325691",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "joyeuse-de-choisy": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Joyeuse de Choisy",
+      "url": "https://www.wikidata.org/entity/Q111336234",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1975,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "nadine": {
+    "stamboom": {
+     "mv": "Sérieux"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Nadine",
+      "url": "https://www.wikidata.org/entity/Q111341619",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1935,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "henriette": {
+    "stamboom": {
+     "m": "Diablesse"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Henriette",
+      "url": "https://www.wikidata.org/entity/Q111343210",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1942,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "katchina-mail": {
+    "stamboom": {
+     "m": "Elvira Mail",
+     "mv": "Laudanum"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Katchina Mail",
+      "url": "https://www.wikidata.org/entity/Q65097952",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1998,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "ultimate-xx": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Ultimate",
+      "url": "https://www.wikidata.org/entity/Q65939603",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1941,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "karielle": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Karielle",
+      "url": "https://www.wikidata.org/entity/Q65964452",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1976,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "camarade-rapide": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Camarade Rapide",
+      "url": "https://www.wikidata.org/entity/Q65964494",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1968,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "jesabelle-de-baugy": {
+    "stamboom": {
+     "mv": "Issu d'Amblie"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Jesabelle de Baugy",
+      "url": "https://www.wikidata.org/entity/Q65964529",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1953,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "qredo-de-paulstra-1982": {
+    "stamboom": {
+     "m": "Célia de Paulstra"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Qredo de Paulstra",
+      "url": "https://www.wikidata.org/entity/Q65964569",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "ultimo-van-ter-moude": {
+    "stamboom": {
+     "mv": "Major de la Cour"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Ultimo van ter Moude",
+      "url": "https://www.wikidata.org/entity/Q65964612",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1997,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "coronado": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Coronado",
+      "url": "https://www.wikidata.org/entity/Q66504180",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1990,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "lys-de-darmen": {
+    "stamboom": {
+     "mv": "Tanael"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Lys de Darmen",
+      "url": "https://www.wikidata.org/entity/Q97156820",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1977,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "wella-i": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Wella I",
+      "url": "https://www.wikidata.org/entity/Q115091877",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1984,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "may-flower-iii": {
+    "stamboom": {
+     "mv": "Ibrahim"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, May Flower III",
+      "url": "https://www.wikidata.org/entity/Q115124370",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1978,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "gotthard-1949": {
+    "stamboom": {
+     "mv": "Amateur I"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Gotthard",
+      "url": "https://www.wikidata.org/entity/Q115130871",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "hira": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Hira",
+      "url": "https://www.wikidata.org/entity/Q115160351",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1989,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "rivaal": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Rivaal",
+      "url": "https://www.wikidata.org/entity/Q115160831",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1975,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "bira": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Bira",
+      "url": "https://www.wikidata.org/entity/Q115161014",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1983,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "flyer": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Flyer",
+      "url": "https://www.wikidata.org/entity/Q115161420",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1969,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "golfamt": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Golfamt",
+      "url": "https://www.wikidata.org/entity/Q115171183",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1968,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "atoucha-van-t-roosakker": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Atoucha van't Roosakker",
+      "url": "https://www.wikidata.org/entity/Q115179045",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2000,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "rosanne-van-de-withoeve": {
+    "stamboom": {
+     "mv": "Fleuri du Manoir"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Rosanne van de Withoeve",
+      "url": "https://www.wikidata.org/entity/Q115185029",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1994,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "talisman-1941": {
+    "stamboom": {
+     "mv": "Vas-y donc"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Talisman",
+      "url": "https://www.wikidata.org/entity/Q115286104",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "cassandra-z": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Cassandra Z",
+      "url": "https://www.wikidata.org/entity/Q116754189",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1997,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "nestia-s": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Nestia S",
+      "url": "https://www.wikidata.org/entity/Q116756747",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2004,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "fayence": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Fayence",
+      "url": "https://www.wikidata.org/entity/Q116757080",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1991,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "astara": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Astara",
+      "url": "https://www.wikidata.org/entity/Q116759053",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1982,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "nifrane": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Nifrane",
+      "url": "https://www.wikidata.org/entity/Q104166515",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1979,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "fury-de-la-cense": {
+    "stamboom": {
+     "mv": "Rantzau"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Fury de la Cense",
+      "url": "https://www.wikidata.org/entity/Q104166644",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1971,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "jumpy-de-kreisker-1997": {
+    "stamboom": {
+     "mv": "Muguet du Manoir"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Jumpy de Kreisker",
+      "url": "https://www.wikidata.org/entity/Q105925412",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "harphortas-xx": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Harphortas",
+      "url": "https://www.wikidata.org/entity/Q111357502",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1939,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "mersebourg": {
+    "stamboom": {
+     "mv": "Porte Bonheur"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Mersebourg",
+      "url": "https://www.wikidata.org/entity/Q111700093",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1956,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "pierreville": {
+    "stamboom": {
+     "mv": "Ivanoe"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Pierreville",
+      "url": "https://www.wikidata.org/entity/Q111700135",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1959,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "kieltje-1954": {
+    "stamboom": {
+     "v": "Elis",
+     "m": "Unique"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Kieltje",
+      "url": "https://www.wikidata.org/entity/Q111700238",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "javotte-d": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Javotte D",
+      "url": "https://www.wikidata.org/entity/Q112106600",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1975,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "cor-de-chasse-1968": {
+    "stamboom": {
+     "mv": "Ultimate"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Cor de chasse",
+      "url": "https://www.wikidata.org/entity/Q112109700",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "ida-de-bourgoin": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Ida de Bourgoin",
+      "url": "https://www.wikidata.org/entity/Q112180805",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1952,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "hendi": {
+    "stamboom": {
+     "mv": "Etretat"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Hendi",
+      "url": "https://www.wikidata.org/entity/Q114965658",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1984,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "dorle": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Dorle",
+      "url": "https://www.wikidata.org/entity/Q114965779",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1965,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "landlady": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Landlady",
+      "url": "https://www.wikidata.org/entity/Q114975139",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1987,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "carthina-z": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Carthina Z",
+      "url": "https://www.wikidata.org/entity/Q115018803",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2000,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "tanagra-s-van-het-darohof": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Tanagra 's' van het Darohof",
+      "url": "https://www.wikidata.org/entity/Q115020528",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1996,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "gesina-van-het-darohof-1983": {
+    "stamboom": {
+     "mv": "Lugano van La Roche"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Gesina van het Darohof",
+      "url": "https://www.wikidata.org/entity/Q115021742",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "lily-d-amaury-1999": {
+    "stamboom": {
+     "mv": "Quidam de Revel"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Lily d'Amaury",
+      "url": "https://www.wikidata.org/entity/Q115046587",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "caroll": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Caroll",
+      "url": "https://www.wikidata.org/entity/Q126878262",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1993,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "agrana": {
+    "stamboom": {
+     "mv": "Argentinus"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Agrana",
+      "url": "https://www.wikidata.org/entity/Q126881129",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1991,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "baroness": {
+    "stamboom": {
+     "m": "Kollet",
+     "mv": "Roman"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Baroness",
+      "url": "https://www.wikidata.org/entity/Q126882566",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1987,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "monoline": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Monoline",
+      "url": "https://www.wikidata.org/entity/Q126884213",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1975,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "adele": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Adèle",
+      "url": "https://www.wikidata.org/entity/Q126899517",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1986,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "coletha": {
+    "stamboom": {
+     "mv": "Singular Joter I"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Coletha",
+      "url": "https://www.wikidata.org/entity/Q126902325",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2002,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "greya": {
+    "stamboom": {
+     "m": "Contessa",
+     "mv": "Contender"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Greya",
+      "url": "https://www.wikidata.org/entity/Q126919031",
+      "datum": "2026-12-15"
+     },
+     {
+      "naam": "WBFSH Sire Ranking Jumping 2026",
+      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2026_Top100.pdf",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2014,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata. Aangevuld op 2026-12-15 via WBFSH Sire Ranking Jumping 2026.",
+    "fei_id": "107BC69"
+   },
+   "pepita-1980": {
+    "stamboom": {
+     "mv": "Durchlaucht"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Pepita",
+      "url": "https://www.wikidata.org/entity/Q126934546",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "cruising-1985": {
+    "stamboom": {
+     "mv": "Nordlys"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Cruising",
+      "url": "https://www.wikidata.org/entity/Q126959318",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "irradiate-xx-1966": {
+    "stamboom": {
+     "mv": "Ambiorix"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Irradiate",
+      "url": "https://www.wikidata.org/entity/Q107546738",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "sacramento-song-xx-1967": {
@@ -1086,206 +1995,29 @@
     "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "katchina-mail": {
+   "racyona-z": {
     "stamboom": {
-     "m": "Elvira Mail",
-     "mv": "Laudanum"
+     "mv": "Almé Z"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Katchina Mail",
-      "url": "https://www.wikidata.org/entity/Q65097952",
+      "naam": "Wikidata, Racyona Z",
+      "url": "https://www.wikidata.org/entity/Q119943650",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
-    "geboortejaar": 1998,
+    "geboortejaar": 1983,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "ultimate-xx": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Ultimate",
-      "url": "https://www.wikidata.org/entity/Q65939603",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1941,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "karielle": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Karielle",
-      "url": "https://www.wikidata.org/entity/Q65964452",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1976,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "camarade-rapide": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Camarade Rapide",
-      "url": "https://www.wikidata.org/entity/Q65964494",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1968,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "jesabelle-de-baugy": {
+   "sonora-la-silla": {
     "stamboom": {
-     "mv": "Issu d'Amblie"
+     "mv": "Aladin"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Jesabelle de Baugy",
-      "url": "https://www.wikidata.org/entity/Q65964529",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1953,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "qredo-de-paulstra-1982": {
-    "stamboom": {
-     "m": "Célia de Paulstra"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Qredo de Paulstra",
-      "url": "https://www.wikidata.org/entity/Q65964569",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "ultimo-van-ter-moude": {
-    "stamboom": {
-     "mv": "Major de la Cour"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Ultimo van ter Moude",
-      "url": "https://www.wikidata.org/entity/Q65964612",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1997,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "coronado": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Coronado",
-      "url": "https://www.wikidata.org/entity/Q66504180",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1990,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "plein-d-espoirs": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Plein d'Espoirs",
-      "url": "https://www.wikidata.org/entity/Q67392766",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1937,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "muguet-du-manoir": {
-    "stamboom": {
-     "mv": "Rantzau"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Muguet du Manoir",
-      "url": "https://www.wikidata.org/entity/Q67479332",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "camera": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Caméra",
-      "url": "https://www.wikidata.org/entity/Q67587846",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1968,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "sancha-ls": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Sancha LS",
-      "url": "https://www.wikidata.org/entity/Q76511910",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2003,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "air-jordan-z": {
-    "stamboom": {
-     "m": "Mandoline"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Air Jordan",
-      "url": "https://www.wikidata.org/entity/Q76562360",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "neika-du-talus": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Neika du Talus",
-      "url": "https://www.wikidata.org/entity/Q76833542",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2001,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "sisi-de-la-cour": {
-    "stamboom": {
-     "mv": "Starter"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Sisi de la Cour",
-      "url": "https://www.wikidata.org/entity/Q76877613",
+      "naam": "Wikidata, Sonora La Silla",
+      "url": "https://www.wikidata.org/entity/Q123494709",
       "datum": "2026-12-15"
      }
     ],
@@ -1293,72 +2025,53 @@
     "geboortejaar": 1984,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "ramzes-aa-1937": {
-    "stamboom": {
-     "mv": "532 Shagya X-3"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Ramzes",
-      "url": "https://www.wikidata.org/entity/Q77035386",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "fetiche-du-pas": {
-    "stamboom": {
-     "mv": "Almé Z"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Fétiche du Pas",
-      "url": "https://www.wikidata.org/entity/Q78743099",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1993,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "papillon-rouge-1981": {
-    "stamboom": {
-     "v": "Jalisco B",
-     "m": "Verboise",
-     "mv": "Centaure du Bois"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Papillon Rouge",
-      "url": "https://www.wikidata.org/entity/Q21427740",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "lys-de-darmen": {
-    "stamboom": {
-     "mv": "Tanael"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Lys de Darmen",
-      "url": "https://www.wikidata.org/entity/Q97156820",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1977,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "nifrane": {
+   "geisha-n": {
     "stamboom": {},
     "bronnen": [
      {
-      "naam": "Wikidata, Nifrane",
-      "url": "https://www.wikidata.org/entity/Q104166515",
+      "naam": "Wikidata, Geisha N",
+      "url": "https://www.wikidata.org/entity/Q123503967",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1972,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "ryon-d-anzex": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Ryon d'Anzex",
+      "url": "https://www.wikidata.org/entity/Q125582533",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1983,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "vic-du-vass": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Vic du Vass",
+      "url": "https://www.wikidata.org/entity/Q125582636",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1987,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "nasarde-du-cellier": {
+    "stamboom": {
+     "mv": "Brûle tout"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Nasarde du Cellier",
+      "url": "https://www.wikidata.org/entity/Q125689259",
       "datum": "2026-12-15"
      }
     ],
@@ -1366,19 +2079,190 @@
     "geboortejaar": 1979,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "fury-de-la-cense": {
+   "massondo": {
+    "stamboom": {
+     "mv": "Micipsa"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Massondo",
+      "url": "https://www.wikidata.org/entity/Q125689843",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1955,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "mardochee-1941": {
+    "stamboom": {
+     "v": "Royal Nostra",
+     "m": "Moutarde",
+     "mv": "Vlan"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Mardochée",
+      "url": "https://www.wikidata.org/entity/Q125689918",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "hera-b": {
+    "stamboom": {
+     "mv": "Hylène"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Hera B",
+      "url": "https://www.wikidata.org/entity/Q125690231",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1973,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "duchesse": {
+    "stamboom": {
+     "mv": "Denouste"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Duchesse",
+      "url": "https://www.wikidata.org/entity/Q125695230",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "childebert": {
     "stamboom": {
      "mv": "Rantzau"
     },
     "bronnen": [
      {
-      "naam": "Wikidata, Fury de la Cense",
-      "url": "https://www.wikidata.org/entity/Q104166644",
+      "naam": "Wikidata, Childebert",
+      "url": "https://www.wikidata.org/entity/Q125728172",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
-    "geboortejaar": 1971,
+    "geboortejaar": 1968,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "caravelle-1968": {
+    "stamboom": {
+     "mv": "Rantzau"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Caravelle",
+      "url": "https://www.wikidata.org/entity/Q125732518",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "aphrodite": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Aphrodite",
+      "url": "https://www.wikidata.org/entity/Q125769543",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2005,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "taj-mahal": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Taj Mahal",
+      "url": "https://www.wikidata.org/entity/Q125809141",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1985,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "sammy-jo": {
+    "stamboom": {
+     "mv": "Calypso II"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Sammy Jo",
+      "url": "https://www.wikidata.org/entity/Q125820130",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1994,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "number-one-d-iso": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Number One d'Iso",
+      "url": "https://www.wikidata.org/entity/Q125830889",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2001,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "hotesse-du-hamel": {
+    "stamboom": {
+     "m": "Urgelle",
+     "mv": "Jalisco B"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Hôtesse du Hamel",
+      "url": "https://www.wikidata.org/entity/Q125842159",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1995,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "leandro-1985": {
+    "stamboom": {
+     "mv": "Sawara"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Leandro",
+      "url": "https://www.wikidata.org/entity/Q125931435",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "ta-belle-van-sombeke": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Ta belle van Sombeke",
+      "url": "https://www.wikidata.org/entity/Q126003435",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1996,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "noya-d-orcival": {
@@ -1646,34 +2530,6 @@
     "geboortejaar": 1988,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "pepita-1980": {
-    "stamboom": {
-     "mv": "Durchlaucht"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Pepita",
-      "url": "https://www.wikidata.org/entity/Q126934546",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "cruising-1985": {
-    "stamboom": {
-     "mv": "Nordlys"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cruising",
-      "url": "https://www.wikidata.org/entity/Q126959318",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
    "candillo-z": {
     "stamboom": {
      "mv": "Grundyman"
@@ -1800,888 +2656,6 @@
     "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "caroll": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Caroll",
-      "url": "https://www.wikidata.org/entity/Q126878262",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1993,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "agrana": {
-    "stamboom": {
-     "mv": "Argentinus"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Agrana",
-      "url": "https://www.wikidata.org/entity/Q126881129",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1991,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "baroness": {
-    "stamboom": {
-     "m": "Kollet",
-     "mv": "Roman"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Baroness",
-      "url": "https://www.wikidata.org/entity/Q126882566",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1987,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "monoline": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Monoline",
-      "url": "https://www.wikidata.org/entity/Q126884213",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1975,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "adele": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Adèle",
-      "url": "https://www.wikidata.org/entity/Q126899517",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1986,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "coletha": {
-    "stamboom": {
-     "mv": "Singular Joter I"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Coletha",
-      "url": "https://www.wikidata.org/entity/Q126902325",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2002,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "greya": {
-    "stamboom": {
-     "m": "Contessa",
-     "mv": "Contender"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Greya",
-      "url": "https://www.wikidata.org/entity/Q126919031",
-      "datum": "2026-12-15"
-     },
-     {
-      "naam": "WBFSH Sire Ranking Jumping 2026",
-      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2026_Top100.pdf",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2014,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata. Aangevuld op 2026-12-15 via WBFSH Sire Ranking Jumping 2026.",
-    "fei_id": "107BC69"
-   },
-   "sonora-la-silla": {
-    "stamboom": {
-     "mv": "Aladin"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Sonora La Silla",
-      "url": "https://www.wikidata.org/entity/Q123494709",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1984,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "geisha-n": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Geisha N",
-      "url": "https://www.wikidata.org/entity/Q123503967",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1972,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "taj-mahal": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Taj Mahal",
-      "url": "https://www.wikidata.org/entity/Q125809141",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1985,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "sammy-jo": {
-    "stamboom": {
-     "mv": "Calypso II"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Sammy Jo",
-      "url": "https://www.wikidata.org/entity/Q125820130",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1994,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "number-one-d-iso": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Number One d'Iso",
-      "url": "https://www.wikidata.org/entity/Q125830889",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2001,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "hotesse-du-hamel": {
-    "stamboom": {
-     "m": "Urgelle",
-     "mv": "Jalisco B"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Hôtesse du Hamel",
-      "url": "https://www.wikidata.org/entity/Q125842159",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1995,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "leandro-1985": {
-    "stamboom": {
-     "mv": "Sawara"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Leandro",
-      "url": "https://www.wikidata.org/entity/Q125931435",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "ta-belle-van-sombeke": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Ta belle van Sombeke",
-      "url": "https://www.wikidata.org/entity/Q126003435",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1996,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "ryon-d-anzex": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Ryon d'Anzex",
-      "url": "https://www.wikidata.org/entity/Q125582533",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1983,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "vic-du-vass": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Vic du Vass",
-      "url": "https://www.wikidata.org/entity/Q125582636",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1987,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "nasarde-du-cellier": {
-    "stamboom": {
-     "mv": "Brûle tout"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Nasarde du Cellier",
-      "url": "https://www.wikidata.org/entity/Q125689259",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1979,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "massondo": {
-    "stamboom": {
-     "mv": "Micipsa"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Massondo",
-      "url": "https://www.wikidata.org/entity/Q125689843",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1955,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "mardochee-1941": {
-    "stamboom": {
-     "v": "Royal Nostra",
-     "m": "Moutarde",
-     "mv": "Vlan"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Mardochée",
-      "url": "https://www.wikidata.org/entity/Q125689918",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "hera-b": {
-    "stamboom": {
-     "mv": "Hylène"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Hera B",
-      "url": "https://www.wikidata.org/entity/Q125690231",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1973,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "duchesse": {
-    "stamboom": {
-     "mv": "Denouste"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Duchesse",
-      "url": "https://www.wikidata.org/entity/Q125695230",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "childebert": {
-    "stamboom": {
-     "mv": "Rantzau"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Childebert",
-      "url": "https://www.wikidata.org/entity/Q125728172",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1968,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "caravelle-1968": {
-    "stamboom": {
-     "mv": "Rantzau"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Caravelle",
-      "url": "https://www.wikidata.org/entity/Q125732518",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "aphrodite": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Aphrodite",
-      "url": "https://www.wikidata.org/entity/Q125769543",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2005,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "racyona-z": {
-    "stamboom": {
-     "mv": "Almé Z"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Racyona Z",
-      "url": "https://www.wikidata.org/entity/Q119943650",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1983,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "cicave-du-talus": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cicave du Talus",
-      "url": "https://www.wikidata.org/entity/Q111025823",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2012,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "felicitas": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Felicitas",
-      "url": "https://www.wikidata.org/entity/Q111320007",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1969,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "et-hop-x-1970": {
-    "stamboom": {
-     "v": "Pancho II",
-     "m": "Tob de Fondelyn",
-     "mv": "Karikal IV"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Et Hop",
-      "url": "https://www.wikidata.org/entity/Q111325691",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "joyeuse-de-choisy": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Joyeuse de Choisy",
-      "url": "https://www.wikidata.org/entity/Q111336234",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1975,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "nadine": {
-    "stamboom": {
-     "mv": "Sérieux"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Nadine",
-      "url": "https://www.wikidata.org/entity/Q111341619",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1935,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "henriette": {
-    "stamboom": {
-     "m": "Diablesse"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Henriette",
-      "url": "https://www.wikidata.org/entity/Q111343210",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1942,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "harphortas-xx": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Harphortas",
-      "url": "https://www.wikidata.org/entity/Q111357502",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1939,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "mersebourg": {
-    "stamboom": {
-     "mv": "Porte Bonheur"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Mersebourg",
-      "url": "https://www.wikidata.org/entity/Q111700093",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1956,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "pierreville": {
-    "stamboom": {
-     "mv": "Ivanoe"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Pierreville",
-      "url": "https://www.wikidata.org/entity/Q111700135",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1959,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "kieltje-1954": {
-    "stamboom": {
-     "v": "Elis",
-     "m": "Unique"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Kieltje",
-      "url": "https://www.wikidata.org/entity/Q111700238",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "javotte-d": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Javotte D",
-      "url": "https://www.wikidata.org/entity/Q112106600",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1975,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "cor-de-chasse-1968": {
-    "stamboom": {
-     "mv": "Ultimate"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cor de chasse",
-      "url": "https://www.wikidata.org/entity/Q112109700",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "ida-de-bourgoin": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Ida de Bourgoin",
-      "url": "https://www.wikidata.org/entity/Q112180805",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1952,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "hendi": {
-    "stamboom": {
-     "mv": "Etretat"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Hendi",
-      "url": "https://www.wikidata.org/entity/Q114965658",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1984,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "dorle": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Dorle",
-      "url": "https://www.wikidata.org/entity/Q114965779",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1965,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "landlady": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Landlady",
-      "url": "https://www.wikidata.org/entity/Q114975139",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1987,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "carthina-z": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Carthina Z",
-      "url": "https://www.wikidata.org/entity/Q115018803",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2000,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "tanagra-s-van-het-darohof": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Tanagra 's' van het Darohof",
-      "url": "https://www.wikidata.org/entity/Q115020528",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1996,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "gesina-van-het-darohof-1983": {
-    "stamboom": {
-     "mv": "Lugano van La Roche"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Gesina van het Darohof",
-      "url": "https://www.wikidata.org/entity/Q115021742",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "lily-d-amaury-1999": {
-    "stamboom": {
-     "mv": "Quidam de Revel"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Lily d'Amaury",
-      "url": "https://www.wikidata.org/entity/Q115046587",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "wella-i": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Wella I",
-      "url": "https://www.wikidata.org/entity/Q115091877",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1984,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "may-flower-iii": {
-    "stamboom": {
-     "mv": "Ibrahim"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, May Flower III",
-      "url": "https://www.wikidata.org/entity/Q115124370",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1978,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "gotthard-1949": {
-    "stamboom": {
-     "mv": "Amateur I"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Gotthard",
-      "url": "https://www.wikidata.org/entity/Q115130871",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "hira": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Hira",
-      "url": "https://www.wikidata.org/entity/Q115160351",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1989,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "rivaal": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Rivaal",
-      "url": "https://www.wikidata.org/entity/Q115160831",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1975,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "bira": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Bira",
-      "url": "https://www.wikidata.org/entity/Q115161014",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1983,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "flyer": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Flyer",
-      "url": "https://www.wikidata.org/entity/Q115161420",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1969,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "golfamt": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Golfamt",
-      "url": "https://www.wikidata.org/entity/Q115171183",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1968,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "atoucha-van-t-roosakker": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Atoucha van't Roosakker",
-      "url": "https://www.wikidata.org/entity/Q115179045",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2000,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "rosanne-van-de-withoeve": {
-    "stamboom": {
-     "mv": "Fleuri du Manoir"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Rosanne van de Withoeve",
-      "url": "https://www.wikidata.org/entity/Q115185029",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1994,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "talisman-1941": {
-    "stamboom": {
-     "mv": "Vas-y donc"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Talisman",
-      "url": "https://www.wikidata.org/entity/Q115286104",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "cassandra-z": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cassandra Z",
-      "url": "https://www.wikidata.org/entity/Q116754189",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1997,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "nestia-s": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Nestia S",
-      "url": "https://www.wikidata.org/entity/Q116756747",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2004,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "fayence": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Fayence",
-      "url": "https://www.wikidata.org/entity/Q116757080",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1991,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "astara": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Astara",
-      "url": "https://www.wikidata.org/entity/Q116759053",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1982,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "fanny-du-murier": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Fanny du Mûrier",
-      "url": "https://www.wikidata.org/entity/Q26260816",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1993,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "night-and-day-xx": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Night and Day",
-      "url": "https://www.wikidata.org/entity/Q26691472",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1957,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
    "cavaliere-d-arpino-xx-1926": {
     "stamboom": {
      "v": "Havresac"
@@ -2694,6 +2668,45 @@
      }
     ],
     "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "obos-quality-004": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Obos Quality 004",
+      "url": "https://www.wikidata.org/entity/Q22311005",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1992,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "viola-xi": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Viola XI",
+      "url": "https://www.wikidata.org/entity/Q22319809",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1983,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "kaironnaise": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Kaironnaise",
+      "url": "https://www.wikidata.org/entity/Q22329684",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1954,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "ideal-de-la-loge": {
@@ -2750,122 +2763,30 @@
     "geboortejaar": 2002,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "obos-quality-004": {
+   "fanny-du-murier": {
     "stamboom": {},
     "bronnen": [
      {
-      "naam": "Wikidata, Obos Quality 004",
-      "url": "https://www.wikidata.org/entity/Q22311005",
+      "naam": "Wikidata, Fanny du Mûrier",
+      "url": "https://www.wikidata.org/entity/Q26260816",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
-    "geboortejaar": 1992,
+    "geboortejaar": 1993,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "viola-xi": {
+   "night-and-day-xx": {
     "stamboom": {},
     "bronnen": [
      {
-      "naam": "Wikidata, Viola XI",
-      "url": "https://www.wikidata.org/entity/Q22319809",
+      "naam": "Wikidata, Night and Day",
+      "url": "https://www.wikidata.org/entity/Q26691472",
       "datum": "2026-12-15"
      }
     ],
     "verrijken_weg": false,
-    "geboortejaar": 1983,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "kaironnaise": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Kaironnaise",
-      "url": "https://www.wikidata.org/entity/Q22329684",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1954,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "java-de-la-croix": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Java de la Croix",
-      "url": "https://www.wikidata.org/entity/Q111698780",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1975,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "radieuse-1961": {
-    "stamboom": {
-     "v": "Ultimate"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Radieuse",
-      "url": "https://www.wikidata.org/entity/Q112111672",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "perle-de-norval": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Perle de Norval",
-      "url": "https://www.wikidata.org/entity/Q112180435",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1959,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "roman": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Roman",
-      "url": "https://www.wikidata.org/entity/Q126018826",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1960,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "cobalt": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cobalt",
-      "url": "https://www.wikidata.org/entity/Q126020295",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1961,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "purioso": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Purioso",
-      "url": "https://www.wikidata.org/entity/Q126173141",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1974,
+    "geboortejaar": 1957,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "questeur-1960": {
@@ -2876,6 +2797,60 @@
      {
       "naam": "Wikidata, Questeur",
       "url": "https://www.wikidata.org/entity/Q104173770",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "luigi-d-amaury": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Luigi d'Amaury",
+      "url": "https://www.wikidata.org/entity/Q113977120",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1999,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "fax-i": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Fax I",
+      "url": "https://www.wikidata.org/entity/Q114987804",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1954,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "cursa-1979": {
+    "stamboom": {
+     "v": "Lugano van La Roche"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Cursa",
+      "url": "https://www.wikidata.org/entity/Q115022574",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "lucky-boy-xx-1966": {
+    "stamboom": {
+     "v": "Compromise"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Lucky Boy",
+      "url": "https://www.wikidata.org/entity/Q115210767",
       "datum": "2026-12-15"
      }
     ],
@@ -3077,113 +3052,6 @@
     "geboortejaar": 1964,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
-   "luigi-d-amaury": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Luigi d'Amaury",
-      "url": "https://www.wikidata.org/entity/Q113977120",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1999,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "primadonna": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Primadonna",
-      "url": "https://www.wikidata.org/entity/Q126888941",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1978,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "restelle": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Restelle",
-      "url": "https://www.wikidata.org/entity/Q126899568",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1979,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "diana-1973": {
-    "stamboom": {
-     "v": "Durchlaucht"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Diana",
-      "url": "https://www.wikidata.org/entity/Q126934582",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "livia": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Livia",
-      "url": "https://www.wikidata.org/entity/Q127437107",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1978,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "fax-i": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Fax I",
-      "url": "https://www.wikidata.org/entity/Q114987804",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1954,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "cursa-1979": {
-    "stamboom": {
-     "v": "Lugano van La Roche"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cursa",
-      "url": "https://www.wikidata.org/entity/Q115022574",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "lucky-boy-xx-1966": {
-    "stamboom": {
-     "v": "Compromise"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Lucky Boy",
-      "url": "https://www.wikidata.org/entity/Q115210767",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
    "fangelika": {
     "stamboom": {},
     "bronnen": [
@@ -3195,101 +3063,6 @@
     ],
     "verrijken_weg": false,
     "geboortejaar": 1969,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "wildroos": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Wildroos",
-      "url": "https://www.wikidata.org/entity/Q116761002",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1980,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "dadji-xx-1933": {
-    "stamboom": {
-     "v": "Asterus"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Dadji",
-      "url": "https://www.wikidata.org/entity/Q123514406",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "kesbeth": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Kesbeth",
-      "url": "https://www.wikidata.org/entity/Q123514416",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 1943,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "shirel-de-kreisker": {
-    "stamboom": {},
-    "bronnen": [
-     {
-      "naam": "Wikidata, Shirel de Kreisker",
-      "url": "https://www.wikidata.org/entity/Q117485960",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "geboortejaar": 2006,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "symphonie-1962": {
-    "stamboom": {
-     "v": "Rantzau"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Symphonie",
-      "url": "https://www.wikidata.org/entity/Q125728246",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "monceaux-xx-1951": {
-    "stamboom": {
-     "v": "Norseman"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Monceaux",
-      "url": "https://www.wikidata.org/entity/Q125728578",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
-    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
-   },
-   "audacieux-1966": {
-    "stamboom": {
-     "v": "Pont Douve"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Audacieux",
-      "url": "https://www.wikidata.org/entity/Q125728676",
-      "datum": "2026-12-15"
-     }
-    ],
-    "verrijken_weg": false,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "lord-gordon": {
@@ -3384,6 +3157,112 @@
     "geboortejaar": 1970,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
+   "java-de-la-croix": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Java de la Croix",
+      "url": "https://www.wikidata.org/entity/Q111698780",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1975,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "radieuse-1961": {
+    "stamboom": {
+     "v": "Ultimate"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Radieuse",
+      "url": "https://www.wikidata.org/entity/Q112111672",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "perle-de-norval": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Perle de Norval",
+      "url": "https://www.wikidata.org/entity/Q112180435",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1959,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "wildroos": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Wildroos",
+      "url": "https://www.wikidata.org/entity/Q116761002",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1980,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "primadonna": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Primadonna",
+      "url": "https://www.wikidata.org/entity/Q126888941",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1978,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "restelle": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Restelle",
+      "url": "https://www.wikidata.org/entity/Q126899568",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1979,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "diana-1973": {
+    "stamboom": {
+     "v": "Durchlaucht"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Diana",
+      "url": "https://www.wikidata.org/entity/Q126934582",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "livia": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Livia",
+      "url": "https://www.wikidata.org/entity/Q127437107",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1978,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
    "easter-gala-xx": {
     "stamboom": {},
     "bronnen": [
@@ -3447,6 +3326,127 @@
     ],
     "verrijken_weg": false,
     "geboortejaar": 1998,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "dadji-xx-1933": {
+    "stamboom": {
+     "v": "Asterus"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Dadji",
+      "url": "https://www.wikidata.org/entity/Q123514406",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "kesbeth": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Kesbeth",
+      "url": "https://www.wikidata.org/entity/Q123514416",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1943,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "shirel-de-kreisker": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Shirel de Kreisker",
+      "url": "https://www.wikidata.org/entity/Q117485960",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2006,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "symphonie-1962": {
+    "stamboom": {
+     "v": "Rantzau"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Symphonie",
+      "url": "https://www.wikidata.org/entity/Q125728246",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "monceaux-xx-1951": {
+    "stamboom": {
+     "v": "Norseman"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Monceaux",
+      "url": "https://www.wikidata.org/entity/Q125728578",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "audacieux-1966": {
+    "stamboom": {
+     "v": "Pont Douve"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikidata, Audacieux",
+      "url": "https://www.wikidata.org/entity/Q125728676",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "roman": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Roman",
+      "url": "https://www.wikidata.org/entity/Q126018826",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1960,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "cobalt": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Cobalt",
+      "url": "https://www.wikidata.org/entity/Q126020295",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1961,
+    "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
+   },
+   "purioso": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Wikidata, Purioso",
+      "url": "https://www.wikidata.org/entity/Q126173141",
+      "datum": "2026-12-15"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 1974,
     "opmerking_toevoeging": "Aangevuld op 2026-12-15 via Wikidata."
    },
    "kayenne-z": {
