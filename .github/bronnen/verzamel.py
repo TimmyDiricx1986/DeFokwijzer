@@ -235,6 +235,10 @@ def fei(vz, rapport, maximum):
 
 # ---------- oranje: WBFSH ----------
 
+STAMBOEKEN = {"KWPN", "BWP", "SF", "SBS", "ZANG", "HOLST", "HANN", "OLDBG", "OS", "WESTF", "ISH", "SWB", "DWB", "AES",
+              "BAD-WU", "RHEIN", "TRAK", "SACHS", "MECKL", "BRAND", "CDE", "AWO", "HOLS", "ZWEIB", "NRPS", "SLS",
+              "ANGLO", "AA", "TB", "XX", "CH", "SI", "LUX", "IRL", "ESP", "AUS", "CSF", "KFPS", "BELG", "FWB", "HOL"}
+
 def wbfsh_lees(tekst):
     """Leest 'Top100 with Progeny' (pdftotext -layout): hengstregels 'RANG PUNTEN NAAM' en daaronder
     nakomelingen 'RANG PUNTEN FEI-ID PAARD  MOEDER  MOEDERSVADER  STAMBOEK  JAAR' (kolommen met 2+ spaties)."""
@@ -244,12 +248,14 @@ def wbfsh_lees(tekst):
         m = re.match(r"^(\d{1,3})\s+(\d{3,6})\s+(\d{3}[A-Z]{2}\d{2})\s+(.+)$", r)
         if m and huidig:
             kol = [k.strip() for k in re.split(r"\s{2,}", m.group(4)) if k.strip()]
-            if len(kol) >= 3:
-                jaar = int(kol[-1]) if re.fullmatch(r"(19|20)\d\d", kol[-1]) else None
-                rest = kol[:-1] if jaar else kol
-                huidig["nakomelingen"].append({"fei_id": m.group(3), "naam": rest[0].title(),
-                    "m": rest[1].title() if len(rest) > 1 else None, "mv": rest[2].title() if len(rest) > 2 else None,
-                    "stamboek": rest[3] if len(rest) > 3 else None, "jaar": jaar, "punten": int(m.group(2))})
+            kol = [re.sub(r"\*[A-Z]+$", "", k).strip() for k in kol]          # 'KANNAN*GFE' -> 'KANNAN'
+            jaar = next((int(k) for k in kol if re.fullmatch(r"(19|20)\d\d", k)), None)
+            stb = next((k for k in kol if k.upper() in STAMBOEKEN), None)      # stamboekkolom herkennen
+            namen = [k for k in kol if k is not stb and not re.fullmatch(r"(19|20)\d\d", k)]
+            if namen:
+                huidig["nakomelingen"].append({"fei_id": m.group(3), "naam": namen[0].title(),
+                    "m": namen[1].title() if len(namen) > 1 else None, "mv": namen[2].title() if len(namen) > 2 else None,
+                    "stamboek": stb, "jaar": jaar, "punten": int(m.group(2))})
             continue
         m = re.match(r"^(\d{1,3})\s+(\d{3,6})\s+([A-Z0-9][A-Z0-9 '’.\-&]*[A-Z0-9])$", r)
         if m and 1 <= int(m.group(1)) <= 100:
