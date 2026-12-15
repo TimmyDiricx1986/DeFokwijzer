@@ -11,7 +11,7 @@ on:
     inputs:
       fei:
         description: "Aantal FEI-pagina's per run (10 s ertussen)"
-        default: "40"
+        default: "0"
 permissions:
   contents: write
 concurrency:
@@ -27,11 +27,11 @@ jobs:
         run: |
           git fetch -q --depth 1 origin wachtrij
           git show origin/wachtrij:wachtrij/paarden.json > /tmp/paarden.json
-      - run: pip install -q pypdf
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
       - name: Verzamelen
         env:
           BOT_CONTACT: ${{ vars.BOT_CONTACT }}
-        run: python3 .github/bronnen/verzamel.py /tmp/paarden.json proef --fei "${{ github.event.inputs.fei || '40' }}"
+        run: python3 .github/bronnen/verzamel.py /tmp/paarden.json proef --fei "${{ github.event.inputs.fei || '0' }}"
       - name: Resultaat op deze branch zetten
         run: |
           git config user.name "github-actions[bot]"

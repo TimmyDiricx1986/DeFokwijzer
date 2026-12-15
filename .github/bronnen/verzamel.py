@@ -26,11 +26,18 @@ VANDAAG = datetime.date.today().isoformat()
 def norm(naam):
     """Naam vergelijkbaar maken: zonder accenten, hoofdletters, leestekens en 'xx'."""
     if not naam: return ""
-    s = unicodedata.normalize("NFKD", str(naam)).encode("ascii", "ignore").decode().lower()
+    s = str(naam).lower().replace("ä", "ae").replace("ö", "oe").replace("ü", "ue").replace("ß", "ss")
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     s = re.sub(r"\(.*?\)", " ", s)
-    s = re.sub(r"\bxx\b", " ", s)
+    s = re.sub(r"\b(xx|aa|ox|x|z)\s*$", " ", s.strip())   # rasaanduiding achteraan telt niet mee
     s = re.sub(r"[^a-z0-9]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
+
+def spelling(a, b):
+    """Kleine schrijfwijzeverschillen (1-2 letters, of het ene is het andere plus een nummer) tellen niet als afwijking."""
+    import difflib
+    x, y = norm(a), norm(b)
+    return difflib.SequenceMatcher(None, x, y).ratio() >= 0.9 or re.sub(r"\s*\d+$", "", x) == y or re.sub(r"\s*\d+$", "", y) == x
 
 def slug(naam):
     return norm(naam).replace(" ", "-")
@@ -100,7 +107,7 @@ class Verzameling:
             if not v: continue
             huidig = p.get(k)   # paarden.json heeft v, m, mv op het hoogste niveau
             if huidig:
-                if norm(huidig) != norm(v):
+                if norm(huidig) != norm(v) and not spelling(huidig, v):
                     self.conflicten.append((p.get("naam"), k, huidig, v, bron["naam"]))
                 continue
             sb_nieuw[k] = v
@@ -229,17 +236,29 @@ def fei(vz, rapport, maximum):
 # ---------- oranje: WBFSH ----------
 
 def wbfsh_lees(tekst):
-    """Regels als '1 CORNET OBOLENSKY 30,705' of '41st (25th)* LORD LEATHERDALE 3,254'."""
-    uit = []
+    """Leest 'Top100 with Progeny' (pdftotext -layout): hengstregels 'RANG PUNTEN NAAM' en daaronder
+    nakomelingen 'RANG PUNTEN FEI-ID PAARD  MOEDER  MOEDERSVADER  STAMBOEK  JAAR' (kolommen met 2+ spaties)."""
+    hengsten, huidig = [], None
     for regel in tekst.splitlines():
-        m = re.match(r"\s*(\d{1,3})(?:st|nd|rd|th)?\.?\s*(?:\(\s*\d{1,3}(?:st|nd|rd|th)?\s*\)\*?)?\s+([A-Z0-9][A-Z0-9 '’.\-&]+?[A-Z0-9])\s+(\d{1,3}(?:[.,]\d{3})+|\d{3,6})\s*$", regel)
+        r = regel.strip()
+        m = re.match(r"^(\d{1,3})\s+(\d{3,6})\s+(\d{3}[A-Z]{2}\d{2})\s+(.+)$", r)
+        if m and huidig:
+            kol = [k.strip() for k in re.split(r"\s{2,}", m.group(4)) if k.strip()]
+            if len(kol) >= 3:
+                jaar = int(kol[-1]) if re.fullmatch(r"(19|20)\d\d", kol[-1]) else None
+                rest = kol[:-1] if jaar else kol
+                huidig["nakomelingen"].append({"fei_id": m.group(3), "naam": rest[0].title(),
+                    "m": rest[1].title() if len(rest) > 1 else None, "mv": rest[2].title() if len(rest) > 2 else None,
+                    "stamboek": rest[3] if len(rest) > 3 else None, "jaar": jaar, "punten": int(m.group(2))})
+            continue
+        m = re.match(r"^(\d{1,3})\s+(\d{3,6})\s+([A-Z0-9][A-Z0-9 '’.\-&]*[A-Z0-9])$", r)
         if m and 1 <= int(m.group(1)) <= 100:
-            uit.append({"rang": int(m.group(1)), "naam": m.group(2).strip().title(),
-                        "punten": int(re.sub(r"[.,]", "", m.group(3)))})
-    return uit
+            huidig = {"rang": int(m.group(1)), "punten": int(m.group(2)), "naam": m.group(3).title(), "nakomelingen": []}
+            hengsten.append(huidig)
+    return hengsten
 
-def wbfsh(vz, rapport, jaar_uit):
-    from pypdf import PdfReader
+def wbfsh(vz, rapport, extra):
+    import subprocess, tempfile
     for jaar in (datetime.date.today().year, datetime.date.today().year - 1):
         url = f"https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_{jaar}_Top100.pdf"
         if not ROBOTS.mag(url): rapport.append("- WBFSH: niet toegestaan door robots.txt."); return
@@ -247,19 +266,34 @@ def wbfsh(vz, rapport, jaar_uit):
         if code == 200 and body[:4] == b"%PDF": break
     else:
         rapport.append("- WBFSH: top 100 niet gevonden."); return
-    tekst = "\n".join((pg.extract_text() or "") for pg in PdfReader(io.BytesIO(body)).pages)
-    rang = {}
-    for r in wbfsh_lees(tekst):
-        rang.setdefault(r["rang"], r)
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(body); f.flush()
+        tekst = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, check=True).stdout
     hengsten = {}
-    for r in rang.values():
-        pid = vz.zoek(r["naam"])
-        if pid: hengsten[pid] = {**r, "jaar": jaar, "bron": url}
-    jaar_uit["wbfsh"] = {"jaar": jaar, "bron": url, "top100": sorted(rang.values(), key=lambda r: r["rang"]),
-                         "in_fokwijzer": hengsten}
-    rapport.append(f"- WBFSH {jaar}: {len(rang)} van de 100 hengsten gelezen uit de pdf, {len(hengsten)} staan in De Fokwijzer.")
-    if len(rang) < 90:
-        rapport.append("  Let op: niet alle 100 regels herkend. Begin van de pdf-tekst:\n\n```\n" + tekst[:1500] + "\n```")
+    for h in wbfsh_lees(tekst):
+        hengsten.setdefault(h["rang"], h)
+    in_fw, nak_aangevuld, nak_gevonden = {}, 0, 0
+    bron = {"naam": f"WBFSH Sire Ranking Jumping {jaar}", "url": url, "datum": VANDAAG}
+    for h in hengsten.values():
+        pid = vz.zoek(h["naam"])
+        if pid: in_fw[pid] = {"rang": h["rang"], "punten": h["punten"], "naam": h["naam"]}
+        for n in h["nakomelingen"]:
+            npid = vz.zoek(n["naam"], n.get("jaar"))
+            if not npid: continue
+            p = vz.paarden[npid]
+            if not (p.get("v") and norm(p["v"]) == norm(h["naam"])):   # vader moet kloppen
+                vz.log["wbfsh_ander_paard"] += 1; continue
+            nak_gevonden += 1
+            if vz.voeg_toe(npid, bron, {"m": n.get("m"), "mv": n.get("mv")},
+                           {"fei_id": n["fei_id"], "geboortejaar": n.get("jaar")}):
+                nak_aangevuld += 1
+    n_nak = sum(len(h["nakomelingen"]) for h in hengsten.values())
+    extra["wbfsh"] = {"jaar": jaar, "bron": url, "top100": sorted(hengsten.values(), key=lambda r: r["rang"]),
+                      "in_fokwijzer": in_fw}
+    rapport.append(f"- WBFSH {jaar}: {len(hengsten)} van de 100 hengsten en {n_nak} nakomelingen gelezen; "
+                   f"{len(in_fw)} hengsten en {nak_gevonden} nakomelingen staan in De Fokwijzer, {nak_aangevuld} nakomelingen aangevuld.")
+    if len(hengsten) < 90:
+        rapport.append("  Let op: niet alle 100 hengsten herkend. Begin van de pdf-tekst:\n\n```\n" + tekst[:1500] + "\n```")
 
 
 # ---------- hoofdprogramma ----------
@@ -267,7 +301,7 @@ def wbfsh(vz, rapport, jaar_uit):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("paarden"); ap.add_argument("uit")
-    ap.add_argument("--fei", type=int, default=40)
+    ap.add_argument("--fei", type=int, default=0)   # FEI weigert bots (HTTP 403): standaard uit
     ap.add_argument("--geen-wikidata", action="store_true"); ap.add_argument("--geen-wbfsh", action="store_true")
     a = ap.parse_args()
     vz = Verzameling(json.load(open(a.paarden, encoding="utf-8")))
