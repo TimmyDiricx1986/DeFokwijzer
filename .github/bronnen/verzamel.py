@@ -239,6 +239,42 @@ STAMBOEKEN = {"KWPN", "BWP", "SF", "SBS", "ZANG", "HOLST", "HANN", "OLDBG", "OS"
               "BAD-WU", "RHEIN", "TRAK", "SACHS", "MECKL", "BRAND", "CDE", "AWO", "HOLS", "ZWEIB", "NRPS", "SLS",
               "ANGLO", "AA", "TB", "XX", "CH", "SI", "LUX", "IRL", "ESP", "AUS", "CSF", "KFPS", "BELG", "FWB", "HOL"}
 
+def wbfsh_lees_pdf(pdfbytes):
+    """Leest de pdf met woordposities (pdfplumber): elke nakomeling krijgt zijn kolommen volgens de kop
+    'RANK POINTS FEI ID HORSE DAM DAM SIRE STUDBOOK YEAR', zodat namen niet in elkaar lopen."""
+    import pdfplumber
+    hengsten, huidig, kol = [], None, None
+    with pdfplumber.open(io.BytesIO(pdfbytes)) as pdf:
+        for pg in pdf.pages:
+            regels = collections.defaultdict(list)
+            for w in pg.extract_words(use_text_flow=False, keep_blank_chars=False):
+                regels[round(w["top"] / 3)].append(w)
+            for _, ws in sorted(regels.items()):
+                ws.sort(key=lambda w: w["x0"]); woorden = [w["text"] for w in ws]; tekst = " ".join(woorden)
+                if "HORSE" in woorden and "STUDBOOK" in woorden:
+                    x = {w["text"]: w["x0"] for w in ws}
+                    dams = [w["x0"] for w in ws if w["text"] == "DAM"]
+                    kol = {"naam": x["HORSE"], "m": dams[0], "mv": dams[1] if len(dams) > 1 else dams[0] + 120,
+                           "stamboek": x["STUDBOOK"], "jaar": x.get("YEAR", 10**6)}
+                    continue
+                m = re.match(r"^(\d{1,3}) (\d{3,6}) (\d{3}[A-Z]{2}\d{2}) ", tekst)
+                if m and huidig and kol:
+                    vak = collections.defaultdict(list)
+                    for w in ws[3:]:
+                        k = max((k for k in kol if w["x0"] >= kol[k] - 3), key=lambda k: kol[k], default="naam")
+                        vak[k].append(w["text"])
+                    j = " ".join(vak["jaar"]); jaar = int(j) if re.fullmatch(r"(19|20)\d\d", j) else None
+                    t = lambda k: (" ".join(vak[k]).title() or None)
+                    huidig["nakomelingen"].append({"fei_id": m.group(3), "naam": t("naam"), "m": t("m"),
+                        "mv": re.sub(r"\*\w+$", "", t("mv") or "") or None, "stamboek": " ".join(vak["stamboek"]) or None,
+                        "jaar": jaar, "punten": int(m.group(2))})
+                    continue
+                m = re.match(r"^(\d{1,3}) (\d{3,6}) ([A-Z0-9][A-Z0-9 '’.\-&]*[A-Z0-9])$", tekst)
+                if m and 1 <= int(m.group(1)) <= 100:
+                    huidig = {"rang": int(m.group(1)), "punten": int(m.group(2)), "naam": m.group(3).title(), "nakomelingen": []}
+                    hengsten.append(huidig)
+    return [h for h in hengsten if h["naam"]]
+
 def wbfsh_lees(tekst):
     """Leest 'Top100 with Progeny' (pdftotext -layout): hengstregels 'RANG PUNTEN NAAM' en daaronder
     nakomelingen 'RANG PUNTEN FEI-ID PAARD  MOEDER  MOEDERSVADER  STAMBOEK  JAAR' (kolommen met 2+ spaties)."""
@@ -272,11 +308,9 @@ def wbfsh(vz, rapport, extra):
         if code == 200 and body[:4] == b"%PDF": break
     else:
         rapport.append("- WBFSH: top 100 niet gevonden."); return
-    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-        f.write(body); f.flush()
-        tekst = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, check=True).stdout
+    tekst = ""
     hengsten = {}
-    for h in wbfsh_lees(tekst):
+    for h in wbfsh_lees_pdf(body):
         hengsten.setdefault(h["rang"], h)
     in_fw, nak_aangevuld, nak_gevonden = {}, 0, 0
     bron = {"naam": f"WBFSH Sire Ranking Jumping {jaar}", "url": url, "datum": VANDAAG}

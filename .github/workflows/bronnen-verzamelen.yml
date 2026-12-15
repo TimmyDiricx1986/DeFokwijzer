@@ -27,7 +27,7 @@ jobs:
         run: |
           git fetch -q --depth 1 origin wachtrij
           git show origin/wachtrij:wachtrij/paarden.json > /tmp/paarden.json
-      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null && pip install -q pdfplumber
       - name: Verzamelen
         env:
           BOT_CONTACT: ${{ vars.BOT_CONTACT }}

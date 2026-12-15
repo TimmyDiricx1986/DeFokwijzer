@@ -12,7 +12,7 @@ Gebruik: python3 nieuwe_paarden.py paarden.json uitmap
 """
 import collections, datetime, json, os, re, subprocess, sys, tempfile, urllib.parse
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from verzamel import Verzameling, ROBOTS, haal, norm, slug, wbfsh_lees, VANDAAG
+from verzamel import Verzameling, ROBOTS, haal, norm, slug, wbfsh_lees_pdf, VANDAAG
 
 SPORTRAS = re.compile(r"warmblood|warmbloed|holstein|hanover|hannover|selle fran|zangersheide|oldenburg|westphal|westfal|"
                       r"trakehn|anglo.?arab|irish sport|sport horse|sportpaard|kwpn|belgian|bavarian|rhineland|mecklenburg|"
@@ -47,6 +47,11 @@ class Nieuw:
         if not naam or re.fullmatch(r"Q\d+", naam) or len(norm(naam)) < 2: return None
         if self.bestaat(naam, jaar): return None
         rid = self.zoek_nieuw(naam, jaar)
+        ueln = (velden or {}).get("ueln")
+        if not rid and ueln and ueln.lower() not in self.gebruikte_ids:
+            rid = ueln.lower(); self.gebruikte_ids.add(rid)
+            self.rec[rid] = {"naam": naam, "stamboom": {}, "bronnen": [], "record_status": "te_controleren",
+                             "herkomst": herkomst, "bijgewerkt": VANDAAG}
         if not rid:
             basis = slug(naam)[:140] + (f"-{jaar}" if jaar else "")
             rid, i = basis, 2
@@ -130,7 +135,7 @@ def wikidata(nw, rapport):
     for q in sorted(gen, key=lambda x: -gen[x]):
         if q in in_fw: continue
         d = items[q]
-        if not d["naam"]: continue
+        if not d["naam"] or re.search(r"\b(dam|mare|sister|filly|colt|foal)\b\s*(\(|$)|^(unnamed|unknown)\b", d["naam"], re.I): continue
         if d.get("jaar") and d["jaar"] < 1900: oud += 1; continue
         geslacht = d.get("sex") or d.get("ouder_van_als")
         v, m = ouder(q, "v"), ouder(q, "m")
@@ -154,19 +159,18 @@ def wbfsh(nw, rapport):
         ROBOTS.wacht(url)
         code, body = haal(url, accept="application/pdf", poging=2)
         if code != 200 or body[:4] != b"%PDF": continue
-        with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
-            f.write(body); f.flush()
-            tekst = subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True).stdout
-        hengsten = wbfsh_lees(tekst)
+        hengsten = wbfsh_lees_pdf(body)
         if not hengsten: continue
         jaren.append(jaar)
         bron = {"naam": f"WBFSH Sire Ranking Jumping {jaar}", "url": url, "datum": VANDAAG}
         for h in hengsten:
-            if nw.voeg(h["naam"], None, "hengst", None, None, bron, "bronnen (WBFSH)"): totaal["hengsten"] += 1
+            if nw.voeg(naam_schoon(h["naam"]), None, "hengst", None, None, bron, "bronnen (WBFSH)"): totaal["hengsten"] += 1
             for n in h["nakomelingen"]:
+                n = {k: (naam_schoon(v) if k in ("naam", "m", "mv") and v else v) for k, v in n.items()}
+                if not n.get("naam"): continue
                 if n.get("mv") and nw.voeg(n["mv"], None, "hengst", None, None, bron, "bronnen (WBFSH)"): totaal["moedersvaders"] += 1
                 if n.get("m") and nw.voeg(n["m"], None, "merrie", {"v": n.get("mv")}, None, bron, "bronnen (WBFSH)"): totaal["moeders"] += 1
-                if nw.voeg(n["naam"], n.get("jaar"), None, {"v": h["naam"], "m": n.get("m"), "mv": n.get("mv")},
+                if nw.voeg(n["naam"], n.get("jaar"), None, {"v": naam_schoon(h["naam"]), "m": n.get("m"), "mv": n.get("mv")},
                            {"fei_id": n["fei_id"], "stamboek": n.get("stamboek")}, bron, "bronnen (WBFSH)"):
                     totaal["nakomelingen"] += 1
     rapport.append(f"- WBFSH: jaren {', '.join(map(str, sorted(jaren))) or 'geen'} gelezen; nieuw: {totaal['hengsten']} top-hengsten, "
@@ -265,12 +269,106 @@ def bwp(nw, rapport):
                    f"{toegevoegd} nieuwe paarden (hengsten en hun ouders).")
 
 
+# ---------- BWP: keuringscatalogi (enkel paardengegevens) ----------
+
+UELN_RE = re.compile(r"^\d{3}[0-9A-Z]{3}[0-9A-Z]{9}$")
+STB = {"BWP", "SBS", "Z", "ZANG", "KWPN", "HOL", "HANN", "OS", "OLD", "WSF", "WESTF", "SF", "SWB", "DWB", "RHL", "ISH",
+       "AES", "BRP", "CDE", "AWO", "TRAK", "XX", "PSA", "DWS", "SBH", "MEC", "BAD", "SWE", "WPN", "RPS", "SI", "VB"}
+GESLACHT_CAT = {"merrie": "merrie", "hengst": "hengst", "merrieveulen": "merrie", "hengstveulen": "hengst"}
+
+def cat_naam(tokens):
+    """Naam = woorden tot het eerste nummer, UELN of stamboek; '(R.O.)' en labels vallen weg."""
+    uit = []
+    for t in tokens:
+        if sum(ch.isdigit() for ch in t) >= 4 or t.upper() in STB or t.startswith("("): break
+        uit.append(t)
+    return naam_schoon(" ".join(uit)) if uit else None
+
+def cat_lees(tekst):
+    """Paardblokken uit een BWP-catalogus. Fokker, eigenaar, adres, telefoon en chipnummer worden niet gelezen."""
+    regels = [r.strip() for r in tekst.splitlines() if r.strip()]
+    paarden, i = [], 0
+    kop = re.compile(r"^(\d{1,4})\s+(.+?)\s+(\d{2}-\d{2}-\d{4})\s+(Merrie|Hengst|Ruin|Merrieveulen|Hengstveulen)\b", re.I)
+    while i < len(regels):
+        m = kop.match(regels[i])
+        if not m: i += 1; continue
+        tokens = m.group(2).split()
+        p = {"naam": cat_naam(tokens), "jaar": int(m.group(3)[-4:]), "geslacht": GESLACHT_CAT.get(m.group(4).lower()),
+             "ueln": next((t for t in tokens if UELN_RE.match(t)), None),
+             "stamboek": next((t.upper() for t in tokens if t.upper() in STB), None)}
+        lijnen, j = [], i + 1
+        while j < len(regels) and len(lijnen) < 6 and not kop.match(regels[j]) and j - i < 25:
+            mm = re.match(r"^([VM])\s*:\s*(.+)$", regels[j])
+            if mm: lijnen.append((mm.group(1), mm.group(2).split()))
+            j += 1
+        if [x[0] for x in lijnen] == ["V", "V", "M", "M", "V", "M"]:
+            namen = [cat_naam(t) for _, t in lijnen]
+            p["stamboom"] = dict(zip(["v", "vv", "vm", "m", "mv", "mm"], namen))
+            p["ouder_ueln"] = {k: next((t for t in tk if UELN_RE.match(t)), None) for k, (_, tk) in zip(["v", "vv", "vm", "m", "mv", "mm"], lijnen)}
+        if p["naam"] and p["geslacht"]: paarden.append(p)
+        i = j
+    return paarden
+
+def bwp_catalogi(nw, rapport, max_paginas=80, max_pdf=60):
+    import subprocess, tempfile
+    basis = "https://www.belgian-warmblood.com"
+    locs = []
+    for n in range(1, 13):
+        url = f"{basis}/sitemap.xml?page={n}"
+        if not ROBOTS.mag(url): break
+        ROBOTS.wacht(url)
+        code, body = haal(url, accept="application/xml", poging=1)
+        if code != 200: break
+        nieuw = re.findall(r"<loc>([^<]+)</loc>", body.decode("utf-8", "ignore"))
+        if not nieuw: break
+        locs += nieuw
+    pdfs = {l for l in locs if re.search(r"atalog.*\.pdf$", l, re.I)}
+    paginas = [l for l in locs if re.search(r"catalog|cataloog|fokkerijdag|keuring|prijskamp|kampioenschap|veulen|merrie|evenement|activiteit", l, re.I)
+               and not l.lower().endswith(".pdf")]
+    bekeken = 0
+    for url in paginas[:max_paginas]:
+        if not ROBOTS.mag(url): continue
+        ROBOTS.wacht(url); bekeken += 1
+        code, body = haal(url, accept="text/html", poging=1)
+        if code == 200:
+            for h in re.findall(r'href="([^"]+?\.pdf)"', body.decode("utf-8", "ignore"), re.I):
+                if re.search(r"atalog", h, re.I): pdfs.add(urllib.parse.urljoin(url, h))
+    pdfs = sorted(pdfs, reverse=True)[:max_pdf]     # nieuwste mappen (jaar-maand) eerst
+    totaal = collections.Counter(); voorbeeld = ""
+    for url in pdfs:
+        ROBOTS.wacht(url)
+        code, body = haal(url, accept="application/pdf", poging=1)
+        if code != 200 or body[:4] != b"%PDF": continue
+        with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+            f.write(body); f.flush()
+            tekst = subprocess.run(["pdftotext", f.name, "-"], capture_output=True, text=True).stdout
+        paarden = cat_lees(tekst); totaal["pdf"] += 1; totaal["gelezen"] += len(paarden)
+        if not paarden and not voorbeeld: voorbeeld = url + "\n" + re.sub(r"(?im)^.*(fokker|eig|eigenaar|tel|gsm|@|straat|chip).*$", "[weggelaten]", tekst[:1200])
+        naam_cat = urllib.parse.unquote(url.rsplit("/", 1)[-1]).rsplit(".", 1)[0]
+        bron = {"naam": f"BWP, catalogus {naam_cat}", "url": url, "datum": VANDAAG}
+        for p in paarden:
+            sb = {k: v for k, v in (p.get("stamboom") or {}).items() if v}
+            ou = p.get("ouder_ueln") or {}
+            bestaand = nw.vz.zoek(p["naam"], p["jaar"])
+            if bestaand:
+                if nw.vz.voeg_toe(bestaand, bron, {k: sb.get(k) for k in ("v", "m", "mv")}, {"ueln": p.get("ueln"), "stamboek": p.get("stamboek")}): totaal["aangevuld"] += 1
+            elif nw.voeg(p["naam"], p["jaar"], p["geslacht"], sb, {"ueln": p.get("ueln"), "stamboek": p.get("stamboek")}, bron, "bronnen (BWP catalogus)"):
+                totaal["nieuw"] += 1
+            for k, g, sbo in (("v", "hengst", {"v": sb.get("vv"), "m": sb.get("vm")}), ("m", "merrie", {"v": sb.get("mv"), "m": sb.get("mm")}),
+                              ("vv", "hengst", {}), ("vm", "merrie", {}), ("mv", "hengst", {}), ("mm", "merrie", {})):
+                if sb.get(k) and nw.voeg(sb[k], None, g, sbo, {"ueln": ou.get(k)}, bron, "bronnen (BWP catalogus)"): totaal["ouders"] += 1
+    rapport.append(f"- BWP-catalogi: {len(locs)} adressen in de sitemap, {bekeken} pagina's bekeken, {totaal['pdf']} catalogi gelezen, "
+                   f"{totaal['gelezen']} paarden herkend; {totaal['nieuw']} nieuwe paarden, {totaal['ouders']} nieuwe ouders/grootouders, "
+                   f"{totaal['aangevuld']} bestaande aangevuld. Fokkers, eigenaars, adressen, telefoon- en chipnummers worden niet gelezen.")
+    if voorbeeld: rapport.append("  Catalogus zonder herkende paarden (begin, persoonsgegevens weggelaten):\n\n```\n" + voorbeeld + "\n```")
+
+
 def main():
     pad, uit = sys.argv[1], sys.argv[2]
     vz = Verzameling(json.load(open(pad, encoding="utf-8")))
     nw = Nieuw(vz)
     rapport = [f"# Nieuwe paarden uit open en publieke bronnen, {VANDAAG}", "", f"{len(vz.paarden)} paarden stonden al in De Fokwijzer.", ""]
-    for naam, stap in (("BWP", bwp), ("Wikidata", wikidata), ("WBFSH", wbfsh)):
+    for naam, stap in (("BWP", bwp), ("BWP-catalogi", bwp_catalogi), ("Wikidata", wikidata), ("WBFSH", wbfsh)):
         try: stap(nw, rapport)
         except Exception as e: rapport.append(f"- {naam}: fout {type(e).__name__}: {e}")
     for r in nw.rec.values():
