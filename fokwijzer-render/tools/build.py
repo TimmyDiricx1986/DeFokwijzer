@@ -51,7 +51,7 @@ def transform(html, links=('/over.html', '/privacy.html')):
     body = rep(body, '<div class="card" id="bkTasks" style="margin-top:12px">', '<div class="card" id="bkTasks" style="margin-top:12px" hidden>')
     body = rep(body, '<p class="small muted" style="margin:0 0 12px">Back-up, verhuizen en instellingen van De Fokwijzer. Alleen voor beheerders.</p>', '<p class="small muted" style="margin:0 0 12px">Back-up, verhuizen en gebruikers van De Fokwijzer. Alleen voor beheerders.</p>')
     body = rep(body, "<span>Powered by DeDilieHoeve</span></footer>",
-               '<span>Powered by DeDilieHoeve</span><span class="fw-links"><a href="%s" target="_top">Over</a> · <a href="%s" target="_top">Privacy</a></span></footer>' % links)
+               '<span>Powered by DeDilieHoeve</span><span class="fw-links"><a href="%s" target="_top">Over</a><a href="%s" target="_top">Privacy</a></span></footer>' % links)
 
     # ---------------------------------------------------------------- JavaScript-aanpassingen
     texts = [
@@ -216,7 +216,7 @@ PWA_HEAD = """<meta name="theme-color" content="#1E4639">
 <meta name="application-name" content="Fokwijzer">
 """
 
-FONTS = [("spectral-sc", "Spectral SC", [500, 600, 700]), ("bitter", "Bitter", [500, 600, 700]), ("source-sans-3", "Source Sans 3", [400, 600, 700]), ("ibm-plex-mono", "IBM Plex Mono", [400, 500])]
+FONTS = [("spectral-sc", "Spectral SC", [500, 600, 700]), ("bitter", "Bitter", [500, 600, 700]), ("source-sans-3", "Source Sans 3", [400, 600, 700])]
 RANGES = {
     "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",
     "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",

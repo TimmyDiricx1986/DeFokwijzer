@@ -103,6 +103,8 @@
 
     // ------------------------------------------------------------ Info
     "Welkom bij": "Welcome to",
+    "Welkom bij De Fokwijzer": "Welcome to De Fokwijzer",
+    "Afstamming, sport, fokwaarden en gezondheid van elk sportpaard, met bron.": "Pedigree, performance, breeding values and health of every sport horse, with sources.",
     "Een vrije wikigids over sportpaarden, gemaakt": "A free wiki guide to sport horses, made",
     "voor en door paardenfokkers": "by and for horse breeders",
     ". Je vindt er per hengst en merrie de afstamming, prestaties, fokwaarden en gezondheid op één plek, met bronvermelding. Zo kies je sneller en beter onderbouwd de juiste combinatie voor je merrie.": ". For every stallion and mare you will find pedigree, performance, breeding values and health in one place, with sources. That way you choose the right combination for your mare faster and on firmer ground.",
