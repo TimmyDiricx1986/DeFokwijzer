@@ -125,12 +125,13 @@ def wikidata(nw, rapport):
             if p and p not in gen: gen[p] = gen[q] + 1; rand.append(p)
     naam = lambda q: items.get(q, {}).get("naam") if q else None
     ouder = lambda q, k: items.get(q, {}).get(k) if q else None
-    toegevoegd = 0
+    toegevoegd = oud = 0
     # Ouders eerst, zodat het geslacht van voorouders zeker is.
     for q in sorted(gen, key=lambda x: -gen[x]):
         if q in in_fw: continue
         d = items[q]
         if not d["naam"]: continue
+        if d.get("jaar") and d["jaar"] < 1900: oud += 1; continue
         geslacht = d.get("sex") or d.get("ouder_van_als")
         v, m = ouder(q, "v"), ouder(q, "m")
         sb = {"v": naam(v), "m": naam(m), "vv": naam(ouder(v, "v")), "vm": naam(ouder(v, "m")),
@@ -140,7 +141,7 @@ def wikidata(nw, rapport):
                    "bronnen (Wikidata)"): toegevoegd += 1
     rapport.append(f"- Wikidata: {len(items)} paarden bekeken; {len(sport & set(items))} sportpaarden en {len(in_fw)} paarden uit "
                    f"De Fokwijzer als vertrekpunt; met voorouders (tot {MAX_GEN} generaties) {len(gen)} paarden, "
-                   f"waarvan {toegevoegd} nieuw voor De Fokwijzer.")
+                   f"waarvan {toegevoegd} nieuw voor De Fokwijzer ({oud} geboren voor 1900 niet opgenomen).")
 
 
 # ---------- WBFSH ----------
@@ -172,6 +173,32 @@ def wbfsh(nw, rapport):
                    f"{totaal['nakomelingen']} nakomelingen (geslacht niet in de bron), {totaal['moeders']} moeders, "
                    f"{totaal['moedersvaders']} moedersvaders.")
 
+
+KLEIN = {"de", "van", "het", "du", "des", "la", "le", "vd", "vh", "v", "ter", "ten", "den", "der", "vom", "von", "of", "the", "et", "d"}
+
+def naam_schoon(n):
+    """'DIAMANT DE SEMILLY 91446545F' -> 'Diamant de Semilly'; registratienummers achteraan en 'A - ' vooraan weg."""
+    if not n: return n
+    n = re.sub(r"^\s*[A-Z]\s+-\s+", "", n.strip())
+    n = re.sub(r"^\s*by\s+", "", n, flags=re.I)
+    while True:
+        m = re.search(r"\s+(\S+)$", n)
+        if not m: break
+        t = m.group(1)
+        if re.fullmatch(r"Z\d{4,}", t): n = n[:m.start()] + " Z"; break         # Zangersheide-nummer -> 'Z'
+        if (sum(ch.isdigit() for ch in t) >= 4) or re.fullmatch(r"\d{2}\.\d{3,5}", t) or re.fullmatch(r"[A-Z]\d{4,}", t):
+            n = n[:m.start()]
+        else: break
+    if n.isupper() or n.istitle() or re.search(r"\b[A-Z][a-z]+'[A-Z]\b", n):
+        woorden = n.lower().split()
+        n = " ".join(w if (i and w in KLEIN) else (w[:1].upper() + w[1:]) for i, w in enumerate(woorden))
+        n = re.sub(r"'([A-Z])\b", lambda m: "'" + m.group(1).lower(), n)          # Don'T -> Don't, V'T -> v't
+        n = re.sub(r"\b(D|L)'([a-z])", lambda m: m.group(1).lower() + "'" + m.group(2).upper(), n)  # D'emma -> d'Emma
+        n = re.sub(r"\b(Vdl|Jw|Jm|Vr|Ask|Z|Bs|Vg|Dk|St)\b", lambda m: m.group(1).upper() if len(m.group(1)) <= 3 else m.group(1), n)
+        n = re.sub(r"\bV't\b", "v't", n)
+        n = n[:1].upper() + n[1:]
+    n = re.sub(r"\b(\w+) Z Z$", r"\1 Z", n)
+    return n.strip()
 
 # ---------- BWP: goedgekeurde hengsten ----------
 
@@ -220,8 +247,8 @@ def bwp(nw, rapport):
     for d in rijen:
         j = re.search(r"(\d{4})", d.get("geboortedatum", "")); jaar = int(j.group(1)) if j else None
         sb = {"v": d.get("vader"), "m": d.get("moeder"), "mv": d.get("vader van de moeder")}
-        sb = {k: v.title() if v and v.isupper() else v for k, v in sb.items() if v}
-        naam = d["naam"].title() if d["naam"].isupper() else d["naam"]
+        sb = {k: naam_schoon(v) for k, v in sb.items() if v}
+        naam = naam_schoon(d["naam"])
         link = urllib.parse.urljoin(basis, d["_link"]) if d.get("_link") else basis
         bron = {"naam": f"BWP, goedgekeurde hengsten: {naam}", "url": link, "datum": VANDAAG}
         pred = (d.get("type") or "").strip()
