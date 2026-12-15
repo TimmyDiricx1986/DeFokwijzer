@@ -20,7 +20,7 @@ concurrency:
 jobs:
   verzamelen:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - name: Paardenlijst van de branch wachtrij
@@ -32,6 +32,8 @@ jobs:
         env:
           BOT_CONTACT: ${{ vars.BOT_CONTACT }}
         run: python3 .github/bronnen/verzamel.py /tmp/paarden.json proef --fei "${{ github.event.inputs.fei || '0' }}"
+      - name: Nieuwe paarden (BWP, Wikidata, WBFSH)
+        run: python3 .github/bronnen/nieuwe_paarden.py /tmp/paarden.json proef
       - name: Resultaat op deze branch zetten
         run: |
           git config user.name "github-actions[bot]"
