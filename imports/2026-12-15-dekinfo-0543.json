@@ -1,0 +1,122 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-15",
+ "collecties": {
+  "paarden": {
+   "c-jay-z": {
+    "dek": {
+     "dekgeld": "Vers € 1.000, diepvries € 400 per stro",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Pagina vermeldt geen seizoen of beschikbaarheid, enkel een bestellink voor sperma.",
+     "station": "Abdelsaid",
+     "url": "https://abdelsaid.com/stallions/c-jay-z",
+     "bron": {
+      "naam": "Abdelsaid",
+      "url": "https://abdelsaid.com/stallions/c-jay-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-15"
+    }
+   },
+   "foncetti-vd-heffinck": {
+    "dek": {
+     "dekgeld": "£ 1.500 (diepvries)",
+     "sperma": [
+      "diepvries",
+      "vers"
+     ],
+     "toelichting": "Stallion AI vermeldt stud fee £1.500 (notitie: Frozen) en 'no stock currently available for this delivery country'. Geen seizoen genoemd; ook optie vers/gekoeld getoond.",
+     "station": "Stallion AI (agent: Chapel Field Stud)",
+     "url": "https://stallionai.co.uk/animals/stallion/foncetti-vd-heffinck",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://stallionai.co.uk/animals/stallion/foncetti-vd-heffinck"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-15"
+    }
+   },
+   "uncle-joe-van-t-meulenhof": {
+    "dek": {
+     "dekgeld": "£ 893; EU gekoeld import £ 536 + btw, btw terug na dierenartsverklaring dat merrie niet drachtig is",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Stallion AI toont 'no stock currently available for this delivery country'. Geen seizoen genoemd.",
+     "station": "Hengststation Völz (Duitsland)",
+     "url": "https://www.stallionai.co.uk/animals/stallion/uncle-joe-vant-meulenhof",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/uncle-joe-vant-meulenhof"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-15"
+    }
+   },
+   "zirocco-blue-vdl": {
+    "dek": {
+     "dekgeld": "€ 2.500 excl. btw, exclusief verzending en exportcertificaten",
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Dekgeld volgens de VDL dekvoorwaarden 2026 (Nederlandse prijslijst). Dekseizoen eindigt 15 augustus 2026. Volledig dekgeld vooraf te betalen. Vermeld als 'Zirocco Blue'.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/dekvoorwaarden",
+     "bron": {
+      "naam": "VDL Stud dekvoorwaarden 2026",
+      "url": "https://www.vdlstud.com/en/dekvoorwaarden"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-15"
+    }
+   },
+   "boston-vdl": {
+    "dek": {
+     "dekgeld": "€ 1.100 excl. btw, exclusief verzending en exportcertificaten",
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Dekgeld volgens de VDL dekvoorwaarden 2026 (Nederlandse prijslijst), vermeld als 'Boston'. Dekseizoen eindigt 15 augustus 2026. Verse sperma bestelbaar op werkdagen voor 09:30. Volledig dekgeld vooraf te betalen.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Boston-VDL-Baltic-VDL-x-Zirocco-Blue-VDL",
+     "bron": {
+      "naam": "VDL Stud dekvoorwaarden 2026",
+      "url": "https://www.vdlstud.com/en/dekvoorwaarden"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-15"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "c-jay-z": "gevonden",
+  "foncetti-vd-heffinck": "gevonden",
+  "un-baron-van-de-zeshoek": "niet_gevonden",
+  "uncle-joe-van-t-meulenhof": "gevonden",
+  "extreme-d-emma-z": "niet_gevonden",
+  "tabasco-111-st": "niet_gevonden",
+  "stromboli-de-messitert": "niet_gevonden",
+  "cote-d-or-z": "niet_gevonden",
+  "feromas-van-beek-z": "niet_gevonden",
+  "breemeersen-adorado": "niet_gevonden",
+  "oscar-cg": "niet_gevonden",
+  "va-vite": "niet_gevonden",
+  "ircolando": "niet_gevonden",
+  "leandro-vg": "niet_gevonden",
+  "urioso": "niet_gevonden",
+  "verdi": "niet_gevonden",
+  "zirocco-blue-vdl": "gevonden",
+  "boston-vdl": "gevonden",
+  "chaiton-f-z": "niet_gevonden",
+  "chamani-de-la-pomme": "niet_gevonden",
+  "chateau-du-diable-xx": "niet_gevonden",
+  "checker": "niet_gevonden",
+  "childebert": "niet_gevonden",
+  "chippendale-z": "niet_gevonden",
+  "chiwago-5": "niet_gevonden"
+ }
+}
