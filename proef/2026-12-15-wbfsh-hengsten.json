@@ -4,359 +4,6798 @@
  "top100": [
   {
    "rang": 1,
-   "naam": "1821 107Lb37 Bull Run'S Jireh Conella Colman Holst",
-   "punten": 2014
+   "punten": 38894,
+   "naam": "Kannan",
+   "nakomelingen": [
+    {
+     "fei_id": "106UE67",
+     "naam": "James Kann Cruz",
+     "m": "Csf Telly Cruz",
+     "mv": "Cruising",
+     "stamboek": "ISH",
+     "jaar": 2013,
+     "punten": 1778
+    },
+    {
+     "fei_id": "107NH57",
+     "naam": "Gangster Montdesir",
+     "m": "Doha Du Ter",
+     "mv": "Cornet Obolensky",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 1585
+    },
+    {
+     "fei_id": "106IA41",
+     "naam": "Gl Events Dorai D'Aiguilly Bijou Orai",
+     "m": "Toulon",
+     "mv": "Sf",
+     "stamboek": null,
+     "jaar": 2013,
+     "punten": 1270
+    },
+    {
+     "fei_id": "106SP04",
+     "naam": "Encore Toi Du Linon",
+     "m": "Osanna De L'Huisne",
+     "mv": "Desir Du Chateau",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 1180
+    },
+    {
+     "fei_id": "107WZ21",
+     "naam": "Iron Dames Kaleni Jo",
+     "m": "Leni-Jo",
+     "mv": "Indoctro",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 970
+    },
+    {
+     "fei_id": "107KT92",
+     "naam": "Kayenne Z",
+     "m": "Alexsandria",
+     "mv": "Canezaro",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 790
+    },
+    {
+     "fei_id": "107NS33",
+     "naam": "Leonidas",
+     "m": "Truus",
+     "mv": "Negro",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 745
+    },
+    {
+     "fei_id": "107NP08",
+     "naam": "Eleven De Riverland",
+     "m": "Si Belle Des Bois",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 709
+    },
+    {
+     "fei_id": "106VL53",
+     "naam": "Elektra Des Premices",
+     "m": "Melodie D'Eole",
+     "mv": "Carthago",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 700
+    },
+    {
+     "fei_id": "108OG42",
+     "naam": "Keaton Hv",
+     "m": "Zahara Ii",
+     "mv": "Contendro I",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 691
+    },
+    {
+     "fei_id": "107NI23",
+     "naam": "Kandoo Z",
+     "m": "Limone Z",
+     "mv": "Level Z",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 675
+    },
+    {
+     "fei_id": "106MN82",
+     "naam": "Oreo D.R.",
+     "m": "Bright Eyes Vd Smis Z",
+     "mv": "Balougran",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 625
+    },
+    {
+     "fei_id": "107KL34",
+     "naam": "Kannonqulan",
+     "m": "Quantums Qula",
+     "mv": "Quantum",
+     "stamboek": "SWB",
+     "jaar": 2016,
+     "punten": 560
+    },
+    {
+     "fei_id": "107WH57",
+     "naam": "Madness",
+     "m": "Miss Emerald",
+     "mv": "Emerald",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 560
+    },
+    {
+     "fei_id": "107YQ73",
+     "naam": "Genghis Khan",
+     "m": "Adiam De Londe",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 545
+    },
+    {
+     "fei_id": "106IY19",
+     "naam": "Nikolaj De Music",
+     "m": "Jolie De Muze",
+     "mv": "Nabab De Reve",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 510
+    },
+    {
+     "fei_id": "108HO07",
+     "naam": "Party In De Hus",
+     "m": "N-Misscoriano",
+     "mv": "Coriano",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 478
+    },
+    {
+     "fei_id": "107AR59",
+     "naam": "Kelly",
+     "m": "Little Girl",
+     "mv": "Baloubet Du Rouet",
+     "stamboek": "WESTF",
+     "jaar": 2015,
+     "punten": 470
+    },
+    {
+     "fei_id": "106PP21",
+     "naam": "Rockwell Rc",
+     "m": "Urban Sea",
+     "mv": "Vink Guidam",
+     "stamboek": "ISH",
+     "jaar": 2014,
+     "punten": 465
+    },
+    {
+     "fei_id": "106XS03",
+     "naam": "Double Jeu D'Honvault",
+     "m": "Magie D'Honvault",
+     "mv": "Cook Du Midour",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 460
+    },
+    {
+     "fei_id": "108CZ49",
+     "naam": "Quelle Force Van Sappenleenvital Force-B Van Sappenleennumero Uno",
+     "m": "Bwp",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 430
+    },
+    {
+     "fei_id": "107BF50",
+     "naam": "Feline De Hus Hdc",
+     "m": "Bikini De Hus",
+     "mv": "Levistan",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 418
+    },
+    {
+     "fei_id": "107AI48",
+     "naam": "Kenzo Quality Z",
+     "m": "Concordia",
+     "mv": "Con Air 7",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 410
+    },
+    {
+     "fei_id": "106IC61",
+     "naam": "Katmandu",
+     "m": "Carina 373",
+     "mv": "Calido I",
+     "stamboek": "SWB",
+     "jaar": 2014,
+     "punten": 403
+    },
+    {
+     "fei_id": "107AO33",
+     "naam": "Kannavara Z",
+     "m": "Contendra",
+     "mv": "Contender",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 400
+    },
+    {
+     "fei_id": "107CM09",
+     "naam": "Katriona",
+     "m": "Amita",
+     "mv": "Oklund",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 400
+    },
+    {
+     "fei_id": "108OO94",
+     "naam": "Georgina De Carles",
+     "m": "Rafale De Carles",
+     "mv": "Quidam De Revel",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 400
+    },
+    {
+     "fei_id": "108LL62",
+     "naam": "King Kannan Gp",
+     "m": "Dominka",
+     "mv": "Warrant",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 380
+    },
+    {
+     "fei_id": "107QX68",
+     "naam": "Forever Joy De Tus",
+     "m": "Joy De Jaipur",
+     "mv": "Papillon Rouge",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 378
+    },
+    {
+     "fei_id": "106UH30",
+     "naam": "Loui Ln",
+     "m": "Bijoux",
+     "mv": "Cartani",
+     "stamboek": "SWB",
+     "jaar": 2014,
+     "punten": 375
+    },
+    {
+     "fei_id": "106YU28",
+     "naam": "Junior Kannan",
+     "m": "Enabel",
+     "mv": "Diamant De Semilly",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 375
+    },
+    {
+     "fei_id": "107BV47",
+     "naam": "Zero K",
+     "m": "Ronett-K",
+     "mv": "Robin Z",
+     "stamboek": "DWB",
+     "jaar": 2014,
+     "punten": 355
+    },
+    {
+     "fei_id": "107QN26",
+     "naam": "Kentucky Tms Z",
+     "m": "Sarafina",
+     "mv": "Toulon",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 355
+    },
+    {
+     "fei_id": "107CX18",
+     "naam": "Perla Optima Santa Rosa",
+     "m": "Kassandra Optima",
+     "mv": "Pommeau Du Heup",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 353
+    },
+    {
+     "fei_id": "107WX53",
+     "naam": "Kannandine",
+     "m": "Eurocommerce Camberra",
+     "mv": "Kwpn",
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 343
+    },
+    {
+     "fei_id": "107ER52",
+     "naam": "Diva Du Rozel",
+     "m": "Star Du Rozel",
+     "mv": "Dollar Du Murier",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 330
+    },
+    {
+     "fei_id": "108DR89",
+     "naam": "Graal Un Prince Domm",
+     "m": "Variane Du Chateau",
+     "mv": "Airborne Montecillo",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 323
+    },
+    {
+     "fei_id": "106EL68",
+     "naam": "Com'On Drako De Maugre",
+     "m": "Atlanta De Maugre",
+     "mv": "Fusain Du Defey*Hn",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 320
+    },
+    {
+     "fei_id": "107BI43",
+     "naam": "Kameroen Eb Z",
+     "m": "Wilma Iv",
+     "mv": "Quantum",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 310
+    },
+    {
+     "fei_id": "107DT93",
+     "naam": "Elixir De Chalusse",
+     "m": "Alice De Chalusse",
+     "mv": "Sf",
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 295
+    },
+    {
+     "fei_id": "107RN49",
+     "naam": "Ever De Turan",
+     "m": "Vick De Courcel",
+     "mv": "Ibis De Courcel",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 293
+    },
+    {
+     "fei_id": "107AW34",
+     "naam": "Kraque Boom D'Avifauna Z Cheyenne Van Het Paradijs Kashmir V Schuttershof",
+     "m": "Zang",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 285
+    },
+    {
+     "fei_id": "107FG11",
+     "naam": "Kansas Vl",
+     "m": "Zanna I",
+     "mv": "Com Air",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 285
+    },
+    {
+     "fei_id": "107KF22",
+     "naam": "Clonterm Obolensky",
+     "m": "She Has The Lux",
+     "mv": "Lux Z",
+     "stamboek": "ISH",
+     "jaar": 2016,
+     "punten": 1288
+    },
+    {
+     "fei_id": "106XC47",
+     "naam": "Pallieter Vd N.Ranch",
+     "m": "Jolie Van De Gitsberg",
+     "mv": "Toulon",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 1245
+    },
+    {
+     "fei_id": "106TT02",
+     "naam": "Esteban De Hus",
+     "m": "U-Sprit",
+     "mv": "Baloubet Du Rouet",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 1237
+    },
+    {
+     "fei_id": "107BV12",
+     "naam": "Corbie V.V.",
+     "m": "Kerbie V.V.",
+     "mv": "Chacco Blue",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 1176
+    },
+    {
+     "fei_id": "107GQ70",
+     "naam": "Casual Dv Z",
+     "m": "Just Me D",
+     "mv": "Cicero Z Van Paemel",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 961
+    },
+    {
+     "fei_id": "107CE20",
+     "naam": "Charly Heart",
+     "m": "Fearless Heart",
+     "mv": "Heart-Ache Bs",
+     "stamboek": "NWB",
+     "jaar": 2016,
+     "punten": 890
+    },
+    {
+     "fei_id": "107BV19",
+     "naam": "Cristiano Obolensky",
+     "m": "Eskkato",
+     "mv": "Stakkato",
+     "stamboek": "HANN",
+     "jaar": 2015,
+     "punten": 872
+    },
+    {
+     "fei_id": "107BH55",
+     "naam": "Fave D'Authuit",
+     "m": "Queen D'Authuit",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 738
+    },
+    {
+     "fei_id": "107HM14",
+     "naam": "Falkira De Mormoulins",
+     "m": "Chakira De Mormoulin",
+     "mv": "Dollar Dela Pierre",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 735
+    },
+    {
+     "fei_id": "106GK15",
+     "naam": "Contago",
+     "m": "Cassandra",
+     "mv": "Cassini Ii",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 690
+    },
+    {
+     "fei_id": "108BX86",
+     "naam": "H Cornetta Dk",
+     "m": "Vialotta D'Ick",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 673
+    },
+    {
+     "fei_id": "107CX48",
+     "naam": "Stakato Cornet",
+     "m": "Chiarastakkata",
+     "mv": "Stakkato",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 601
+    },
+    {
+     "fei_id": "107JQ13",
+     "naam": "Feeling Chance",
+     "m": "Adrenaline Chance",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 557
+    },
+    {
+     "fei_id": "108BR35",
+     "naam": "Mercedes-Benz Hhs Cyprus Hhs Acorado",
+     "m": "Acorado",
+     "mv": "Ish",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 555
+    },
+    {
+     "fei_id": "107WL91",
+     "naam": "Fortjump Du Beaumenil",
+     "m": "Medusa",
+     "mv": "Elan De La Cour",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 525
+    },
+    {
+     "fei_id": "108MX05",
+     "naam": "Konrad Obolensky",
+     "m": "Sally Jo",
+     "mv": "Stakkato",
+     "stamboek": "SWB",
+     "jaar": 2017,
+     "punten": 505
+    },
+    {
+     "fei_id": "108EB99",
+     "naam": "Fornett D'Emeraude",
+     "m": "Tapass",
+     "mv": "L’Arc De Triomphe",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 481
+    },
+    {
+     "fei_id": "107KF77",
+     "naam": "For Ever De Baumont",
+     "m": "Valou De Beaumont",
+     "mv": "Portofino 46*La Silla",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 480
+    },
+    {
+     "fei_id": "106AE96",
+     "naam": "Millfield Colette",
+     "m": "Chi Chi",
+     "mv": "Clearway",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 465
+    },
+    {
+     "fei_id": "108BK89",
+     "naam": "Me The Rebel R.T.",
+     "m": "Fequivera-M",
+     "mv": "Baloubet Du Rouet",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 455
+    },
+    {
+     "fei_id": "107CD11",
+     "naam": "Kapsones W.",
+     "m": "Evanorella",
+     "mv": "Carambole",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 450
+    },
+    {
+     "fei_id": "107DK93",
+     "naam": "Msh Claregalway",
+     "m": "Lady Acobat",
+     "mv": "Acobat Ii",
+     "stamboek": "ISH",
+     "jaar": 2015,
+     "punten": 420
+    },
+    {
+     "fei_id": "107YC84",
+     "naam": "Eic Schabernack",
+     "m": "Quinda",
+     "mv": "Quidam De Revel",
+     "stamboek": "HANN",
+     "jaar": 2016,
+     "punten": 390
+    },
+    {
+     "fei_id": "106TQ38",
+     "naam": "H5 Shaq Attack",
+     "m": "Utopia Du Val Du Geer",
+     "mv": "Kashmir Van Schuttershof",
+     "stamboek": "SBS",
+     "jaar": 2015,
+     "punten": 386
+    },
+    {
+     "fei_id": "104UI43",
+     "naam": "Frenchy Vds",
+     "m": "Onlyou Des Etisses",
+     "mv": "Quidam De Revel",
+     "stamboek": "WESTF",
+     "jaar": 2010,
+     "punten": 385
+    },
+    {
+     "fei_id": "105UD56",
+     "naam": "Cortez Van'T Klein Asdonk Z Andiena Vh Asdonk",
+     "m": "Andiamo Z",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2012,
+     "punten": 385
+    },
+    {
+     "fei_id": "107OO22",
+     "naam": "Giulio Du Ter",
+     "m": "Haifa Des Cresles",
+     "mv": "Rosire",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 385
+    },
+    {
+     "fei_id": "106SX32",
+     "naam": "Flagship De Hus",
+     "m": "France De Hus",
+     "mv": "Fergar Mail",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 375
+    },
+    {
+     "fei_id": "108GK16",
+     "naam": "Eic Cornets Lady",
+     "m": "Berta Iii",
+     "mv": "Carrico",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 363
+    },
+    {
+     "fei_id": "108NP91",
+     "naam": "Bjurfors Chacco",
+     "m": "Cantara Mercedes",
+     "mv": "Cantoblanco",
+     "stamboek": "WESTF",
+     "jaar": 2017,
+     "punten": 360
+    },
+    {
+     "fei_id": "107IO28",
+     "naam": "Crack Hv",
+     "m": "Operette",
+     "mv": "Candillo 3",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 358
+    },
+    {
+     "fei_id": "106XK70",
+     "naam": "Dirty Sweet",
+     "m": "Supersonic",
+     "mv": "Lavillon",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 353
+    },
+    {
+     "fei_id": "107GK25",
+     "naam": "Precious Dwerse Hagen",
+     "m": "Classic Touch Dh",
+     "mv": "Casall",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 345
+    },
+    {
+     "fei_id": "108SF79",
+     "naam": "Fighting Phil",
+     "m": "Why Not",
+     "mv": "Contender",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 338
+    },
+    {
+     "fei_id": "107NS87",
+     "naam": "Generation Ixe",
+     "m": "Tradition Ixe",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 335
+    },
+    {
+     "fei_id": "107FQ83",
+     "naam": "Creme De La Creme Z",
+     "m": "Cara Mia Z",
+     "mv": "Carthago",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 328
+    },
+    {
+     "fei_id": "108DL38",
+     "naam": "Mr. Cornike",
+     "m": "Ilarnike",
+     "mv": "Clarimo",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 325
+    },
+    {
+     "fei_id": "108CW99",
+     "naam": "Cornets Esmeray Ps",
+     "m": "Chacco'S Esmeray",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 310
+    },
+    {
+     "fei_id": "107KU37",
+     "naam": "Corlino Ps",
+     "m": "Celine",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 293
+    },
+    {
+     "fei_id": "107AP56",
+     "naam": "Fee Du Val Guerard",
+     "m": "Kimeka",
+     "mv": "Ryon D'Anzex",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 285
+    }
+   ]
   },
   {
-   "rang": 2,
-   "naam": "1778 106Ue67 James Kann Cruz Csf Telly Cruz Cruising Ish",
-   "punten": 2013
+   "rang": 3,
+   "punten": 26512,
+   "naam": "Comme Il Faut 5",
+   "nakomelingen": [
+    {
+     "fei_id": "108AJ86",
+     "naam": "Coriaan Van Klapscheut Z Iliana Van Klapscheut",
+     "m": "Lord Z",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 1579
+    },
+    {
+     "fei_id": "107KE41",
+     "naam": "Sea Coast Chica V.V. Z",
+     "m": "Kerbie V.V.",
+     "mv": "Chacco-Blue",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 865
+    },
+    {
+     "fei_id": "104YP79",
+     "naam": "Checker 47",
+     "m": "Pamina",
+     "mv": "Come On",
+     "stamboek": "WESTF",
+     "jaar": 2010,
+     "punten": 805
+    },
+    {
+     "fei_id": "107CK45",
+     "naam": "Pegina Vd Bisschop",
+     "m": "Megina Van Den Bisschop",
+     "mv": "Darco",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 804
+    },
+    {
+     "fei_id": "107JE45",
+     "naam": "Clearround Il Mondo",
+     "m": "Clearmind",
+     "mv": "Clearway",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 775
+    },
+    {
+     "fei_id": "107ND77",
+     "naam": "Quito De Mariposa",
+     "m": "Angela Z",
+     "mv": "Air Jordan Z",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 755
+    },
+    {
+     "fei_id": "108MO95",
+     "naam": "Mon Faut-Tren",
+     "m": "Cardenta",
+     "mv": "Cardento 933",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 733
+    },
+    {
+     "fei_id": "106IT13",
+     "naam": "Cuma 5",
+     "m": "Aillen",
+     "mv": "Ars Vivendi",
+     "stamboek": "WESTF",
+     "jaar": 2012,
+     "punten": 676
+    },
+    {
+     "fei_id": "108PM13",
+     "naam": "Hector Du Ter",
+     "m": "Opaline Des Forets",
+     "mv": "Le Tot De Semilly",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 598
+    },
+    {
+     "fei_id": "106GD69",
+     "naam": "Chao Lee",
+     "m": "Cobain Z",
+     "mv": "Chacco-Blue",
+     "stamboek": "RHEIN",
+     "jaar": 2013,
+     "punten": 525
+    },
+    {
+     "fei_id": "108KC11",
+     "naam": "Lorenzo Es",
+     "m": "Elegant",
+     "mv": "Casall",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 501
+    },
+    {
+     "fei_id": "107NV47",
+     "naam": "Mereusa",
+     "m": "Ereusa",
+     "mv": "Toulon",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 485
+    },
+    {
+     "fei_id": "107DF31",
+     "naam": "Comme Le Coeur",
+     "m": "Debby Harry",
+     "mv": "Heartbreaker",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 480
+    },
+    {
+     "fei_id": "107OY89",
+     "naam": "Charleston - H",
+     "m": "Zanta Z",
+     "mv": "Zandor",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 478
+    },
+    {
+     "fei_id": "107DD35",
+     "naam": "Chardonnay",
+     "m": "Quinni Van Het Rozenhof",
+     "mv": "Jus De Pomme",
+     "stamboek": "WESTF",
+     "jaar": 2011,
+     "punten": 471
+    },
+    {
+     "fei_id": "106OQ29",
+     "naam": "Comthago Vdl",
+     "m": "Nastasia V",
+     "mv": "Carthago",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 470
+    },
+    {
+     "fei_id": "108AZ85",
+     "naam": "Riesling Van T Roosakker Lady Gaga Van 'T Roosakker",
+     "m": "Echo Van T Spieveld",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 470
+    },
+    {
+     "fei_id": "106US15",
+     "naam": "Candy Luck Z",
+     "m": "Hermeline",
+     "mv": "Canturo",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 440
+    },
+    {
+     "fei_id": "107DV62",
+     "naam": "Quadrado",
+     "m": "Milana",
+     "mv": "Diamant De Semilly",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 435
+    },
+    {
+     "fei_id": "106TB91",
+     "naam": "Carla Nrw",
+     "m": "Pamina",
+     "mv": "Potsdam Nrw",
+     "stamboek": "WESTF",
+     "jaar": 2013,
+     "punten": 405
+    },
+    {
+     "fei_id": "108ON93",
+     "naam": "Vdl Mattias",
+     "m": "Ietrichta",
+     "mv": "Kwpn",
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 375
+    },
+    {
+     "fei_id": "106UE59",
+     "naam": "H5 Knockando",
+     "m": "Grand Desert",
+     "mv": "Stakkato",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 370
+    },
+    {
+     "fei_id": "108ED08",
+     "naam": "Come On Z",
+     "m": "Zephira V Z",
+     "mv": "Vdl Zirocco Blue",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 348
+    },
+    {
+     "fei_id": "108AC45",
+     "naam": "Colibelle Hero Z",
+     "m": "Quasibelle Du Seigneur",
+     "mv": "Rubens Du Ry D'Asse",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 345
+    },
+    {
+     "fei_id": "107BC68",
+     "naam": "Crack D'Aiguilly Z",
+     "m": "Butterfly Aiguilly",
+     "mv": "Nabab De Reve",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 310
+    },
+    {
+     "fei_id": "107JQ30",
+     "naam": "Comcador Old",
+     "m": "Dicara 2",
+     "mv": "Duke Of Hearts",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 310
+    },
+    {
+     "fei_id": "107UT02",
+     "naam": "Komme Vous",
+     "m": "Garde Vous Vh Hellehof",
+     "mv": "Vigo D'Arsouilles",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 305
+    },
+    {
+     "fei_id": "107XP49",
+     "naam": "Corrie 9",
+     "m": "Aida",
+     "mv": "Arpeggio",
+     "stamboek": "WESTF",
+     "jaar": 2015,
+     "punten": 295
+    },
+    {
+     "fei_id": "106WC70",
+     "naam": "C. Kulottie W Z",
+     "m": "Vuklahoma W",
+     "mv": "Guidam",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 293
+    },
+    {
+     "fei_id": "108JY95",
+     "naam": "Carl Gustav 7",
+     "m": "Blanda",
+     "mv": "Brand 4",
+     "stamboek": "DSP (BRAND)",
+     "jaar": 2015,
+     "punten": 286
+    },
+    {
+     "fei_id": "108BT48",
+     "naam": "Hawaii",
+     "m": "Ashanti",
+     "mv": "Arpeggio",
+     "stamboek": "WESTF",
+     "jaar": 2016,
+     "punten": 285
+    }
+   ]
   },
   {
    "rang": 4,
-   "naam": "1751 106Tw20 Otello De Guldenboom Caretina Caretino Bwp",
-   "punten": 2014
+   "punten": 22964,
+   "naam": "Diamant De Semilly",
+   "nakomelingen": [
+    {
+     "fei_id": "106MB98",
+     "naam": "Dynastie De Beaufour",
+     "m": "Sophia Di San Giovanni",
+     "mv": "Cassini Ii",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 1575
+    },
+    {
+     "fei_id": "107TD54",
+     "naam": "Golden Boy Dk",
+     "m": "Urline De Muze",
+     "mv": "Cash",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 1497
+    },
+    {
+     "fei_id": "107BM99",
+     "naam": "Destine To Be",
+     "m": "Sonora",
+     "mv": "Grandilot",
+     "stamboek": "AES",
+     "jaar": 2016,
+     "punten": 1217
+    },
+    {
+     "fei_id": "105CS11",
+     "naam": "Alcapone Des Carmille",
+     "m": "Remember Me",
+     "mv": "Heartbreaker",
+     "stamboek": "SF",
+     "jaar": 2010,
+     "punten": 850
+    },
+    {
+     "fei_id": "105WK10",
+     "naam": "Dinozo Imperio Egipcio",
+     "m": "Maestria De Here",
+     "mv": "Urbain Du Monnai",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 845
+    },
+    {
+     "fei_id": "105BL05",
+     "naam": "Arioto Du Gevres",
+     "m": "Kim De Dampierre",
+     "mv": "Qualisco Iii",
+     "stamboek": "SF",
+     "jaar": 2010,
+     "punten": 720
+    },
+    {
+     "fei_id": "108JO81",
+     "naam": "S & L Hello Sunshine",
+     "m": "Romance Des Luthiers",
+     "mv": "Cosimo",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 600
+    },
+    {
+     "fei_id": "108MD84",
+     "naam": "Steadfast",
+     "m": "Flair Welcome",
+     "mv": "Cascadello",
+     "stamboek": "HANN",
+     "jaar": 2018,
+     "punten": 528
+    },
+    {
+     "fei_id": "108NI53",
+     "naam": "Quick Diamant Hr",
+     "m": "Kiss Me Hr",
+     "mv": "Quidam De Revel",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 515
+    },
+    {
+     "fei_id": "105LO46",
+     "naam": "Miro",
+     "m": "Indiana",
+     "mv": "Kannan",
+     "stamboek": "BWP",
+     "jaar": 2012,
+     "punten": 455
+    },
+    {
+     "fei_id": "107KN18",
+     "naam": "Vdl Quizano Van'T Merelsnestnaila V'T Merelsnest",
+     "m": "Kannan",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 445
+    },
+    {
+     "fei_id": "107DL76",
+     "naam": "Skyfall Os",
+     "m": "Oakingham Francessca",
+     "mv": "Heartbreaker",
+     "stamboek": "AES",
+     "jaar": 2016,
+     "punten": 420
+    },
+    {
+     "fei_id": "108CE22",
+     "naam": "Rossi Vd Heffinck",
+     "m": "Isolde Vd Heffinck",
+     "mv": "Contact Van De Heffinck",
+     "stamboek": "BWP",
+     "jaar": 2017,
+     "punten": 408
+    },
+    {
+     "fei_id": "106EH87",
+     "naam": "Blood Diamond Du Pont",
+     "m": "Line Du Pont",
+     "mv": "Arpege Pierreville",
+     "stamboek": "SF",
+     "jaar": 2011,
+     "punten": 372
+    },
+    {
+     "fei_id": "107BY44",
+     "naam": "Diadema Della Caccia",
+     "m": "Cardentina Della Caccia",
+     "mv": "Cardento 933",
+     "stamboek": "MASAF",
+     "jaar": 2015,
+     "punten": 365
+    },
+    {
+     "fei_id": "108ZR44",
+     "naam": "Dragonball",
+     "m": "Rayenne",
+     "mv": "Landjunge",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 345
+    },
+    {
+     "fei_id": "106VD62",
+     "naam": "Pittman V/H Lilleveld",
+     "m": "Bieke Van De Elshoeve",
+     "mv": "Toulon",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 340
+    },
+    {
+     "fei_id": "107QL47",
+     "naam": "Del Rey Of The Lowlands Z Falkenjagd Van'T Palmenhof Darco",
+     "m": "Zang",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 327
+    },
+    {
+     "fei_id": "106DS83",
+     "naam": "Davenport Vdl",
+     "m": "Valentina Ix",
+     "mv": "Indoctro",
+     "stamboek": "HOLST",
+     "jaar": 2011,
+     "punten": 323
+    },
+    {
+     "fei_id": "107YO95",
+     "naam": "Gershwin Dromelle",
+     "m": "Utinam Dromelle",
+     "mv": "Limbo",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 310
+    },
+    {
+     "fei_id": "106OY40",
+     "naam": "Etundel De Marocy",
+     "m": "Elle Van St Maarten",
+     "mv": "President",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 308
+    },
+    {
+     "fei_id": "107EX07",
+     "naam": "Delirium Zoetendaele Z",
+     "m": "Karaat Zoetendaele",
+     "mv": "Der Senaat 111",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 305
+    },
+    {
+     "fei_id": "105WS12",
+     "naam": "Best Of Iscla",
+     "m": "Signora",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2011,
+     "punten": 300
+    }
+   ]
   },
   {
    "rang": 5,
-   "naam": "1585 107Nh57 Gangster Montdesir Doha Du Ter Cornet Obolensky Sf",
-   "punten": 2016
+   "punten": 21517,
+   "naam": "Chacco-Blue",
+   "nakomelingen": [
+    {
+     "fei_id": "105MD41",
+     "naam": "Chrystal Blue",
+     "m": "Cherly Z",
+     "mv": "Calvaro F.C.",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 1314
+    },
+    {
+     "fei_id": "107JP26",
+     "naam": "Chacareno Ps",
+     "m": "Casarena",
+     "mv": "Calvaro F.C.",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 960
+    },
+    {
+     "fei_id": "107DR88",
+     "naam": "Cupcake Z",
+     "m": "Candlelight Z",
+     "mv": "Nissan Caretano Z",
+     "stamboek": "ZANG",
+     "jaar": 2013,
+     "punten": 890
+    },
+    {
+     "fei_id": "106NP12",
+     "naam": "Hello Chadora Lady",
+     "m": "Nindora",
+     "mv": "Nintender",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 883
+    },
+    {
+     "fei_id": "107YF23",
+     "naam": "Chaccotilino Ps",
+     "m": "Centilina",
+     "mv": "Centadel",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 863
+    },
+    {
+     "fei_id": "106MN84",
+     "naam": "Chadellano Jra",
+     "m": "Centana",
+     "mv": "Centadel",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 760
+    },
+    {
+     "fei_id": "107JZ35",
+     "naam": "Chacco'S Lawito Ps",
+     "m": "Lawitouna",
+     "mv": "Lawito",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 715
+    },
+    {
+     "fei_id": "105XL20",
+     "naam": "Chaccolino",
+     "m": "Asb Indira",
+     "mv": "Heartbreaker",
+     "stamboek": "AWHA",
+     "jaar": 2011,
+     "punten": 692
+    },
+    {
+     "fei_id": "107EJ72",
+     "naam": "Caetlin Vd Heffinck Z",
+     "m": "Lovely Vd Heffinck",
+     "mv": "Cabrio Vd Heffinck",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 580
+    },
+    {
+     "fei_id": "105MK67",
+     "naam": "Aralyn Blue",
+     "m": "Apienne",
+     "mv": "Ludwigs As",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 579
+    },
+    {
+     "fei_id": "106IM37",
+     "naam": "Eic Up Too Jacco Blue",
+     "m": "Celestial Up Too",
+     "mv": "Douglas",
+     "stamboek": "ISH",
+     "jaar": 2011,
+     "punten": 565
+    },
+    {
+     "fei_id": "105WW59",
+     "naam": "Campai 3",
+     "m": "L'Harmoni",
+     "mv": "Landcapitol",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 541
+    },
+    {
+     "fei_id": "107QX82",
+     "naam": "Chad Blue Ps",
+     "m": "Sancenta",
+     "mv": "Sandro Boy",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 540
+    },
+    {
+     "fei_id": "105OV14",
+     "naam": "Rain Man",
+     "m": "Pretty Woman",
+     "mv": "Pilot",
+     "stamboek": "OS",
+     "jaar": 2010,
+     "punten": 505
+    },
+    {
+     "fei_id": "105RE41",
+     "naam": "Pampero",
+     "m": "Naloutaire",
+     "mv": "Nekton",
+     "stamboek": "OS",
+     "jaar": 2010,
+     "punten": 490
+    },
+    {
+     "fei_id": "108PZ24",
+     "naam": "Chacco-Conno Ps",
+     "m": "Conna 3",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 490
+    },
+    {
+     "fei_id": "105TV10",
+     "naam": "Casquo Blue",
+     "m": "Whizz Kid",
+     "mv": "Carthago",
+     "stamboek": "OS",
+     "jaar": 2010,
+     "punten": 455
+    },
+    {
+     "fei_id": "106SE12",
+     "naam": "Chacco'S Girlstar",
+     "m": "Quoldas Girl",
+     "mv": "Sandro Boy",
+     "stamboek": "HANN",
+     "jaar": 2012,
+     "punten": 455
+    },
+    {
+     "fei_id": "105ZN18",
+     "naam": "Chacco Volo",
+     "m": "Haribo",
+     "mv": "Carthago",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 443
+    },
+    {
+     "fei_id": "106OI41",
+     "naam": "Chacco'S Lando Ol",
+     "m": "Leonie Landa",
+     "mv": "Lando",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 390
+    },
+    {
+     "fei_id": "107RO68",
+     "naam": "Charino Ps",
+     "m": "Pagarina",
+     "mv": "Norit Larino",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 390
+    },
+    {
+     "fei_id": "106EB13",
+     "naam": "Chacco Bumpy",
+     "m": "Too Bumpy Ii",
+     "mv": "Toulon",
+     "stamboek": "OS",
+     "jaar": 2010,
+     "punten": 375
+    },
+    {
+     "fei_id": "106GC94",
+     "naam": "La Una",
+     "m": "Ulme",
+     "mv": "For Pleasure",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 375
+    },
+    {
+     "fei_id": "106ST11",
+     "naam": "Chaquitos Ps",
+     "m": "Conquita",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 375
+    },
+    {
+     "fei_id": "105YL84",
+     "naam": "Stardust",
+     "m": "Ginny Air",
+     "mv": "Con Air 7",
+     "stamboek": "OS",
+     "jaar": 2010,
+     "punten": 373
+    },
+    {
+     "fei_id": "109DP67",
+     "naam": "Chacalua Blue Ps",
+     "m": "Os",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 355
+    },
+    {
+     "fei_id": "106AB90",
+     "naam": "Chagracon Ps",
+     "m": "Penny Grand",
+     "mv": "Grandino 25",
+     "stamboek": "HANN",
+     "jaar": 2011,
+     "punten": 350
+    },
+    {
+     "fei_id": "106YG26",
+     "naam": "Wathnan Chaccball",
+     "m": "Drosselball",
+     "mv": "Baloubet Du Rouet",
+     "stamboek": "HANN",
+     "jaar": 2013,
+     "punten": 342
+    },
+    {
+     "fei_id": "107VA17",
+     "naam": "Chageorge",
+     "m": "Savanna",
+     "mv": "Sanvaro",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 335
+    },
+    {
+     "fei_id": "105QP52",
+     "naam": "Caracoles",
+     "m": "Arkona",
+     "mv": "Lifestyle 16",
+     "stamboek": "HANN",
+     "jaar": 2012,
+     "punten": 320
+    }
+   ]
   },
   {
    "rang": 6,
-   "naam": "1579 108Aj86 Coriaan Van Klapscheut Z Iliana Van Klapscheut Lord Z Zang",
-   "punten": 2016
+   "punten": 15644,
+   "naam": "Toulon",
+   "nakomelingen": [
+    {
+     "fei_id": "106VH11",
+     "naam": "Toys",
+     "m": "Quicki De Revel",
+     "mv": "Quidam De Revel",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 1284
+    },
+    {
+     "fei_id": "107IZ50",
+     "naam": "Enjeu De Grisien",
+     "m": "Nobless Des Fontaines",
+     "mv": "Andiamo",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 1166
+    },
+    {
+     "fei_id": "105JJ47",
+     "naam": "Tornado Vs",
+     "m": "Viva Vs",
+     "mv": "Contender",
+     "stamboek": "HOLST",
+     "jaar": 2011,
+     "punten": 984
+    },
+    {
+     "fei_id": "106TW54",
+     "naam": "Tres Bien Z",
+     "m": "Hermione De La Pomme",
+     "mv": "Nabab De Reve",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 740
+    },
+    {
+     "fei_id": "107FA54",
+     "naam": "Je Suis Godot D'Acheronte",
+     "m": "Corinessa",
+     "mv": "Corland",
+     "stamboek": "MASAF",
+     "jaar": 2015,
+     "punten": 650
+    },
+    {
+     "fei_id": "106NE87",
+     "naam": "Toulayna",
+     "m": "Vuelta",
+     "mv": "Parco",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 619
+    },
+    {
+     "fei_id": "107OJ27",
+     "naam": "Lareusa S",
+     "m": "Utareusa",
+     "mv": "Lbh Calvados",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 610
+    },
+    {
+     "fei_id": "108JI64",
+     "naam": "Marseille",
+     "m": "Ezuduela",
+     "mv": "Otangelo",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 600
+    },
+    {
+     "fei_id": "108NL45",
+     "naam": "Himalaya Du Temple",
+     "m": "Douchka Du Temple",
+     "mv": "Radieux",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 500
+    },
+    {
+     "fei_id": "107HO51",
+     "naam": "Time-Breaker S Z",
+     "m": "Utareusa",
+     "mv": "Calvados",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 458
+    },
+    {
+     "fei_id": "104TT43",
+     "naam": "Delux Van T & L",
+     "m": "Ulricke Van'T Paradijs",
+     "mv": "Landetto",
+     "stamboek": "SBS",
+     "jaar": 2009,
+     "punten": 435
+    },
+    {
+     "fei_id": "108DH80",
+     "naam": "Gaudi De Hus",
+     "m": "Quindy De Kreisker",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 430
+    },
+    {
+     "fei_id": "104XQ46",
+     "naam": "Visconti Du Telman",
+     "m": "Rohanne Du Telman",
+     "mv": "Dollar Du Murier",
+     "stamboek": "SF",
+     "jaar": 2009,
+     "punten": 405
+    },
+    {
+     "fei_id": "107DK45",
+     "naam": "Knass B",
+     "m": "Ici-Belle Van Het Eegdeken",
+     "mv": "Landor S",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 347
+    },
+    {
+     "fei_id": "107IX01",
+     "naam": "Acota M",
+     "m": "Aquinora",
+     "mv": "Quattro 7",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 345
+    },
+    {
+     "fei_id": "108BO04",
+     "naam": "Wathnan Qapella",
+     "m": "Signora",
+     "mv": "Kannan",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 325
+    },
+    {
+     "fei_id": "107XM78",
+     "naam": "Vdl Groep Kwienbellie",
+     "m": "Claudiabellie W",
+     "mv": "Indoctro",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 305
+    },
+    {
+     "fei_id": "105AU37",
+     "naam": "L'Artiste De Toxandra",
+     "m": "Donnatella Van De Zelm",
+     "mv": "Kashmir Van Schuttershof",
+     "stamboek": "BWP",
+     "jaar": 2011,
+     "punten": 303
+    },
+    {
+     "fei_id": "107WX51",
+     "naam": "Toulonia",
+     "m": "Armonie",
+     "mv": "Cassus 2",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 303
+    },
+    {
+     "fei_id": "105DW17",
+     "naam": "Stern Dei Folletti",
+     "m": "Atonka",
+     "mv": "Berlin",
+     "stamboek": "HOLST",
+     "jaar": 2011,
+     "punten": 300
+    },
+    {
+     "fei_id": "105NR76",
+     "naam": "Tools Dw Z",
+     "m": "Finesse Van Paemel",
+     "mv": "Cicero Z Van Paemel",
+     "stamboek": "ZANG",
+     "jaar": 2011,
+     "punten": 285
+    }
+   ]
   },
   {
    "rang": 7,
-   "naam": "1575 106Mb98 Dynastie De Beaufour Sophia Di San Giovanni Cassini Ii Sf",
-   "punten": 2013
+   "punten": 15139,
+   "naam": "Vigo D'Arsouilles",
+   "nakomelingen": [
+    {
+     "fei_id": "107UG66",
+     "naam": "Vida Loca Z",
+     "m": "Cremona",
+     "mv": "Cornet Obolensky",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 1058
+    },
+    {
+     "fei_id": "107GQ71",
+     "naam": "Primo Dv",
+     "m": "Ikita Vh Dingeshof",
+     "mv": "Heartbreaker",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 920
+    },
+    {
+     "fei_id": "105HA35",
+     "naam": "Fasther",
+     "m": "Blisther",
+     "mv": "Farmer",
+     "stamboek": "KWPN",
+     "jaar": 2010,
+     "punten": 859
+    },
+    {
+     "fei_id": "107US49",
+     "naam": "Vasco 109",
+     "m": "Oboe Incipit",
+     "mv": "Clarimo",
+     "stamboek": "DSP (BAVAR)",
+     "jaar": 2015,
+     "punten": 779
+    },
+    {
+     "fei_id": "108DT32",
+     "naam": "Prins Van 'T Eigenlo",
+     "m": "La Jolie Van'T Eigenlo",
+     "mv": "Zandor",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 621
+    },
+    {
+     "fei_id": "106ME48",
+     "naam": "Sv Vroom De La Pomme Z",
+     "m": "Untouch De La Roque Z",
+     "mv": "Untouchable 27",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 605
+    },
+    {
+     "fei_id": "107WZ92",
+     "naam": "Qartouche De La Pomme D'Orulala D'Airsain",
+     "m": "Ustinov",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 525
+    },
+    {
+     "fei_id": "107OA69",
+     "naam": "Fee De Caryan",
+     "m": "Beautedivine",
+     "mv": "Lamm De Fetan",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 490
+    },
+    {
+     "fei_id": "106SB92",
+     "naam": "Battlecry",
+     "m": "Quick-Dancer",
+     "mv": "Latano",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 478
+    },
+    {
+     "fei_id": "106DS62",
+     "naam": "Hulde G",
+     "m": "Doberlina G",
+     "mv": "Warrant",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 415
+    },
+    {
+     "fei_id": "107MS94",
+     "naam": "Vamos De La Pomme D'Or Z",
+     "m": "Fierte D'Edouard Joly",
+     "mv": "Ogano Sitte",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 383
+    },
+    {
+     "fei_id": "106LV97",
+     "naam": "Oilily De Muze",
+     "m": "Nirmette",
+     "mv": "Ramiro Z",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 380
+    },
+    {
+     "fei_id": "107PA89",
+     "naam": "Qevita Vd Bisschop",
+     "m": "Mevita Vd Bisschop",
+     "mv": "Elvis Ter Putte",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 375
+    },
+    {
+     "fei_id": "107AE93",
+     "naam": "Verdi Van 'T Laerhof Z",
+     "m": "Amma Van 'T Laerhof",
+     "mv": "Heartbreaker",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 366
+    },
+    {
+     "fei_id": "107AW16",
+     "naam": "Minute Man",
+     "m": "Gitania Van 'T Eigenlo",
+     "mv": "Montender 2",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 360
+    },
+    {
+     "fei_id": "105MG34",
+     "naam": "Chaccomo Blue",
+     "m": "Ish",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2010,
+     "punten": 352
+    },
+    {
+     "fei_id": "107HL36",
+     "naam": "Aruba Island",
+     "m": "Caracolle Z",
+     "mv": "Carthago",
+     "stamboek": "MASAF",
+     "jaar": 2015,
+     "punten": 325
+    },
+    {
+     "fei_id": "107BG92",
+     "naam": "Pst De Muze",
+     "m": "Angela De Kreisker",
+     "mv": "Clinton",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 310
+    }
+   ]
   },
   {
    "rang": 8,
-   "naam": "1543 107Bc69 Greya Contessa 128 Contender Os",
-   "punten": 2014
+   "punten": 14070,
+   "naam": "Emerald Van 'T Ruytershof",
+   "nakomelingen": [
+    {
+     "fei_id": "106MD03",
+     "naam": "Orphea Hq",
+     "m": "Kato V/H Eindekeshof",
+     "mv": "Epleaser Van'T Heike",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 735
+    },
+    {
+     "fei_id": "108LT24",
+     "naam": "Qasirah Van De Reistenhoek Jeunesse Van'T Schaapshof Kannan",
+     "m": "Bwp",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 670
+    },
+    {
+     "fei_id": "107KU33",
+     "naam": "Qalista Dn",
+     "m": "Ulricke Van 'T Paradys",
+     "mv": "Landetto",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 630
+    },
+    {
+     "fei_id": "108BY58",
+     "naam": "Hialita B",
+     "m": "Dialita B",
+     "mv": "Vaillant",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 563
+    },
+    {
+     "fei_id": "107GI11",
+     "naam": "Kalliope",
+     "m": "Delight",
+     "mv": "Deister",
+     "stamboek": "SBS",
+     "jaar": 2016,
+     "punten": 510
+    },
+    {
+     "fei_id": "108EB87",
+     "naam": "Lady Concern Du Rezidal",
+     "m": "Quoncern Rezidal Z",
+     "mv": "Quidam De Revel",
+     "stamboek": "SBS",
+     "jaar": 2017,
+     "punten": 506
+    },
+    {
+     "fei_id": "105UG42",
+     "naam": "Mochito V/D Mishagen",
+     "m": "Gitane De La Pomme",
+     "mv": "Lord Z",
+     "stamboek": "BWP",
+     "jaar": 2012,
+     "punten": 465
+    },
+    {
+     "fei_id": "106JJ77",
+     "naam": "Nikka Vd Bisschop",
+     "m": "Havanna Vd Bisschop",
+     "mv": "Nabab De Reve",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 465
+    },
+    {
+     "fei_id": "108KR12",
+     "naam": "Estrello Eh Z",
+     "m": "Graciella 50",
+     "mv": "Graf Top",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 440
+    },
+    {
+     "fei_id": "107OE80",
+     "naam": "K.I Emerlon",
+     "m": "Cassinis Toulonia",
+     "mv": "Toulon",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 425
+    },
+    {
+     "fei_id": "107WZ48",
+     "naam": "Qartoon Van De Plataan",
+     "m": "Cayenne V/D Plataan",
+     "mv": "Toulon",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 425
+    },
+    {
+     "fei_id": "106LV17",
+     "naam": "Nice Van'T Zorgvliet",
+     "m": "Valina",
+     "mv": "Heartbreaker",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 400
+    },
+    {
+     "fei_id": "106XI06",
+     "naam": "Izara Des Dames",
+     "m": "Unieme Des Dames",
+     "mv": "Calvaro F.C.",
+     "stamboek": "SBS",
+     "jaar": 2014,
+     "punten": 400
+    },
+    {
+     "fei_id": "107XS19",
+     "naam": "Hemerald D'Argonne",
+     "m": "Une Dame D'Argonne",
+     "mv": "Quidam De Revel",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 370
+    },
+    {
+     "fei_id": "108CM03",
+     "naam": "Eyda L",
+     "m": "Pilot In The Air",
+     "mv": "Pilot Pur",
+     "stamboek": "WESTF",
+     "jaar": 2017,
+     "punten": 350
+    },
+    {
+     "fei_id": "107SG03",
+     "naam": "Quizas Van 'T Hulsbos",
+     "m": "Hypnose Van 'T Hulsbos",
+     "mv": "Apollo Van Het Lindenbos",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 304
+    },
+    {
+     "fei_id": "107GZ21",
+     "naam": "Ping Pong Van De Lentamel Lieve Vrouwke Van De Lentamel Toulon",
+     "m": "Bwp",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 300
+    }
+   ]
   },
   {
    "rang": 9,
-   "naam": "1497 107Td54 Golden Boy Dk Urline De Muze Cash Sf",
-   "punten": 2016
+   "punten": 12185,
+   "naam": "Mylord Carthago",
+   "nakomelingen": [
+    {
+     "fei_id": "106ZQ96",
+     "naam": "Fringan De Vesquerie",
+     "m": "Ulane De Vesquerie",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 1071
+    },
+    {
+     "fei_id": "104OQ48",
+     "naam": "Vertigo Du Desert",
+     "m": "Kamelia Des Brumes",
+     "mv": "Robin Z",
+     "stamboek": "SF",
+     "jaar": 2009,
+     "punten": 796
+    },
+    {
+     "fei_id": "107LJ02",
+     "naam": "My Miss Marpel Old",
+     "m": "Contendra",
+     "mv": "Contender",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 600
+    },
+    {
+     "fei_id": "104FU19",
+     "naam": "Utopie Villelongue",
+     "m": "Kis Miss La Cour",
+     "mv": "Calypso D'Herbiers",
+     "stamboek": "SF",
+     "jaar": 2008,
+     "punten": 583
+    },
+    {
+     "fei_id": "106FD86",
+     "naam": "Primavera",
+     "m": "Pennsylvania Ge",
+     "mv": "Cornet Obolensky",
+     "stamboek": "DSP (SATHÜ)",
+     "jaar": 2013,
+     "punten": 528
+    },
+    {
+     "fei_id": "107ZB30",
+     "naam": "My Lady Lavista",
+     "m": "Tina Ii",
+     "mv": "Levisto",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 496
+    },
+    {
+     "fei_id": "106AG74",
+     "naam": "Your Lord D'Acheronte",
+     "m": "Corinessa",
+     "mv": "Corland",
+     "stamboek": "MASAF",
+     "jaar": 2012,
+     "punten": 473
+    },
+    {
+     "fei_id": "107OB14",
+     "naam": "Myjorka",
+     "m": "Queen-Rubin",
+     "mv": "Quidam'S Rubin",
+     "stamboek": "HANN",
+     "jaar": 2015,
+     "punten": 430
+    },
+    {
+     "fei_id": "107NC34",
+     "naam": "Make My Day Z Du Gevres",
+     "m": "Bella Fortuna",
+     "mv": "Ukato",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 405
+    },
+    {
+     "fei_id": "106HQ90",
+     "naam": "Dexter De Kerglenn",
+     "m": "Shana De Kerglenn",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 400
+    },
+    {
+     "fei_id": "106OR60",
+     "naam": "Heidelberg",
+     "m": "Weyminka",
+     "mv": "Flyinge Quite Easy 958",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 400
+    },
+    {
+     "fei_id": "108GS65",
+     "naam": "Gangster D'Eifel",
+     "m": "Quiva Hoy",
+     "mv": "Mr Blue",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 395
+    },
+    {
+     "fei_id": "106ZY63",
+     "naam": "Mastermind Rl",
+     "m": "Leica 25",
+     "mv": "Alcatraz",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 375
+    },
+    {
+     "fei_id": "105MM09",
+     "naam": "Aonia Domain",
+     "m": "Fiona Domain",
+     "mv": "Reve D'Elle",
+     "stamboek": "SF",
+     "jaar": 2010,
+     "punten": 350
+    },
+    {
+     "fei_id": "106WN28",
+     "naam": "Greece 5",
+     "m": "Online Ix",
+     "mv": "Quinar Z",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 350
+    },
+    {
+     "fei_id": "105BV43",
+     "naam": "D&H Valmy De La Lande",
+     "m": "Athena De La Lande Ii",
+     "mv": "Starter",
+     "stamboek": "SF",
+     "jaar": 2009,
+     "punten": 340
+    },
+    {
+     "fei_id": "106EJ18",
+     "naam": "Cocaine Du Val",
+     "m": "Mission",
+     "mv": "Si Tu Viens",
+     "stamboek": "SF",
+     "jaar": 2012,
+     "punten": 305
+    },
+    {
+     "fei_id": "107BO16",
+     "naam": "Munin",
+     "m": "De Lachinchin",
+     "mv": "Chin Chin",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 290
+    }
+   ]
   },
   {
    "rang": 10,
-   "naam": "1472 106Xi00 Itchcock Des Dames Unieme Des Dames Calvaro F.C. Sbs",
-   "punten": 2014
+   "punten": 11872,
+   "naam": "Cardento",
+   "nakomelingen": [
+    {
+     "fei_id": "105HT95",
+     "naam": "Farrel",
+     "m": "Becherry",
+     "mv": "Stakkato",
+     "stamboek": "KWPN",
+     "jaar": 2010,
+     "punten": 1458
+    },
+    {
+     "fei_id": "106HZ81",
+     "naam": "Gradje O",
+     "m": "Pamora O",
+     "mv": "Voltaire",
+     "stamboek": "KWPN",
+     "jaar": 2011,
+     "punten": 963
+    },
+    {
+     "fei_id": "105MK06",
+     "naam": "Katanga V/H Dingeshof",
+     "m": "Tabelle Dingeshof Z",
+     "mv": "Tornedo Fcs",
+     "stamboek": "BWP",
+     "jaar": 2010,
+     "punten": 850
+    },
+    {
+     "fei_id": "106LI58",
+     "naam": "Jesther",
+     "m": "Vesther",
+     "mv": "Vink Guidam",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 698
+    },
+    {
+     "fei_id": "108AP96",
+     "naam": "Chasspleen Flamingo Z",
+     "m": "Republica",
+     "mv": "Dollar Du Murier",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 680
+    },
+    {
+     "fei_id": "105TZ81",
+     "naam": "Bbs Mcgregor",
+     "m": "Random Chance",
+     "mv": "Mark Twain",
+     "stamboek": "ISH",
+     "jaar": 2012,
+     "punten": 516
+    },
+    {
+     "fei_id": "107FA51",
+     "naam": "Samara",
+     "m": "Carabella Della Caccia",
+     "mv": "Canturo",
+     "stamboek": "MASAF",
+     "jaar": 2014,
+     "punten": 510
+    },
+    {
+     "fei_id": "106PO59",
+     "naam": "Creevyquinn Pearl",
+     "m": "Fragonda",
+     "mv": "Ish",
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 495
+    },
+    {
+     "fei_id": "105SK03",
+     "naam": "Grand Slam Vdl",
+     "m": "Wonder",
+     "mv": "Heartbreaker",
+     "stamboek": "BWP",
+     "jaar": 2011,
+     "punten": 480
+    },
+    {
+     "fei_id": "108BI25",
+     "naam": "Lola",
+     "m": "Valencia",
+     "mv": "Otangelo",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 474
+    },
+    {
+     "fei_id": "106RF33",
+     "naam": "Naomi Van Het Keizershof",
+     "m": "Benthe",
+     "mv": "For Pleasure",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 405
+    },
+    {
+     "fei_id": "106SH62",
+     "naam": "Come Away Flamingo Z",
+     "m": "Republica",
+     "mv": "Dollar Du Murier",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 350
+    },
+    {
+     "fei_id": "107WR54",
+     "naam": "Cardentos",
+     "m": "Conny I",
+     "mv": "Quo Vados",
+     "stamboek": "HOLST",
+     "jaar": 2017,
+     "punten": 350
+    },
+    {
+     "fei_id": "108IH61",
+     "naam": "Ehning Flamingo",
+     "m": "Mascotte Du Manoir",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 315
+    },
+    {
+     "fei_id": "107FQ81",
+     "naam": "Isis",
+     "m": "Barones",
+     "mv": "Lupicor",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 291
+    }
+   ]
   },
   {
    "rang": 11,
-   "naam": "1458 105Ht95 Farrel Becherry Stakkato Kwpn",
-   "punten": 2010
+   "punten": 9222,
+   "naam": "Casall",
+   "nakomelingen": [
+    {
+     "fei_id": "106MK22",
+     "naam": "Cloudio",
+     "m": "California 4",
+     "mv": "San Patrignano Cassini",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 1382
+    },
+    {
+     "fei_id": "107NI20",
+     "naam": "Cody 139",
+     "m": "Bouncy",
+     "mv": "Quidam De Revel",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 1009
+    },
+    {
+     "fei_id": "104PP46",
+     "naam": "Cordial",
+     "m": "Unschuld",
+     "mv": "Chicago Z",
+     "stamboek": "HOLST",
+     "jaar": 2009,
+     "punten": 760
+    },
+    {
+     "fei_id": "105XQ67",
+     "naam": "Ariso",
+     "m": "Osira 5",
+     "mv": "Contender",
+     "stamboek": "SWB",
+     "jaar": 2011,
+     "punten": 547
+    },
+    {
+     "fei_id": "105HC52",
+     "naam": "Cashpaid J&F",
+     "m": "Unschuld",
+     "mv": "Chicago Z",
+     "stamboek": "HOLST",
+     "jaar": 2011,
+     "punten": 501
+    },
+    {
+     "fei_id": "107DU17",
+     "naam": "Ags Casallida",
+     "m": "Zarin Vii",
+     "mv": "Calido I",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 479
+    },
+    {
+     "fei_id": "106JJ94",
+     "naam": "Gucci",
+     "m": "Ratina",
+     "mv": "Carvallo",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 375
+    },
+    {
+     "fei_id": "107JK99",
+     "naam": "Dark Chocolate 48",
+     "m": "Waamoon",
+     "mv": "Acodetto 2",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 350
+    }
+   ]
+  },
+  {
+   "rang": 12,
+   "punten": 8817,
+   "naam": "Casallco",
+   "nakomelingen": [
+    {
+     "fei_id": "106XM09",
+     "naam": "Cavoiro - H Old",
+     "m": "Clivia",
+     "mv": "Calido I",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 822
+    },
+    {
+     "fei_id": "107WE90",
+     "naam": "Calippo 57",
+     "m": "Fanny",
+     "mv": "For Edition",
+     "stamboek": "HANN",
+     "jaar": 2016,
+     "punten": 763
+    },
+    {
+     "fei_id": "107PG99",
+     "naam": "Casa Diva Ps",
+     "m": "La Donna",
+     "mv": "Silvio I",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 755
+    },
+    {
+     "fei_id": "107JQ28",
+     "naam": "Acajou",
+     "m": "Azobe",
+     "mv": "Chico'S Boy",
+     "stamboek": "DSP (BAVAR)",
+     "jaar": 2015,
+     "punten": 747
+    },
+    {
+     "fei_id": "107GU25",
+     "naam": "Casalla Blue Ps",
+     "m": "Gratinara",
+     "mv": "Chacco-Blue",
+     "stamboek": "HANN",
+     "jaar": 2016,
+     "punten": 600
+    },
+    {
+     "fei_id": "107MO15",
+     "naam": "Cashstar",
+     "m": "Oldbg",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 580
+    },
+    {
+     "fei_id": "107XG38",
+     "naam": "Casallco'S George Ps",
+     "m": "Chaconia",
+     "mv": "Chacco Blue",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 515
+    },
+    {
+     "fei_id": "108KF06",
+     "naam": "Iron Dames Cascajall Nrw Chica",
+     "m": "Comme Il Faut 5",
+     "mv": "Westf",
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 370
+    },
+    {
+     "fei_id": "107MR31",
+     "naam": "Casa Lady Love Ps Old",
+     "m": "Con Lady Blue",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 300
+    },
+    {
+     "fei_id": "108QV79",
+     "naam": "Castlefield Apollo",
+     "m": "Chacca Rouge",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 300
+    }
+   ]
   },
   {
    "rang": 13,
-   "naam": "1394 105Rr80 Gemma W Britt W Unaniem Kwpn",
-   "punten": 2011
+   "punten": 8809,
+   "naam": "Cascadello",
+   "nakomelingen": [
+    {
+     "fei_id": "106FT33",
+     "naam": "Crossover 4",
+     "m": "Chakira",
+     "mv": "Chacco-Blue",
+     "stamboek": "HANN",
+     "jaar": 2013,
+     "punten": 1316
+    },
+    {
+     "fei_id": "106QR05",
+     "naam": "Carissimo 25",
+     "m": "T-Clintissma",
+     "mv": "Clinton",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 1067
+    },
+    {
+     "fei_id": "107WN03",
+     "naam": "Wathnan Calvaro",
+     "m": "B-Queen Mello",
+     "mv": "Quidam De Revel",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 580
+    },
+    {
+     "fei_id": "106RN71",
+     "naam": "Canice",
+     "m": "Confidence",
+     "mv": "Cornet Obolensky",
+     "stamboek": "WESTF",
+     "jaar": 2013,
+     "punten": 569
+    },
+    {
+     "fei_id": "107SC57",
+     "naam": "Chicago",
+     "m": "Ajentejo",
+     "mv": "Corrado I",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 470
+    },
+    {
+     "fei_id": "106GH27",
+     "naam": "Cossinelle",
+     "m": "Unka I",
+     "mv": "Quebec 19",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 400
+    },
+    {
+     "fei_id": "106ZP55",
+     "naam": "Con Calma",
+     "m": "Be Happy",
+     "mv": "Cancara",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 393
+    },
+    {
+     "fei_id": "108GC89",
+     "naam": "Cascarado",
+     "m": "Dorena",
+     "mv": "Diarado",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 383
+    },
+    {
+     "fei_id": "107UI26",
+     "naam": "Cydello",
+     "m": "For Evita",
+     "mv": "Forsyth Frh",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 355
+    },
+    {
+     "fei_id": "106PX86",
+     "naam": "Cascadello Boy Rm",
+     "m": "Baloudora",
+     "mv": "Balou Du Rouet",
+     "stamboek": "RHEIN",
+     "jaar": 2013,
+     "punten": 330
+    },
+    {
+     "fei_id": "107SD99",
+     "naam": "Alita",
+     "m": "Holst",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 310
+    },
+    {
+     "fei_id": "107AS56",
+     "naam": "Cascalinus",
+     "m": "Zerlina 1",
+     "mv": "Acolord",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 290
+    }
+   ]
   },
   {
    "rang": 14,
-   "naam": "1382 106Mk22 Cloudio California 4 San Patrignano Cassini Holst",
-   "punten": 2014
+   "punten": 7729,
+   "naam": "Eldorado Vd Zeshoek",
+   "nakomelingen": [
+    {
+     "fei_id": "106LI27",
+     "naam": "Eddy Blue",
+     "m": "Chanita",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2012,
+     "punten": 902
+    },
+    {
+     "fei_id": "105JJ19",
+     "naam": "Grandorado Tn N.O.P.",
+     "m": "Charmique",
+     "mv": "Carolus Ii",
+     "stamboek": "KWPN",
+     "jaar": 2011,
+     "punten": 874
+    },
+    {
+     "fei_id": "107NQ89",
+     "naam": "Let It Shine",
+     "m": "Vaderoos",
+     "mv": "Fuego Du Prelet",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 625
+    },
+    {
+     "fei_id": "106DT10",
+     "naam": "Highway Tn",
+     "m": "Zelana V",
+     "mv": "Chellano",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 600
+    },
+    {
+     "fei_id": "107XU02",
+     "naam": "Lester",
+     "m": "Hymne",
+     "mv": "Andiamo Z",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 530
+    },
+    {
+     "fei_id": "108GD00",
+     "naam": "E Liberty Of Dalwhinnie Z",
+     "m": "Zang",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 485
+    },
+    {
+     "fei_id": "107BE96",
+     "naam": "Koberlina Tn",
+     "m": "E-Oberlina B",
+     "mv": "Verdi Tn",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 352
+    },
+    {
+     "fei_id": "106BH83",
+     "naam": "H5 Kontador Vdm",
+     "m": "Derly Chin De Muze",
+     "mv": "For Pleasure",
+     "stamboek": "BWP",
+     "jaar": 2010,
+     "punten": 335
+    }
+   ]
   },
   {
    "rang": 15,
-   "naam": "1378 107Gf73 Donatello D'Auge Tequila D'Auge Hello Pierville Sf",
-   "punten": 2013
+   "punten": 7356,
+   "naam": "Cicero Z Van Paemel",
+   "nakomelingen": [
+    {
+     "fei_id": "106XH92",
+     "naam": "Jarina J",
+     "m": "B-Wilma",
+     "mv": "Harley",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 1045
+    },
+    {
+     "fei_id": "108PH34",
+     "naam": "Calixte Heartbreaker Z",
+     "m": "Ziezo",
+     "mv": "Heartbreaker",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 603
+    },
+    {
+     "fei_id": "107SG09",
+     "naam": "Consult Picobello Z",
+     "m": "Piccobello Wiona",
+     "mv": "Nabab De Reve",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 480
+    },
+    {
+     "fei_id": "108LV05",
+     "naam": "Corvette Vh Reukenis Z",
+     "m": "Gordes Van De Vihta",
+     "mv": "Corland",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 403
+    },
+    {
+     "fei_id": "107NC94",
+     "naam": "Belle Esprit",
+     "m": "Lafite Di Fer",
+     "mv": "Baloubet Du Rouet",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 385
+    },
+    {
+     "fei_id": "108DE57",
+     "naam": "Gloria Des Besnards",
+     "m": "Happy Girls",
+     "mv": "Quidam De Revel",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 360
+    },
+    {
+     "fei_id": "107BW51",
+     "naam": "Quicksilver C",
+     "m": "Orage",
+     "mv": "Dominard",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 295
+    },
+    {
+     "fei_id": "104QG72",
+     "naam": "Fts Elliot",
+     "m": "Ply-Mouth",
+     "mv": "Lancelot",
+     "stamboek": "KWPN",
+     "jaar": 2009,
+     "punten": 290
+    }
+   ]
+  },
+  {
+   "rang": 16,
+   "punten": 6954,
+   "naam": "Colestus",
+   "nakomelingen": [
+    {
+     "fei_id": "107BC69",
+     "naam": "Greya",
+     "m": "Contessa 128",
+     "mv": "Contender",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 1543
+    },
+    {
+     "fei_id": "107QR89",
+     "naam": "Colestus Cambridge",
+     "m": "Chantal",
+     "mv": "Cambridge 8",
+     "stamboek": "WESTF",
+     "jaar": 2015,
+     "punten": 1325
+    },
+    {
+     "fei_id": "107BF91",
+     "naam": "Chuck Marienshof Z",
+     "m": "Mamzelle Vh Marienshof",
+     "mv": "Emerald",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 935
+    },
+    {
+     "fei_id": "107QO08",
+     "naam": "Cellagon Cascais",
+     "m": "Nalina G",
+     "mv": "Carrico",
+     "stamboek": "DSP (SATHÜ)",
+     "jaar": 2015,
+     "punten": 805
+    },
+    {
+     "fei_id": "106XQ53",
+     "naam": "Korbach Van De Renger",
+     "m": "Wersin",
+     "mv": "Concorde",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 571
+    },
+    {
+     "fei_id": "107EI75",
+     "naam": "Colonello",
+     "m": "Class Act",
+     "mv": "San Patrignano Cassini",
+     "stamboek": "DSP (SATHÜ)",
+     "jaar": 2014,
+     "punten": 410
+    },
+    {
+     "fei_id": "106KJ55",
+     "naam": "Constantin 110",
+     "m": "Quitte Cr",
+     "mv": "Quidam De Revel",
+     "stamboek": "WESTF",
+     "jaar": 2013,
+     "punten": 400
+    },
+    {
+     "fei_id": "106XW68",
+     "naam": "Cardozo 4",
+     "m": "Landfee",
+     "mv": "Falkenhof'S Lancer",
+     "stamboek": "WESTF",
+     "jaar": 2013,
+     "punten": 305
+    }
+   ]
   },
   {
    "rang": 17,
-   "naam": "1327 106Ib26 Landon De Nyze Indigo Van De Meulenberg Quadrillo Zang",
-   "punten": 2013
+   "punten": 6947,
+   "naam": "Bamako De Muze",
+   "nakomelingen": [
+    {
+     "fei_id": "106NN19",
+     "naam": "Albfuehren'S Iashin Sitte",
+     "m": "Fayenka Sitte",
+     "mv": "Tinka'S Boy",
+     "stamboek": "SBS",
+     "jaar": 2014,
+     "punten": 1172
+    },
+    {
+     "fei_id": "107SD98",
+     "naam": "Portobella Van De Fruitkorfla Bamba",
+     "m": "Nabab De Reve",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 654
+    },
+    {
+     "fei_id": "107BU28",
+     "naam": "Pjotr Van De Kruishoeve",
+     "m": "Telmaz Koekoekshof Z",
+     "mv": "Taran De La Pomme",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 650
+    },
+    {
+     "fei_id": "107GF55",
+     "naam": "Brin D'Or De Haute Melen Z Perle D’Or De Saulieu",
+     "m": "Baloubet Du Rouet",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 593
+    },
+    {
+     "fei_id": "107SU68",
+     "naam": "Belle Amie Vd Dassenheide Z Eyecather Z",
+     "m": "Emerald Van 'T Ruytershof",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 460
+    },
+    {
+     "fei_id": "107YY14",
+     "naam": "Baron - Rr Z",
+     "m": "Dilady D’Art Z",
+     "mv": "Diamant De Semilly",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 440
+    },
+    {
+     "fei_id": "104WF23",
+     "naam": "Don Juan Van De Donkhoeve Diva Van De Donkhoeve",
+     "m": "Heartbreaker",
+     "mv": "Sbs",
+     "stamboek": null,
+     "jaar": 2009,
+     "punten": 382
+    },
+    {
+     "fei_id": "107YL16",
+     "naam": "Replay Van 'T Paradijs",
+     "m": "Jeunesse Van 'T Paradijs",
+     "mv": "Emerald Van 'T Ruytershof",
+     "stamboek": "BWP",
+     "jaar": 2017,
+     "punten": 359
+    },
+    {
+     "fei_id": "107UE60",
+     "naam": "Rolex Ter Leydonck",
+     "m": "Ibiza Van De Kouterhoeve",
+     "mv": "Nabab De Reve",
+     "stamboek": "BWP",
+     "jaar": 2017,
+     "punten": 330
+    }
+   ]
   },
   {
    "rang": 18,
-   "naam": "1325 107Qr89 Colestus Cambridge Chantal Cambridge 8 Westf",
-   "punten": 2015
-  },
-  {
-   "rang": 19,
-   "naam": "1316 106Ft33 Crossover 4 Chakira Chacco-Blue Hann",
-   "punten": 2013
+   "punten": 6945,
+   "naam": "Balou Du Rouet",
+   "nakomelingen": [
+    {
+     "fei_id": "106EP86",
+     "naam": "Equitron Naxcel V",
+     "m": "Qaroline",
+     "mv": "Landetto",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 633
+    },
+    {
+     "fei_id": "105ZB82",
+     "naam": "Baloutaire Ps",
+     "m": "Chataire",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 598
+    },
+    {
+     "fei_id": "106DL80",
+     "naam": "Baloutinue",
+     "m": "Utika",
+     "mv": "Landor S",
+     "stamboek": "HANN",
+     "jaar": 2010,
+     "punten": 560
+    },
+    {
+     "fei_id": "106XW79",
+     "naam": "Baju Nrw",
+     "m": "Curley Sue",
+     "mv": "Calido I",
+     "stamboek": "WESTF",
+     "jaar": 2013,
+     "punten": 550
+    },
+    {
+     "fei_id": "107HK97",
+     "naam": "Wkd Balou Breeze",
+     "m": "Cavalier Whirlwind",
+     "mv": "Cavalier Royale",
+     "stamboek": "ISH",
+     "jaar": 2014,
+     "punten": 526
+    },
+    {
+     "fei_id": "105UP15",
+     "naam": "Bubalou",
+     "m": "Charlin",
+     "mv": "Chico'S Boy",
+     "stamboek": "HANN",
+     "jaar": 2011,
+     "punten": 435
+    },
+    {
+     "fei_id": "106PT60",
+     "naam": "Baloe Hp",
+     "m": "Unta",
+     "mv": "Clearway",
+     "stamboek": "SWB",
+     "jaar": 2014,
+     "punten": 348
+    },
+    {
+     "fei_id": "105UM04",
+     "naam": "Glamour Girl",
+     "m": "Moonlight Ii",
+     "mv": "Caletto I",
+     "stamboek": "KWPN",
+     "jaar": 2011,
+     "punten": 785
+    },
+    {
+     "fei_id": "105RO98",
+     "naam": "Elysium",
+     "m": "Riquada",
+     "mv": "Coronado 3",
+     "stamboek": "HOLST",
+     "jaar": 2012,
+     "punten": 463
+    },
+    {
+     "fei_id": "108RB66",
+     "naam": "Kirocco",
+     "m": "Evy Van De Elsakker",
+     "mv": "Cardento 933",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 400
+    },
+    {
+     "fei_id": "106GH60",
+     "naam": "Zuccero Hv",
+     "m": "Zaresa",
+     "mv": "Caretino 2",
+     "stamboek": "HOLST",
+     "jaar": 2012,
+     "punten": 345
+    },
+    {
+     "fei_id": "106YZ45",
+     "naam": "Island V G",
+     "m": "Ezella",
+     "mv": "Indoctro",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 340
+    }
+   ]
   },
   {
    "rang": 20,
-   "naam": "1314 105Md41 Chrystal Blue Cherly Z Calvaro F.C. Os",
-   "punten": 2011
+   "punten": 6723,
+   "naam": "Conthargos",
+   "nakomelingen": [
+    {
+     "fei_id": "106XH79",
+     "naam": "Tailormade Conita Blue Ps Chavita",
+     "m": "Chacco-Blue",
+     "mv": "Meckl",
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 840
+    },
+    {
+     "fei_id": "106SV11",
+     "naam": "Tailormade Concha Balou Pia Blue",
+     "m": "Chacco-Blue",
+     "mv": "Os",
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 735
+    },
+    {
+     "fei_id": "105VH09",
+     "naam": "Pia Contra",
+     "m": "Pia Blue",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 595
+    },
+    {
+     "fei_id": "107BA45",
+     "naam": "Conblue",
+     "m": "Charena",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 480
+    },
+    {
+     "fei_id": "106UZ42",
+     "naam": "Conquida De Revel Ps",
+     "m": "Romance De Pleville",
+     "mv": "Quidam De Revel",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 465
+    },
+    {
+     "fei_id": "106YD05",
+     "naam": "Conchado",
+     "m": "Suchess",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2012,
+     "punten": 419
+    },
+    {
+     "fei_id": "106JP58",
+     "naam": "Condara",
+     "m": "Caronda",
+     "mv": "Catapult 7",
+     "stamboek": "MECKL",
+     "jaar": 2012,
+     "punten": 355
+    },
+    {
+     "fei_id": "106QP71",
+     "naam": "Crack Blue",
+     "m": "Chaccillona",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 353
+    },
+    {
+     "fei_id": "106AN96",
+     "naam": "Celeste Balslev",
+     "m": "Conbette",
+     "mv": "Con Air 7",
+     "stamboek": "DWB",
+     "jaar": 2011,
+     "punten": 315
+    }
+   ]
   },
   {
    "rang": 21,
-   "naam": "1305 107Ic49 Gatsby Du Tillard Vega Star Du Tillard Diamant De Semilly Sf",
-   "punten": 2016
+   "punten": 6681,
+   "naam": "Stakkato Gold",
+   "nakomelingen": [
+    {
+     "fei_id": "107KV61",
+     "naam": "Esi Rocky",
+     "m": "Clonaslea",
+     "mv": "For Pleasure",
+     "stamboek": "ISH",
+     "jaar": 2015,
+     "punten": 918
+    },
+    {
+     "fei_id": "107LT87",
+     "naam": "Lestro Vd Valckenborg",
+     "m": "Smarinka",
+     "mv": "Animo",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 863
+    },
+    {
+     "fei_id": "107KG11",
+     "naam": "Esi Ali",
+     "m": "Adelheid",
+     "mv": "Tygo",
+     "stamboek": "ISH",
+     "jaar": 2015,
+     "punten": 765
+    },
+    {
+     "fei_id": "107QU42",
+     "naam": "Inclen Bh",
+     "m": "Don'T Touch Donna",
+     "mv": "Raphael",
+     "stamboek": "AWÖ",
+     "jaar": 2015,
+     "punten": 609
+    },
+    {
+     "fei_id": "106JM02",
+     "naam": "Springfield 21",
+     "m": "Chantal",
+     "mv": "Classiker",
+     "stamboek": "OLDBG",
+     "jaar": 2013,
+     "punten": 371
+    },
+    {
+     "fei_id": "107KV60",
+     "naam": "Hylanderhof'S Saruschka",
+     "m": "Baruschka",
+     "mv": "Baloubet Du Rouet",
+     "stamboek": "HANN",
+     "jaar": 2016,
+     "punten": 365
+    },
+    {
+     "fei_id": "108CI42",
+     "naam": "Bp Rocket Man",
+     "m": "Bp Qiudy",
+     "mv": "Quidam Junior I",
+     "stamboek": "ISH",
+     "jaar": 2017,
+     "punten": 283
+    }
+   ]
   },
   {
    "rang": 22,
-   "naam": "1288 107Kf22 Clonterm Obolensky She Has The Lux Lux Z Ish",
-   "punten": 2016
+   "punten": 6651,
+   "naam": "Aganix Du Seigneur",
+   "nakomelingen": [
+    {
+     "fei_id": "109ES70",
+     "naam": "Malina",
+     "m": "Galina Ii",
+     "mv": "Mylord Carthago Hn",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 744
+    },
+    {
+     "fei_id": "107YZ57",
+     "naam": "Vdl Mindset Es",
+     "m": "Hosanne Es",
+     "mv": "Kannan",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 538
+    },
+    {
+     "fei_id": "107XI96",
+     "naam": "Rebelline De Kwakenbeek",
+     "m": "Euridyce Vd Padenborre",
+     "mv": "Quidam De Revel",
+     "stamboek": "BWP",
+     "jaar": 2017,
+     "punten": 465
+    },
+    {
+     "fei_id": "108OH79",
+     "naam": "Applebridge Tag Z",
+     "m": "Skybridge",
+     "mv": "Vdl Corland",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 450
+    },
+    {
+     "fei_id": "108DV02",
+     "naam": "Aganix'S Rose Of Light",
+     "m": "Light'Y Time",
+     "mv": "Light On",
+     "stamboek": "WESTF",
+     "jaar": 2017,
+     "punten": 383
+    },
+    {
+     "fei_id": "107CG69",
+     "naam": "H5 Agando Butterfly Z",
+     "m": "Seleste B Z",
+     "mv": "Spartacus",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 300
+    },
+    {
+     "fei_id": "109IX78",
+     "naam": "Ribery",
+     "m": "Bwp",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 295
+    }
+   ]
   },
   {
    "rang": 23,
-   "naam": "1284 106Vh11 Toys Quicki De Revel Quidam De Revel Hann",
-   "punten": 2014
+   "punten": 6485,
+   "naam": "Verdi",
+   "nakomelingen": [
+    {
+     "fei_id": "107IO21",
+     "naam": "Out Of The Blue Scf",
+     "m": "Casa Blanca La Silla",
+     "mv": "San Patrignano Cassini",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 911
+    },
+    {
+     "fei_id": "107GP42",
+     "naam": "Kentucky Tn",
+     "m": "Pia-Gratia",
+     "mv": "Gratianus",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 726
+    },
+    {
+     "fei_id": "106XA37",
+     "naam": "Huberth B",
+     "m": "Dubertha B",
+     "mv": "Mr Blue",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 671
+    },
+    {
+     "fei_id": "105OD74",
+     "naam": "Verdiamo Z",
+     "m": "Ufasja",
+     "mv": "Andiamo Z",
+     "stamboek": "ZANG",
+     "jaar": 2012,
+     "punten": 498
+    },
+    {
+     "fei_id": "107PQ63",
+     "naam": "Holly Del Rilate",
+     "m": "D-Cassirana Del Rilate",
+     "mv": "Cassini I",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 450
+    },
+    {
+     "fei_id": "106QO63",
+     "naam": "Verdini D'Houtveld Z",
+     "m": "Laska Iii",
+     "mv": "Caretino 2",
+     "stamboek": "ZANG",
+     "jaar": 2011,
+     "punten": 425
+    },
+    {
+     "fei_id": "106RH98",
+     "naam": "Faquitol-S",
+     "m": "A Capitola-S",
+     "mv": "Carolus H",
+     "stamboek": "KWPN",
+     "jaar": 2010,
+     "punten": 385
+    },
+    {
+     "fei_id": "105BQ36",
+     "naam": "Valour",
+     "m": "Curley Sue",
+     "mv": "Calido I",
+     "stamboek": "WESTF",
+     "jaar": 2010,
+     "punten": 374
+    }
+   ]
+  },
+  {
+   "rang": 24,
+   "punten": 6393,
+   "naam": "Chacoon Blue",
+   "nakomelingen": [
+    {
+     "fei_id": "108NL94",
+     "naam": "Chatadel Ps",
+     "m": "Conceana Ps",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 670
+    },
+    {
+     "fei_id": "107ZD44",
+     "naam": "Chutter Du Rouet Ps",
+     "m": "Sadonna",
+     "mv": "Sir Shutterfly",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 485
+    },
+    {
+     "fei_id": "107DJ14",
+     "naam": "Chucky Ps",
+     "m": "Carellana",
+     "mv": "Cornet Obolensky",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 410
+    },
+    {
+     "fei_id": "108EE75",
+     "naam": "Chice Lotti M",
+     "m": "Westf",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 368
+    },
+    {
+     "fei_id": "108DX77",
+     "naam": "Cosimo Ps",
+     "m": "Comthabalou",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 328
+    },
+    {
+     "fei_id": "108JR01",
+     "naam": "Chacoon S Konzerta Ps",
+     "m": "Conthiara",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 288
+    },
+    {
+     "fei_id": "108LI31",
+     "naam": "Kannoon Blue",
+     "m": "Kanna Bella",
+     "mv": "Kannan",
+     "stamboek": "SHBGB",
+     "jaar": 2016,
+     "punten": 288
+    }
+   ]
   },
   {
    "rang": 25,
-   "naam": "1270 106Ia41 Gl Events Dorai D'Aiguilly Bijou Orai Toulon Sf",
-   "punten": 2013
+   "punten": 6302,
+   "naam": "Baloubet Du Rouet",
+   "nakomelingen": [
+    {
+     "fei_id": "107MG19",
+     "naam": "Heartbeat W",
+     "m": "Up To Date",
+     "mv": "Heartbreaker",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 841
+    },
+    {
+     "fei_id": "104WA72",
+     "naam": "Vestmalle Des Cotis",
+     "m": "Perle De Talma",
+     "mv": "Landor S",
+     "stamboek": "SF",
+     "jaar": 2009,
+     "punten": 690
+    },
+    {
+     "fei_id": "106TX21",
+     "naam": "Diriyah",
+     "m": "Urgada De Kreisker",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 600
+    },
+    {
+     "fei_id": "107LK11",
+     "naam": "Baloys Ps",
+     "m": "Centula",
+     "mv": "Centadel",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 585
+    },
+    {
+     "fei_id": "106EK66",
+     "naam": "Cabernet De Mars",
+     "m": "Qualexia De Mars",
+     "mv": "Dollar Dela Pierre",
+     "stamboek": "SF",
+     "jaar": 2012,
+     "punten": 510
+    }
+   ]
   },
   {
    "rang": 26,
-   "naam": "1245 106Xc47 Pallieter Vd N.Ranch Jolie Van De Gitsberg Toulon Bwp",
-   "punten": 2015
+   "punten": 5986,
+   "naam": "Harley",
+   "nakomelingen": [
+    {
+     "fei_id": "107RW91",
+     "naam": "Karonia.L",
+     "m": "Laronia-L",
+     "mv": "G-Ramiro Z",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 1000
+    },
+    {
+     "fei_id": "106ZY02",
+     "naam": "Hummer Z",
+     "m": "Tulana",
+     "mv": "Hemmingway",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 874
+    },
+    {
+     "fei_id": "106QW39",
+     "naam": "Igor Gph",
+     "m": "Charistia Z",
+     "mv": "Crawford 5",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 794
+    },
+    {
+     "fei_id": "107KK97",
+     "naam": "Oscar-A",
+     "m": "Jonka-A",
+     "mv": "Cardento 933",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 690
+    },
+    {
+     "fei_id": "107AS82",
+     "naam": "Kashmir Bjx",
+     "m": "Viralda",
+     "mv": "Contendro I",
+     "stamboek": "NRPS",
+     "jaar": 2016,
+     "punten": 393
+    },
+    {
+     "fei_id": "105IG95",
+     "naam": "Fuzhou",
+     "m": "Werdita",
+     "mv": "Chin Chin",
+     "stamboek": "KWPN",
+     "jaar": 2010,
+     "punten": 315
+    }
+   ]
   },
   {
    "rang": 27,
-   "naam": "1237 106Tt02 Esteban De Hus U-Sprit Baloubet Du Rouet Sf",
-   "punten": 2014
+   "punten": 5904,
+   "naam": "For Pleasure",
+   "nakomelingen": [
+    {
+     "fei_id": "106PN99",
+     "naam": "Foncetti Vd Heffinck",
+     "m": "Concetta",
+     "mv": "Concetto",
+     "stamboek": "WESTF",
+     "jaar": 2014,
+     "punten": 718
+    },
+    {
+     "fei_id": "108IF19",
+     "naam": "Farah Z",
+     "m": "Capriati Z",
+     "mv": "Nissan Caretano Z",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 613
+    },
+    {
+     "fei_id": "107WA79",
+     "naam": "Katniss Du Val Du Geer",
+     "m": "Sbs",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 410
+    },
+    {
+     "fei_id": "107QD45",
+     "naam": "For Follow Ps",
+     "m": "Chenny",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 405
+    },
+    {
+     "fei_id": "109EI81",
+     "naam": "Falcon Du Toultia Z",
+     "m": "Cesarine Du Toultia Z",
+     "mv": "Hh Copin Van De Broy",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 395
+    },
+    {
+     "fei_id": "107CH07",
+     "naam": "Ulysses",
+     "m": "Calgot Verdi",
+     "mv": "Verdi Tn",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 378
+    },
+    {
+     "fei_id": "108WR27",
+     "naam": "Fleuriske Z",
+     "m": "Wiske",
+     "mv": "Royal Bravour",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 340
+    },
+    {
+     "fei_id": "108NL54",
+     "naam": "Horacio Du Paradis",
+     "m": "Utopia Du Paradis",
+     "mv": "Nabab De Reve",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 330
+    }
+   ]
   },
   {
    "rang": 28,
-   "naam": "1225 106Yd77 High Star Hero Darjina Hero Z Darco Sbs",
-   "punten": 2013
+   "punten": 5863,
+   "naam": "Vagabond De La Pomme",
+   "nakomelingen": [
+    {
+     "fei_id": "105WM43",
+     "naam": "Major Tom",
+     "m": "Uphdim Van De Puitvoet",
+     "mv": "Heartbreaker",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 630
+    },
+    {
+     "fei_id": "107OS34",
+     "naam": "Vuitton Of Picobello Z",
+     "m": "Al Ain Fbh",
+     "mv": "Contact Van De Heffinck",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 450
+    },
+    {
+     "fei_id": "108JU34",
+     "naam": "Gaiete D'Elle",
+     "m": "Alegria De Cartigny",
+     "mv": "Mylord Carthago",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 345
+    },
+    {
+     "fei_id": "107OB09",
+     "naam": "Fbi D'Ellipse",
+     "m": "Rouky D'Ellipse",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 295
+    }
+   ]
   },
   {
    "rang": 29,
-   "naam": "1217 107Bm99 Destine To Be Sonora Grandilot Aes",
-   "punten": 2016
+   "punten": 5805,
+   "naam": "Carrera",
+   "nakomelingen": [
+    {
+     "fei_id": "106TD55",
+     "naam": "Carabella Vd Neyen Z",
+     "m": "De-Lux",
+     "mv": "Lux Z",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 665
+    },
+    {
+     "fei_id": "107SH50",
+     "naam": "Charming Dream Z",
+     "m": "Dream-Fire",
+     "mv": "Cagliostro 161",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 570
+    },
+    {
+     "fei_id": "107CK10",
+     "naam": "Komboy",
+     "m": "Nandine",
+     "mv": "Jacorde",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 485
+    },
+    {
+     "fei_id": "109FG39",
+     "naam": "Lommers",
+     "m": "Hitoloma",
+     "mv": "Quasimodo Z",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 475
+    },
+    {
+     "fei_id": "107OI46",
+     "naam": "Cadillac Z",
+     "m": "First-Class",
+     "mv": "Quasimodo Vd Molendreef",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 441
+    },
+    {
+     "fei_id": "108SP60",
+     "naam": "Kaylee",
+     "m": "Easter Uno M",
+     "mv": "Numero Uno",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 390
+    },
+    {
+     "fei_id": "107CI62",
+     "naam": "Mister Jup",
+     "m": "Whoopy",
+     "mv": "Siverstone",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 300
+    }
+   ]
+  },
+  {
+   "rang": 30,
+   "punten": 5721,
+   "naam": "Mosito Van Het Hellehof",
+   "nakomelingen": [
+    {
+     "fei_id": "108MC60",
+     "naam": "Sea Coast Qarvaljo D'Or",
+     "m": "Fair Du Chemin Z",
+     "mv": "Figo De Muze",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 885
+    },
+    {
+     "fei_id": "108DO34",
+     "naam": "Qoup De Coeur De Muze",
+     "m": "Fragance De Chalus",
+     "mv": "Jalisco B",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 838
+    },
+    {
+     "fei_id": "107VG48",
+     "naam": "Querido Van'T Ruytershof Dantigone E",
+     "m": "Otangelo",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 775
+    },
+    {
+     "fei_id": "107ZW76",
+     "naam": "Quinoa De La Liniere",
+     "m": "Litchi De La Liniere",
+     "mv": "Loro Piana Filou De Muze",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 735
+    },
+    {
+     "fei_id": "107YZ78",
+     "naam": "Qoachella",
+     "m": "Oillily",
+     "mv": "Ferro",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 472
+    },
+    {
+     "fei_id": "107XL23",
+     "naam": "Sm Moses Ch",
+     "m": "S. Termie",
+     "mv": "Lbh Calvados",
+     "stamboek": "CH",
+     "jaar": 2016,
+     "punten": 435
+    },
+    {
+     "fei_id": "107VF95",
+     "naam": "Kiss-Me V/H Bhh",
+     "m": "Oeps Bries Van De Plas",
+     "mv": "Landwind",
+     "stamboek": "SBS",
+     "jaar": 2016,
+     "punten": 323
+    }
+   ]
   },
   {
    "rang": 31,
-   "naam": "1184 105Ry88 Hantano Waranka Numero Uno Kwpn",
-   "punten": 2012
+   "punten": 5332,
+   "naam": "Action-Breaker",
+   "nakomelingen": [
+    {
+     "fei_id": "106PT56",
+     "naam": "Point Break",
+     "m": "Beretta",
+     "mv": "Balou Du Rouet",
+     "stamboek": "SWB",
+     "jaar": 2014,
+     "punten": 753
+    },
+    {
+     "fei_id": "107SU60",
+     "naam": "Ace Of Hearts Z",
+     "m": "Ocieni R",
+     "mv": "Labor'S Vdl Indorado",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 698
+    },
+    {
+     "fei_id": "107WD77",
+     "naam": "King Cjs",
+     "m": "Presley",
+     "mv": "Lancelot",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 510
+    },
+    {
+     "fei_id": "107LQ90",
+     "naam": "Anton 869",
+     "m": "Z-Beluga",
+     "mv": "Chambertin 3",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 439
+    },
+    {
+     "fei_id": "106MK62",
+     "naam": "Action Man",
+     "m": "Stakkiara",
+     "mv": "Stakkatol",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 412
+    },
+    {
+     "fei_id": "108CR84",
+     "naam": "Kaskada",
+     "m": "Sinfonie Iv",
+     "mv": "San Patrignano Cassini",
+     "stamboek": "HOLST",
+     "jaar": 2017,
+     "punten": 405
+    },
+    {
+     "fei_id": "106YJ49",
+     "naam": "Jackpot E.B.",
+     "m": "Cintana Eb",
+     "mv": "Corrado I",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 300
+    },
+    {
+     "fei_id": "107UZ48",
+     "naam": "Gatsby Le Magnific",
+     "m": "Awenta",
+     "mv": "Ogano Sitte",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 285
+    }
+   ]
   },
   {
    "rang": 32,
-   "naam": "1180 106Sp04 Encore Toi Du Linon Osanna De L'Huisne Desir Du Chateau Sf",
-   "punten": 2014
+   "punten": 5289,
+   "naam": "Diarado",
+   "nakomelingen": [
+    {
+     "fei_id": "106FR63",
+     "naam": "Dourados 2",
+     "m": "Clara Sb",
+     "mv": "Cornet Obolensky",
+     "stamboek": "WESTF",
+     "jaar": 2013,
+     "punten": 640
+    },
+    {
+     "fei_id": "105TX57",
+     "naam": "Dante Mm",
+     "m": "April Love",
+     "mv": "Luxius",
+     "stamboek": "OS",
+     "jaar": 2011,
+     "punten": 380
+    },
+    {
+     "fei_id": "107BT77",
+     "naam": "Dakato",
+     "m": "Stapira",
+     "mv": "Stakkato",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 370
+    },
+    {
+     "fei_id": "106BJ82",
+     "naam": "Dawa De Greenbay Z",
+     "m": "Si La Sol De Greenbay Z",
+     "mv": "Schilling Et",
+     "stamboek": "ZANG",
+     "jaar": 2012,
+     "punten": 345
+    }
+   ]
   },
   {
    "rang": 33,
-   "naam": "1176 107Bv12 Corbie V.V. Kerbie V.V. Chacco Blue Zang",
-   "punten": 2015
+   "punten": 5227,
+   "naam": "Elvis Ter Putte",
+   "nakomelingen": [
+    {
+     "fei_id": "106PB18",
+     "naam": "Ninja Jw Van De Moerhoeve Gazelle Ter Elzen",
+     "m": "Kashmir Van Schuttershof",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2013,
+     "punten": 779
+    },
+    {
+     "fei_id": "107DT98",
+     "naam": "Quite Elvis Ve",
+     "m": "Diva Blanca",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 520
+    },
+    {
+     "fei_id": "108BB95",
+     "naam": "Elvis De L'Othain Z",
+     "m": "New Eve Du Moulin",
+     "mv": "Quidam De Revel",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 425
+    },
+    {
+     "fei_id": "105LZ34",
+     "naam": "Moneymaker Van'T Meulenhofemale Touch",
+     "m": "Bwp",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2012,
+     "punten": 288
+    }
+   ]
   },
   {
    "rang": 34,
-   "naam": "1172 106Nn19 Albfuehren'S Iashin Sitte Fayenka Sitte Tinka'S Boy Sbs",
-   "punten": 2014
+   "punten": 5224,
+   "naam": "Vivant",
+   "nakomelingen": [
+    {
+     "fei_id": "108BE79",
+     "naam": "Vivo De Muze Ps",
+     "m": "Filou'S Lady",
+     "mv": "Loro Piana Filou De Muze",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 838
+    },
+    {
+     "fei_id": "106TK67",
+     "naam": "Vasco 118",
+     "m": "Chacco'S Calvaria",
+     "mv": "Chacco-Blue",
+     "stamboek": "MECKL",
+     "jaar": 2014,
+     "punten": 705
+    },
+    {
+     "fei_id": "108GE47",
+     "naam": "Viva Cent",
+     "m": "Celoubine",
+     "mv": "Centadel",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 665
+    },
+    {
+     "fei_id": "106MC66",
+     "naam": "Vivoulette Hd",
+     "m": "Celouette",
+     "mv": "Dobel'S Cento",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 457
+    },
+    {
+     "fei_id": "109ND39",
+     "naam": "Viva Pleasure Ps",
+     "m": "Champina",
+     "mv": "Champion F.P.",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 385
+    },
+    {
+     "fei_id": "107MP53",
+     "naam": "Vivant Comedy Ps",
+     "m": "Os",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 345
+    },
+    {
+     "fei_id": "107WH61",
+     "naam": "Viverter Ps",
+     "m": "Contograna Gold",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 320
+    },
+    {
+     "fei_id": "107MW05",
+     "naam": "Oaks Ventriloquist",
+     "m": "Renata Ego Z",
+     "mv": "Rex Z",
+     "stamboek": "AWHA",
+     "jaar": 2012,
+     "punten": 315
+    }
+   ]
   },
   {
    "rang": 35,
-   "naam": "1166 107Iz50 Enjeu De Grisien Nobless Des Fontaines Andiamo Sf",
-   "punten": 2014
+   "punten": 5030,
+   "naam": "Tangelo Van De Zuuthoeve",
+   "nakomelingen": [
+    {
+     "fei_id": "106MR73",
+     "naam": "Joep",
+     "m": "Aprilsina",
+     "mv": "Kojak",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 571
+    },
+    {
+     "fei_id": "106SV01",
+     "naam": "Key West",
+     "m": "Zanory T",
+     "mv": "Phin-Phin",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 490
+    },
+    {
+     "fei_id": "106ZK81",
+     "naam": "Pepita Vd Rollebeek",
+     "m": "Farinta Van'T Hertsveld",
+     "mv": "Toulon",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 402
+    },
+    {
+     "fei_id": "107MS20",
+     "naam": "One Edition",
+     "m": "One Noora",
+     "mv": "Kannan",
+     "stamboek": "AES",
+     "jaar": 2015,
+     "punten": 335
+    },
+    {
+     "fei_id": "106KB58",
+     "naam": "Aztlan",
+     "m": "Uliza",
+     "mv": "Andiamo",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 300
+    }
+   ]
   },
   {
    "rang": 36,
-   "naam": "1163 107Hs73 Farino Du Guinefort Jolie Comme Elle Arpege Pierreville Sf",
-   "punten": 2015
+   "punten": 4923,
+   "naam": "Vigo Cece",
+   "nakomelingen": [
+    {
+     "fei_id": "106GN54",
+     "naam": "Do It Easy",
+     "m": "Fleur De Lisle",
+     "mv": "Laeken",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 1025
+    },
+    {
+     "fei_id": "106TN33",
+     "naam": "Floyd Des Pres",
+     "m": "Osiris Des Pres",
+     "mv": "Papillon Rouge*Normandie",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 1022
+    },
+    {
+     "fei_id": "106ZH10",
+     "naam": "Enjoy De La Mure",
+     "m": "Carmen",
+     "mv": "Sable Rose",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 963
+    },
+    {
+     "fei_id": "106QM33",
+     "naam": "Mr Boombastic",
+     "m": "Carmen",
+     "mv": "Sable Rose",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 789
+    },
+    {
+     "fei_id": "107YN87",
+     "naam": "Enzo Bjx",
+     "m": "Noble Conquete",
+     "mv": "Helios De La Cour Ii",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 515
+    }
+   ]
   },
   {
    "rang": 37,
-   "naam": "1161 108Br10 My Clementine Quick Star Kashmir Van Schuttershof Ish",
-   "punten": 2015
+   "punten": 4814,
+   "naam": "Nabab De Reve",
+   "nakomelingen": [
+    {
+     "fei_id": "104FZ00",
+     "naam": "Brooklyn Heights",
+     "m": "Cordula De Laubry",
+     "mv": "For Pleasure",
+     "stamboek": "BWP",
+     "jaar": 2009,
+     "punten": 600
+    },
+    {
+     "fei_id": "106HT97",
+     "naam": "Doha De Riverland",
+     "m": "Secrete Des Chayottes",
+     "mv": "Quaprice Bois Margot",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 553
+    },
+    {
+     "fei_id": "108MI39",
+     "naam": "Normandy Ghp",
+     "m": "Sundance Ghp",
+     "mv": "Stolzenberg",
+     "stamboek": "HHSA",
+     "jaar": 2015,
+     "punten": 340
+    }
+   ]
+  },
+  {
+   "rang": 38,
+   "punten": 4725,
+   "naam": "Luidam",
+   "nakomelingen": [
+    {
+     "fei_id": "105RR80",
+     "naam": "Gemma W",
+     "m": "Britt W",
+     "mv": "Unaniem",
+     "stamboek": "KWPN",
+     "jaar": 2011,
+     "punten": 1394
+    },
+    {
+     "fei_id": "107NJ06",
+     "naam": "Hello Folie",
+     "m": "Thara Nantuel",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 920
+    },
+    {
+     "fei_id": "107NI78",
+     "naam": "Obora'S Laura",
+     "m": "Noal Z",
+     "mv": "Non Stop",
+     "stamboek": "ESH",
+     "jaar": 2015,
+     "punten": 600
+    }
+   ]
   },
   {
    "rang": 39,
-   "naam": "1146 104Sn26 Hello Jefferson Hovis Irco Mena Bwp",
-   "punten": 2009
+   "punten": 4665,
+   "naam": "Arezzo",
+   "nakomelingen": [
+    {
+     "fei_id": "105UC50",
+     "naam": "Equine America Harwich Vdl Alba Vdl",
+     "m": "Darco",
+     "mv": "Kwpn",
+     "stamboek": null,
+     "jaar": 2012,
+     "punten": 957
+    },
+    {
+     "fei_id": "107VQ19",
+     "naam": "Qaparezzo-A",
+     "m": "Gamanka-A",
+     "mv": "Corland",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 330
+    },
+    {
+     "fei_id": "107LI50",
+     "naam": "Julius.D",
+     "m": "Zyona M",
+     "mv": "Gelha'S Vdl Emilion",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 305
+    },
+    {
+     "fei_id": "107UQ61",
+     "naam": "Lilesta Ge",
+     "m": "Belesta",
+     "mv": "Quidam De Revel",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 305
+    },
+    {
+     "fei_id": "107BR31",
+     "naam": "I Know",
+     "m": "Tonia",
+     "mv": "Hors La Loi Ii",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 285
+    }
+   ]
+  },
+  {
+   "rang": 40,
+   "punten": 4573,
+   "naam": "Uriko",
+   "nakomelingen": [
+    {
+     "fei_id": "107LB37",
+     "naam": "Bull Run'S Jireh",
+     "m": "Conella",
+     "mv": "Colman",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 1821
+    },
+    {
+     "fei_id": "107LA32",
+     "naam": "Celtas Quillian",
+     "m": "Celtas Quintina",
+     "mv": "Cancara",
+     "stamboek": "FWB",
+     "jaar": 2014,
+     "punten": 495
+    },
+    {
+     "fei_id": "106MX01",
+     "naam": "Li La Bo",
+     "m": "Arielle Vi",
+     "mv": "Casall",
+     "stamboek": "HOLST",
+     "jaar": 2012,
+     "punten": 350
+    },
+    {
+     "fei_id": "107BA59",
+     "naam": "Grand Zara",
+     "m": "A-Zara",
+     "mv": "Casall",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 338
+    }
+   ]
+  },
+  {
+   "rang": 41,
+   "punten": 4560,
+   "naam": "Clarimo",
+   "nakomelingen": [
+    {
+     "fei_id": "108CU55",
+     "naam": "Claire De Lune 33",
+     "m": "Darleen",
+     "mv": "Caretino 2",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 694
+    },
+    {
+     "fei_id": "108UB85",
+     "naam": "Isidore De Chalusse",
+     "m": "Prune De Chalusse",
+     "mv": "Vigo D'Arsouilles Stx",
+     "stamboek": "SF",
+     "jaar": 2018,
+     "punten": 619
+    },
+    {
+     "fei_id": "106AM00",
+     "naam": "Cyramo Z",
+     "m": "Cyprus",
+     "mv": "Vigo D'Arsouilles Stx",
+     "stamboek": "ZANG",
+     "jaar": 2011,
+     "punten": 575
+    },
+    {
+     "fei_id": "107LN79",
+     "naam": "Iron Maiden",
+     "m": "La Vie Van De Grote Haart",
+     "mv": "Kashmir Van 'T Schuttershof",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 494
+    }
+   ]
   },
   {
    "rang": 42,
-   "naam": "1107 106Eh53 Theo 160 Julia Calando Iv Holst",
-   "punten": 2012
+   "punten": 4363,
+   "naam": "Etoulon",
+   "nakomelingen": [
+    {
+     "fei_id": "106HO10",
+     "naam": "Ebanking",
+     "m": "Aranebel",
+     "mv": "Vdl Sheraton",
+     "stamboek": "WESTF",
+     "jaar": 2014,
+     "punten": 698
+    },
+    {
+     "fei_id": "106IC98",
+     "naam": "Jordan Molga M",
+     "m": "Elza'S Juwel M",
+     "mv": "Hgt Dulf Van Den Bisschop",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 561
+    },
+    {
+     "fei_id": "107BU17",
+     "naam": "Kardesh",
+     "m": "Eukarla Ii V",
+     "mv": "Vdl Zirocco Blue",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 307
+    }
+   ]
   },
   {
    "rang": 43,
-   "naam": "1071 106Zq96 Fringan De Vesquerie Ulane De Vesquerie Diamant De Semilly Sf",
-   "punten": 2015
+   "punten": 4207,
+   "naam": "Contendro I",
+   "nakomelingen": [
+    {
+     "fei_id": "106VU46",
+     "naam": "Chris",
+     "m": "Amitara",
+     "mv": "Argentinus",
+     "stamboek": "DSP (BAVAR)",
+     "jaar": 2015,
+     "punten": 740
+    },
+    {
+     "fei_id": "108IR98",
+     "naam": "Gueule D'Amours",
+     "m": "Koryphee",
+     "mv": "Narcos Ii",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 405
+    },
+    {
+     "fei_id": "107HJ31",
+     "naam": "Eka First Navy Jack",
+     "m": "Catalina Lee",
+     "mv": "Baltimore 1178",
+     "stamboek": "SWB",
+     "jaar": 2015,
+     "punten": 373
+    },
+    {
+     "fei_id": "105YM30",
+     "naam": "Contario",
+     "m": "Silvermoon",
+     "mv": "Caridor Z",
+     "stamboek": "AWÖ",
+     "jaar": 2013,
+     "punten": 345
+    }
+   ]
   },
   {
    "rang": 44,
-   "naam": "1067 106Qr05 Carissimo 25 T-Clintissma Clinton Holst",
-   "punten": 2013
+   "punten": 4203,
+   "naam": "Plot Blue",
+   "nakomelingen": [
+    {
+     "fei_id": "105NG67",
+     "naam": "Ginger-Blue",
+     "m": "Royal Rose",
+     "mv": "Royal Bravour",
+     "stamboek": "KWPN",
+     "jaar": 2011,
+     "punten": 985
+    },
+    {
+     "fei_id": "106DH97",
+     "naam": "Minte Vd Bisschop",
+     "m": "E-Dorothee De Kalvarie",
+     "mv": "Parco",
+     "stamboek": "BWP",
+     "jaar": 2012,
+     "punten": 485
+    },
+    {
+     "fei_id": "105XD48",
+     "naam": "Highway Fbh",
+     "m": "Belona",
+     "mv": "Cornet Obolensky",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 420
+    },
+    {
+     "fei_id": "105ZU03",
+     "naam": "Lukaku Vd Bisschop",
+     "m": "Celsa Vd Dreef",
+     "mv": "Utrillo Z",
+     "stamboek": "BWP",
+     "jaar": 2011,
+     "punten": 370
+    },
+    {
+     "fei_id": "108YK55",
+     "naam": "Rrh Out Of The Blue",
+     "m": "Trendy Livello",
+     "mv": "Livello",
+     "stamboek": "AES",
+     "jaar": 2017,
+     "punten": 360
+    },
+    {
+     "fei_id": "108NJ19",
+     "naam": "Poivre Bleu Du Gibet",
+     "m": "Kamala Du Gibet",
+     "mv": "Kannan",
+     "stamboek": "SCSL",
+     "jaar": 2017,
+     "punten": 343
+    }
+   ]
+  },
+  {
+   "rang": 45,
+   "punten": 4071,
+   "naam": "Christian 25",
+   "nakomelingen": [
+    {
+     "fei_id": "106EH53",
+     "naam": "Theo 160",
+     "m": "Julia",
+     "mv": "Calando Iv",
+     "stamboek": "HOLST",
+     "jaar": 2012,
+     "punten": 1107
+    },
+    {
+     "fei_id": "107MK24",
+     "naam": "Cosm Hesed",
+     "m": "Gerona",
+     "mv": "Lord Z",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 639
+    },
+    {
+     "fei_id": "107MO11",
+     "naam": "Christian'S Cash",
+     "m": "Uma Lotta",
+     "mv": "Cash And Carry",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 440
+    },
+    {
+     "fei_id": "107BP09",
+     "naam": "Heidi Von Imhoff",
+     "m": "Chamandra Gp",
+     "mv": "Chepetto",
+     "stamboek": "HOLST",
+     "jaar": 2015,
+     "punten": 382
+    },
+    {
+     "fei_id": "109JV39",
+     "naam": "Chriszi",
+     "m": "Lena",
+     "mv": "Bockmann'S Lord Pezi",
+     "stamboek": "OLDBG",
+     "jaar": 2014,
+     "punten": 345
+    }
+   ]
   },
   {
    "rang": 46,
-   "naam": "1061 106Fm55 Scoop De Septon Z Kageena Van T Hoogeinde Echo Van T Spieveld Zang",
-   "punten": 2014
+   "punten": 4014,
+   "naam": "Messenger",
+   "nakomelingen": [
+    {
+     "fei_id": "107BL60",
+     "naam": "Mava S",
+     "m": "Salt'N Pepa S",
+     "mv": "Sandro",
+     "stamboek": "DSP (BRAND)",
+     "jaar": 2015,
+     "punten": 415
+    },
+    {
+     "fei_id": "106HH80",
+     "naam": "H5 Messentus Ps",
+     "m": "Pennycent",
+     "mv": "Dobel'S Cento",
+     "stamboek": "HANN",
+     "jaar": 2013,
+     "punten": 350
+    },
+    {
+     "fei_id": "106VX33",
+     "naam": "Addressee",
+     "m": "Accolade",
+     "mv": "Chacco-Blue",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 340
+    },
+    {
+     "fei_id": "107OW17",
+     "naam": "Magnum Z",
+     "m": "Dream Girl Z",
+     "mv": "Diarado",
+     "stamboek": "ZANG",
+     "jaar": 2013,
+     "punten": 289
+    },
+    {
+     "fei_id": "108AC47",
+     "naam": "Matilda",
+     "m": "Chacetana",
+     "mv": "Chacco-Blue",
+     "stamboek": "MECKL",
+     "jaar": 2016,
+     "punten": 285
+    }
+   ]
   },
   {
    "rang": 47,
-   "naam": "1058 107Ug66 Vida Loca Z Cremona Cornet Obolensky Zang",
-   "punten": 2016
+   "punten": 3820,
+   "naam": "Untouchable 27",
+   "nakomelingen": [
+    {
+     "fei_id": "108GJ26",
+     "naam": "Helios Du Moulin",
+     "m": "Quirana Z",
+     "mv": "Quidam De Revel",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 1067
+    },
+    {
+     "fei_id": "107CB55",
+     "naam": "Hello Mango",
+     "m": "Hattrick",
+     "mv": "Numero Uno",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 970
+    },
+    {
+     "fei_id": "108TL43",
+     "naam": "Unaki De Bornival Z",
+     "m": "Cheyenne De Bornival Z",
+     "mv": "Catoki",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 390
+    }
+   ]
   },
   {
    "rang": 48,
-   "naam": "1046 107Uv74 Iron Dames Combella San Jorge Rb Bella Doctra Indoctro Aafe",
-   "punten": 2014
+   "punten": 3791,
+   "naam": "I M Special De Muze",
+   "nakomelingen": [
+    {
+     "fei_id": "107FY84",
+     "naam": "Kivinia",
+     "m": "Favinia",
+     "mv": "Calido I",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 505
+    },
+    {
+     "fei_id": "109FD52",
+     "naam": "I'M Special Mess Ps",
+     "m": "Os",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 498
+    },
+    {
+     "fei_id": "108KK80",
+     "naam": "Fernhill Leonardo",
+     "m": "Wulfin",
+     "mv": "Voltaire",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 362
+    },
+    {
+     "fei_id": "106YS32",
+     "naam": "Oakley Ter Wijnen",
+     "m": "Kassa Van Het Schaeck",
+     "mv": "Erco Van T Roosakker",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 345
+    },
+    {
+     "fei_id": "106HX28",
+     "naam": "Monks I Am Casall",
+     "m": "Cadermie Pp",
+     "mv": "Casall",
+     "stamboek": "AES",
+     "jaar": 2014,
+     "punten": 305
+    },
+    {
+     "fei_id": "106EW14",
+     "naam": "I-Cap Cl Z",
+     "m": "Attitude Z",
+     "mv": "Air Jordan",
+     "stamboek": "ZANG",
+     "jaar": 2012,
+     "punten": 295
+    }
+   ]
   },
   {
    "rang": 49,
-   "naam": "1045 106Xh92 Jarina J B-Wilma Harley Kwpn",
-   "punten": 2014
+   "punten": 3723,
+   "naam": "Thunder Van De Zuuthoeve",
+   "nakomelingen": [
+    {
+     "fei_id": "108BF49",
+     "naam": "Jezebeau Bc",
+     "m": "Forsythia Vd Donkhoeve",
+     "mv": "Vancouver D'Auvray",
+     "stamboek": "SBS",
+     "jaar": 2015,
+     "punten": 580
+    },
+    {
+     "fei_id": "105TU56",
+     "naam": "Kalinka Van'T Zorgvliet",
+     "m": "Goldfee Van'T Zorgvliet",
+     "mv": "Flipper D'Elle",
+     "stamboek": "BWP",
+     "jaar": 2010,
+     "punten": 468
+    }
+   ]
   },
   {
    "rang": 50,
-   "naam": "1033 106Jb17 Conner Jei Verona S Cosimo Holst",
-   "punten": 2011
+   "punten": 3702,
+   "naam": "Dominator 2000 Z",
+   "nakomelingen": [
+    {
+     "fei_id": "109DL56",
+     "naam": "Da Vinci Dv Z",
+     "m": "Darca Van De Vdg Consult",
+     "mv": "Turbo Van'T Gestelhof",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 575
+    },
+    {
+     "fei_id": "107IU57",
+     "naam": "Devidanga Sw Z",
+     "m": "Cedanga Sw",
+     "mv": "Numero Uno",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 290
+    }
+   ]
+  },
+  {
+   "rang": 51,
+   "punten": 3576,
+   "naam": "Grandorado",
+   "nakomelingen": [
+    {
+     "fei_id": "107CT78",
+     "naam": "Love De Vie",
+     "m": "Eau De Vie",
+     "mv": "Vigo D'Arsouilles Stx",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 680
+    },
+    {
+     "fei_id": "108TW53",
+     "naam": "Narado",
+     "m": "Olli H",
+     "mv": "Purioso",
+     "stamboek": "KWPN",
+     "jaar": 2018,
+     "punten": 570
+    },
+    {
+     "fei_id": "107DW62",
+     "naam": "Lordy-P",
+     "m": "Patricia",
+     "mv": "Wellington",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 368
+    },
+    {
+     "fei_id": "108NY27",
+     "naam": "Wathnan Max",
+     "m": "From Heidie",
+     "mv": "Andiamo",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 345
+    },
+    {
+     "fei_id": "107YO71",
+     "naam": "Maaike Paola",
+     "m": "Paola",
+     "mv": "Landkaiser",
+     "stamboek": "KWPN",
+     "jaar": 2017,
+     "punten": 305
+    }
+   ]
+  },
+  {
+   "rang": 52,
+   "punten": 3452,
+   "naam": "Quasimodo Z",
+   "nakomelingen": [
+    {
+     "fei_id": "105RY88",
+     "naam": "Hantano",
+     "m": "Waranka",
+     "mv": "Numero Uno",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 1184
+    },
+    {
+     "fei_id": "107CM48",
+     "naam": "Ib Queen",
+     "m": "Golocia",
+     "mv": "Whistler",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 755
+    },
+    {
+     "fei_id": "108AC62",
+     "naam": "Imodo",
+     "m": "Tamar",
+     "mv": "Corland",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 625
+    },
+    {
+     "fei_id": "106UM89",
+     "naam": "Jack Jl",
+     "m": "Florentina Jl",
+     "mv": "Astrello",
+     "stamboek": "KWPN",
+     "jaar": 2014,
+     "punten": 424
+    },
+    {
+     "fei_id": "106IP15",
+     "naam": "Quimi Del Maset",
+     "m": "Increta Del Maset",
+     "mv": "Indret Del Masset",
+     "stamboek": "CDE",
+     "jaar": 2014,
+     "punten": 390
+    }
+   ]
+  },
+  {
+   "rang": 53,
+   "punten": 3424,
+   "naam": "Arko Iii",
+   "nakomelingen": [
+    {
+     "fei_id": "105MK26",
+     "naam": "Arkuga",
+     "m": "Beluga",
+     "mv": "Heartbreaker",
+     "stamboek": "AES",
+     "jaar": 2011,
+     "punten": 642
+    },
+    {
+     "fei_id": "106TH54",
+     "naam": "Tipperary",
+     "m": "Toscane De Champloue",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 625
+    },
+    {
+     "fei_id": "106SG80",
+     "naam": "Anton",
+     "m": "Winnipeg",
+     "mv": "Quintero Z",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 504
+    },
+    {
+     "fei_id": "105TR40",
+     "naam": "Caprice D'Elle",
+     "m": "Girouette D'Elle",
+     "mv": "Papillon Rouge",
+     "stamboek": "SF",
+     "jaar": 2012,
+     "punten": 320
+    }
+   ]
   },
   {
    "rang": 54,
-   "naam": "1025 106Gn54 Do It Easy Fleur De Lisle Laeken Sf",
-   "punten": 2013
+   "punten": 3403,
+   "naam": "Carambole",
+   "nakomelingen": [
+    {
+     "fei_id": "108BN40",
+     "naam": "Her Game Ball Bg",
+     "m": "Belle Vicomtesse",
+     "mv": "Burggraaf Nv",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 944
+    },
+    {
+     "fei_id": "108TV31",
+     "naam": "Crislin Van Den Bosrand Z Ikarla Van Den Bosrand",
+     "m": "Nabab De Reve",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 530
+    },
+    {
+     "fei_id": "108NJ28",
+     "naam": "Caramel Blue Ps",
+     "m": "Messacenta",
+     "mv": "Messenger",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 525
+    },
+    {
+     "fei_id": "106HE58",
+     "naam": "Eic Quantum Robin V",
+     "m": "Stakkonita Z",
+     "mv": "Stakkato",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 374
+    }
+   ]
+  },
+  {
+   "rang": 55,
+   "punten": 3388,
+   "naam": "L’Arc De Triomphe",
+   "nakomelingen": [
+    {
+     "fei_id": "106VS09",
+     "naam": "L'Arc En Ciel Z",
+     "m": "Z Resia",
+     "mv": "San Remo",
+     "stamboek": "ZANG",
+     "jaar": 2013,
+     "punten": 630
+    },
+    {
+     "fei_id": "108BJ71",
+     "naam": "Glamour Du Chanu",
+     "m": "Jadechanu",
+     "mv": "Papillon Rouge*Normandie",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 495
+    },
+    {
+     "fei_id": "105YN30",
+     "naam": "Cash Du Pratel",
+     "m": "Quina De Coquerie",
+     "mv": "Feofar De Rhodes",
+     "stamboek": "SF",
+     "jaar": 2012,
+     "punten": 485
+    },
+    {
+     "fei_id": "108CS53",
+     "naam": "Leopard Des Joanins Z",
+     "m": "Telysette",
+     "mv": "Quick Star",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 330
+    },
+    {
+     "fei_id": "107PX05",
+     "naam": "Elixir De Hus",
+     "m": "France De Hus",
+     "mv": "Chapultepec",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 310
+    }
+   ]
   },
   {
    "rang": 56,
-   "naam": "1014 107Gk96 Ideaal Es Renata Conway Kwpn",
-   "punten": 2013
+   "punten": 3215,
+   "naam": "Catoki",
+   "nakomelingen": [
+    {
+     "fei_id": "106LH33",
+     "naam": "Novak De Kalvarie",
+     "m": "Inka Van'T Roosakker",
+     "mv": "Calvaro",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 583
+    },
+    {
+     "fei_id": "105GG76",
+     "naam": "Luigi D'Eclipse",
+     "m": "Eluna D'Eclipse",
+     "mv": "Calato",
+     "stamboek": "BWP",
+     "jaar": 2011,
+     "punten": 503
+    },
+    {
+     "fei_id": "106SE96",
+     "naam": "Ermitage Kalone",
+     "m": "Bellaventure Kalone",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 470
+    },
+    {
+     "fei_id": "107CC03",
+     "naam": "Mtm Can Talk To Me",
+     "m": "Ocarina",
+     "mv": "Acorado",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 370
+    },
+    {
+     "fei_id": "106FZ53",
+     "naam": "Coquelicot Vh Heuvelland Zcybelle V'T Heuvelland Z",
+     "m": "Cassini Ii",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2012,
+     "punten": 310
+    }
+   ]
   },
   {
    "rang": 57,
-   "naam": "1009 107Ni20 Cody 139 Bouncy Quidam De Revel Holst",
-   "punten": 2015
+   "punten": 3183,
+   "naam": "Zazu",
+   "nakomelingen": [
+    {
+     "fei_id": "106YD77",
+     "naam": "High Star Hero",
+     "m": "Darjina Hero Z",
+     "mv": "Darco",
+     "stamboek": "SBS",
+     "jaar": 2013,
+     "punten": 1225
+    },
+    {
+     "fei_id": "106PZ86",
+     "naam": "Odina Van Klapscheut",
+     "m": "Kiliana Van Klapscheut",
+     "mv": "Landor S",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 875
+    },
+    {
+     "fei_id": "106UD45",
+     "naam": "Pixel-K Van'T Kattenheye",
+     "m": "Florence V/D Donkhoeve",
+     "mv": "Chin Chin",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 490
+    },
+    {
+     "fei_id": "107LN91",
+     "naam": "Parise Van Den Dael",
+     "m": "Larise Van Spieringenberg For Passion D Ive Z",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 305
+    },
+    {
+     "fei_id": "107DP77",
+     "naam": "Glondon Di San Giovanni",
+     "m": "Dora Di San Giovanni",
+     "mv": "Cardento",
+     "stamboek": "MASAF",
+     "jaar": 2016,
+     "punten": 438
+    },
+    {
+     "fei_id": "107QM01",
+     "naam": "Candro Ps",
+     "m": "Santuria",
+     "mv": "Sandro Boy",
+     "stamboek": "OLDBG",
+     "jaar": 2014,
+     "punten": 355
+    },
+    {
+     "fei_id": "108QM83",
+     "naam": "Mayfair",
+     "m": "Money Penny",
+     "mv": "Cardento 933",
+     "stamboek": "SWB",
+     "jaar": 2016,
+     "punten": 343
+    },
+    {
+     "fei_id": "108LC56",
+     "naam": "Lovely Stassi Ps",
+     "m": "Stakkatisa Ps",
+     "mv": "Stakkatol",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 328
+    }
+   ]
   },
   {
-   "rang": 58,
-   "naam": "1000 107Rw91 Karonia.L Laronia-L G-Ramiro Z Kwpn",
-   "punten": 2015
+   "rang": 59,
+   "punten": 3008,
+   "naam": "Stakkato",
+   "nakomelingen": [
+    {
+     "fei_id": "106RZ94",
+     "naam": "Sternmarke 3",
+     "m": "Enjoy",
+     "mv": "Escudo I",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 688
+    },
+    {
+     "fei_id": "106EH06",
+     "naam": "My Jewel'S Magic Touch",
+     "m": "A-Jewel'S Touch",
+     "mv": "Dominard",
+     "stamboek": "BWP",
+     "jaar": 2012,
+     "punten": 638
+    },
+    {
+     "fei_id": "108NT86",
+     "naam": "Starbucks 27",
+     "m": "Dove",
+     "mv": "Colman",
+     "stamboek": "HOLST",
+     "jaar": 2016,
+     "punten": 578
+    }
+   ]
+  },
+  {
+   "rang": 60,
+   "punten": 2983,
+   "naam": "Upsilon",
+   "nakomelingen": [
+    {
+     "fei_id": "107HS73",
+     "naam": "Farino Du Guinefort",
+     "m": "Jolie Comme Elle",
+     "mv": "Arpege Pierreville",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 1163
+    },
+    {
+     "fei_id": "107JI48",
+     "naam": "Gandor Du Fief",
+     "m": "Quirlie Du Fief",
+     "mv": "Corland",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 555
+    },
+    {
+     "fei_id": "107HT21",
+     "naam": "Forban De Beliard",
+     "m": "Royce De Kreisker",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 415
+    },
+    {
+     "fei_id": "107CH73",
+     "naam": "Espri Du Figuier Aa",
+     "m": "Pomone Du Figuier",
+     "mv": "Ryon D'Anzex",
+     "stamboek": "AA",
+     "jaar": 2014,
+     "punten": 380
+    }
+   ]
+  },
+  {
+   "rang": 61,
+   "punten": 2967,
+   "naam": "Comilfo Plus Z",
+   "nakomelingen": [
+    {
+     "fei_id": "106IB26",
+     "naam": "Landon De Nyze",
+     "m": "Indigo Van De Meulenberg Quadrillo",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2013,
+     "punten": 1327
+    },
+    {
+     "fei_id": "108NA38",
+     "naam": "Clarimo",
+     "m": "Pianigra",
+     "mv": "Polydor",
+     "stamboek": "ZANG",
+     "jaar": 2017,
+     "punten": 488
+    },
+    {
+     "fei_id": "108BL98",
+     "naam": "Hesperide Du Breuil",
+     "m": "Austine D'Amfer",
+     "mv": "Hickstead",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 360
+    }
+   ]
   },
   {
    "rang": 62,
-   "naam": "985 105Ng67 Ginger-Blue Royal Rose Royal Bravour Kwpn",
-   "punten": 2011
+   "punten": 2952,
+   "naam": "Ogrion Des Champs",
+   "nakomelingen": [
+    {
+     "fei_id": "107HD84",
+     "naam": "Fusario D'Boissailles",
+     "m": "Ciara",
+     "mv": "Calido",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 380
+    },
+    {
+     "fei_id": "107VN27",
+     "naam": "Filou Moussardiere",
+     "m": "Rumba De La Roque",
+     "mv": "Limbo",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 375
+    },
+    {
+     "fei_id": "107MV27",
+     "naam": "Fontaineblau Manciais",
+     "m": "Mifrane Manciaise",
+     "mv": "Power Light",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 344
+    }
+   ]
   },
   {
    "rang": 63,
-   "naam": "984 105Jj47 Tornado Vs Viva Vs Contender Holst",
-   "punten": 2011
+   "punten": 2903,
+   "naam": "Casalito",
+   "nakomelingen": [
+    {
+     "fei_id": "105XB45",
+     "naam": "Coolio 42",
+     "m": "Anka Viii",
+     "mv": "Quidam De Revel",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 785
+    },
+    {
+     "fei_id": "106VG30",
+     "naam": "Casal Dorato",
+     "m": "Elsa Di Villa Emilia",
+     "mv": "Tamino Di Villa Emilia",
+     "stamboek": "MASAF",
+     "jaar": 2015,
+     "punten": 375
+    },
+    {
+     "fei_id": "106OX84",
+     "naam": "Chicharito 11",
+     "m": "Banu",
+     "mv": "Quo Vados",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 310
+    },
+    {
+     "fei_id": "107CQ92",
+     "naam": "Claus 68",
+     "m": "California",
+     "mv": "Cosido",
+     "stamboek": "HOLST",
+     "jaar": 2014,
+     "punten": 310
+    },
+    {
+     "fei_id": "108JG07",
+     "naam": "Burgis Classina",
+     "m": "Happiness",
+     "mv": "Clarimo",
+     "stamboek": "DSP (BAVAR)",
+     "jaar": 2015,
+     "punten": 283
+    }
+   ]
   },
   {
    "rang": 64,
-   "naam": "978 107Or27 Gangster Ww Korsika Kannan Os",
-   "punten": 2016
+   "punten": 2878,
+   "naam": "Van Gogh",
+   "nakomelingen": [
+    {
+     "fei_id": "106RZ81",
+     "naam": "Happyness",
+     "m": "Siejanea",
+     "mv": "Clinton",
+     "stamboek": "KWPN",
+     "jaar": 2012,
+     "punten": 545
+    },
+    {
+     "fei_id": "108FC12",
+     "naam": "Viki Van Gogh",
+     "m": "Vatinka",
+     "mv": "Now Or Never M",
+     "stamboek": "HANN",
+     "jaar": 2017,
+     "punten": 453
+    },
+    {
+     "fei_id": "107JQ47",
+     "naam": "Karius",
+     "m": "Oriental",
+     "mv": "Drossan",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 404
+    },
+    {
+     "fei_id": "107ZU59",
+     "naam": "La Gupardie",
+     "m": "Gupardie.2",
+     "mv": "Carrera Vdl",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 370
+    },
+    {
+     "fei_id": "106VS97",
+     "naam": "Valeska Z",
+     "m": "Baloudina",
+     "mv": "Balou Du Rouet",
+     "stamboek": "ZANG",
+     "jaar": 2012,
+     "punten": 365
+    }
+   ]
+  },
+  {
+   "rang": 65,
+   "punten": 2751,
+   "naam": "Grand Slam",
+   "nakomelingen": [
+    {
+     "fei_id": "107OR27",
+     "naam": "Gangster Ww",
+     "m": "Korsika",
+     "mv": "Kannan",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 978
+    },
+    {
+     "fei_id": "107PB72",
+     "naam": "Lorona",
+     "m": "Extrema",
+     "mv": "Amadeus",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 603
+    },
+    {
+     "fei_id": "107YO81",
+     "naam": "Lyandro Mdb",
+     "m": "Shariena",
+     "mv": "Ahorn",
+     "stamboek": "KWPN",
+     "jaar": 2016,
+     "punten": 309
+    }
+   ]
   },
   {
    "rang": 66,
-   "naam": "970 107Wz21 Iron Dames Kaleni Jo Leni-Jo Indoctro Zang",
-   "punten": 2016
+   "punten": 2740,
+   "naam": "Obos Quality 004",
+   "nakomelingen": [
+    {
+     "fei_id": "108BR10",
+     "naam": "My Clementine",
+     "m": "Quick Star",
+     "mv": "Kashmir Van Schuttershof",
+     "stamboek": "ISH",
+     "jaar": 2015,
+     "punten": 1161
+    },
+    {
+     "fei_id": "107AU23",
+     "naam": "Bandit",
+     "m": "Rockmount Sineen",
+     "mv": "Cruisings Micky Finn",
+     "stamboek": "ISH",
+     "jaar": 2015,
+     "punten": 710
+    },
+    {
+     "fei_id": "106PO53",
+     "naam": "Kinmar Quality Hero",
+     "m": "Magician Hero",
+     "mv": "Moujik De Sohan",
+     "stamboek": "ISH",
+     "jaar": 2013,
+     "punten": 419
+    }
+   ]
+  },
+  {
+   "rang": 67,
+   "punten": 2698,
+   "naam": "Big Star",
+   "nakomelingen": [
+    {
+     "fei_id": "107GI90",
+     "naam": "Xixo Borgia",
+     "m": "Santuria",
+     "mv": "Sandro Boy",
+     "stamboek": "OS",
+     "jaar": 2015,
+     "punten": 922
+    },
+    {
+     "fei_id": "107KC96",
+     "naam": "Wild Star Hf",
+     "m": "Wild Rose",
+     "mv": "Oklund",
+     "stamboek": "AES",
+     "jaar": 2016,
+     "punten": 528
+    }
+   ]
+  },
+  {
+   "rang": 68,
+   "punten": 2680,
+   "naam": "Connor 48",
+   "nakomelingen": [
+    {
+     "fei_id": "106JB17",
+     "naam": "Conner Jei",
+     "m": "Verona S",
+     "mv": "Cosimo",
+     "stamboek": "HOLST",
+     "jaar": 2011,
+     "punten": 1033
+    },
+    {
+     "fei_id": "106OF31",
+     "naam": "Corsica X",
+     "m": "Tiamo",
+     "mv": "Corofino Ii",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 605
+    },
+    {
+     "fei_id": "107HQ40",
+     "naam": "Captain Conner",
+     "m": "Parlanda",
+     "mv": "Acobat I",
+     "stamboek": "HOLST",
+     "jaar": 2013,
+     "punten": 345
+    }
+   ]
   },
   {
    "rang": 69,
-   "naam": "963 106Hz81 Gradje O Pamora O Voltaire Kwpn",
-   "punten": 2011
+   "punten": 2632,
+   "naam": "Zandor",
+   "nakomelingen": [
+    {
+     "fei_id": "106HF61",
+     "naam": "Caracole De La Roque",
+     "m": "Pocahontas D'Amaury",
+     "mv": "Kannan*Gfe",
+     "stamboek": "SF",
+     "jaar": 2012,
+     "punten": 786
+    },
+    {
+     "fei_id": "108QM60",
+     "naam": "Facundo De La Nutria",
+     "m": "O'Haras De La Nutria",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2015,
+     "punten": 290
+    }
+   ]
+  },
+  {
+   "rang": 70,
+   "punten": 2625,
+   "naam": "Marius Claudius",
+   "nakomelingen": [
+    {
+     "fei_id": "106XI00",
+     "naam": "Itchcock Des Dames",
+     "m": "Unieme Des Dames",
+     "mv": "Calvaro F.C.",
+     "stamboek": "SBS",
+     "jaar": 2014,
+     "punten": 1472
+    },
+    {
+     "fei_id": "106QD72",
+     "naam": "Obama De La Liniere",
+     "m": "Eefke Van 'T Zoggehof",
+     "mv": "Golden Hawk",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 913
+    }
+   ]
   },
   {
    "rang": 71,
-   "naam": "961 107Gq70 Casual Dv Z Just Me D Cicero Z Van Paemel Zang",
-   "punten": 2015
+   "punten": 2623,
+   "naam": "Cooper Van De Heffinck",
+   "nakomelingen": [
+    {
+     "fei_id": "104SN26",
+     "naam": "Hello Jefferson",
+     "m": "Hovis",
+     "mv": "Irco Mena",
+     "stamboek": "BWP",
+     "jaar": 2009,
+     "punten": 1146
+    },
+    {
+     "fei_id": "105EC16",
+     "naam": "Igor Van De Wittemoere",
+     "m": "Dahlia Vd Heffinck",
+     "mv": "Orlando",
+     "stamboek": "BWP",
+     "jaar": 2008,
+     "punten": 655
+    },
+    {
+     "fei_id": "107UK45",
+     "naam": "Nouvelle V.H. Veldhof",
+     "m": "Chanell-N",
+     "mv": "Calido I",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 285
+    }
+   ]
   },
   {
    "rang": 72,
-   "naam": "960 107Jp26 Chacareno Ps Casarena Calvaro F.C. Os",
-   "punten": 2015
+   "punten": 2564,
+   "naam": "Cornet Du Lys",
+   "nakomelingen": [
+    {
+     "fei_id": "107UV74",
+     "naam": "Iron Dames Combella",
+     "m": "San Jorge Rb Bella Doctra",
+     "mv": "Indoctro",
+     "stamboek": "AAFE",
+     "jaar": 2014,
+     "punten": 1046
+    },
+    {
+     "fei_id": "108IK04",
+     "naam": "Cordiamo",
+     "m": "Condiama",
+     "mv": "Conthargos",
+     "stamboek": "OS",
+     "jaar": 2016,
+     "punten": 335
+    }
+   ]
   },
   {
    "rang": 73,
-   "naam": "957 105Uc50 Equine America Harwich Vdl Alba Vdl Darco Kwpn",
-   "punten": 2012
+   "punten": 2511,
+   "naam": "Tobago Z",
+   "nakomelingen": [
+    {
+     "fei_id": "106TW20",
+     "naam": "Otello De Guldenboom",
+     "m": "Caretina",
+     "mv": "Caretino",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 1751
+    },
+    {
+     "fei_id": "107LB10",
+     "naam": "Orak D'Hamwyck T&L",
+     "m": "Kamira D'Hamwyck",
+     "mv": "Toulon",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 485
+    }
+   ]
   },
   {
    "rang": 74,
-   "naam": "944 108Bn40 Her Game Ball Bg Belle Vicomtesse Burggraaf Nv Kwpn",
-   "punten": 2012
+   "punten": 2502,
+   "naam": "Kapitol D’Argonne",
+   "nakomelingen": [
+    {
+     "fei_id": "106HT63",
+     "naam": "De L'Oiseliere",
+     "m": "Miss Flight",
+     "mv": "Oberon Du Moulin",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 915
+    },
+    {
+     "fei_id": "107PQ74",
+     "naam": "Genial De B'Neville",
+     "m": "Nuance De B'Neville",
+     "mv": "Talent Platiere",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 822
+    },
+    {
+     "fei_id": "107OO38",
+     "naam": "Knock Out",
+     "m": "Kalinka De Vaudival",
+     "mv": "Quouglof Rouge",
+     "stamboek": "SCSL",
+     "jaar": 2015,
+     "punten": 360
+    }
+   ]
   },
   {
    "rang": 75,
-   "naam": "943 107Kn24 Chelsea 179 Laudana Laudabilis Oldbg",
-   "punten": 2015
+   "punten": 2494,
+   "naam": "Denzel Vt Meulenhof",
+   "nakomelingen": [
+    {
+     "fei_id": "106DE41",
+     "naam": "Ipsthar",
+     "m": "Vestha",
+     "mv": "Farmer",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 625
+    },
+    {
+     "fei_id": "107UG54",
+     "naam": "Rock'N Roll Mxl",
+     "m": "Olivia Mxl",
+     "mv": "Elvis Ter Putte",
+     "stamboek": "BWP",
+     "jaar": 2017,
+     "punten": 548
+    },
+    {
+     "fei_id": "106GE15",
+     "naam": "Nixon Van 'T Meulenhof",
+     "m": "Carthina Z V'T Ruytershof Carthago",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2013,
+     "punten": 456
+    }
+   ]
   },
   {
    "rang": 76,
-   "naam": "935 107Bf91 Chuck Marienshof Z Mamzelle Vh Marienshof Emerald Zang",
-   "punten": 2015
+   "punten": 2483,
+   "naam": "Cador 5",
+   "nakomelingen": [
+    {
+     "fei_id": "107KN24",
+     "naam": "Chelsea 179",
+     "m": "Laudana",
+     "mv": "Laudabilis",
+     "stamboek": "OLDBG",
+     "jaar": 2015,
+     "punten": 943
+    },
+    {
+     "fei_id": "106YI20",
+     "naam": "Champion League",
+     "m": "Charisma",
+     "mv": "Contendro I",
+     "stamboek": "HANN",
+     "jaar": 2013,
+     "punten": 755
+    },
+    {
+     "fei_id": "107ZB45",
+     "naam": "Crazy Friend",
+     "m": "Laponia",
+     "mv": "Lordanos",
+     "stamboek": "HANN",
+     "jaar": 2013,
+     "punten": 335
+    }
+   ]
+  },
+  {
+   "rang": 77,
+   "punten": 2477,
+   "naam": "Quality Time",
+   "nakomelingen": [
+    {
+     "fei_id": "106XH83",
+     "naam": "Quirinus 27",
+     "m": "Baloubueska",
+     "mv": "Balou Du Rouet",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 837
+    },
+    {
+     "fei_id": "106BH73",
+     "naam": "Wathnan Issem",
+     "m": "Elle",
+     "mv": "Clinton",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 673
+    },
+    {
+     "fei_id": "107GV39",
+     "naam": "Galaxy Hm",
+     "m": "Cleopatra",
+     "mv": "Crawford",
+     "stamboek": "KWPN",
+     "jaar": 2011,
+     "punten": 390
+    }
+   ]
   },
   {
    "rang": 78,
-   "naam": "922 107Gi90 Xixo Borgia Santuria Sandro Boy Os",
-   "punten": 2015
+   "punten": 2464,
+   "naam": "Jarnac",
+   "nakomelingen": [
+    {
+     "fei_id": "107GF73",
+     "naam": "Donatello D'Auge",
+     "m": "Tequila D'Auge",
+     "mv": "Hello Pierville",
+     "stamboek": "SF",
+     "jaar": 2013,
+     "punten": 1378
+    },
+    {
+     "fei_id": "107HB16",
+     "naam": "Easy Up De Grandry",
+     "m": "Qelverdie Du Temple",
+     "mv": "For Pleasure",
+     "stamboek": "SF",
+     "jaar": 2014,
+     "punten": 725
+    }
+   ]
   },
   {
    "rang": 79,
-   "naam": "920 107Gq71 Primo Dv Ikita Vh Dingeshof Heartbreaker Bwp",
-   "punten": 2015
+   "punten": 2454,
+   "naam": "Colman",
+   "nakomelingen": [
+    {
+     "fei_id": "108AU32",
+     "naam": "Lt Holst Freda",
+     "m": "Lt Holst Andrea",
+     "mv": "Casall",
+     "stamboek": "NZWB",
+     "jaar": 2014,
+     "punten": 886
+    },
+    {
+     "fei_id": "108TK69",
+     "naam": "Tulara Wat Colblensky",
+     "m": "Tulara Cornetto",
+     "mv": "Cornet Obolensky",
+     "stamboek": "AWHA",
+     "jaar": 2014,
+     "punten": 354
+    }
+   ]
+  },
+  {
+   "rang": 80,
+   "punten": 2400,
+   "naam": "Le Blue Diamond V'T Ruytershof",
+   "nakomelingen": [
+    {
+     "fei_id": "107CX53",
+     "naam": "Panter Jvh",
+     "m": "Caprice",
+     "mv": "Toulon",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 776
+    },
+    {
+     "fei_id": "107YF09",
+     "naam": "Lotti Blue Z",
+     "m": "Grace",
+     "mv": "Wandor Van De Mispelaere",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 565
+    },
+    {
+     "fei_id": "107NI83",
+     "naam": "Qmusic-K Van 'T Kattenheye Melodie-K Van 'T Kattenheye Cornet Obolensky",
+     "m": "Bwp",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 554
+    },
+    {
+     "fei_id": "107JC53",
+     "naam": "Polonis L",
+     "m": "Idyllis L",
+     "mv": "Andiamo",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 420
+    }
+   ]
   },
   {
    "rang": 81,
-   "naam": "918 107Kv61 Esi Rocky Clonaslea For Pleasure Ish",
-   "punten": 2015
+   "punten": 2396,
+   "naam": "By Cera D'Ick",
+   "nakomelingen": [
+    {
+     "fei_id": "107ZJ34",
+     "naam": "Grande Dame Dk",
+     "m": "Cool Girl D'Ick",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 593
+    },
+    {
+     "fei_id": "107KM91",
+     "naam": "H&M Que Sera",
+     "m": "Nananas Van De Moerhoeve Diamant De Semilly",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2016,
+     "punten": 510
+    },
+    {
+     "fei_id": "107EM00",
+     "naam": "Good Girl Dk",
+     "m": "Cool Girl D'Ick",
+     "mv": "Kannan",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 413
+    },
+    {
+     "fei_id": "107TY12",
+     "naam": "Jyrado Vh Bovenhoekshof Radetsky Chin V/H Bovenhoeksho Baloubet Du Rouet",
+     "m": "Sbs",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2015,
+     "punten": 390
+    }
+   ]
   },
   {
    "rang": 82,
-   "naam": "917 106Wf90 Urville Z Catlin Z Crown Z Zang",
-   "punten": 2013
+   "punten": 2383,
+   "naam": "Andiamo Semilly",
+   "nakomelingen": [
+    {
+     "fei_id": "108PX95",
+     "naam": "Gadget Mouche",
+     "m": "Colombe Du Chanu Z",
+     "mv": "Consul Dl Vie Z",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 890
+    },
+    {
+     "fei_id": "108DJ67",
+     "naam": "Nike Van Het Singraven",
+     "m": "Sudith",
+     "mv": "Kwpn",
+     "stamboek": null,
+     "jaar": 2018,
+     "punten": 508
+    },
+    {
+     "fei_id": "108YL50",
+     "naam": "Happy Landais",
+     "m": "Venus Landaise",
+     "mv": "Helios De La Cour Ii",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 320
+    },
+    {
+     "fei_id": "108BQ14",
+     "naam": "Harley De La Cense",
+     "m": "Twenty Clary",
+     "mv": "Calvaro F.C.",
+     "stamboek": "SF",
+     "jaar": 2017,
+     "punten": 305
+    }
+   ]
   },
   {
    "rang": 83,
-   "naam": "915 106Ht63 De L'Oiseliere Miss Flight Oberon Du Moulin Sf",
-   "punten": 2013
+   "punten": 2301,
+   "naam": "President",
+   "nakomelingen": [
+    {
+     "fei_id": "107IC49",
+     "naam": "Gatsby Du Tillard",
+     "m": "Vega Star Du Tillard",
+     "mv": "Diamant De Semilly",
+     "stamboek": "SF",
+     "jaar": 2016,
+     "punten": 1305
+    },
+    {
+     "fei_id": "106SN39",
+     "naam": "Napoli Vh Nederassenthof Quincy Vh Molenhof Z",
+     "m": "Quasimodo Z",
+     "mv": "Bwp",
+     "stamboek": null,
+     "jaar": 2013,
+     "punten": 596
+    }
+   ]
+  },
+  {
+   "rang": 84,
+   "punten": 2262,
+   "naam": "Echo Van T Spieveld",
+   "nakomelingen": [
+    {
+     "fei_id": "106TM69",
+     "naam": "Pedro Van De Barlebuis",
+     "m": "Aquita Van'T Beukenhof",
+     "mv": "Bioagrico Ohio Vd Padenbo",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 502
+    },
+    {
+     "fei_id": "107PX01",
+     "naam": "Origi Vd Vosberg",
+     "m": "Anoeska Vd Ruitershoeve",
+     "mv": "Clinton",
+     "stamboek": "BWP",
+     "jaar": 2014,
+     "punten": 436
+    },
+    {
+     "fei_id": "107QZ95",
+     "naam": "Elano De Laubry Z",
+     "m": "Peurdy Royal",
+     "mv": "Prince Royal",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 396
+    },
+    {
+     "fei_id": "107HD52",
+     "naam": "Eddie G Z",
+     "m": "Dekla G",
+     "mv": "Jodokus",
+     "stamboek": "ZANG",
+     "jaar": 2016,
+     "punten": 383
+    }
+   ]
   },
   {
    "rang": 85,
-   "naam": "913 106Qd72 Obama De La Liniere Eefke Van 'T Zoggehof Golden Hawk Bwp",
-   "punten": 2014
+   "punten": 2251,
+   "naam": "Ukato",
+   "nakomelingen": [
+    {
+     "fei_id": "107GK96",
+     "naam": "Ideaal Es",
+     "m": "Renata",
+     "mv": "Conway",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 1014
+    },
+    {
+     "fei_id": "106WF90",
+     "naam": "Urville Z",
+     "m": "Catlin Z",
+     "mv": "Crown Z",
+     "stamboek": "ZANG",
+     "jaar": 2013,
+     "punten": 917
+    }
+   ]
+  },
+  {
+   "rang": 86,
+   "punten": 2239,
+   "naam": "Presley Boy",
+   "nakomelingen": [
+    {
+     "fei_id": "105XF87",
+     "naam": "Le Coultre De Muze",
+     "m": "Geneve De Muze",
+     "mv": "Vigo D'Arsouilles Stx",
+     "stamboek": "BWP",
+     "jaar": 2011,
+     "punten": 895
+    },
+    {
+     "fei_id": "107KM08",
+     "naam": "Playboy Jt Z",
+     "m": "Prada Jt Z",
+     "mv": "Plot Blue",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 659
+    }
+   ]
   },
   {
    "rang": 87,
-   "naam": "911 107Io21 Out Of The Blue Scf Casa Blanca La Silla San Patrignano Cassini Bwp",
-   "punten": 2014
+   "punten": 2230,
+   "naam": "Don'T Touch Tiji Hero",
+   "nakomelingen": [
+    {
+     "fei_id": "107UG98",
+     "naam": "Qiara De Kalvarie",
+     "m": "Zinka De Kalvarie Z",
+     "mv": "Zandor Z",
+     "stamboek": "BWP",
+     "jaar": 2016,
+     "punten": 420
+    },
+    {
+     "fei_id": "107BM14",
+     "naam": "Moneypenny",
+     "m": "Kanda Duti",
+     "mv": "For Pleasure",
+     "stamboek": "CDE",
+     "jaar": 2015,
+     "punten": 388
+    },
+    {
+     "fei_id": "107CS32",
+     "naam": "Dourkhan Hero Z",
+     "m": "Zinka De Kalvarie Z",
+     "mv": "Zandor",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 360
+    }
+   ]
   },
   {
    "rang": 88,
-   "naam": "902 106Li27 Eddy Blue Chanita Chacco-Blue Os",
-   "punten": 2012
+   "punten": 2188,
+   "naam": "Jenson Van'T Meulenhof",
+   "nakomelingen": [
+    {
+     "fei_id": "107CH88",
+     "naam": "Phelina De Septon",
+     "m": "Happy End B",
+     "mv": "Landor S",
+     "stamboek": "BWP",
+     "jaar": 2015,
+     "punten": 860
+    },
+    {
+     "fei_id": "105YB65",
+     "naam": "No-Comment De Septon",
+     "m": "Gina Rubin De Septon",
+     "mv": "Couleur Rubin",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 315
+    }
+   ]
+  },
+  {
+   "rang": 89,
+   "punten": 2180,
+   "naam": "Zinedine",
+   "nakomelingen": [
+    {
+     "fei_id": "107KC83",
+     "naam": "Wathnan Zasou Vom Claashof",
+     "m": "Leika",
+     "mv": "Lord Z",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 855
+    },
+    {
+     "fei_id": "106KC31",
+     "naam": "Zidane 7",
+     "m": "Quiana",
+     "mv": "Quintender",
+     "stamboek": "HANN",
+     "jaar": 2014,
+     "punten": 295
+    }
+   ]
   },
   {
    "rang": 90,
-   "naam": "895 105Xf87 Le Coultre De Muze Geneve De Muze Vigo D'Arsouilles Stx Bwp",
-   "punten": 2011
+   "punten": 2149,
+   "naam": "Diablo Blanco",
+   "nakomelingen": [
+    {
+     "fei_id": "108GJ83",
+     "naam": "Chatolinue Ps",
+     "m": "Stanezza",
+     "mv": "Stakkatol",
+     "stamboek": "OS",
+     "jaar": 2013,
+     "punten": 885
+    },
+    {
+     "fei_id": "106ZV38",
+     "naam": "Chakkalou Ps",
+     "m": "Staklana",
+     "mv": "Stakkatol",
+     "stamboek": "OS",
+     "jaar": 2014,
+     "punten": 608
+    },
+    {
+     "fei_id": "107IV15",
+     "naam": "Chalou'S Love Ps",
+     "m": "Gambella",
+     "mv": "Conterno-Grande",
+     "stamboek": "OS",
+     "jaar": 2012,
+     "punten": 581
+    }
+   ]
   },
   {
    "rang": 91,
-   "naam": "890 107Ce20 Charly Heart Fearless Heart Heart-Ache Bs Nwb",
-   "punten": 2016
+   "punten": 2148,
+   "naam": "Dieu Merci Van T & L",
+   "nakomelingen": [
+    {
+     "fei_id": "106PQ69",
+     "naam": "Daido Van'T Ruytershof Z",
+     "m": "Butterfly Van'T Ruytershof Zbamako De Muze",
+     "mv": "Zang",
+     "stamboek": null,
+     "jaar": 2014,
+     "punten": 848
+    },
+    {
+     "fei_id": "107EP60",
+     "naam": "Diana Du Plevau Z",
+     "m": "Karmen Du Pleveau",
+     "mv": "Kashmir Van'T Schuttersho",
+     "stamboek": "ZANG",
+     "jaar": 2015,
+     "punten": 715
+    },
+    {
+     "fei_id": "106ZG08",
+     "naam": "Calasto Z",
+     "m": "Dajutha",
+     "mv": "Stakkato",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 355
+    }
+   ]
+  },
+  {
+   "rang": 93,
+   "punten": 2127,
+   "naam": "Baltic",
+   "nakomelingen": [
+    {
+     "fei_id": "106VP77",
+     "naam": "Romy Fz",
+     "m": "Roloma Vld",
+     "mv": "Indorado",
+     "stamboek": "MASAF",
+     "jaar": 2015,
+     "punten": 510
+    }
+   ]
   },
   {
    "rang": 94,
-   "naam": "886 108Au32 Lt Holst Freda Lt Holst Andrea Casall Nzwb",
-   "punten": 2014
+   "punten": 2124,
+   "naam": "Diaron",
+   "nakomelingen": [
+    {
+     "fei_id": "108NQ33",
+     "naam": "Diareno Blue Ps",
+     "m": "Os",
+     "mv": null,
+     "stamboek": null,
+     "jaar": 2017,
+     "punten": 673
+    },
+    {
+     "fei_id": "108PO71",
+     "naam": "Diakatisa",
+     "m": "Stakkatisa Ps",
+     "mv": "Stakkatol",
+     "stamboek": "OS",
+     "jaar": 2017,
+     "punten": 345
+    }
+   ]
   },
   {
    "rang": 95,
-   "naam": "885 108Mc60 Sea Coast Qarvaljo D'Or Fair Du Chemin Z Figo De Muze Bwp",
-   "punten": 2016
+   "punten": 2038,
+   "naam": "Cellestial",
+   "nakomelingen": [
+    {
+     "fei_id": "107FI41",
+     "naam": "Calizi",
+     "m": "Shakira",
+     "mv": "Stakkatol",
+     "stamboek": "DSP (BRAND)",
+     "jaar": 2013,
+     "punten": 530
+    },
+    {
+     "fei_id": "106CB50",
+     "naam": "Cellato",
+     "m": "Tina Xvi",
+     "mv": "Calato",
+     "stamboek": "HOLST",
+     "jaar": 2012,
+     "punten": 295
+    }
+   ]
+  },
+  {
+   "rang": 96,
+   "punten": 2010,
+   "naam": "Bisquet Balou C",
+   "nakomelingen": [
+    {
+     "fei_id": "106SW27",
+     "naam": "Bisquetta",
+     "m": "I-Squalls Esta Ioletta",
+     "mv": "Takashi Van Berkenbroek",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 766
+    },
+    {
+     "fei_id": "107VP76",
+     "naam": "Beau De Laubry Z",
+     "m": "Wabelle De Muze",
+     "mv": "Nabab De Reve",
+     "stamboek": "ZANG",
+     "jaar": 2013,
+     "punten": 558
+    },
+    {
+     "fei_id": "105ZI21",
+     "naam": "Sherlock",
+     "m": "Fuchsia Vd Donkhoeve",
+     "mv": "Malito De Reve",
+     "stamboek": "BWP",
+     "jaar": 2013,
+     "punten": 318
+    }
+   ]
   },
   {
    "rang": 97,
-   "naam": "883 106Np12 Hello Chadora Lady Nindora Nintender Os",
-   "punten": 2013
-  },
-  {
-   "rang": 98,
-   "naam": "875 106Pz86 Odina Van Klapscheut Kiliana Van Klapscheut Landor S Bwp",
-   "punten": 2014
+   "punten": 1994,
+   "naam": "Kassander Van 'T Roosakker",
+   "nakomelingen": [
+    {
+     "fei_id": "106FM55",
+     "naam": "Scoop De Septon Z",
+     "m": "Kageena Van T Hoogeinde",
+     "mv": "Echo Van T Spieveld",
+     "stamboek": "ZANG",
+     "jaar": 2014,
+     "punten": 1061
+    },
+    {
+     "fei_id": "107HY07",
+     "naam": "Kantibes",
+     "m": "Vantibes",
+     "mv": "Numero Uno",
+     "stamboek": "KWPN",
+     "jaar": 2015,
+     "punten": 285
+    }
+   ]
   },
   {
    "rang": 99,
-   "naam": "874 105Jj19 Grandorado Tn N.O.P. Charmique Carolus Ii Kwpn",
-   "punten": 2011
+   "punten": 1979,
+   "naam": "Air Jordan",
+   "nakomelingen": [
+    {
+     "fei_id": "106DO75",
+     "naam": "In The Air",
+     "m": "Selva",
+     "mv": "Indoctro",
+     "stamboek": "KWPN",
+     "jaar": 2013,
+     "punten": 858
+    },
+    {
+     "fei_id": "108GT02",
+     "naam": "Avianna",
+     "m": "Casileeta",
+     "mv": "Cassini Ii",
+     "stamboek": "DSP (ZWEIB)",
+     "jaar": 2015,
+     "punten": 290
+    },
+    {
+     "fei_id": "105DO23",
+     "naam": "Quintin",
+     "m": "Thamara",
+     "mv": "Gelha'S Vdl Emilion",
+     "stamboek": "KWPN",
+     "jaar": 2010,
+     "punten": 495
+    }
+   ]
   }
  ],
- "in_fokwijzer": {}
+ "in_fokwijzer": {
+  "nld003199204130": {
+   "rang": 1,
+   "punten": 38894,
+   "naam": "Kannan"
+  },
+  "comme-il-faut-5-2005": {
+   "rang": 3,
+   "punten": 26512,
+   "naam": "Comme Il Faut 5"
+  },
+  "diamant-de-semilly-1991": {
+   "rang": 4,
+   "punten": 22964,
+   "naam": "Diamant De Semilly"
+  },
+  "chacco-blue-1998": {
+   "rang": 5,
+   "punten": 21517,
+   "naam": "Chacco-Blue"
+  },
+  "toulon-1996": {
+   "rang": 6,
+   "punten": 15644,
+   "naam": "Toulon"
+  },
+  "bel002w00178884": {
+   "rang": 7,
+   "punten": 15139,
+   "naam": "Vigo D'Arsouilles"
+  },
+  "emerald-van-t-ruytershof-2004": {
+   "rang": 8,
+   "punten": 14070,
+   "naam": "Emerald Van 'T Ruytershof"
+  },
+  "mylord-carthago-2000": {
+   "rang": 9,
+   "punten": 12185,
+   "naam": "Mylord Carthago"
+  },
+  "casall-1999": {
+   "rang": 11,
+   "punten": 9222,
+   "naam": "Casall"
+  },
+  "casallco-2011": {
+   "rang": 12,
+   "punten": 8817,
+   "naam": "Casallco"
+  },
+  "cascadello-2009": {
+   "rang": 13,
+   "punten": 8809,
+   "naam": "Cascadello"
+  },
+  "eldorado-van-de-zeshoek-2004": {
+   "rang": 14,
+   "punten": 7729,
+   "naam": "Eldorado Vd Zeshoek"
+  },
+  "cicero-z-van-paemel-2000": {
+   "rang": 15,
+   "punten": 7356,
+   "naam": "Cicero Z Van Paemel"
+  },
+  "colestus-2006": {
+   "rang": 16,
+   "punten": 6954,
+   "naam": "Colestus"
+  },
+  "bamako-de-muze-2001": {
+   "rang": 17,
+   "punten": 6947,
+   "naam": "Bamako De Muze"
+  },
+  "balou-du-rouet-1999": {
+   "rang": 18,
+   "punten": 6945,
+   "naam": "Balou Du Rouet"
+  },
+  "conthargos-2004": {
+   "rang": 20,
+   "punten": 6723,
+   "naam": "Conthargos"
+  },
+  "stakkato-gold-2001": {
+   "rang": 21,
+   "punten": 6681,
+   "naam": "Stakkato Gold"
+  },
+  "056007000a40713": {
+   "rang": 22,
+   "punten": 6651,
+   "naam": "Aganix Du Seigneur"
+  },
+  "verdi": {
+   "rang": 23,
+   "punten": 6485,
+   "naam": "Verdi"
+  },
+  "chacoon-blue-2009": {
+   "rang": 24,
+   "punten": 6393,
+   "naam": "Chacoon Blue"
+  },
+  "baloubet-du-rouet-1989": {
+   "rang": 25,
+   "punten": 6302,
+   "naam": "Baloubet Du Rouet"
+  },
+  "for-pleasure-1986": {
+   "rang": 27,
+   "punten": 5904,
+   "naam": "For Pleasure"
+  },
+  "vagabond-de-la-pomme": {
+   "rang": 28,
+   "punten": 5863,
+   "naam": "Vagabond De La Pomme"
+  },
+  "mosito-van-het-hellehof-2012": {
+   "rang": 30,
+   "punten": 5721,
+   "naam": "Mosito Van Het Hellehof"
+  },
+  "action-breaker-2000": {
+   "rang": 31,
+   "punten": 5332,
+   "naam": "Action-Breaker"
+  },
+  "diarado-2005": {
+   "rang": 32,
+   "punten": 5289,
+   "naam": "Diarado"
+  },
+  "elvis-ter-putte-2004": {
+   "rang": 33,
+   "punten": 5227,
+   "naam": "Elvis Ter Putte"
+  },
+  "tangelo-van-de-zuuthoeve-1996": {
+   "rang": 35,
+   "punten": 5030,
+   "naam": "Tangelo Van De Zuuthoeve"
+  },
+  "vigo-cece-2009": {
+   "rang": 36,
+   "punten": 4923,
+   "naam": "Vigo Cece"
+  },
+  "nabab-de-reve-1990": {
+   "rang": 37,
+   "punten": 4814,
+   "naam": "Nabab De Reve"
+  },
+  "luidam-1993": {
+   "rang": 38,
+   "punten": 4725,
+   "naam": "Luidam"
+  },
+  "uriko-2007": {
+   "rang": 40,
+   "punten": 4573,
+   "naam": "Uriko"
+  },
+  "clarimo-2003": {
+   "rang": 41,
+   "punten": 4560,
+   "naam": "Clarimo"
+  },
+  "contendro-i-1997": {
+   "rang": 43,
+   "punten": 4207,
+   "naam": "Contendro I"
+  },
+  "plot-blue-1997": {
+   "rang": 44,
+   "punten": 4203,
+   "naam": "Plot Blue"
+  },
+  "christian-25-2006": {
+   "rang": 45,
+   "punten": 4071,
+   "naam": "Christian 25"
+  },
+  "hh-messenger-2007": {
+   "rang": 46,
+   "punten": 4014,
+   "naam": "Messenger"
+  },
+  "056002w00272677": {
+   "rang": 48,
+   "punten": 3791,
+   "naam": "I M Special De Muze"
+  },
+  "thunder-van-de-zuuthoeve-1996": {
+   "rang": 49,
+   "punten": 3723,
+   "naam": "Thunder Van De Zuuthoeve"
+  },
+  "056015z55706210": {
+   "rang": 50,
+   "punten": 3702,
+   "naam": "Dominator 2000 Z"
+  },
+  "quasimodo-z": {
+   "rang": 52,
+   "punten": 3452,
+   "naam": "Quasimodo Z"
+  },
+  "arko-iii-1994": {
+   "rang": 53,
+   "punten": 3424,
+   "naam": "Arko Iii"
+  },
+  "carambole": {
+   "rang": 54,
+   "punten": 3403,
+   "naam": "Carambole"
+  },
+  "catoki-1998": {
+   "rang": 56,
+   "punten": 3215,
+   "naam": "Catoki"
+  },
+  "stakkato-1993": {
+   "rang": 59,
+   "punten": 3008,
+   "naam": "Stakkato"
+  },
+  "276441410863509": {
+   "rang": 61,
+   "punten": 2967,
+   "naam": "Comilfo Plus Z"
+  },
+  "25000102064702h": {
+   "rang": 62,
+   "punten": 2952,
+   "naam": "Ogrion Des Champs"
+  },
+  "casalito-2009": {
+   "rang": 63,
+   "punten": 2903,
+   "naam": "Casalito"
+  },
+  "van-gogh-2002": {
+   "rang": 64,
+   "punten": 2878,
+   "naam": "Van Gogh"
+  },
+  "obos-quality-004": {
+   "rang": 66,
+   "punten": 2740,
+   "naam": "Obos Quality 004"
+  },
+  "nld003200312838": {
+   "rang": 67,
+   "punten": 2698,
+   "naam": "Big Star"
+  },
+  "zandor-z-1989": {
+   "rang": 69,
+   "punten": 2632,
+   "naam": "Zandor"
+  },
+  "marius-claudius-1994": {
+   "rang": 70,
+   "punten": 2625,
+   "naam": "Marius Claudius"
+  },
+  "cooper-van-de-heffinck-2004": {
+   "rang": 71,
+   "punten": 2623,
+   "naam": "Cooper Van De Heffinck"
+  },
+  "cornet-du-lys": {
+   "rang": 72,
+   "punten": 2564,
+   "naam": "Cornet Du Lys"
+  },
+  "056015z55725108": {
+   "rang": 73,
+   "punten": 2511,
+   "naam": "Tobago Z"
+  },
+  "jarnac-1997": {
+   "rang": 78,
+   "punten": 2464,
+   "naam": "Jarnac"
+  },
+  "colman-1996": {
+   "rang": 79,
+   "punten": 2454,
+   "naam": "Colman"
+  },
+  "by-cera-d-ick": {
+   "rang": 81,
+   "punten": 2396,
+   "naam": "By Cera D'Ick"
+  },
+  "andiamo-semilly-2010": {
+   "rang": 82,
+   "punten": 2383,
+   "naam": "Andiamo Semilly"
+  },
+  "president-1997": {
+   "rang": 83,
+   "punten": 2301,
+   "naam": "President"
+  },
+  "echo-van-t-spieveld-2004": {
+   "rang": 84,
+   "punten": 2262,
+   "naam": "Echo Van T Spieveld"
+  },
+  "ukato-2001": {
+   "rang": 85,
+   "punten": 2251,
+   "naam": "Ukato"
+  },
+  "presley-boy-1997": {
+   "rang": 86,
+   "punten": 2239,
+   "naam": "Presley Boy"
+  },
+  "sea-coast-don-t-touch-tiji-hero-2009": {
+   "rang": 87,
+   "punten": 2230,
+   "naam": "Don'T Touch Tiji Hero"
+  },
+  "056002w00293639": {
+   "rang": 88,
+   "punten": 2188,
+   "naam": "Jenson Van'T Meulenhof"
+  },
+  "zinedine-2004": {
+   "rang": 89,
+   "punten": 2180,
+   "naam": "Zinedine"
+  },
+  "chacco-lover-2008": {
+   "rang": 90,
+   "punten": 2149,
+   "naam": "Diablo Blanco"
+  },
+  "056007000d46334": {
+   "rang": 91,
+   "punten": 2148,
+   "naam": "Dieu Merci Van T & L"
+  },
+  "diaron-old-2012": {
+   "rang": 94,
+   "punten": 2124,
+   "naam": "Diaron"
+  },
+  "cellestial-2004": {
+   "rang": 95,
+   "punten": 2038,
+   "naam": "Cellestial"
+  },
+  "bisquet-balou-van-de-mispelaere-2005": {
+   "rang": 96,
+   "punten": 2010,
+   "naam": "Bisquet Balou C"
+  },
+  "056002w00296771": {
+   "rang": 97,
+   "punten": 1994,
+   "naam": "Kassander Van 'T Roosakker"
+  },
+  "air-jordan-z": {
+   "rang": 99,
+   "punten": 1979,
+   "naam": "Air Jordan"
+  }
+ }
 }
