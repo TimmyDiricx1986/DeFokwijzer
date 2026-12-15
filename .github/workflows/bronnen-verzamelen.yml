@@ -1,0 +1,42 @@
+# Verzamelt aanvullingen uit open en publieke bronnen (Wikidata, FEI, WBFSH) met .github/bronnen/verzamel.py.
+# Stuurt NIETS naar de website: het resultaat komt in de map proef/ op de branch waarop het draait.
+# Na nakijken kan het bestand ...-bronnen-aanvullen.json naar imports/ op de branch "imports";
+# de Action "Import naar De Fokwijzer" vult dan enkel lege velden aan (modus aanvullen).
+name: Bronnen verzamelen (proef)
+on:
+  push:
+    branches: [claude/bronnen-groen-oranje]
+    paths: [".github/bronnen/**", ".github/workflows/bronnen-verzamelen.yml"]
+  workflow_dispatch:
+    inputs:
+      fei:
+        description: "Aantal FEI-pagina's per run (10 s ertussen)"
+        default: "40"
+permissions:
+  contents: write
+concurrency:
+  group: fokwijzer-bronnen
+  cancel-in-progress: false
+jobs:
+  verzamelen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paardenlijst van de branch wachtrij
+        run: |
+          git fetch -q --depth 1 origin wachtrij
+          git show origin/wachtrij:wachtrij/paarden.json > /tmp/paarden.json
+      - run: pip install -q pypdf
+      - name: Verzamelen
+        env:
+          BOT_CONTACT: ${{ vars.BOT_CONTACT }}
+        run: python3 .github/bronnen/verzamel.py /tmp/paarden.json proef --fei "${{ github.event.inputs.fei || '40' }}"
+      - name: Resultaat op deze branch zetten
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proef
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Proef bronnen $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git push -q origin HEAD:${GITHUB_REF_NAME}
