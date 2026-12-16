@@ -1,0 +1,14 @@
+{
+  "frames": "/home/claude/frames-2026-12-16",
+  "scenes": [
+    {"id": "s1", "tekst": "De Fokwijzer is nu een app"},
+    {"id": "s2", "tekst": "Android: tik op 'Installeer de app'"},
+    {"id": "s3", "tekst": "iPhone: Deel › Zet op beginscherm"},
+    {"id": "s4", "tekst": "Eén tik en hij opent als app"},
+    {"id": "s5", "tekst": "Geen bereik? Bekeken paarden openen offline"}
+  ],
+  "eindbeeld": "marketing/2026-12-16/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-16/fokwijzer-reel-2026-12-16.mp4",
+  "deuntje": true
+}
