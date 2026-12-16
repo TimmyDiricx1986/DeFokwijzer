@@ -1453,6 +1453,7 @@ const SOORTEN={
  kosten:{g:"kosten",l:"Kosten",v:[["datum","Datum","date"],["categorie","Categorie","sel",{dekgeld:"Dekgeld",sperma:"Sperma en transport",dierenarts:"Dierenarts",pension:"Pension of stalling",hoefsmid:"Hoefsmid",voeding:"Voeding",andere:"Andere"}],["bedrag","Bedrag (€)","num"],["omschrijving","Omschrijving","text"]]},
  herinnering:{g:"notitie",l:"Eigen herinnering",v:[["datum","Datum","date"],["tekst","Wat","text"]]},
  notitie:{g:"notitie",l:"Notitie",v:[["datum","Datum","date"],["tekst","Notitie","area"]]}};
+window.FW_SOORTEN=SOORTEN;
 const GROEPEN={alles:"Tijdlijn",voort:"Voortplanting",veulen:"Veulens",zorg:"Zorg",kosten:"Kosten",notitie:"Notities"};
 const NIEUW_KNOPPEN=[["Voortplanting",["gyn","hengstig","dekking","spoeling","controle","bewaking"]],["Veulen",["geboorte"]],["Zorg",["vaccinatie","ontworming","hoefsmid","tandarts","dierenarts","medicatie","conditie"]],["Overig",["kosten","notitie","herinnering"]]];
 const KORT={gyn:"Gynaecologisch onderzoek",hengstig:"Hengstigheid",dekking:"Dekking",spoeling:"Embryospoeling",controle:"Drachtcontrole",bewaking:"Veulenbewaking",geboorte:"Geboorte",vaccinatie:"Vaccinatie",ontworming:"Ontworming",hoefsmid:"Hoefsmid",tandarts:"Tandarts",dierenarts:"Dierenarts",medicatie:"Medicatie",conditie:"Gewicht en conditie",kosten:"Kosten",notitie:"Notitie",herinnering:"Eigen herinnering"};

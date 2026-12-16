@@ -618,6 +618,14 @@ header.top #adminLink[aria-current="page"]{text-decoration-thickness:2px}
   .dtabs button{flex:none;white-space:nowrap}
 }
 .field-note{display:block;margin-top:4px;line-height:1.35}
+dialog.fw-dlg.fw-wide{width:min(880px,96vw)}
+.fw-ug h3{margin:14px 0 6px;font-size:1.05rem}
+.fw-ug h4{margin:10px 0 4px;font-size:.95rem}
+.fw-ug ul{margin:0;padding-left:18px}
+.fw-ug .fw-users td{vertical-align:top}
+.fw-ug dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 12px;margin:0 0 6px}
+.fw-ug dt{color:var(--muted)}
+.fw-ug dd{margin:0}
 
 /* Website */
 .fw-acct{display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:flex-end;font-size:.84rem;line-height:1.3}

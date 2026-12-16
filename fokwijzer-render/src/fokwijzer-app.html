@@ -623,6 +623,14 @@ header.top #adminLink[aria-current="page"]{text-decoration-thickness:2px}
   .dtabs button{flex:none;white-space:nowrap}
 }
 .field-note{display:block;margin-top:4px;line-height:1.35}
+dialog.fw-dlg.fw-wide{width:min(880px,96vw)}
+.fw-ug h3{margin:14px 0 6px;font-size:1.05rem}
+.fw-ug h4{margin:10px 0 4px;font-size:.95rem}
+.fw-ug ul{margin:0;padding-left:18px}
+.fw-ug .fw-users td{vertical-align:top}
+.fw-ug dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 12px;margin:0 0 6px}
+.fw-ug dt{color:var(--muted)}
+.fw-ug dd{margin:0}
 </style>
 
 <div class="wrap">
@@ -2440,6 +2448,7 @@ const SOORTEN={
  kosten:{g:"kosten",l:"Kosten",v:[["datum","Datum","date"],["categorie","Categorie","sel",{dekgeld:"Dekgeld",sperma:"Sperma en transport",dierenarts:"Dierenarts",pension:"Pension of stalling",hoefsmid:"Hoefsmid",voeding:"Voeding",andere:"Andere"}],["bedrag","Bedrag (€)","num"],["omschrijving","Omschrijving","text"]]},
  herinnering:{g:"notitie",l:"Eigen herinnering",v:[["datum","Datum","date"],["tekst","Wat","text"]]},
  notitie:{g:"notitie",l:"Notitie",v:[["datum","Datum","date"],["tekst","Notitie","area"]]}};
+window.FW_SOORTEN=SOORTEN;
 const GROEPEN={alles:"Tijdlijn",voort:"Voortplanting",veulen:"Veulens",zorg:"Zorg",kosten:"Kosten",notitie:"Notities"};
 const NIEUW_KNOPPEN=[["Voortplanting",["gyn","hengstig","dekking","spoeling","controle","bewaking"]],["Veulen",["geboorte"]],["Zorg",["vaccinatie","ontworming","hoefsmid","tandarts","dierenarts","medicatie","conditie"]],["Overig",["kosten","notitie","herinnering"]]];
 const KORT={gyn:"Gynaecologisch onderzoek",hengstig:"Hengstigheid",dekking:"Dekking",spoeling:"Embryospoeling",controle:"Drachtcontrole",bewaking:"Veulenbewaking",geboorte:"Geboorte",vaccinatie:"Vaccinatie",ontworming:"Ontworming",hoefsmid:"Hoefsmid",tandarts:"Tandarts",dierenarts:"Dierenarts",medicatie:"Medicatie",conditie:"Gewicht en conditie",kosten:"Kosten",notitie:"Notitie",herinnering:"Eigen herinnering"};

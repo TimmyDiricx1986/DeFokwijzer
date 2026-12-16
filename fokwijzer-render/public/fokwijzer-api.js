@@ -329,7 +329,7 @@
             if (!confirm("Account van " + u.name + " verwijderen?")) return;
             api("DELETE", "/api/users/" + u.id).then(load, function (e) { fail(st, e); });
           });
-          var stal = el("button", { class: "btn ghost", type: "button", text: "Stal" });
+          var stal = el("button", { class: "btn ghost", type: "button", text: "Gegevens" });
           stal.addEventListener("click", function () { stalDialog(u); });
           table.appendChild(el("tr", {}, [el("td", { text: u.name }), el("td", { text: u.email }), el("td", {}, [sel]), el("td", {}, [pc]), el("td", { text: u.last_login ? new Date(u.last_login).toLocaleString("nl-BE") : "nooit" }), el("td", {}, [stal, del])]));
         });
@@ -339,33 +339,131 @@
     return load;
   }
 
-  // ------------------------------------------------------------ stal van een gebruiker bekijken (beheerder)
+  // ------------------------------------------------------------ alles wat een gebruiker invoerde (beheerder, enkel lezen)
   function stalDialog(u) {
-    var box = el("div", { class: "stack" });
+    var box = el("div", { class: "stack fw-ug" });
     var st = status();
     st.textContent = "Laden...";
     box.appendChild(st);
-    Promise.all([api("GET", "/api/c/mijnstal/" + encodeURIComponent(u.id)), api("GET", "/api/c/paarden")]).then(function (r) {
-      var d = (r[0] && r[0].data) || {}, naam = {};
-      (r[1] || []).forEach(function (p) { naam[p.id] = (p.data && p.data.naam) || p.id; });
+    var uid = String(u.id);
+    function opt(p) { return p.then(function (r) { return r; }, function () { return null; }); }
+    function datum(v) { if (!v) return ""; var d = new Date(String(v).length <= 10 ? v + "T12:00:00" : v); return isNaN(d) ? String(v) : d.toLocaleDateString("nl-BE", { day: "numeric", month: "short", year: "numeric" }); }
+    function h3(t) { box.appendChild(el("h3", { text: t })); }
+    function leeg(t) { box.appendChild(el("p", { class: "small muted", text: t, style: "margin:0" })); }
+    function tabel(koppen, rijen) {
+      var tb = el("table", { class: "fw-users" });
+      tb.appendChild(el("tr", {}, koppen.map(function (k) { return el("th", { text: k }); })));
+      rijen.forEach(function (r) { tb.appendChild(el("tr", {}, r.map(function (c) { return el("td", {}, [c == null ? "" : c]); }))); });
+      box.appendChild(el("div", { class: "fw-users-wrap" }, [tb]));
+    }
+    function lijst(pairs) {
+      var dl = el("dl");
+      pairs.forEach(function (p) { if (p[1] == null || p[1] === "" || p[1] === false) return; dl.appendChild(el("dt", { text: p[0] })); dl.appendChild(el("dd", { text: p[1] === true ? "ja" : String(p[1]) })); });
+      if (dl.childNodes.length) box.appendChild(dl);
+    }
+    function verslagKnop(v) {
+      var b = el("button", { class: "linkbtn", type: "button", text: v.naam || "verslag" });
+      b.addEventListener("click", function () {
+        api("GET", "/api/verslagen/" + encodeURIComponent(v.id)).then(function (r) {
+          var d = r && r.data; if (!d || !d.data) return;
+          var w = window.open(); if (w) { w.document.title = d.naam || "Verslag"; var isPdf = /pdf/.test(d.type || ""); var n = w.document.createElement(isPdf ? "iframe" : "img"); n.src = d.data; n.style.cssText = isPdf ? "border:0;width:100%;height:100vh" : "max-width:100%"; w.document.body.style.margin = "0"; w.document.body.appendChild(n); }
+        }, function (e) { fail(st, e); });
+      });
+      return b;
+    }
+    Promise.all([
+      opt(api("GET", "/api/c/mijnstal/" + encodeURIComponent(uid))),
+      api("GET", "/api/c/paarden"),
+      opt(api("GET", "/api/c/fokkers/" + encodeURIComponent(uid))),
+      opt(api("GET", "/api/c/mailinst/" + encodeURIComponent(uid))),
+      opt(api("GET", "/api/c/aanvragen")),
+      opt(api("GET", "/api/c/councilvragen")),
+    ]).then(function (r) {
+      var d = (r[0] && r[0].data) || {}, naam = {}, eigen = [];
+      (r[1] || []).forEach(function (p) { var x = p.data || {}; naam[p.id] = x.naam || p.id; if (x.eigenaar_id != null && String(x.eigenaar_id) === uid) eigen.push(x.naam || p.id); });
+      var nm = function (id) { return naam[id] || id; };
+      var SO = window.FW_SOORTEN || {};
       st.textContent = "";
-      if (d.naam) box.appendChild(el("h3", { text: d.naam, style: "margin:0" }));
-      var leeg = !(d.hengsten || []).length && !(d.merries || []).length && !(d.veulens || []).length;
-      if (leeg) { st.textContent = "Deze stal is nog leeg."; return; }
-      function blok(titel, items) {
-        box.appendChild(el("div", { class: "label", text: titel + " (" + items.length + ")" }));
-        var ul = el("ul", { class: "plain" });
-        items.forEach(function (t) { ul.appendChild(el("li", { text: t })); });
-        box.appendChild(ul);
-      }
-      blok("Hengsten", (d.hengsten || []).map(function (id) { return naam[id] || id; }));
-      blok("Merries", (d.merries || []).map(function (id) { return naam[id] || id; }));
-      blok("Virtuele veulens", (d.veulens || []).map(function (v) {
-        var ouders = (naam[v.s] || v.s_naam || "?") + " x " + (naam[v.m] || v.m_naam || "?");
-        return (v.naam ? v.naam + ": " + ouders : ouders) + (v.notitie ? " (" + v.notitie + ")" : "");
+      box.appendChild(el("p", { class: "small muted", style: "margin:0", text: "Enkel lezen. " + (u.email || "") + (u.last_login ? ", laatst ingelogd op " + new Date(u.last_login).toLocaleString("nl-BE") : "") }));
+
+      // Mijn stal
+      h3("Mijn stal" + (d.naam ? ": " + d.naam : ""));
+      var rol = d.rol || {};
+      var hs = (d.hengsten || []).map(function (id) { return nm(id) + (rol[id] === "eigendom" ? " (in eigendom)" : rol[id] === "fokkerij" ? " (te gebruiken in fokkerij)" : ""); });
+      var ms = (d.merries || []).map(nm);
+      if (!hs.length && !ms.length && !eigen.length) leeg("Nog geen paarden in de stal.");
+      else lijst([["Hengsten (" + hs.length + ")", hs.join(", ")], ["Merries (" + ms.length + ")", ms.join(", ")], ["Zelf toegevoegd (" + eigen.length + ")", eigen.join(", ")]]);
+
+      // Merriedossier
+      h3("Merriedossier");
+      var dos = d.dossier || {}, mids = Object.keys(dos);
+      if (!mids.length) leeg("Nog geen merriedossier.");
+      mids.forEach(function (mid) {
+        var x = dos[mid] || {}, info = (x && x.info) || {}, items = Array.isArray(x && x.items) ? x.items.slice() : [];
+        box.appendChild(el("h4", { text: (x && x.naam) || nm(mid) }));
+        lijst(Object.keys(info).map(function (k) { var l = k.replace(/_/g, " "); return [l.charAt(0).toUpperCase() + l.slice(1), info[k]]; }));
+        if (!items.length) { leeg("Nog geen ingaven."); return; }
+        var tot = items.reduce(function (a, it) { return a + (Number(it.bedrag) || 0) + (Number(it.dekgeld) || 0); }, 0);
+        if (tot) lijst([["Kosten samen", "€ " + tot.toLocaleString("nl-BE", { maximumFractionDigits: 2 })]]);
+        items.sort(function (a, b) { return (b.datum || "") < (a.datum || "") ? -1 : 1; });
+        tabel(["Datum", "Soort", "Gegevens", "Verslag"], items.map(function (it) {
+          var s = SO[it.soort] || { l: it.soort, v: [] };
+          var delen = [];
+          (s.v || []).forEach(function (v) {
+            var k = v[0], val = it[k];
+            if (k === "datum" || k === "tijd" || val == null || val === "" || val === false) return;
+            if (v[2] === "sel" && v[3] && v[3][val] != null) val = v[3][val];
+            if (v[2] === "date") val = datum(val);
+            if (v[2] === "check") val = "ja";
+            if (v[2] === "hengst") val = nm(val);
+            delen.push(v[1] + ": " + val);
+          });
+          var vs = el("span");
+          (it.verslagen || []).forEach(function (v, i) { if (i) vs.appendChild(document.createTextNode(", ")); vs.appendChild(verslagKnop(v)); });
+          return [datum(it.datum) + (it.tijd ? ", " + it.tijd : ""), s.l || it.soort, delen.join("; "), vs];
+        }));
+      });
+
+      // Combinaties en virtuele veulens
+      h3("Combinaties en virtuele veulens");
+      var vv = d.veulens || [];
+      if (!vv.length) leeg("Nog geen bewaarde combinaties.");
+      else tabel(["Naam", "Hengst x merrie", "Notitie", "Bewaard"], vv.map(function (v) {
+        return [v.naam || "", (nm(v.s) || v.s_naam || "?") + " x " + (nm(v.m) || v.m_naam || "?"), v.notitie || "", datum(v.gemaakt_op)];
+      }));
+
+      // Fokkersprofiel
+      h3("Fokkersprofiel");
+      var f = r[2] && r[2].data;
+      if (!f) leeg("Geen fokkersprofiel gepubliceerd.");
+      else lijst([["Stal", f.stalnaam], ["Contactpersoon", f.naam], ["Plaats", [f.plaats, f.land].filter(Boolean).join(", ")], ["E-mail", f.email], ["Telefoon", f.telefoon], ["Website", f.website], ["Over de fokkerij", f.over], ["Paarden van de stal tonen", f.toon_stal ? "ja" : "nee"], ["Bijgewerkt", datum(f.bijgewerkt)]]);
+
+      // Herinneringen per mail
+      h3("Herinneringen per mail");
+      var mi = r[3] && r[3].data;
+      if (!mi) leeg("Niet ingesteld.");
+      else lijst([["E-mailadres", mi.email], ["Bevestigd", mi.bevestigd ? (mi.bevestigd_op ? datum(mi.bevestigd_op) : "ja") : "nog niet"], ["Dagen vooraf", mi.vooraf === 0 ? "op de dag zelf" : String(mi.vooraf)], ["Ook op de dag zelf", mi.dagzelf ? "ja" : "nee"], ["Actief", mi.actief === false ? "nee" : "ja"]]);
+
+      // Aanvragen
+      h3("Aanvragen (paard laten opzoeken)");
+      var av = (r[4] || []).filter(function (x) { return x.data && x.data.aanvrager_id != null && String(x.data.aanvrager_id) === uid; });
+      if (!av.length) leeg("Geen aanvragen.");
+      else tabel(["Aangevraagd", "Paard", "Link", "Status"], av.sort(function (a, b) { return (b.data.aangevraagd_op || "") < (a.data.aangevraagd_op || "") ? -1 : 1; }).map(function (x) {
+        var a = x.data, l = a.link ? el("a", { href: /^https?:\/\//.test(a.link) ? a.link : "https://" + a.link, target: "_blank", rel: "noopener", text: a.link.length > 40 ? a.link.slice(0, 40) + "..." : a.link }) : "";
+        return [datum(a.aangevraagd_op), a.naam || "", l, a.status || ""];
+      }));
+
+      // Expertenraad
+      h3("Expertenraad");
+      var cv = (r[5] || []).filter(function (x) { return x.data && x.data.aanvrager_id != null && String(x.data.aanvrager_id) === uid; });
+      if (!cv.length) leeg("Geen aanvragen bij de expertenraad.");
+      else tabel(["Aangevraagd", "Hengst x merrie", "Status"], cv.map(function (x) {
+        var a = x.data, g = a.gegevens || {};
+        return [datum(a.aangevraagd_op), (a.hengst || (g.hengst && g.hengst.naam) || nm(a.hengst_id) || "?") + " x " + (a.merrie || (g.merrie && g.merrie.naam) || nm(a.merrie_id) || "?"), a.status || ""];
       }));
     }, function (e) { fail(st, e); });
-    dialog("Stal van " + u.name, box);
+    var dl = dialog("Gegevens van " + u.name, box);
+    dl.classList.add("fw-wide");
   }
 
   // ------------------------------------------------------------ wiki-geschiedenis van een paard
