@@ -180,9 +180,18 @@ def wbfsh(nw, rapport):
 
 KLEIN = {"de", "van", "het", "du", "des", "la", "le", "vd", "vh", "v", "ter", "ten", "den", "der", "vom", "von", "of", "the", "et", "d"}
 
+def alias_uit(n):
+    """'Elvaro (ex Excalibur des Terdrix)' -> ('Elvaro', ['Excalibur des Terdrix'])."""
+    if not n: return n, []
+    var = [x.strip(" =") for x in re.findall(r"\((?:ex\s+|=\s*)?([^()]*)\)?", n, re.I) if x.strip(" =")]
+    kaal = re.sub(r"\s*\(.*$", "", n).strip()
+    var = [re.sub(r"^(ex\s+|=\s*)", "", v, flags=re.I) for v in var]
+    return (kaal or n), [v for v in var if len(v) > 2 and not re.fullmatch(r"[\d.\s]+", v)]
+
 def naam_schoon(n):
     """'DIAMANT DE SEMILLY 91446545F' -> 'Diamant de Semilly'; registratienummers achteraan en 'A - ' vooraan weg."""
     if not n: return n
+    n = alias_uit(n)[0]
     n = re.sub(r"^\s*[A-Z]\s+-\s+", "", n.strip())
     n = re.sub(r"^\s*by\s+", "", n, flags=re.I)
     while True:
@@ -200,6 +209,7 @@ def naam_schoon(n):
         n = re.sub(r"\b(D|L)'([a-z])", lambda m: m.group(1).lower() + "'" + m.group(2).upper(), n)  # D'emma -> d'Emma
         n = re.sub(r"\b(Vdl|Jw|Jm|Vr|Ask|Z|Bs|Vg|Dk|St)\b", lambda m: m.group(1).upper() if len(m.group(1)) <= 3 else m.group(1), n)
         n = re.sub(r"\bV't\b", "v't", n)
+        n = re.sub(r"\bV/(d|de|h|het)\b", lambda m: "v/" + m.group(1), n)
         n = n[:1].upper() + n[1:]
     n = re.sub(r"\b(\w+) Z Z$", r"\1 Z", n)
     return n.strip()

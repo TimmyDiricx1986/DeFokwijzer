@@ -408,7 +408,7 @@
     "stamboom": {
      "v": "Mosito van het Hellehof",
      "m": "Quality Queen Vdm",
-     "mv": "E.t. Cryozootech (clone)"
+     "mv": "E.t. Cryozootech"
     },
     "bronnen": [
      {
@@ -427,7 +427,7 @@
    "quality-queen-vdm": {
     "naam": "Quality Queen Vdm",
     "stamboom": {
-     "v": "E.t. Cryozootech (clone)"
+     "v": "E.t. Cryozootech"
     },
     "bronnen": [
      {
@@ -648,7 +648,7 @@
     "stamboom": {
      "v": "Mosito van het Hellehof",
      "m": "Ofelia V' T Hemeldonk",
-     "mv": "Etoulon VDL (ex Etuloun"
+     "mv": "Etoulon VDL"
     },
     "bronnen": [
      {
@@ -664,24 +664,10 @@
     "geslacht": "hengst",
     "stamboek": "BWP"
    },
-   "etoulon-vdl-ex-etuloun": {
-    "naam": "Etoulon VDL (ex Etuloun",
-    "bronnen": [
-     {
-      "naam": "BWP, goedgekeurde hengsten: Anton",
-      "url": "https://www.belgian-warmblood.com/nl/hengst/anton",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (BWP hengstenlijst)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
-   },
    "ofelia-v-t-hemeldonk": {
     "naam": "Ofelia V' T Hemeldonk",
     "stamboom": {
-     "v": "Etoulon VDL (ex Etuloun"
+     "v": "Etoulon VDL"
     },
     "bronnen": [
      {
@@ -852,7 +838,7 @@
     "geslacht": "merrie"
    },
    "asti-van-t-zorgvliet-2000": {
-    "naam": "Asti van 't Zorgvliet(dignified v't Zorgvliet)",
+    "naam": "Asti van 't Zorgvliet",
     "stamboom": {
      "v": "Clinton",
      "m": "Trecia van 't Zorgvliet",
@@ -870,7 +856,10 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2000,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "dignified v't Zorgvliet"
+    ]
    },
    "trecia-van-t-zorgvliet": {
     "naam": "Trecia van 't Zorgvliet",
@@ -1696,7 +1685,7 @@
     "geslacht": "merrie"
    },
    "carlyle-hero-2019": {
-    "naam": "Carlyle Hero Z (= Comme Il Hero Z)",
+    "naam": "Carlyle Hero Z",
     "stamboom": {
      "v": "Comme Il Faut",
      "m": "Kay's Pleasure Hero Z",
@@ -1714,7 +1703,10 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2019,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "Comme Il Hero Z"
+    ]
    },
    "comme-il-faut": {
     "naam": "Comme Il Faut",
@@ -2624,7 +2616,7 @@
     "stamboom": {
      "v": "Contendro I",
      "m": "Grannina",
-     "mv": "Granit (=grannus"
+     "mv": "Granit"
     },
     "bronnen": [
      {
@@ -2640,29 +2632,10 @@
     "geslacht": "hengst",
     "stamboek": "BWP"
    },
-   "granit-grannus": {
-    "naam": "Granit (=grannus",
-    "bronnen": [
-     {
-      "naam": "BWP, goedgekeurde hengsten: Czardas 30",
-      "url": "https://www.belgian-warmblood.com/nl/hengst/czardas-30-312300603",
-      "datum": "2026-12-15"
-     },
-     {
-      "naam": "BWP, goedgekeurde hengsten: Lagraferno",
-      "url": "https://www.belgian-warmblood.com/nl/hengst/lagraferno-121044106",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (BWP hengstenlijst)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
-   },
    "grannina": {
     "naam": "Grannina",
     "stamboom": {
-     "v": "Granit (=grannus"
+     "v": "Granit"
     },
     "bronnen": [
      {
@@ -3202,7 +3175,7 @@
     "geslacht": "merrie"
    },
    "elvaro-2009": {
-    "naam": "Elvaro (ex Excalibur des Terdrix)",
+    "naam": "Elvaro",
     "stamboom": {
      "v": "Calvaro",
      "m": "April Love M",
@@ -3220,7 +3193,10 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2009,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "Excalibur des Terdrix"
+    ]
    },
    "april-love-m": {
     "naam": "April Love M",
@@ -3258,7 +3234,7 @@
     "naam": "Excelsior Optimus Z",
     "stamboom": {
      "v": "Ermitage Kalone",
-     "m": "Cacacha van het Schaeck (e.t.)",
+     "m": "Cacacha van het Schaeck",
      "mv": "Bamako de Muze"
     },
     "bronnen": [
@@ -3278,7 +3254,7 @@
    "faustino-de-tili-2005": {
     "naam": "Faustino de Tili",
     "stamboom": {
-     "v": "Berlin (ex",
+     "v": "Berlin",
      "m": "Bijou van de Vijfheide",
      "mv": "Darco"
     },
@@ -3295,25 +3271,6 @@
     "geboortejaar": 2005,
     "geslacht": "hengst",
     "stamboek": "BWP"
-   },
-   "berlin-ex": {
-    "naam": "Berlin (ex",
-    "bronnen": [
-     {
-      "naam": "BWP, goedgekeurde hengsten: Faustino de Tili",
-      "url": "https://www.belgian-warmblood.com/nl/hengst/faustino-de-tili",
-      "datum": "2026-12-15"
-     },
-     {
-      "naam": "WBFSH Sire Ranking Jumping 2023",
-      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2023_Top100.pdf",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (BWP hengstenlijst), bronnen (WBFSH)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
    },
    "bijou-van-de-vijfheide": {
     "naam": "Bijou van de Vijfheide",
@@ -3540,7 +3497,7 @@
    "freedom-2007": {
     "naam": "Freedom",
     "stamboom": {
-     "v": "Frank Sinatra (=fueri)",
+     "v": "Frank Sinatra",
      "m": "Windjammer",
      "mv": "Walk On Top"
     },
@@ -3559,7 +3516,7 @@
     "stamboek": "BWP"
    },
    "frank-sinatra": {
-    "naam": "Frank Sinatra (=fueri)",
+    "naam": "Frank Sinatra",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: Freedom",
@@ -3570,7 +3527,10 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "fueri"
+    ]
    },
    "walk-on-top": {
     "naam": "Walk On Top",
@@ -4333,7 +4293,7 @@
    "kastel-s-nintendo-2003": {
     "naam": "Kastel's Nintendo",
     "stamboom": {
-     "v": "Negro 95.2451 (ex Novabor)",
+     "v": "Negro",
      "m": "Rodieni R",
      "mv": "Monaco"
     },
@@ -4351,8 +4311,8 @@
     "geslacht": "hengst",
     "stamboek": "BWP"
    },
-   "negro-95-2451": {
-    "naam": "Negro 95.2451 (ex Novabor)",
+   "negro-2": {
+    "naam": "Negro",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: Kastel's Nintendo",
@@ -4373,12 +4333,20 @@
       "naam": "BWP, goedgekeurde hengsten: Super Nintendo (clone Kastel's Nintendo)",
       "url": "https://www.belgian-warmblood.com/nl/hengst/super-nintendo-clone-kastels-nintendo",
       "datum": "2026-12-15"
+     },
+     {
+      "naam": "WBFSH Sire Ranking Jumping 2026",
+      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2026_Top100.pdf",
+      "datum": "2026-12-15"
      }
     ],
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "Novabor"
+    ]
    },
    "rodieni-r": {
     "naam": "Rodieni R",
@@ -4640,7 +4608,7 @@
     "stamboom": {
      "v": "Lapollo",
      "m": "Gwendolyn",
-     "mv": "Granit (=grannus"
+     "mv": "Granit"
     },
     "bronnen": [
      {
@@ -4685,7 +4653,7 @@
    "gwendolyn": {
     "naam": "Gwendolyn",
     "stamboom": {
-     "v": "Granit (=grannus"
+     "v": "Granit"
     },
     "bronnen": [
      {
@@ -4830,7 +4798,7 @@
     "geslacht": "merrie"
    },
    "lucky-won-v-h-bevrydthof-2011": {
-    "naam": "Lucky Won V/h Bevrydthof(grand Slam VDL)",
+    "naam": "Lucky Won V/h Bevrydthof",
     "stamboom": {
      "v": "Cardento",
      "m": "Wonder A.s.",
@@ -4848,13 +4816,16 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2011,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "grand Slam VDL"
+    ]
    },
    "cardento": {
     "naam": "Cardento",
     "stamboom": {
      "v": "Capitol I",
-     "m": "B-Estelle",
+     "m": "B-estelle",
      "vv": "Capitano",
      "vm": "Folia",
      "mv": "Lord",
@@ -5095,7 +5066,7 @@
     "stamboom": {
      "v": "Calvados Z",
      "m": "Nestia S",
-     "mv": "Romualdo ( Romulado )"
+     "mv": "Romualdo"
     },
     "bronnen": [
      {
@@ -5342,9 +5313,9 @@
     "geslacht": "merrie"
    },
    "nintendo-switch-2022": {
-    "naam": "Nintendo Switch (clone Kastel's Nintendo)",
+    "naam": "Nintendo Switch",
     "stamboom": {
-     "v": "Negro 95.2451 (ex Novabor)",
+     "v": "Negro",
      "m": "Rodieni R",
      "mv": "Monaco"
     },
@@ -5360,7 +5331,10 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2022,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "clone Kastel's Nintendo"
+    ]
    },
    "nocturne-2013": {
     "naam": "Nocturne",
@@ -5405,7 +5379,7 @@
     "stamboom": {
      "v": "WINDOWS VH COSTERSV. = Cornet Obolensky D'12",
      "m": "Nestia S",
-     "mv": "Romualdo ( Romulado )"
+     "mv": "Romualdo"
     },
     "bronnen": [
      {
@@ -5426,7 +5400,7 @@
     "stamboom": {
      "v": "Amaretto D' Arco",
      "m": "Toscane R",
-     "mv": "Cavalier (ex Mister)"
+     "mv": "Cavalier"
     },
     "bronnen": [
      {
@@ -5459,7 +5433,7 @@
    "toscane-r": {
     "naam": "Toscane R",
     "stamboom": {
-     "v": "Cavalier (ex Mister)"
+     "v": "Cavalier"
     },
     "bronnen": [
      {
@@ -5591,10 +5565,10 @@
     "geslacht": "merrie"
    },
    "phantom-el-pino-2008": {
-    "naam": "Phantom El Pino (pistolero)",
+    "naam": "Phantom El Pino",
     "stamboom": {
      "v": "Presley Boy",
-     "m": "Copa Granatta (gala-c)",
+     "m": "Copa Granatta",
      "mv": "Corradino"
     },
     "bronnen": [
@@ -5609,10 +5583,13 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2008,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "pistolero"
+    ]
    },
    "copa-granatta": {
-    "naam": "Copa Granatta (gala-c)",
+    "naam": "Copa Granatta",
     "stamboom": {
      "v": "Corradino"
     },
@@ -5626,7 +5603,10 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
+    "geslacht": "merrie",
+    "naam_varianten": [
+     "gala-c"
+    ]
    },
    "phil-v-d-wezelse-heihoeve-2015": {
     "naam": "Phil V/d Wezelse Heihoeve",
@@ -5669,7 +5649,7 @@
    "picasso-van-den-bruel-2015": {
     "naam": "Picasso van den Bruel",
     "stamboom": {
-     "v": "Zack (blue Hors Zack)",
+     "v": "Zack",
      "m": "Esthee Fravanca",
      "mv": "Florestan I"
     },
@@ -6245,7 +6225,7 @@
     "naam": "Rebozo Ls la Silla",
     "stamboom": {
      "v": "Dollar Dela Pierre",
-     "m": "Renata la Silla (anja)",
+     "m": "Renata la Silla",
      "mv": "Ramiro"
     },
     "bronnen": [
@@ -6623,7 +6603,7 @@
     "stamboom": {
      "v": "Bloomberg",
      "m": "Urona",
-     "mv": "Negro 95.2451 (ex Novabor)"
+     "mv": "Negro"
     },
     "bronnen": [
      {
@@ -6656,7 +6636,7 @@
    "urona": {
     "naam": "Urona",
     "stamboom": {
-     "v": "Negro 95.2451 (ex Novabor)"
+     "v": "Negro"
     },
     "bronnen": [
      {
@@ -6839,9 +6819,9 @@
     "geslacht": "merrie"
    },
    "stairway-to-heaven-2022": {
-    "naam": "Stairway To Heaven (clone Zhapling Langholt)",
+    "naam": "Stairway To Heaven",
     "stamboom": {
-     "v": "Zonik (glock's Zonic)",
+     "v": "Zonik",
      "m": "Sonia Langholt",
      "mv": "Stedinger"
     },
@@ -6857,10 +6837,13 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2022,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "clone Zhapling Langholt"
+    ]
    },
    "zonik": {
-    "naam": "Zonik (glock's Zonic)",
+    "naam": "Zonik",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: Stairway To Heaven (clone Zhapling Langholt)",
@@ -6876,7 +6859,10 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "glock's Zonic"
+    ]
    },
    "sonia-langholt": {
     "naam": "Sonia Langholt",
@@ -7160,9 +7146,9 @@
     "geslacht": "merrie"
    },
    "super-nintendo-2022": {
-    "naam": "Super Nintendo (clone Kastel's Nintendo)",
+    "naam": "Super Nintendo",
     "stamboom": {
-     "v": "Negro 95.2451 (ex Novabor)",
+     "v": "Negro",
      "m": "Rodieni R",
      "mv": "Monaco"
     },
@@ -7178,7 +7164,10 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2022,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "clone Kastel's Nintendo"
+    ]
    },
    "super-star-van-t-keikelhof-2018": {
     "naam": "Super Star van 't Keikelhof",
@@ -7770,7 +7759,7 @@
     "stamboom": {
      "v": "WINDOWS VH COSTERSV. = Cornet Obolensky D'12",
      "m": "Toscane R",
-     "mv": "Cavalier (ex Mister)"
+     "mv": "Cavalier"
     },
     "bronnen": [
      {
@@ -7991,7 +7980,7 @@
    "true-prince-van-t-heike-2019": {
     "naam": "True Prince van 't Heike",
     "stamboom": {
-     "v": "Aktion Pur (aktion Pur Z)",
+     "v": "Aktion Pur",
      "m": "Ice Princess van 't Heike",
      "mv": "Corrado I"
     },
@@ -8559,7 +8548,7 @@
     "naam": "V Lucrative Hm",
     "stamboom": {
      "v": "Lordanos",
-     "m": "Silvia 59 (cara Mia)",
+     "m": "Silvia 59",
      "mv": "Cassini I"
     },
     "bronnen": [
@@ -8577,7 +8566,7 @@
     "stamboek": "BWP"
    },
    "silvia-59": {
-    "naam": "Silvia 59 (cara Mia)",
+    "naam": "Silvia 59",
     "stamboom": {
      "v": "Cassini I"
     },
@@ -8591,7 +8580,10 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
+    "geslacht": "merrie",
+    "naam_varianten": [
+     "cara Mia"
+    ]
    },
    "v-unprecedented-hm-2021": {
     "naam": "V Unprecedented Hm",
@@ -8773,7 +8765,7 @@
     "stamboom": {
      "v": "Foundation",
      "m": "Romy - Vanck vd Biebosschen",
-     "mv": "Grand Galaxy Win ( Galaxy Win T )"
+     "mv": "Grand Galaxy Win"
     },
     "bronnen": [
      {
@@ -8804,7 +8796,7 @@
     "geslacht": "hengst"
    },
    "grand-galaxy-win": {
-    "naam": "Grand Galaxy Win ( Galaxy Win T )",
+    "naam": "Grand Galaxy Win",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: Valente van ter Royen",
@@ -8815,12 +8807,15 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "Galaxy Win T"
+    ]
    },
    "romy-vanck-vd-biebosschen": {
     "naam": "Romy - Vanck vd Biebosschen",
     "stamboom": {
-     "v": "Grand Galaxy Win ( Galaxy Win T )"
+     "v": "Grand Galaxy Win"
     },
     "bronnen": [
      {
@@ -8907,7 +8902,7 @@
     "stamboom": {
      "v": "Vivaldi",
      "m": "Amuel",
-     "mv": "Olivi(ex Olympic-utopia)"
+     "mv": "Olivi"
     },
     "bronnen": [
      {
@@ -8924,7 +8919,7 @@
     "stamboek": "BWP"
    },
    "olivi": {
-    "naam": "Olivi(ex Olympic-utopia)",
+    "naam": "Olivi",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: Van Vivaldi",
@@ -8935,12 +8930,15 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "Olympic-utopia"
+    ]
    },
    "amuel": {
     "naam": "Amuel",
     "stamboom": {
-     "v": "Olivi(ex Olympic-utopia)"
+     "v": "Olivi"
     },
     "bronnen": [
      {
@@ -9294,9 +9292,9 @@
    "victus-vd-horne-2021": {
     "naam": "Victus vd Horne",
     "stamboom": {
-     "v": "Farrell (blue Hors Farrell)",
+     "v": "Farrell",
      "m": "Raissa V.d. Horne",
-     "mv": "Zonik (glock's Zonic)"
+     "mv": "Zonik"
     },
     "bronnen": [
      {
@@ -9313,7 +9311,7 @@
     "stamboek": "BWP"
    },
    "farrell": {
-    "naam": "Farrell (blue Hors Farrell)",
+    "naam": "Farrell",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: Victus vd Horne",
@@ -9324,12 +9322,15 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "blue Hors Farrell"
+    ]
    },
    "raissa-v-d-horne": {
     "naam": "Raissa V.d. Horne",
     "stamboom": {
-     "v": "Zonik (glock's Zonic)"
+     "v": "Zonik"
     },
     "bronnen": [
      {
@@ -9348,7 +9349,7 @@
     "stamboom": {
      "v": "Quickly V/d Kruishoeve",
      "m": "River Kwai de Muze",
-     "mv": "E.t. Cryozootech (clone)"
+     "mv": "E.t. Cryozootech"
     },
     "bronnen": [
      {
@@ -9367,7 +9368,7 @@
    "river-kwai-de-muze": {
     "naam": "River Kwai de Muze",
     "stamboom": {
-     "v": "E.t. Cryozootech (clone)"
+     "v": "E.t. Cryozootech"
     },
     "bronnen": [
      {
@@ -9424,7 +9425,7 @@
     "stamboom": {
      "v": "Pegase van 't Ruytershof",
      "m": "Querly Pronto van het Netehof",
-     "mv": "Aktion Pur (aktion Pur Z)"
+     "mv": "Aktion Pur"
     },
     "bronnen": [
      {
@@ -9443,7 +9444,7 @@
    "querly-pronto-van-het-netehof": {
     "naam": "Querly Pronto van het Netehof",
     "stamboom": {
-     "v": "Aktion Pur (aktion Pur Z)"
+     "v": "Aktion Pur"
     },
     "bronnen": [
      {
@@ -9536,7 +9537,7 @@
    "vino-for-fun-2021": {
     "naam": "Vino For Fun",
     "stamboom": {
-     "v": "Verdi 02.04912 (ex Vanquidam-m)",
+     "v": "Verdi",
      "m": "Fit For Fun 13",
      "mv": "For Pleasure"
     },
@@ -9553,20 +9554,6 @@
     "geboortejaar": 2021,
     "geslacht": "hengst",
     "stamboek": "BWP"
-   },
-   "verdi-02-04912": {
-    "naam": "Verdi 02.04912 (ex Vanquidam-m)",
-    "bronnen": [
-     {
-      "naam": "BWP, goedgekeurde hengsten: Vino For Fun",
-      "url": "https://www.belgian-warmblood.com/nl/hengst/vino-fun",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (BWP hengstenlijst)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
    },
    "fit-for-fun-13": {
     "naam": "Fit For Fun 13",
@@ -9780,7 +9767,7 @@
     "naam": "Vivace Z",
     "stamboom": {
      "v": "Vivaldi du Seigneur",
-     "m": "Tina's Way (t-cassina)",
+     "m": "Tina's Way",
      "mv": "Cassini I"
     },
     "bronnen": [
@@ -9798,7 +9785,7 @@
     "stamboek": "BWP"
    },
    "tina-s-way": {
-    "naam": "Tina's Way (t-cassina)",
+    "naam": "Tina's Way",
     "stamboom": {
      "v": "Cassini I"
     },
@@ -9812,7 +9799,10 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
+    "geslacht": "merrie",
+    "naam_varianten": [
+     "t-cassina"
+    ]
    },
    "vlademir-van-de-beuzerik-2021": {
     "naam": "Vlademir van de Beuzerik",
@@ -10230,11 +10220,11 @@
     "geslacht": "merrie"
    },
    "werner-h-2003": {
-    "naam": "Werner H (imothep Hs)",
+    "naam": "Werner H",
     "stamboom": {
      "v": "Indoctro",
      "m": "Serena H",
-     "mv": "Calvados (ex Sable Rose )"
+     "mv": "Calvados"
     },
     "bronnen": [
      {
@@ -10248,12 +10238,15 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2003,
     "geslacht": "hengst",
-    "stamboek": "BWP"
+    "stamboek": "BWP",
+    "naam_varianten": [
+     "imothep Hs"
+    ]
    },
    "serena-h": {
     "naam": "Serena H",
     "stamboom": {
-     "v": "Calvados (ex Sable Rose )"
+     "v": "Calvados"
     },
     "bronnen": [
      {
@@ -10270,7 +10263,7 @@
    "what-a-diamond-der-steenakker-2022": {
     "naam": "What A Diamond der Steenakker",
     "stamboom": {
-     "v": "Next Level (ex Nucturn)",
+     "v": "Next Level",
      "m": "La Vita der Steenakker",
      "mv": "Lord Sinclair I"
     },
@@ -10289,7 +10282,7 @@
     "stamboek": "BWP"
    },
    "next-level": {
-    "naam": "Next Level (ex Nucturn)",
+    "naam": "Next Level",
     "bronnen": [
      {
       "naam": "BWP, goedgekeurde hengsten: What A Diamond der Steenakker",
@@ -10300,7 +10293,10 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (BWP hengstenlijst)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "Nucturn"
+    ]
    },
    "lord-sinclair-i": {
     "naam": "Lord Sinclair I",
@@ -14903,7 +14899,7 @@
     "naam": "Sierra",
     "stamboom": {
      "v": "Springfield",
-     "vv": "St Albans",
+     "vv": "ST Albans",
      "vm": "Viridis"
     },
     "bronnen": [
@@ -15128,7 +15124,7 @@
    "stephanie-1925": {
     "naam": "Stephanie",
     "stamboom": {
-     "v": "Stefan The Great",
+     "v": "Stefan the Great",
      "m": "Malachite",
      "vv": "The Tetrarch"
     },
@@ -15157,7 +15153,7 @@
      "m": "Sweet Briar",
      "vv": "Amphion",
      "vm": "Sierra",
-     "mv": "St. Frusquin"
+     "mv": "ST. Frusquin"
     },
     "bronnen": [
      {
@@ -15177,7 +15173,7 @@
     "stamboom": {
      "v": "Count Schomberg",
      "m": "Pitti",
-     "mv": "St. Frusquin"
+     "mv": "ST. Frusquin"
     },
     "bronnen": [
      {
@@ -15199,7 +15195,7 @@
      "m": "Rosedrop",
      "vv": "Bay Ronald",
      "vm": "Galicia",
-     "mv": "St. Frusquin"
+     "mv": "ST. Frusquin"
     },
     "bronnen": [
      {
@@ -15469,9 +15465,9 @@
      "v": "Laet",
      "m": "Rozelle",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852",
+     "vm": "Couceorous",
      "mv": "Dragon",
-     "mm": "Chloris 78259"
+     "mm": "Chloris"
     },
     "bronnen": [
      {
@@ -15506,13 +15502,13 @@
     "bijgewerkt": "2026-12-15",
     "geslacht": "hengst"
    },
-   "coreen-117580-1914": {
-    "naam": "Coreen 117580",
+   "coreen-1914": {
+    "naam": "Coreen",
     "stamboom": {
      "v": "Glendale Pride",
-     "m": "Alice 51491",
+     "m": "Alice",
      "vv": "Superior",
-     "mv": "Kabyle 44167"
+     "mv": "Kabyle"
     },
     "bronnen": [
      {
@@ -15552,7 +15548,7 @@
     "stamboom": {
      "v": "Laet",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852"
+     "vm": "Couceorous"
     },
     "bronnen": [
      {
@@ -15574,8 +15570,8 @@
      "m": "Coriana",
      "vv": "Laet",
      "vm": "Rozelle",
-     "mv": "Buster II 152910",
-     "mm": "Coreen 117580"
+     "mv": "Buster II",
+     "mm": "Coreen"
     },
     "bronnen": [
      {
@@ -15614,10 +15610,10 @@
     "naam": "Dragon",
     "stamboom": {
      "v": "Cronstadt",
-     "m": "Resida 49456",
+     "m": "Resida",
      "vv": "Lycéen",
      "vm": "Orpheline",
-     "mv": "Hubert 14936"
+     "mv": "Hubert"
     },
     "bronnen": [
      {
@@ -15632,15 +15628,15 @@
     "geboortejaar": 1904,
     "geslacht": "hengst"
    },
-   "couceorous-94852-1912": {
-    "naam": "Couceorous 94852",
+   "couceorous-1912": {
+    "naam": "Couceorous",
     "stamboom": {
      "v": "Harponneur",
-     "m": "Chorus 52606",
-     "vv": "Coquet 58597",
-     "vm": "Biche 54416",
+     "m": "Chorus",
+     "vv": "Coquet",
+     "vm": "Biche",
      "mv": "Breissand",
-     "mm": "Cora 33357"
+     "mm": "Cora"
     },
     "bronnen": [
      {
@@ -15655,12 +15651,12 @@
     "geboortejaar": 1912,
     "geslacht": "merrie"
    },
-   "florencette-86037-1911": {
-    "naam": "Florencette 86037",
+   "florencette-1911": {
+    "naam": "Florencette",
     "stamboom": {
-     "v": "Guignolet 70477",
-     "vv": "Coco 57241",
-     "vm": "Frosine 46195"
+     "v": "Guignolet",
+     "vv": "Coco",
+     "vm": "Frosine"
     },
     "bronnen": [
      {
@@ -15679,11 +15675,11 @@
     "naam": "Laet",
     "stamboom": {
      "v": "Seducteur",
-     "m": "Couceorous 94852",
+     "m": "Couceorous",
      "vv": "Indian",
-     "vm": "Eutine 9620",
+     "vm": "Eutine",
      "mv": "Harponneur",
-     "mm": "Chorus 52606"
+     "mm": "Chorus"
     },
     "bronnen": [
      {
@@ -15702,11 +15698,11 @@
     "naam": "Rozelle",
     "stamboom": {
      "v": "Dragon",
-     "m": "Chloris 78259",
+     "m": "Chloris",
      "vv": "Cronstadt",
-     "vm": "Resida 49456",
-     "mv": "Cassius 35839",
-     "mm": "Rosette 48054"
+     "vm": "Resida",
+     "mv": "Cassius",
+     "mm": "Rosette"
     },
     "bronnen": [
      {
@@ -15721,12 +15717,12 @@
     "geboortejaar": 1915,
     "geslacht": "merrie"
    },
-   "calyps-79632-1910": {
-    "naam": "Calyps 79632",
+   "calyps-1910": {
+    "naam": "Calyps",
     "stamboom": {
-     "v": "Calypso 25017",
-     "vv": "Theudis 40871",
-     "vm": "Fatma 25787"
+     "v": "Calypso",
+     "vv": "Theudis",
+     "vm": "Fatma"
     },
     "bronnen": [
      {
@@ -15746,9 +15742,9 @@
     "stamboom": {
      "v": "Kontact",
      "m": "Carchepet",
-     "vv": "Gabon 73285",
-     "vm": "Muscade 73329",
-     "mv": "Carnot 66666"
+     "vv": "Gabon",
+     "vm": "Muscade",
+     "mv": "Carnot"
     },
     "bronnen": [
      {
@@ -15768,7 +15764,7 @@
     "stamboom": {
      "v": "Dragon",
      "vv": "Cronstadt",
-     "vm": "Resida 49456"
+     "vm": "Resida"
     },
     "bronnen": [
      {
@@ -16136,7 +16132,7 @@
     "naam": "Nassovian",
     "stamboom": {
      "v": "William the Third",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Gravity"
     },
     "bronnen": [
@@ -16199,7 +16195,7 @@
      "vv": "Le Sancy",
      "vm": "Clementina",
      "mv": "War Dance",
-     "mm": "Rose Of York"
+     "mm": "Rose of York"
     },
     "bronnen": [
      {
@@ -16215,11 +16211,11 @@
     "geslacht": "hengst"
    },
    "charles-o-malley-1907": {
-    "naam": "Charles O'Malley",
+    "naam": "Charles O'malley",
     "stamboom": {
      "v": "Desmond",
-     "m": "Goody Two-Shoes",
-     "vv": "St. Simon",
+     "m": "Goody Two-shoes",
+     "vv": "ST. Simon",
      "vm": "L'Abbesse de Jouarre",
      "mv": "Isinglass",
      "mm": "Sandal"
@@ -16268,10 +16264,10 @@
    "rabelais-1900": {
     "naam": "Rabelais",
     "stamboom": {
-     "v": "St. Simon",
+     "v": "ST. Simon",
      "m": "Satirical",
      "vv": "Galopin",
-     "vm": "St Angela",
+     "vm": "ST Angela",
      "mv": "Satiety",
      "mm": "Chaff"
     },
@@ -16295,7 +16291,7 @@
      "m": "Simona",
      "vv": "Flying Fox",
      "vm": "Amie",
-     "mv": "St. Simon"
+     "mv": "ST. Simon"
     },
     "bronnen": [
      {
@@ -16313,10 +16309,10 @@
    "chaucer-1900": {
     "naam": "Chaucer",
     "stamboom": {
-     "v": "St. Simon",
+     "v": "ST. Simon",
      "m": "Canterbury Pilgrim",
      "vv": "Galopin",
-     "vm": "St Angela",
+     "vm": "ST Angela",
      "mv": "Tristan",
      "mm": "Pilgrimage"
     },
@@ -16363,7 +16359,7 @@
      "m": "Cheery",
      "vv": "Springfield",
      "vm": "Sanda",
-     "mv": "St. Simon",
+     "mv": "ST. Simon",
      "mm": "Sunrise"
     },
     "bronnen": [
@@ -16627,7 +16623,7 @@
      "m": "Stephanie",
      "vv": "Maintenant",
      "vm": "Miss Malaprop",
-     "mv": "Stefan The Great",
+     "mv": "Stefan the Great",
      "mm": "Malachite"
     },
     "bronnen": [
@@ -16647,7 +16643,7 @@
     "naam": "Rectify",
     "stamboom": {
      "v": "William the Third",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Gravity"
     },
     "bronnen": [
@@ -16924,11 +16920,11 @@
     "naam": "Chief Laet",
     "stamboom": {
      "v": "Sir Laet",
-     "m": "Coreen 117580",
+     "m": "Coreen",
      "vv": "Laet",
      "vm": "Rozelle",
      "mv": "Glendale Pride",
-     "mm": "Alice 51491"
+     "mm": "Alice"
     },
     "bronnen": [
      {
@@ -17005,15 +17001,15 @@
     "geboortejaar": 1941,
     "geslacht": "hengst"
    },
-   "treviso-144394-1917": {
-    "naam": "Treviso 144394",
+   "treviso-1917": {
+    "naam": "Treviso",
     "stamboom": {
      "v": "Dragon",
-     "m": "Couceorous 94852",
+     "m": "Couceorous",
      "vv": "Cronstadt",
-     "vm": "Resida 49456",
+     "vm": "Resida",
      "mv": "Harponneur",
-     "mm": "Chorus 52606"
+     "mm": "Chorus"
     },
     "bronnen": [
      {
@@ -17034,9 +17030,9 @@
      "v": "Laet",
      "m": "Rozelle",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852",
+     "vm": "Couceorous",
      "mv": "Dragon",
-     "mm": "Chloris 78259"
+     "mm": "Chloris"
     },
     "bronnen": [
      {
@@ -17051,11 +17047,11 @@
     "geboortejaar": 1927,
     "geslacht": "hengst"
    },
-   "monarch-s-ruby-15130": {
-    "naam": "Monarch's Ruby 15130",
+   "monarch-s-ruby": {
+    "naam": "Monarch's Ruby",
     "stamboom": {
-     "m": "Florencette 86037",
-     "mv": "Guignolet 70477"
+     "m": "Florencette",
+     "mv": "Guignolet"
     },
     "bronnen": [
      {
@@ -17072,9 +17068,9 @@
    "koncarcalyps-1922": {
     "naam": "Koncarcalyps",
     "stamboom": {
-     "v": "Calyps 79632",
+     "v": "Calyps",
      "m": "Koncarness",
-     "vv": "Calypso 25017",
+     "vv": "Calypso",
      "mv": "Kontact",
      "mm": "Carchepet"
     },
@@ -17097,7 +17093,7 @@
      "v": "Laet",
      "m": "Syncopation",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852",
+     "vm": "Couceorous",
      "mv": "Dragon"
     },
     "bronnen": [
@@ -17118,7 +17114,7 @@
     "stamboom": {
      "v": "Laet",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852"
+     "vm": "Couceorous"
     },
     "bronnen": [
      {
@@ -17158,7 +17154,7 @@
     "stamboom": {
      "v": "Laet",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852"
+     "vm": "Couceorous"
     },
     "bronnen": [
      {
@@ -17177,7 +17173,7 @@
     "naam": "Evelyn Kontact",
     "stamboom": {
      "v": "Koncarcalyps",
-     "vv": "Calyps 79632",
+     "vv": "Calyps",
      "vm": "Koncarness"
     },
     "bronnen": [
@@ -17581,9 +17577,9 @@
    "falaise": {
     "naam": "Falaise",
     "stamboom": {
-     "v": "Bayard 1982",
+     "v": "Bayard",
      "m": "Poule By Bayard",
-     "vv": "Chéri 7615"
+     "vv": "Chéri"
     },
     "bronnen": [
      {
@@ -17702,10 +17698,10 @@
    "malva-1919": {
     "naam": "Malva",
     "stamboom": {
-     "v": "Charles O'Malley",
+     "v": "Charles O'malley",
      "m": "Wild Arum",
      "vv": "Desmond",
-     "vm": "Goody Two-Shoes"
+     "vm": "Goody Two-shoes"
     },
     "bronnen": [
      {
@@ -17725,7 +17721,7 @@
     "stamboom": {
      "v": "Rabelais",
      "m": "Hors Concours",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Satirical",
      "mv": "Ajax",
      "mm": "Simona"
@@ -17791,7 +17787,7 @@
     "naam": "Scapa Flow",
     "stamboom": {
      "v": "Chaucer",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Canterbury Pilgrim"
     },
     "bronnen": [
@@ -18042,7 +18038,7 @@
     "stamboom": {
      "v": "Chaucer",
      "m": "Serenissima",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Canterbury Pilgrim",
      "mv": "Minoru"
     },
@@ -18155,7 +18151,7 @@
    "hail-to-reason-1958": {
     "naam": "Hail To Reason",
     "stamboom": {
-     "v": "Turn-To",
+     "v": "Turn-to",
      "m": "Nothirdchance",
      "vv": "Royal Charger",
      "vm": "Source Sucree",
@@ -18221,7 +18217,7 @@
     "stamboom": {
      "v": "Hail To Reason",
      "m": "Cosmah",
-     "vv": "Turn-To",
+     "vv": "Turn-to",
      "vm": "Nothirdchance",
      "mm": "Almahmoud"
     },
@@ -18366,7 +18362,7 @@
     "stamboom": {
      "v": "Chief Laet",
      "vv": "Sir Laet",
-     "vm": "Coreen 117580"
+     "vm": "Coreen"
     },
     "bronnen": [
      {
@@ -18451,7 +18447,7 @@
     "stamboom": {
      "v": "Chief Laet",
      "vv": "Sir Laet",
-     "vm": "Coreen 117580"
+     "vm": "Coreen"
     },
     "bronnen": [
      {
@@ -18482,9 +18478,9 @@
    "dragano-1935": {
     "naam": "Dragano",
     "stamboom": {
-     "v": "Treviso 144394",
+     "v": "Treviso",
      "vv": "Dragon",
-     "vm": "Couceorous 94852"
+     "vm": "Couceorous"
     },
     "bronnen": [
      {
@@ -18503,7 +18499,7 @@
     "naam": "Justamere Mona",
     "stamboom": {
      "v": "Dragano",
-     "vv": "Treviso 144394"
+     "vv": "Treviso"
     },
     "bronnen": [
      {
@@ -18521,7 +18517,7 @@
     "naam": "Rookwood Grandeur",
     "stamboom": {
      "v": "Koncarcalyps",
-     "vv": "Calyps 79632",
+     "vv": "Calyps",
      "vm": "Koncarness"
     },
     "bronnen": [
@@ -18541,10 +18537,10 @@
     "naam": "Monet",
     "stamboom": {
      "v": "Rolaet",
-     "m": "Monarch's Ruby 15130",
+     "m": "Monarch's Ruby",
      "vv": "Laet",
      "vm": "Rozelle",
-     "mm": "Florencette 86037"
+     "mm": "Florencette"
     },
     "bronnen": [
      {
@@ -18758,7 +18754,7 @@
     "stamboom": {
      "v": "William the Third",
      "m": "Combine",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Gravity",
      "mv": "Carbine"
     },
@@ -19223,7 +19219,7 @@
      "m": "Malva",
      "vv": "Swynford",
      "vm": "Blanche",
-     "mv": "Charles O'Malley",
+     "mv": "Charles O'malley",
      "mm": "Wild Arum"
     },
     "bronnen": [
@@ -19702,7 +19698,7 @@
     "naam": "Bold Reason",
     "stamboom": {
      "v": "Hail To Reason",
-     "vv": "Turn-To",
+     "vv": "Turn-to",
      "vm": "Nothirdchance"
     },
     "bronnen": [
@@ -19765,7 +19761,7 @@
     "stamboom": {
      "v": "Hail To Reason",
      "m": "Bramalea",
-     "vv": "Turn-To",
+     "vv": "Turn-to",
      "vm": "Nothirdchance",
      "mv": "Nashua",
      "mm": "Rarelea"
@@ -20008,7 +20004,7 @@
      "m": "Monet",
      "vv": "Koncarcalyps",
      "mv": "Rolaet",
-     "mm": "Monarch's Ruby 15130"
+     "mm": "Monarch's Ruby"
     },
     "bronnen": [
      {
@@ -20028,7 +20024,7 @@
     "stamboom": {
      "v": "Dragano",
      "m": "Justamere Mona",
-     "vv": "Treviso 144394",
+     "vv": "Treviso",
      "mv": "Dragano"
     },
     "bronnen": [
@@ -20556,25 +20552,6 @@
     "geboortejaar": 1920,
     "geslacht": "merrie"
    },
-   "sultan-4713": {
-    "naam": "Sultan 4713",
-    "stamboom": {
-     "v": "Bayard",
-     "m": "Bijou",
-     "vv": "Favori I"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Sultan 4713",
-      "url": "https://www.wikidata.org/wiki/Q117981075",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (Wikidata)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
-   },
    "frosine": {
     "naam": "Frosine",
     "bronnen": [
@@ -20834,7 +20811,7 @@
     "naam": "Ayn Hali",
     "stamboom": {
      "v": "Desmond",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "L'Abbesse de Jouarre"
     },
     "bronnen": [
@@ -20918,7 +20895,7 @@
     "geslacht": "hengst"
    },
    "vieux-pierre-883": {
-    "naam": "Vieux-Pierre 883",
+    "naam": "Vieux-pierre 883",
     "bronnen": [
      {
       "naam": "Wikidata, Vieux-Pierre 883",
@@ -21278,8 +21255,8 @@
     "bijgewerkt": "2026-12-15",
     "geslacht": "merrie"
    },
-   "valentin-5301": {
-    "naam": "Valentin 5301",
+   "valentin": {
+    "naam": "Valentin",
     "stamboom": {
      "v": "Vieux Chaslain",
      "vv": "Coco 712",
@@ -21300,7 +21277,7 @@
    "chaton": {
     "naam": "Chaton",
     "stamboom": {
-     "v": "Vieux-Pierre 894",
+     "v": "Vieux-pierre 894",
      "vv": "Coco 712"
     },
     "bronnen": [
@@ -21533,7 +21510,7 @@
     "geslacht": "merrie"
    },
    "lincoln-view-la-rem-1961": {
-    "naam": "Lincoln View La Rem",
+    "naam": "Lincoln View la Rem",
     "stamboom": {
      "v": "La Kareno",
      "m": "Miss Karen Degas",
@@ -21577,7 +21554,7 @@
     "stamboom": {
      "v": "Meddler",
      "m": "Urania",
-     "vv": "St. Gatien",
+     "vv": "ST. Gatien",
      "vm": "Busybody",
      "mv": "Hanover",
      "mm": "Wanda"
@@ -21770,7 +21747,7 @@
     "geslacht": "hengst"
    },
    "stefan-the-great-1916": {
-    "naam": "Stefan The Great",
+    "naam": "Stefan the Great",
     "stamboom": {
      "v": "The Tetrarch",
      "vv": "Roi Herode",
@@ -21927,7 +21904,7 @@
     "geslacht": "merrie"
    },
    "seeking-the-gold-1985": {
-    "naam": "Seeking The Gold",
+    "naam": "Seeking the Gold",
     "stamboom": {
      "v": "Mr. Prospector",
      "vv": "Raise a Native",
@@ -22048,7 +22025,7 @@
    "bon-espoir": {
     "naam": "Bon Espoir",
     "stamboom": {
-     "v": "Sultan 4713",
+     "v": "Sultan",
      "m": "Frosine",
      "vv": "Bayard",
      "vm": "Bijou"
@@ -22159,7 +22136,7 @@
     "naam": "Drone",
     "stamboom": {
      "v": "Sir Gaylord",
-     "vv": "Turn-To",
+     "vv": "Turn-to",
      "vm": "Somethingroyal"
     },
     "bronnen": [
@@ -22511,7 +22488,7 @@
    "la-grise": {
     "naam": "La Grise",
     "stamboom": {
-     "v": "Vieux-Pierre 883"
+     "v": "Vieux-pierre 883"
     },
     "bronnen": [
      {
@@ -22883,7 +22860,7 @@
    "fille-de-vieux-pierre-894": {
     "naam": "Fille de Vieux-Pierre 894",
     "stamboom": {
-     "v": "Vieux-Pierre 894",
+     "v": "Vieux-pierre 894",
      "vv": "Coco 712"
     },
     "bronnen": [
@@ -23011,7 +22988,7 @@
    "lincoln-view-douglas-1964": {
     "naam": "Lincoln View Douglas",
     "stamboom": {
-     "v": "Lincoln View La Rem",
+     "v": "Lincoln View la Rem",
      "m": "Lincoln View Karene",
      "vv": "La Kareno",
      "vm": "Miss Karen Degas",
@@ -23101,7 +23078,7 @@
     "stamboom": {
      "v": "Rabelais",
      "m": "Armenia",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Satirical",
      "mv": "Meddler",
      "mm": "Urania"
@@ -23384,7 +23361,7 @@
    "sir-gaylord-1959": {
     "naam": "Sir Gaylord",
     "stamboom": {
-     "v": "Turn-To",
+     "v": "Turn-to",
      "m": "Somethingroyal",
      "vv": "Royal Charger",
      "vm": "Source Sucree",
@@ -23463,7 +23440,7 @@
    "silver-beauty-1928": {
     "naam": "Silver Beauty",
     "stamboom": {
-     "v": "Stefan The Great",
+     "v": "Stefan the Great",
      "vv": "The Tetrarch"
     },
     "bronnen": [
@@ -23624,7 +23601,7 @@
    "dubai-millennium-1996": {
     "naam": "Dubai Millennium",
     "stamboom": {
-     "v": "Seeking The Gold",
+     "v": "Seeking the Gold",
      "vv": "Mr. Prospector"
     },
     "bronnen": [
@@ -23645,7 +23622,7 @@
     "stamboom": {
      "v": "Hail To Reason",
      "m": "Miz Carol",
-     "vv": "Turn-To",
+     "vv": "Turn-to",
      "vm": "Nothirdchance",
      "mv": "Stymie"
     },
@@ -23720,7 +23697,7 @@
     "stamboom": {
      "v": "Bon Espoir",
      "m": "Rigolette",
-     "vv": "Sultan 4713",
+     "vv": "Sultan",
      "vm": "Frosine"
     },
     "bronnen": [
@@ -23895,7 +23872,7 @@
     "naam": "Sweet Lavender",
     "stamboom": {
      "v": "Swynford",
-     "vv": "John O'Gaunt",
+     "vv": "John O'gaunt",
      "vm": "Canterbury Pilgrim"
     },
     "bronnen": [
@@ -24181,8 +24158,8 @@
    "o-bajan-vi-1908": {
     "naam": "O'Bajan VI",
     "stamboom": {
-     "v": "O'Bajan V",
-     "vv": "O'Bajan"
+     "v": "O'bajan v",
+     "vv": "O'bajan"
     },
     "bronnen": [
      {
@@ -24276,7 +24253,7 @@
    "l-amie": {
     "naam": "L'Amie",
     "stamboom": {
-     "v": "Vieux-Pierre 894",
+     "v": "Vieux-pierre 894",
      "vv": "Coco 712"
     },
     "bronnen": [
@@ -24460,13 +24437,13 @@
     "geslacht": "merrie"
    },
    "john-o-gaunt-1901": {
-    "naam": "John O'Gaunt",
+    "naam": "John O'gaunt",
     "stamboom": {
      "v": "Isinglass",
      "m": "La Fleche",
      "vv": "Isonomy",
      "vm": "Deadlock",
-     "mv": "St. Simon",
+     "mv": "ST. Simon",
      "mm": "Quiver"
     },
     "bronnen": [
@@ -24600,7 +24577,7 @@
     "geslacht": "merrie"
    },
    "in-the-wings-1986": {
-    "naam": "In The Wings",
+    "naam": "In the Wings",
     "stamboom": {
      "v": "Sadler's Wells",
      "m": "High Hawk",
@@ -24888,7 +24865,7 @@
     "stamboom": {
      "v": "Lincoln View Douglas",
      "m": "Drake Farms Lady Leona Dellaet",
-     "vv": "Lincoln View La Rem",
+     "vv": "Lincoln View la Rem",
      "vm": "Lincoln View Karene",
      "mv": "Don's Valentine Rex",
      "mm": "Lady Leona Del"
@@ -24979,7 +24956,7 @@
     "stamboom": {
      "v": "Desmond",
      "m": "Flighty Flo",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "L'Abbesse de Jouarre"
     },
     "bronnen": [
@@ -25261,7 +25238,7 @@
     "geslacht": "hengst"
    },
    "semiramis-v-1918": {
-    "naam": "Semiramis V",
+    "naam": "Semiramis v",
     "stamboom": {
      "v": "Virois",
      "vv": "Harley",
@@ -25422,7 +25399,7 @@
     "stamboom": {
      "v": "Sir Gaylord",
      "m": "Attica",
-     "vv": "Turn-To",
+     "vv": "Turn-to",
      "vm": "Somethingroyal",
      "mv": "Mr. Trouble"
     },
@@ -25506,7 +25483,7 @@
      "m": "Silver Beauty",
      "vv": "Fair Play",
      "vm": "Mahubah",
-     "mv": "Stefan The Great"
+     "mv": "Stefan the Great"
     },
     "bronnen": [
      {
@@ -25627,7 +25604,7 @@
     "naam": "Dubawi",
     "stamboom": {
      "v": "Dubai Millennium",
-     "vv": "Seeking The Gold"
+     "vv": "Seeking the Gold"
     },
     "bronnen": [
      {
@@ -25669,7 +25646,7 @@
     "naam": "Sansovino",
     "stamboom": {
      "v": "Swynford",
-     "vv": "John O'Gaunt",
+     "vv": "John O'gaunt",
      "vm": "Canterbury Pilgrim"
     },
     "bronnen": [
@@ -25692,7 +25669,7 @@
      "m": "Pitti",
      "vv": "Barcaldine",
      "vm": "Novitiate",
-     "mv": "St. Frusquin"
+     "mv": "ST. Frusquin"
     },
     "bronnen": [
      {
@@ -26132,7 +26109,7 @@
      "v": "Laet",
      "m": "Beatrix",
      "vv": "Seducteur",
-     "vm": "Couceorous 94852",
+     "vm": "Couceorous",
      "mv": "Étudiant"
     },
     "bronnen": [
@@ -26250,7 +26227,7 @@
     "naam": "Prince Palatine",
     "stamboom": {
      "v": "Persimmon",
-     "vv": "St. Simon",
+     "vv": "ST. Simon",
      "vm": "Perdita"
     },
     "bronnen": [
@@ -26426,7 +26403,7 @@
     "stamboom": {
      "v": "Brûle tout",
      "vv": "Foudroyant II",
-     "vm": "Sainte-Mère"
+     "vm": "Sainte-mère"
     },
     "bronnen": [
      {
@@ -26548,7 +26525,7 @@
     "naam": "O'Bajan VII",
     "stamboom": {
      "v": "O'Bajan VI",
-     "vv": "O'Bajan V"
+     "vv": "O'bajan v"
     },
     "bronnen": [
      {
@@ -26714,7 +26691,7 @@
     "geslacht": "merrie"
    },
    "contenance-d-1995": {
-    "naam": "Contenance D",
+    "naam": "Contenance d",
     "stamboom": {
      "v": "Donnerhall"
     },
@@ -26900,7 +26877,7 @@
    "swynford-1907": {
     "naam": "Swynford",
     "stamboom": {
-     "v": "John O'Gaunt",
+     "v": "John O'gaunt",
      "m": "Canterbury Pilgrim",
      "vv": "Isinglass",
      "vm": "La Fleche",
@@ -27201,7 +27178,7 @@
    "adlerflug-2004": {
     "naam": "Adlerflug",
     "stamboom": {
-     "v": "In The Wings",
+     "v": "In the Wings",
      "vv": "Sadler's Wells",
      "vm": "High Hawk"
     },
@@ -27952,8 +27929,8 @@
     "geboortejaar": 1952,
     "geslacht": "merrie"
    },
-   "for-expo-2000-1994": {
-    "naam": "For Expo 2000",
+   "for-expo-1994": {
+    "naam": "For Expo",
     "stamboom": {
      "v": "Wanderbursch II",
      "m": "Filiabella",
@@ -28041,9 +28018,9 @@
    "jus-d-orange-1912": {
     "naam": "Jus d'Orange",
     "stamboom": {
-     "v": "St. Just",
+     "v": "ST. Just",
      "m": "Orange Queen",
-     "vv": "St. Frusquin",
+     "vv": "ST. Frusquin",
      "vm": "Justitia",
      "mv": "Martagon",
      "mm": "Model Queen"
@@ -28215,7 +28192,7 @@
     "stamboom": {
      "v": "Cardento",
      "vv": "Capitol I",
-     "vm": "B-Estelle"
+     "vm": "B-estelle"
     },
     "bronnen": [
      {
@@ -28375,7 +28352,7 @@
     "geslacht": "hengst"
    },
    "balin-d-1978": {
-    "naam": "Balin D",
+    "naam": "Balin d",
     "stamboom": {
      "v": "Fier de lui",
      "vv": "Rantzau"
@@ -28397,7 +28374,7 @@
     "naam": "Clovis C",
     "stamboom": {
      "v": "Kœnigsberg",
-     "m": "Semiramis V",
+     "m": "Semiramis v",
      "vv": "Beaumanoir",
      "vm": "Byzance",
      "mv": "Virois"
@@ -28879,25 +28856,6 @@
     "geboortejaar": 1963,
     "geslacht": "hengst"
    },
-   "uppercut-1960-2": {
-    "naam": "Uppercut",
-    "stamboom": {
-     "v": "Fighting Don",
-     "vv": "Fighting Fox"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Uppercut",
-      "url": "https://www.wikidata.org/wiki/Q126690928",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (Wikidata)",
-    "bijgewerkt": "2026-12-15",
-    "geboortejaar": 1960,
-    "geslacht": "hengst"
-   },
    "weihevoll-2001": {
     "naam": "Weihevoll",
     "stamboom": {
@@ -29255,7 +29213,7 @@
     "geslacht": "merrie"
    },
    "sainte-mere-1941": {
-    "naam": "Sainte-Mère",
+    "naam": "Sainte-mère",
     "stamboom": {
      "v": "Issu d'Amblie",
      "vv": "Bois de Clessy",
@@ -29502,25 +29460,6 @@
     "geboortejaar": 1950,
     "geslacht": "merrie"
    },
-   "sultan-41127": {
-    "naam": "Sultan 41127",
-    "stamboom": {
-     "v": "Turrenne",
-     "m": "Brene",
-     "vv": "Sangrado"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Sultan 41127",
-      "url": "https://www.wikidata.org/wiki/Q117982937",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (Wikidata)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
-   },
    "king-william-s-black-barb-without-a-tongue": {
     "naam": "King William's Black Barb Without a Tongue",
     "bronnen": [
@@ -29606,7 +29545,7 @@
     "geslacht": "merrie"
    },
    "deux-pour-cent-1941": {
-    "naam": "Deux-Pour-Cent",
+    "naam": "Deux-pour-cent",
     "stamboom": {
      "v": "Deiri",
      "vv": "Aethelstan"
@@ -30532,7 +30471,7 @@
     "geslacht": "hengst"
    },
    "quinola-d-1960": {
-    "naam": "Quinola D",
+    "naam": "Quinola d",
     "stamboom": {
      "v": "Casoar",
      "m": "Natte",
@@ -30558,7 +30497,7 @@
     "naam": "Sydney Une Prince",
     "stamboom": {
      "v": "Baloubet du Rouet",
-     "m": "Girl D'Elbe",
+     "m": "Girl d'Elbe",
      "vv": "Galoubet A",
      "vm": "Mesange du Rouet",
      "mv": "Alfa d'Elle",
@@ -30710,7 +30649,7 @@
     "geslacht": "merrie"
    },
    "iniesta-v-2013": {
-    "naam": "Iniesta V",
+    "naam": "Iniesta v",
     "stamboom": {
      "v": "Zambesi",
      "m": "Twi Light",
@@ -30974,7 +30913,7 @@
      "vv": "Heartbreaker",
      "vm": "Jarme van't Steentje",
      "mv": "Nabab de Rêve",
-     "mm": "Balin D"
+     "mm": "Balin d"
     },
     "bronnen": [
      {
@@ -31471,7 +31410,7 @@
    "goldie-van-essene-2006": {
     "naam": "Goldie van Essene",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "m": "Dorien van Essene",
      "vv": "Chambertin",
      "vm": "Contara",
@@ -31872,7 +31811,7 @@
     "naam": "Pizzicati",
     "stamboom": {
      "v": "Galifol",
-     "m": "Quinola D",
+     "m": "Quinola d",
      "vv": "Le Tyrol",
      "vm": "Tulipe",
      "mv": "Casoar",
@@ -31913,7 +31852,7 @@
    "carmen-iii-1990": {
     "naam": "Carmen III",
     "stamboom": {
-     "v": "Quat'Sous",
+     "v": "Quat'sous",
      "vm": "Gemini"
     },
     "bronnen": [
@@ -32451,7 +32390,7 @@
     "geslacht": "merrie"
    },
    "quat-sous-1982": {
-    "naam": "Quat'Sous",
+    "naam": "Quat'sous",
     "stamboom": {
      "m": "Gemini",
      "mv": "Tanael",
@@ -32623,7 +32562,7 @@
     "geslacht": "hengst"
    },
    "le-prestige-st-lois-1999": {
-    "naam": "Le Prestige St-Lois",
+    "naam": "Le Prestige ST-lois",
     "stamboom": {
      "v": "Quidam de Revel",
      "m": "Roxelane III",
@@ -33373,7 +33312,7 @@
     "geslacht": "hengst"
    },
    "colombo-van-den-blauwaert-2002": {
-    "naam": "Colombo Van Den Blauwaert",
+    "naam": "Colombo van den Blauwaert",
     "stamboom": {
      "v": "Nabab de Rêve",
      "vv": "Quidam de Revel",
@@ -33592,7 +33531,7 @@
     "naam": "Joyful Lady",
     "stamboom": {
      "v": "Nimmerdor",
-     "m": "Aresa-Lady",
+     "m": "Aresa-lady",
      "vv": "Farn",
      "vm": "Ramonaa",
      "mv": "Joost"
@@ -33830,7 +33769,7 @@
    "utopista-2008": {
     "naam": "Utopista",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "m": "Quabelle",
      "vv": "Chambertin",
      "vm": "Contara",
@@ -34251,7 +34190,7 @@
      "v": "Cardento",
      "m": "MHS Pembrook Lady",
      "vv": "Capitol I",
-     "vm": "B-Estelle",
+     "vm": "B-estelle",
      "mv": "Guidam"
     },
     "bronnen": [
@@ -35049,7 +34988,7 @@
     "naam": "Orchidee",
     "stamboom": {
      "v": "Julio Mariner",
-     "m": "H-Cortina",
+     "m": "H-cortina",
      "vv": "Blakeney",
      "vm": "Set Free",
      "mv": "Corleone",
@@ -35405,7 +35344,7 @@
    "explosion-w-2009": {
     "naam": "Explosion W",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "vv": "Chambertin",
      "vm": "Contara",
      "m": "Untouchable",
@@ -35519,7 +35458,7 @@
      "vv": "Grand Veneur",
      "vm": "Venue du Tot",
      "mv": "Galoubet A",
-     "mm": "Javotte D"
+     "mm": "Javotte d"
     },
     "bronnen": [
      {
@@ -35882,7 +35821,7 @@
      "vv": "Cor de la Bryere",
      "vm": "Thyra",
      "mv": "Nimmerdor",
-     "mm": "Aresa-Lady"
+     "mm": "Aresa-lady"
     },
     "bronnen": [
      {
@@ -35945,7 +35884,7 @@
     "naam": "Wendelina van't Merelsnest",
     "stamboom": {
      "v": "Darco",
-     "m": "Idjaz-C",
+     "m": "Idjaz-c",
      "vv": "Lugano van La Roche",
      "vm": "Ocoucha",
      "mv": "Hedjaz",
@@ -36044,7 +35983,7 @@
     "naam": "Lady's King",
     "stamboom": {
      "v": "Landadel",
-     "m": "E-Fan",
+     "m": "E-fan",
      "vv": "Landgraf I",
      "vm": "Novella",
      "mv": "Grundyman",
@@ -36256,29 +36195,6 @@
     "bijgewerkt": "2026-12-15",
     "geboortejaar": 2011,
     "geslacht": "hengst"
-   },
-   "cemeta-1984-3": {
-    "naam": "Cemeta",
-    "stamboom": {
-     "v": "Nimmerdor",
-     "m": "Wozieta",
-     "vv": "Farn",
-     "vm": "Ramonaa",
-     "mv": "Le Mexico",
-     "mm": "Rozieta"
-    },
-    "bronnen": [
-     {
-      "naam": "Wikidata, Cemeta",
-      "url": "https://www.wikidata.org/wiki/Q111317879",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (Wikidata)",
-    "bijgewerkt": "2026-12-15",
-    "geboortejaar": 1984,
-    "geslacht": "merrie"
    },
    "weihegold-2005": {
     "naam": "Weihegold",
@@ -36519,7 +36435,7 @@
      "m": "Finja",
      "vv": "Now or Never M",
      "vm": "Patricia",
-     "mv": "For Expo 2000",
+     "mv": "For Expo",
      "mm": "Désirée"
     },
     "bronnen": [
@@ -38243,7 +38159,7 @@
      "m": "Carmen III",
      "vv": "Jalisco B",
      "vm": "Dirka",
-     "mv": "Quat'Sous"
+     "mv": "Quat'sous"
     },
     "bronnen": [
      {
@@ -38647,7 +38563,7 @@
    "chadellano-jra-2011": {
     "naam": "Chadellano JRA",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "vv": "Chambertin",
      "vm": "Contara",
      "m": "Centana",
@@ -38716,7 +38632,7 @@
      "v": "Lady's King",
      "m": "Fée",
      "vv": "Landadel",
-     "vm": "E-Fan",
+     "vm": "E-fan",
      "mv": "Silvio I",
      "mm": "First Lady"
     },
@@ -39026,7 +38942,7 @@
    "miss-blue-olsen-stables-2013": {
     "naam": "Miss Blue Olsen Stables",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "vv": "Chambertin",
      "vm": "Contara",
      "m": "Magnolia Mystic Rose",
@@ -39492,7 +39408,7 @@
      "m": "Goldie van Essene",
      "vv": "Cantus",
      "vm": "Baroness",
-     "mv": "Chacco-Blue",
+     "mv": "Chacco-blue",
      "mm": "Dorien van Essene"
     },
     "bronnen": [
@@ -39540,7 +39456,7 @@
     "stamboom": {
      "v": "Cardento",
      "vv": "Capitol I",
-     "vm": "B-Estelle"
+     "vm": "B-estelle"
     },
     "bronnen": [
      {
@@ -39664,7 +39580,7 @@
     "geslacht": "merrie"
    },
    "electre-v-1970": {
-    "naam": "Électre V",
+    "naam": "Électre v",
     "stamboom": {
      "v": "Night and Day",
      "m": "Ulema",
@@ -40671,7 +40587,7 @@
     "geslacht": "hengst"
    },
    "istanbull-v-h-ooievaarshof-2008": {
-    "naam": "Istanbull V.H Ooievaarshof",
+    "naam": "Istanbull V.h Ooievaarshof",
     "stamboom": {
      "v": "Casall ASK",
      "vv": "Caretino",
@@ -41130,7 +41046,7 @@
     "geslacht": "hengst"
    },
    "aresa-lady-1982": {
-    "naam": "Aresa-Lady",
+    "naam": "Aresa-lady",
     "stamboom": {
      "v": "Joost",
      "vv": "Consul"
@@ -41156,7 +41072,7 @@
      "vv": "Quidam de Revel",
      "vm": "Mélodie en Fa",
      "mv": "Darco",
-     "mm": "Idjaz-C"
+     "mm": "Idjaz-c"
     },
     "bronnen": [
      {
@@ -41174,7 +41090,7 @@
    "chacclina-2008": {
     "naam": "Chacclina",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "m": "Coulisa",
      "vv": "Chambertin",
      "vm": "Contara",
@@ -41720,7 +41636,7 @@
     "naam": "Klara I",
     "stamboom": {
      "v": "Contender",
-     "m": "B-Estelle",
+     "m": "B-estelle",
      "vv": "Calypso II",
      "vm": "Gofine",
      "mv": "Lord",
@@ -41818,7 +41734,7 @@
    "nordico-1995": {
     "naam": "Nordico",
     "stamboom": {
-     "v": "Quat'Sous",
+     "v": "Quat'sous",
      "m": "Quintense",
      "vm": "Gemini",
      "mv": "Jalisco B"
@@ -41841,7 +41757,7 @@
     "stamboom": {
      "v": "Cardento",
      "vv": "Capitol I",
-     "vm": "B-Estelle"
+     "vm": "B-estelle"
     },
     "bronnen": [
      {
@@ -42067,7 +41983,7 @@
    "chadora-lady-2013": {
     "naam": "Chadora Lady",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "vv": "Chambertin",
      "vm": "Contara",
      "m": "Nindora",
@@ -42501,7 +42417,7 @@
    "chaccolino-2011": {
     "naam": "Chaccolino",
     "stamboom": {
-     "v": "Chacco-Blue",
+     "v": "Chacco-blue",
      "vv": "Chambertin",
      "vm": "Contara",
      "m": "Asb Indira",
@@ -42556,7 +42472,7 @@
     "geslacht": "merrie"
    },
    "equitron-naxcel-v-2013": {
-    "naam": "Equitron Naxcel V",
+    "naam": "Equitron Naxcel v",
     "stamboom": {
      "v": "Balou du Rouet",
      "vv": "Baloubet du Rouet",
@@ -42727,7 +42643,7 @@
     "geslacht": "merrie"
    },
    "e-fan-1990": {
-    "naam": "E-Fan",
+    "naam": "E-fan",
     "stamboom": {
      "v": "Grundyman",
      "m": "Zoanda",
@@ -43463,7 +43379,7 @@
     "stamboom": {
      "v": "Cardento",
      "vv": "Capitol I",
-     "vm": "B-Estelle",
+     "vm": "B-estelle",
      "m": "S-via Thia",
      "mv": "Concorde"
     },
@@ -43502,7 +43418,7 @@
     "stamboom": {
      "v": "Nordico",
      "m": "Carina",
-     "vv": "Quat'Sous",
+     "vv": "Quat'sous",
      "vm": "Quintense"
     },
     "bronnen": [
@@ -43674,7 +43590,7 @@
     "geslacht": "merrie"
    },
    "l-b-eagle-eye-2004": {
-    "naam": "L.B. Eagle Eye",
+    "naam": "L.b. Eagle Eye",
     "stamboom": {
      "v": "Darco",
      "vv": "Lugano van La Roche",
@@ -44000,7 +43916,7 @@
     "stamboek": "SF"
    },
    "h-cortina-1993": {
-    "naam": "H-Cortina",
+    "naam": "H-cortina",
     "stamboom": {
      "v": "Corleone",
      "m": "Cortina I",
@@ -44151,7 +44067,7 @@
      "vv": "Almé Z",
      "vm": "Tanagra",
      "mv": "Galifol",
-     "mm": "Quinola D"
+     "mm": "Quinola d"
     },
     "bronnen": [
      {
@@ -44525,7 +44441,7 @@
     "naam": "Sir Donnerhall II",
     "stamboom": {
      "v": "Sandro Hit",
-     "m": "Contenance D",
+     "m": "Contenance d",
      "vv": "Sandro Song",
      "mv": "Donnerhall"
     },
@@ -44742,7 +44658,7 @@
     "geslacht": "hengst"
    },
    "calvaro-v-1986": {
-    "naam": "Calvaro V",
+    "naam": "Calvaro v",
     "stamboom": {
      "v": "Cantus",
      "vv": "Caletto I",
@@ -44767,7 +44683,7 @@
      "v": "Cardento",
      "m": "Butterfly Flip",
      "vv": "Capitol I",
-     "vm": "B-Estelle",
+     "vm": "B-estelle",
      "mv": "Robin Z"
     },
     "bronnen": [
@@ -45435,7 +45351,7 @@
      "vv": "Cantus",
      "vm": "Baroness",
      "mv": "Julio Mariner",
-     "mm": "H-Cortina"
+     "mm": "H-cortina"
     },
     "bronnen": [
      {
@@ -45817,20 +45733,6 @@
     "fei_id": "107WZ21",
     "stamboek": "ZANG",
     "opmerking": "Geslacht niet vermeld in de bron."
-   },
-   "negro": {
-    "naam": "Negro",
-    "bronnen": [
-     {
-      "naam": "WBFSH Sire Ranking Jumping 2026",
-      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2026_Top100.pdf",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (WBFSH)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
    },
    "truus": {
     "naam": "Truus",
@@ -73818,6 +73720,11 @@
      {
       "naam": "WBFSH Sire Ranking Jumping 2026",
       "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2026_Top100.pdf",
+      "datum": "2026-12-15"
+     },
+     {
+      "naam": "WBFSH Sire Ranking Jumping 2021",
+      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2021_Top100.pdf",
       "datum": "2026-12-15"
      }
     ],
@@ -105074,7 +104981,7 @@
     "geslacht": "hengst"
    },
    "choupette-de-la-pomme": {
-    "naam": "Choupette de la Pomme (e.t.)",
+    "naam": "Choupette de la Pomme",
     "stamboom": {
      "v": "Tcinka's Boy"
     },
@@ -105083,18 +104990,26 @@
       "naam": "WBFSH Sire Ranking Jumping 2024",
       "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2024_Top100.pdf",
       "datum": "2026-12-15"
+     },
+     {
+      "naam": "WBFSH Sire Ranking Jumping 2023",
+      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2023_Top100.pdf",
+      "datum": "2026-12-15"
      }
     ],
     "record_status": "te_controleren",
     "herkomst": "bronnen (WBFSH)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
+    "geslacht": "merrie",
+    "naam_varianten": [
+     "e.t."
+    ]
    },
    "linguini-de-la-pomme-2011": {
     "naam": "Linguini de la Pomme",
     "stamboom": {
      "v": "Marius Claudius",
-     "m": "Choupette de la Pomme (e.t.)",
+     "m": "Choupette de la Pomme",
      "mv": "Tcinka's Boy"
     },
     "bronnen": [
@@ -110302,7 +110217,7 @@
    "de-mariposa": {
     "naam": "De Mariposa",
     "stamboom": {
-     "v": "Berlin (ex"
+     "v": "Berlin"
     },
     "bronnen": [
      {
@@ -110321,7 +110236,7 @@
     "stamboom": {
      "v": "Elvis ter Putte",
      "m": "De Mariposa",
-     "mv": "Berlin (ex"
+     "mv": "Berlin"
     },
     "bronnen": [
      {
@@ -113429,7 +113344,7 @@
     "opmerking": "Geslacht niet vermeld in de bron."
    },
    "szeplak-x-28": {
-    "naam": "Széplak X-28 (xiii.tm.)",
+    "naam": "Széplak X-28",
     "bronnen": [
      {
       "naam": "WBFSH Sire Ranking Jumping 2023",
@@ -113440,12 +113355,15 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (WBFSH)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "hengst"
+    "geslacht": "hengst",
+    "naam_varianten": [
+     "xiii.tm."
+    ]
    },
    "szeplak-szellocske": {
     "naam": "Széplak Szellocske",
     "stamboom": {
-     "v": "Széplak X-28 (xiii.tm.)"
+     "v": "Széplak X-28"
     },
     "bronnen": [
      {
@@ -113464,7 +113382,7 @@
     "stamboom": {
      "v": "Tangelo van de Zuuthoeve",
      "m": "Széplak Szellocske",
-     "mv": "Széplak X-28 (xiii.tm.)"
+     "mv": "Széplak X-28"
     },
     "bronnen": [
      {
@@ -115598,23 +115516,6 @@
     "herkomst": "bronnen (WBFSH)",
     "bijgewerkt": "2026-12-15",
     "geslacht": "hengst"
-   },
-   "choupette-de-la-pomme-k": {
-    "naam": "Choupette de la Pomme (et.tin.)k",
-    "stamboom": {
-     "v": "Ca's Boy"
-    },
-    "bronnen": [
-     {
-      "naam": "WBFSH Sire Ranking Jumping 2023",
-      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2023_Top100.pdf",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (WBFSH)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
    },
    "elcosto-du-banney": {
     "naam": "Elcosto du Banney",
@@ -118203,8 +118104,8 @@
     "stamboek": "HOLST",
     "opmerking": "Geslacht niet vermeld in de bron."
    },
-   "sternstunde-old": {
-    "naam": "Sternstunde (de) Old",
+   "sternstunde": {
+    "naam": "Sternstunde",
     "stamboom": {
      "v": "Silvio"
     },
@@ -118224,7 +118125,7 @@
     "naam": "Valentino Tuiliere",
     "stamboom": {
      "v": "Diamant de Semilly",
-     "m": "Sternstunde (de) Old",
+     "m": "Sternstunde",
      "mv": "Silvio"
     },
     "bronnen": [
@@ -121535,7 +121436,7 @@
     "geslacht": "merrie"
    },
    "corneska-de-la-falize-2013": {
-    "naam": "Corneska de la Falize Z (et)",
+    "naam": "Corneska de la Falize Z",
     "stamboom": {
      "v": "Cornet Obolensky",
      "m": "Vipreska de la Falize",
@@ -123021,8 +122922,8 @@
     "stamboek": "KWPN",
     "opmerking": "Geslacht niet vermeld in de bron."
    },
-   "cassina-holst": {
-    "naam": "Cassina (de) Holst",
+   "cassina": {
+    "naam": "Cassina",
     "stamboom": {
      "v": "Cassini I"
     },
@@ -123042,7 +122943,7 @@
     "naam": "Volage du Val Henry",
     "stamboom": {
      "v": "Quidam de Revel",
-     "m": "Cassina (de) Holst",
+     "m": "Cassina",
      "mv": "Cassini I"
     },
     "bronnen": [
@@ -128881,9 +128782,9 @@
     "opmerking": "Geslacht niet vermeld in de bron."
    },
    "quickcent": {
-    "naam": "Quickcent (os)",
+    "naam": "Quickcent",
     "stamboom": {
-     "v": "Cento (holst)"
+     "v": "Cento"
     },
     "bronnen": [
      {
@@ -128901,8 +128802,8 @@
     "naam": "Chacco Amicor",
     "stamboom": {
      "v": "Chacco-blue",
-     "m": "Quickcent (os)",
-     "mv": "Cento (holst)"
+     "m": "Quickcent",
+     "mv": "Cento"
     },
     "bronnen": [
      {
@@ -129711,8 +129612,8 @@
     "bijgewerkt": "2026-12-15",
     "geslacht": "hengst"
    },
-   "jumping-queen-3-holsqtuidam": {
-    "naam": "Jumping Queen 3 (de) Holsqtuidam",
+   "jumping-queen-3": {
+    "naam": "Jumping Queen 3",
     "stamboom": {
      "v": "De Revel"
     },
@@ -129732,7 +129633,7 @@
     "naam": "Very Chic du Tillard",
     "stamboom": {
      "v": "Diamant de Semilly",
-     "m": "Jumping Queen 3 (de) Holsqtuidam",
+     "m": "Jumping Queen 3",
      "mv": "De Revel"
     },
     "bronnen": [
@@ -132695,28 +132596,11 @@
     "stamboek": "MIPAAF",
     "opmerking": "Geslacht niet vermeld in de bron."
    },
-   "elite-vd-padenborre-iamant": {
-    "naam": "Elite vd Padenborre (oesd)iamant",
-    "stamboom": {
-     "v": "De Semilly"
-    },
-    "bronnen": [
-     {
-      "naam": "WBFSH Sire Ranking Jumping 2021",
-      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2021_Top100.pdf",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (WBFSH)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
-   },
    "las-vegas-vd-padenborre-2011": {
     "naam": "Las Vegas vd Padenborre",
     "stamboom": {
      "v": "Calvaro",
-     "m": "Elite vd Padenborre (oesd)iamant",
+     "m": "Elite vd Padenborre",
      "mv": "De Semilly"
     },
     "bronnen": [
@@ -137747,28 +137631,11 @@
     "stamboek": "BWP",
     "opmerking": "Geslacht niet vermeld in de bron."
    },
-   "charisma-i": {
-    "naam": "Charisma (karin ) I",
-    "stamboom": {
-     "v": "Coronado"
-    },
-    "bronnen": [
-     {
-      "naam": "WBFSH Sire Ranking Jumping 2021",
-      "url": "https://wbfsh.com/downloads/rankings/sires/Jumping_Sires_2021_Top100.pdf",
-      "datum": "2026-12-15"
-     }
-    ],
-    "record_status": "te_controleren",
-    "herkomst": "bronnen (WBFSH)",
-    "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
-   },
    "harley-vd-bisschop-2007": {
     "naam": "Harley vd Bisschop",
     "stamboom": {
      "v": "Dulf van den Bisschop",
-     "m": "Charisma (karin ) I",
+     "m": "Charisma",
      "mv": "Coronado"
     },
     "bronnen": [
@@ -137991,7 +137858,7 @@
     "geslacht": "merrie"
    },
    "abbeville": {
-    "naam": "Abbeville (kwpn)",
+    "naam": "Abbeville",
     "bronnen": [
      {
       "naam": "WBFSH Sire Ranking Jumping 2021",
@@ -138002,13 +137869,16 @@
     "record_status": "te_controleren",
     "herkomst": "bronnen (WBFSH)",
     "bijgewerkt": "2026-12-15",
-    "geslacht": "merrie"
+    "geslacht": "merrie",
+    "naam_varianten": [
+     "kwpn"
+    ]
    },
    "dooley-wv-2008": {
     "naam": "Dooley Wv",
     "stamboom": {
      "v": "Ustinov",
-     "m": "Abbeville (kwpn)"
+     "m": "Abbeville"
     },
     "bronnen": [
      {
@@ -138590,7 +138460,7 @@
     "naam": "Unique d'Elbe",
     "stamboom": {
      "v": "President",
-     "m": "Chatelet Girl (sf)",
+     "m": "Chatelet Girl",
      "mv": "Quabri de Laleu"
     },
     "bronnen": [
