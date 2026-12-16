@@ -173,6 +173,10 @@
     dien: function (paarden) { return api("POST", "/api/aanvraag", { paarden: paarden }); },
   };
 
+  // Namen van gebruikers (enkel voor beheerders), om te tonen wie een aanvraag deed.
+  window.fokwijzerGebruikers = {
+    namen: function () { return api("GET", "/api/users").then(function (l) { var m = {}; (l || []).forEach(function (u) { m[String(u.id)] = u.name + (u.email ? " (" + u.email + ")" : ""); }); return m; }); },
+  };
   // Verslagen van de dierenarts (merriedossier) en herinneringen per mail.
   window.fokwijzerVerslag = {
     upload: function (b) { return api("POST", "/api/verslagen", b); },
