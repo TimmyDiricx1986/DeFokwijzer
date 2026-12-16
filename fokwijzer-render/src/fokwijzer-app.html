@@ -1490,7 +1490,8 @@ function wieVroeg(a){if(!a||!state.isAdmin)return"";if(a.aanvrager_id==null)retu
   if(!n){if(!state.userNamenBezig&&state.site&&window.fokwijzerGebruikers){state.userNamenBezig=true;window.fokwijzerGebruikers.namen().then(m=>{state.userNamen=m;renderAanvragen();if(state.revSel)renderReview()},()=>{state.userNamen={}})}return""}
   return n[String(a.aanvrager_id)]||("een verwijderd account (nr. "+a.aanvrager_id+")")}
 // Het label "Te controleren" is een werklabel: enkel beheerders en paardenbeheerders zien het.
-const tcZien=(h)=>!!h&&h.record_status==="te_controleren"&&(state.isAdmin||state.rol==="paardenbeheerder");
+const beheerZiet=()=>!!(state.isAdmin||state.rol==="paardenbeheerder");
+const tcZien=(h)=>!!h&&h.record_status==="te_controleren"&&beheerZiet();
 function renderAanvragen(){
   const can=!!db&&state.canWrite&&state.dbState==="ready";$("aBtn").disabled=!can;if(can)loadLimiet();
   if(state.dbState==="none")$("aStatus").innerHTML='<span class="muted">Aanvragen kan alleen als de pagina in Claude geopend is terwijl je aangemeld bent.</span>';
@@ -2075,7 +2076,7 @@ async function fokRapport(s,m){
    const u=(x)=>x==null||x===""?T("onbekend"):String(x);
    const rows=[["Stamboek",u(s.stamboek),u(m.stamboek)],["Geboortejaar",u(s.geboortejaar),u(m.geboortejaar)],["Vader",u(s.stamboom&&s.stamboom.v),u(m.stamboom&&m.stamboom.v)],["Moedersvader",u(s.stamboom&&s.stamboom.mv),u(m.stamboom&&m.stamboom.mv)],
      ["Stokmaat",num(s.stokmaat_cm)!=null?s.stokmaat_cm+" cm":T("onbekend"),num(m.stokmaat_cm)!=null?m.stokmaat_cm+" cm":T("onbekend")],["Hoogste niveau",T(fmtH(s.hoogste_niveau_cm)),T(fmtH(m.hoogste_niveau_cm))],
-     ["Nakomelingen (sport / 1m40+ / 1m50+)",nk(s),nk(m)],["Fokwaarden",fk(s),fk(m)],["Gezondheid",gz(s),gz(m)],["Datavolledigheid",Math.round(completeOf(s))+"%",Math.round(completeOf(m))+"%"]];
+     ["Nakomelingen (sport / 1m40+ / 1m50+)",nk(s),nk(m)],["Fokwaarden",fk(s),fk(m)],["Gezondheid",gz(s),gz(m)]].concat(beheerZiet()?[["Datavolledigheid",Math.round(completeOf(s))+"%",Math.round(completeOf(m))+"%"]]:[]);
    const lw=150,cw=(CW-lw)/2;
    // tekst met regeleinden: per regel apart afbreken
    const t2=rows.map(([l,a,b])=>[T(l),a,b]);
@@ -2157,7 +2158,7 @@ function renderDetail(){const h=byId(state.sel);if(!h){$("detail").innerHTML='<d
   else if(t==="bronnen")body=srcHtml(h)+(state.canWiki&&!isDemo&&db?`<form class="wiki-form" data-wiki="bron" data-id="${esc(h.id)}"><div class="label" style="margin-top:12px">Bron toevoegen</div><div class="row"><div class="field grow"><label class="label" for="wbNaam">Naam van de bron</label><input id="wbNaam" maxlength="200" placeholder="Bv. FEI-profiel, studbook, veilingcatalogus" required></div><div class="field grow"><label class="label" for="wbUrl">Link (optioneel)</label><input id="wbUrl" type="url" maxlength="500" placeholder="https://..."></div><button class="btn" type="submit" style="align-self:end">Toevoegen</button></div><div class="status" role="status"></div></form>`:"");
   else body=(state.canWiki&&!isDemo&&db?`<form class="wiki-form" data-wiki="opm" data-id="${esc(h.id)}"><label class="label" for="wOpm">Opmerkingen (wiki)</label><textarea id="wOpm" rows="5" maxlength="4000" placeholder="Wat weet je over dit paard? Vermeld je bron bij Bronnen.">${esc(h.opmerking||"")}</textarea><div class="row" style="margin-top:8px"><button class="btn" type="submit">Opmerking bewaren</button></div><div class="status" role="status"></div></form>`:(h.opmerking?`<p class="small" style="margin:0;white-space:pre-line">${esc(h.opmerking)}</p>`:'<p class="small muted" style="margin:0">Nog geen opmerkingen. Log in als bijdrager om er een toe te voegen.</p>'));
   $("detail").innerHTML=`<div class="card det">
-   <div class="det-head"><div style="min-width:0"><div class="label">${esc(h.geslacht)}${h.geboortejaar?", "+esc(h.geboortejaar):""}, ${Math.round(completeOf(h))}% volledig</div><h2 class="det-name">${esc(h.naam)}</h2></div>
+   <div class="det-head"><div style="min-width:0"><div class="label">${esc(h.geslacht)}${h.geboortejaar?", "+esc(h.geboortejaar):""}${beheerZiet()?`, ${Math.round(completeOf(h))}% volledig`:""}</div><h2 class="det-name">${esc(h.naam)}</h2></div>
    <div class="chips">${sp?adWrap(sp,`<span class="ad-tag">Gesponsord door</span>${adLogo(sp,20,20)}<b style="font-size:.78rem">${esc(sp.naam)}</b>`,"ad-badge"):""}${isDemo?'<span class="chip demo">Fictief</span>':""}${tcZien(h)?'<span class="chip warn">Te controleren</span>':""}${h.ruin?'<span class="chip">Ruin</span>':""}${String(h.herkomst||"").startsWith("veiling")?'<span class="chip">Uit veiling</span>':""}${(h.aangevuld_door_gebruiker||[]).length?`<span class="chip">Aangevuld</span>`:""}${wffsChip(h.wffs)}${ocdChip(h)}</div></div>
    <div class="dtabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" data-dtab="${k}" aria-selected="${k===t}">${esc(l)}</button>`).join("")}</div>
    <div class="det-body${t==="overzicht"?" ov":""}">${body}</div><button type="button" class="btn ghost det-more" id="detMore" hidden>Toon alles</button>${sp&&sp.dekinfo?adDekHtml(sp):""}
@@ -2286,7 +2287,7 @@ function renderCompare(){const s=byId($("cS").value),m=byId($("cM").value);
     ${row("Fokwaarden",fokHtml(s),fokHtml(m))}
     ${row("Fokwaarde genormaliseerd",zz(s),zz(m))}
     ${row("Gezondheid",wffsChip(s.wffs)+" "+ocdChip(s),wffsChip(m.wffs)+" "+ocdChip(m))}
-    ${row("Datavolledigheid",Math.round(completeOf(s))+"%",Math.round(completeOf(m))+"%")}
+    ${beheerZiet()?row("Datavolledigheid",Math.round(completeOf(s))+"%",Math.round(completeOf(m))+"%"):""}
     ${row("Bronnen",srcHtml(s),srcHtml(m))}
    </tbody></table></div>
    <div class="card">
@@ -2844,7 +2845,7 @@ function renderHengsten(){const out=$("hcOut");if(!out)return;
    ${row("Fokwaarde genormaliseerd",map(h=>{const z=zOf(h);return z==null?unk:`<span class="num">${fz(z,2)}</span> SD`}),map(zOf))}
    ${row("Bloedpercentage",map(h=>bloodHtml(bloodOf(h))))}
    ${row("Gezondheid",map(h=>wffsChip(h.wffs)+" "+ocdChip(h)))}
-   ${row("Datavolledigheid",map(h=>Math.round(completeOf(h))+"%"),map(h=>Math.round(completeOf(h))))}
+   ${beheerZiet()?row("Datavolledigheid",map(h=>Math.round(completeOf(h))+"%"),map(h=>Math.round(completeOf(h)))):""}
    ${sec("Dekinfo")}
    ${row("Dekgeld",map(h=>dk(h,d=>d.dekgeld&&esc(d.dekgeld))))}
    ${row("Sperma",map(h=>dk(h,d=>spermaTxt(d).map(esc).join("<br>"))))}
