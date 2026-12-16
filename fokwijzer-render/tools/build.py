@@ -50,8 +50,8 @@ def transform(html, links=('/over.html', '/privacy.html')):
     # Geplande taken (Claude-taken) bestaan niet op de website
     body = rep(body, '<div class="card" id="bkTasks" style="margin-top:12px">', '<div class="card" id="bkTasks" style="margin-top:12px" hidden>')
     body = rep(body, '<p class="small muted" style="margin:0 0 12px">Back-up, verhuizen en instellingen van De Fokwijzer. Alleen voor beheerders.</p>', '<p class="small muted" style="margin:0 0 12px">Back-up, verhuizen en gebruikers van De Fokwijzer. Alleen voor beheerders.</p>')
-    body = rep(body, "<span>Powered by DeDilieHoeve</span></footer>",
-               '<span>Powered by DeDilieHoeve</span><span class="fw-links"><a href="%s" target="_top">Over</a><a href="%s" target="_top">Privacy</a></span></footer>' % links)
+    body = rep(body, "<span>Powered by Dilie BV</span></footer>",
+               '<span>Powered by Dilie BV</span><span class="fw-links"><a href="%s" target="_top">Over</a><a href="%s" target="_top">Privacy</a></span></footer>' % links)
 
     # ---------------------------------------------------------------- JavaScript-aanpassingen
     texts = [
