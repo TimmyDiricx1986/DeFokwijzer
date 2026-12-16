@@ -10,6 +10,8 @@ const store = require("./store");
 const auth = require("./auth");
 const ai = require("./ai");
 const aanvragen = require("./aanvragen");
+const aanvraagmail = require("./aanvraagmail");
+const mail = require("./mail");
 
 const PORT = parseInt(process.env.PORT || "8080", 10);
 const PUBLIC_URL = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
@@ -161,7 +163,7 @@ app.delete("/api/users/:id", auth.need("beheerder"), (req, res) => {
 // ---------------------------------------------------------------- paarden aanvragen (pakket)
 // Een aanvraag bevat 1 tot AANVRAAG_MAX_PAARDEN paarden; gebruikers mogen AANVRAAG_PER_DAG aanvragen per dag doen.
 app.get("/api/aanvraag/limiet", auth.need("gebruiker"), (req, res) => {
-  res.json(Object.assign(aanvragen.limiet(req.actor), { mail: false }));
+  res.json(Object.assign(aanvragen.limiet(req.actor), { mail: mail.ingesteld() }));
 });
 app.post("/api/aanvraag", writeLimit, auth.need("gebruiker"), (req, res) => {
   const r = aanvragen.schoonPaarden((req.body || {}).paarden);
@@ -264,6 +266,8 @@ app.post("/api/mail/test", mailLimit, auth.need("paardenbeheerder"), async (req,
 app.post("/api/mail/stop", auth.need("paardenbeheerder"), (req, res) => { if (eigenAccount(req, res)) mailAntwoord(res, herinneringen.stop(req.actor.userId), req.actor.userId); });
 // Handmatig of door een externe planner een ronde starten (service-token of beheerder).
 app.post("/api/mail/ronde", auth.need("beheerder"), async (req, res) => res.json(await herinneringen.ronde({ altijd: !!(req.body && req.body.altijd) })));
+// Mails over afgehandelde paardaanvragen meteen versturen (zonder de gewone wachttijd).
+app.post("/api/mail/aanvragen", auth.need("beheerder"), async (req, res) => res.json(await aanvraagmail.ronde({ direct: true })));
 const linkLimit = rateLimit({ windowMs: 10 * 60e3, limit: 60, standardHeaders: "draft-7", legacyHeaders: false });
 app.get("/mail/ontvangen/:token", linkLimit, (req, res) => { const r = herinneringen.linkPagina(req.params.token); res.status(r.status).type("html").send(r.html); });
 app.post("/mail/ontvangen/:token", linkLimit, (req, res) => { const r = herinneringen.bevestig(req.params.token); res.status(r.status).type("html").send(r.html); });
@@ -342,6 +346,12 @@ function save(req, res, id, data, cur) {
   if (coll === "partner_admin" && req.actor.level < LEVEL.beheerder && data && typeof data === "object" && !Array.isArray(data)) {
     const BETAAL = ["tarief", "periode", "status", "factuur", "betaald_op", "betaald_tot", "notities"];
     BETAAL.forEach((k) => { delete data[k]; if (cur && cur.data[k] !== undefined) data[k] = cur.data[k]; });
+  }
+  // Een aanvraag die afgehandeld wordt (toegevoegd of afgekeurd): de server legt vast wanneer en door wie,
+  // zodat de aanvrager een mail kan krijgen (server/aanvraagmail.js), behalve als hij ze zelf afhandelde.
+  if (coll === "aanvragen" && data && typeof data === "object" && !Array.isArray(data) && aanvraagmail.STATUSSEN.has(data.status) && (!cur || !cur.data || cur.data.status !== data.status)) {
+    data.afgehandeld_op = new Date().toISOString();
+    data.afgehandeld_door = req.actor.userId != null ? req.actor.userId : null;
   }
   const err = validDoc(coll, data);
   if (err) return res.status(400).json({ fout: err });
@@ -547,6 +557,7 @@ app.use((req, res) => res.status(404).sendFile(path.join(PUB, "404.html")));
 if (require.main === module) {
   store.startBackups();
   require("./herinneringen").startPlanner();
+  aanvraagmail.startPlanner();
   auth.bootstrapAdmin().catch((e) => console.error("[beheerder]", e.message));
   app.listen(PORT, () => {
     console.log(`De Fokwijzer draait op poort ${PORT}`);

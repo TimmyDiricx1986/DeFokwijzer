@@ -46,6 +46,8 @@ services:
       # Herinneringen uit het merriedossier per mail (via een mail-API, zonder extra pakketten).
       # MAIL_PROVIDER = brevo of resend; MAIL_API_KEY = API-sleutel; MAIL_FROM = afzenderadres
       # (bij Brevo een geverifieerd adres, bij Resend een adres op een geverifieerd domein).
+      # Dezelfde instelling stuurt ook een mail naar wie een paard aanvroeg, zodra die aanvraag afgehandeld is.
+      # Uitzetten: AANVRAAG_MAIL=uit. Wachttijd om een pakket in één mail te bundelen: AANVRAAG_MAIL_WACHT_MIN (standaard 5).
       - key: MAIL_PROVIDER
         sync: false
       - key: MAIL_API_KEY

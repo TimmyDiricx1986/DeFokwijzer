@@ -552,3 +552,41 @@ test("app (PWA): manifest, service worker en offline-pagina", async () => {
   assert.match(html, /<link rel="manifest" href="\/manifest.webmanifest">/);
   assert.match(html, /apple-touch-icon/);
 });
+
+test("mail naar de aanvrager als een paardaanvraag afgehandeld is (één mail per gebruiker, niet bij eigen afhandeling)", async () => {
+  const mail = require("../server/mail");
+  const am = require("../server/aanvraagmail");
+  await am.ronde({ direct: true }); // legt het startmoment vast
+  await auth.createUser("aanvrager@test.be", "Aanvrager", "Sterk-wachtwoord-321", "gebruiker");
+  const ca = await login("aanvrager@test.be", "Sterk-wachtwoord-321");
+  const cb = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  const cbij = await login("bij@test.be", "Sterk-wachtwoord-456");
+  const lim = await (await fetch(base + "/api/aanvraag/limiet", { headers: { cookie: ca } })).json();
+  assert.equal(lim.mail, true);
+  const r = await fetch(base + "/api/aanvraag", { method: "POST", headers: Object.assign({}, H, { cookie: ca }), body: JSON.stringify({ paarden: [{ naam: "Mailpaard Een" }, { naam: "Mailpaard Twee" }] }) });
+  const { ids } = await r.json();
+  const get = async (id) => (await (await fetch(base + "/api/c/aanvragen/" + id, { headers: { cookie: cb } })).json()).data;
+  const a1 = await get(ids[0]), a2 = await get(ids[1]);
+  // de beheerder keurt het eerste goed (met een iets andere officiële naam) en het tweede af
+  assert.equal((await put("/api/c/aanvragen/" + ids[0], Object.assign({}, a1, { status: "goedgekeurd", afgehandeld_op: "2000-01-01T00:00:00Z", voorstel: { naam: "Mailpaard I" } }), cb)).status, 200);
+  assert.equal((await put("/api/c/aanvragen/" + ids[1], Object.assign({}, a2, { status: "afgekeurd", reden: "Niet gevonden in de stamboeken" }), cb)).status, 200);
+  const na = await get(ids[0]);
+  assert.notEqual(na.afgehandeld_op, "2000-01-01T00:00:00Z", "de server legt het tijdstip vast");
+  assert.equal(typeof na.afgehandeld_door, "number");
+  assert.equal(am.teSturen().length, 0, "eerst de wachttijd afwachten, zodat een pakket in één mail komt");
+  const n0 = mail.verzonden.length;
+  const res = await fetch(base + "/api/mail/aanvragen", { method: "POST", headers: Object.assign({}, H, { cookie: cb }) });
+  assert.equal((await res.json()).verstuurd, 1);
+  assert.equal(mail.verzonden.length, n0 + 1);
+  const m = mail.verzonden[mail.verzonden.length - 1];
+  assert.equal(m.to, "aanvrager@test.be");
+  assert.match(m.text, /Mailpaard I \(aangevraagd als Mailpaard Een\)/);
+  assert.match(m.text, /Mailpaard Twee \(reden: Niet gevonden in de stamboeken\)/);
+  assert.equal((await am.ronde({ direct: true })).verstuurd, 0, "niet twee keer");
+  // wie zijn eigen aanvraag afhandelt, krijgt geen mail
+  const r2 = await fetch(base + "/api/aanvraag", { method: "POST", headers: Object.assign({}, H, { cookie: cbij }), body: JSON.stringify({ paarden: [{ naam: "Eigen paard" }] }) });
+  const id3 = (await r2.json()).ids[0];
+  assert.equal((await put("/api/c/aanvragen/" + id3, Object.assign({}, await get(id3), { status: "goedgekeurd" }), cbij)).status, 200);
+  assert.equal((await am.ronde({ direct: true })).verstuurd, 0, "geen mail bij eigen afhandeling");
+  assert.equal((await fetch(base + "/api/mail/aanvragen", { method: "POST", headers: Object.assign({}, H, { cookie: ca }) })).status, 403);
+});

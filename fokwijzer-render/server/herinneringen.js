@@ -30,7 +30,7 @@ const logVan = (uid) => store.listDocs("maillog").map((d) => Object.assign({ id:
 
 function status(uid) {
   const i = inst(uid);
-  const mails = logVan(uid).slice(0, 12).map((m) => ({ id: m.id, soort: m.soort, email: m.email, verzonden_op: m.verzonden_op, aantal: (m.items || []).length, ontvangen_op: m.ontvangen_op || null }));
+  const mails = logVan(uid).filter((m) => m.soort !== "aanvraag").slice(0, 12).map((m) => ({ id: m.id, soort: m.soort, email: m.email, verzonden_op: m.verzonden_op, aantal: (m.items || []).length, ontvangen_op: m.ontvangen_op || null }));
   return {
     ingesteld: mail.ingesteld(),
     instelling: i ? { email: i.email, vooraf: i.vooraf, dagzelf: !!i.dagzelf, actief: !!i.actief, bevestigd: !!i.bevestigd, bevestigd_op: i.bevestigd_op || null } : null,
