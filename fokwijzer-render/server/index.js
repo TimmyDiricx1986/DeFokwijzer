@@ -353,6 +353,10 @@ function save(req, res, id, data, cur) {
 // Lezers mogen alleen een eenvoudige aanvraag indienen (naam en eventueel link).
 const incoming = (req, creating) => {
   const d = (req.body || {}).data;
+  if (creating && req.params.coll === "aanvragen" && req.actor.level >= 2) {
+    // Ook bij paardenbeheerders en beheerders bijhouden wie de aanvraag deed.
+    return d && typeof d === "object" && req.actor.userId && d.aanvrager_id == null ? Object.assign({}, d, { aanvrager_id: req.actor.userId }) : d;
+  }
   if (!(creating && req.params.coll === "aanvragen" && req.actor.level < 2)) return d;
   const out = readerRequest(d);
   if (out && req.actor.userId) Object.assign(out, { aanvrager_id: req.actor.userId, pakket: crypto.randomBytes(8).toString("hex"), pakket_grootte: 1 });
