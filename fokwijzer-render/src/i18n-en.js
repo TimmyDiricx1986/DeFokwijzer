@@ -91,7 +91,7 @@
     "Paarden beheren": "Manage horses",
     "Mijn Fokwijzer": "My Fokwijzer",
     "Partners": "Partners",
-    "Powered by DeDilieHoeve": "Powered by DeDilieHoeve",
+    "Powered by Dilie BV": "Powered by Dilie BV",
     "Over": "About",
     "Privacy": "Privacy",
     "paarden": "horses",
