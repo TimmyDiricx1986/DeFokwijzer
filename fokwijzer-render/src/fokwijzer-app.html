@@ -1675,14 +1675,14 @@ function renderPartnersNote(){const ready=state.dbState==="ready";const adm=!!st
 function renderAdmin(){renderLeden();renderPartnerOverview();renderSa();const al=$("adminLink");if(al)al.setAttribute("aria-current",state.tab==="admin"?"page":"false")}
 function renderAll(){const adm=state.site?state.isAdmin:(state.dbState==="ready"?!!state.isAdmin:true);document.documentElement.classList.toggle("fw-ro",!adm);if(!adm&&state.tab==="admin")state.tab="info";renderWho();renderBanner();fillSelects();renderTab();renderAds()}
 const P_COLL="partners";
-// Tijdelijk logo voor de voorbeeldpartner; vervang door het echte logo van DeDilieHoeve.
+// Tijdelijk logo voor de voorbeeldpartner; vervang door het echte logo van De Diliehoeve.
 const FW_DDH="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxMzMwMkEiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQjA4QTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRTlEM0FFIiBsZXR0ZXItc3BhY2luZz0iMSI+REg8L3RleHQ+PC9zdmc+";
 const AD_DEMO=[
- {id:"vb-kop",type:"kop",naam:"DeDilieHoeve",tekst:"Dekseizoen 2027 open",logo:FW_DDH,url:""},
- {id:"vb-hengst",type:"hengst",naam:"DeDilieHoeve",logo:FW_DDH,hengst_naam:"Darry Lou Z",dekinfo:"dekgeld en beschikbaarheid",url:""},
- {id:"vb-v1",type:"voet",naam:"DeDilieHoeve",titel:"Voeders",logo:FW_DDH},{id:"vb-v2",type:"voet",naam:"DeDilieHoeve",titel:"Transport",logo:FW_DDH},{id:"vb-v3",type:"voet",naam:"DeDilieHoeve",titel:"Verzekering",logo:FW_DDH},{id:"vb-v4",type:"voet",naam:"DeDilieHoeve",titel:"Hoefsmid",logo:FW_DDH},
- {id:"vb-veil",type:"veiling",naam:"DeDilieHoeve",logo:FW_DDH,titel:"DeDilieHoeve veiling, online 14 tot 21 november",tekst:"32 veulens en 6 springpaarden · collectie nu online",knop:"Bekijk collectie",url:""},
- {id:"vb-match",type:"matches",naam:"DeDilieHoeve",titel:"Fokkerijkliniek DeDilieHoeve",logo:FW_DDH,tekst:"Inseminatie, embryotransfer en drachtigheidscontrole voor jouw gekozen combinatie",knop:"Afspraak maken",url:""}
+ {id:"vb-kop",type:"kop",naam:"De Diliehoeve",tekst:"Dekseizoen 2027 open",logo:FW_DDH,url:""},
+ {id:"vb-hengst",type:"hengst",naam:"De Diliehoeve",logo:FW_DDH,hengst_naam:"Darry Lou Z",dekinfo:"dekgeld en beschikbaarheid",url:""},
+ {id:"vb-v1",type:"voet",naam:"De Diliehoeve",titel:"Voeders",logo:FW_DDH},{id:"vb-v2",type:"voet",naam:"De Diliehoeve",titel:"Transport",logo:FW_DDH},{id:"vb-v3",type:"voet",naam:"De Diliehoeve",titel:"Verzekering",logo:FW_DDH},{id:"vb-v4",type:"voet",naam:"De Diliehoeve",titel:"Hoefsmid",logo:FW_DDH},
+ {id:"vb-veil",type:"veiling",naam:"De Diliehoeve",logo:FW_DDH,titel:"De Diliehoeve veiling, online 14 tot 21 november",tekst:"32 veulens en 6 springpaarden · collectie nu online",knop:"Bekijk collectie",url:""},
+ {id:"vb-match",type:"matches",naam:"De Diliehoeve",titel:"Fokkerijkliniek De Diliehoeve",logo:FW_DDH,tekst:"Inseminatie, embryotransfer en drachtigheidscontrole voor jouw gekozen combinatie",knop:"Afspraak maken",url:""}
 ].map(x=>Object.assign(x,{voorbeeld:true}));
 function adActive(p){const t=new Date().toISOString().slice(0,10);return p.actief!==false&&(!p.van||p.van<=t)&&(!p.tot||p.tot>=t)}
 function adsAll(){const real=(state.partners||[]);if(real.length)return real.filter(adActive);return state.adDemo===false?[]:AD_DEMO}
@@ -3366,7 +3366,7 @@ function adPreviewHtml(t,p){
     ${p.dekinfo?`<div class="small muted" style="margin-top:8px">Onder de stamboom</div>${adDekHtml(p)}`:""}</div>`}
 function adPreview(){const t=$("adType").value,info=AD_PLEK[t]||{};if(!$("adWire"))return;
   $("adPlekUitleg").textContent=info.w||"";$("adWireT").textContent="Waar: "+(info.pag||"");$("adWire").innerHTML=adWire(t);
-  const vb=Object.assign({naam:"DeDilieHoeve",logo:FW_DDH,hengst_naam:"Darry Lou Z",dekinfo:"dekgeld en beschikbaarheid"},AD_VB[t]||{});
+  const vb=Object.assign({naam:"De Diliehoeve",logo:FW_DDH,hengst_naam:"Darry Lou Z",dekinfo:"dekgeld en beschikbaarheid"},AD_VB[t]||{});
   $("adPlekVb").innerHTML=adPreviewHtml(t,vb);
 }
 function adFill(p){adEdit=p?p.id:null;adLogoData=p&&p.logo||null;$("adType").value=p?p.type:"kop";["Naam","Url","Titel","Tekst","Knop","Van","Tot"].forEach(k=>$("ad"+k).value=p&&p[k.toLowerCase()]||"");$("adHengst").value=p&&p.hengst_naam||"";$("adDek").value=p&&p.dekinfo||"";$("adLogo").value="";$("adFormTitle").textContent=p?"Partner bewerken":"Partner toevoegen";$("adNew").hidden=!p;adTypeUi()}
