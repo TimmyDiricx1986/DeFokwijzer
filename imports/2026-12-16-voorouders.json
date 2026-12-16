@@ -1,0 +1,48 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-16",
+ "collecties": {
+  "paarden": {
+   "epopee-1970": {
+    "naam": "Epopee",
+    "naam_varianten": [
+     "Epopée"
+    ],
+    "geslacht": "merrie",
+    "geboortejaar": 1970,
+    "stamboek": "SF",
+    "stamboom": {
+     "v": "Starter",
+     "m": "Timide",
+     "vv": "Rantzau xx",
+     "vm": "Kaironnaise",
+     "mv": "Haut de Chausse",
+     "mm": "Miquette"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo, prestaties/stamboom Persan II",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/3187-persan-ii",
+      "datum": "2026-12-16"
+     }
+    ],
+    "opmerking": "Hippomundo (pagina van Persan II, 1981, SF): moeder Epopee, 1970, SF, v. Starter (1962, SF) uit Timide (1963, SF); Starter v. Rantzau xx uit Kaironnaise, Timide v. Haut de Chausse uit Miquette. Posities afgeleid uit de volgorde van de Hippomundo-lijst (zonder labels). Geen UELN gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-16"
+   }
+  },
+  "systeem": {
+   "voorouders": {
+    "laatste_run": "2026-12-16T07:10:00Z",
+    "kandidaten_totaal": 1,
+    "toegevoegd": 1,
+    "met_online_bron": 1,
+    "enkel_uit_kaarten": 0,
+    "alias": 0,
+    "nog_te_doen": 0,
+    "samenvatting": "Nog 1 voorouder zonder eigen record gevonden: Epopee (1970, SF, moeder van Persan II), toegevoegd met Hippomundo als bron en record_status te_controleren. Alle voorouders uit de stamboomkaarten hebben nu een record."
+   }
+  }
+ }
+}
