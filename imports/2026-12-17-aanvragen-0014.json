@@ -1,0 +1,71 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-17",
+  "collecties": {
+    "aanvragen": {
+      "9f5f9b844c6daa5740cd": {
+        "status": "klaar",
+        "verwerkt_op": "2026-12-16T23:14:51+00:00",
+        "verwerkt_voor": "9f5f9b844c6daa5740cd|2026-12-16T11:11:00.215Z",
+        "voorstel": {
+          "naam": "H.Rubertha",
+          "naam_varianten": [
+            "H. Rubertha",
+            "H.RUBERTHA"
+          ],
+          "geslacht": "merrie",
+          "geboortejaar": 2012,
+          "stamboek": "KWPN",
+          "ueln": "528003201209774",
+          "fei_id": "108JD51",
+          "stokmaat_cm": 167,
+          "stamboom": {
+            "v": "Namelus R",
+            "m": "Z.Rubertha 3",
+            "vv": "Concorde",
+            "vm": "Eamelusiena",
+            "mv": "S.Alba 71",
+            "mm": "U.Rubertha 17",
+            "vvv": "Voltaire",
+            "vvm": "Flyer",
+            "vmv": "Joost",
+            "vmm": "Amelusiena",
+            "mvv": "Germus R",
+            "mvm": "O.Alba 5",
+            "mmv": "Odermus R",
+            "mmm": "R.Rubertha 12"
+          },
+          "hoogste_niveau_cm": 120,
+          "niveau_label": "1.20m springen",
+          "bronnen": [
+            {
+              "naam": "Horsetelex, stamboompagina H.Rubertha (link van gebruiker, als pdf aangeleverd door de beheerder)",
+              "url": "https://www.horsetelex.com/horses/pedigree/1841470/h-rubertha",
+              "datum": "2026-12-16"
+            }
+          ],
+          "herkomst": {
+            "naam": 0,
+            "geslacht": 0,
+            "geboortejaar": 0,
+            "stamboek": 0,
+            "ueln": 0,
+            "fei_id": 0,
+            "stokmaat_cm": 0,
+            "stamboom": 0,
+            "hoogste_niveau_cm": 0,
+            "niveau_label": 0
+          },
+          "opmerking": "Donkerbruin. KWPN-predicaten sport(sgw), ster. Sport: 1.20m springen, dressuur Level 1 Test 2 / Elementary, eventing CCI2*-L. Nuberta-stam, merrielijn 4, fokfamilie 1715.",
+          "record_status": "te_controleren"
+        },
+        "conflicten": [
+          "Gegevens komen van de Horsetelex-pagina uit de link van de gebruiker, aangeleverd als pdf door de beheerder; de pagina kon automatisch niet gelezen worden.",
+          "Nog niet op de site. Voorouders die al op de site staan: Namelus R (namelus-r-1995), Concorde (concorde-1984), Eamelusiena (eamelusiena-1986), Voltaire (voltaire), Flyer (flyer), Joost (joost-1968), Amelusiena (amelusiena-1982), Odermus R (528003199607625).",
+          "Vervangt het eerdere resultaat niet_gevonden van deze aanvraag."
+        ]
+      }
+    }
+  }
+}
