@@ -1358,7 +1358,7 @@
     "We antwoorden binnen een maand.": "We reply within a month.",
     "Mail daarvoor naar": "Email",
     "Wie is verantwoordelijk": "Who is responsible",
-    "De Fokwijzer is een initiatief van Dilie BV (in oprichting), Kazernelaan 357, 3530 Houthalen-Helchteren, België. Het ondernemingsnummer volgt na de oprichting. Dilie BV is de verwerkingsverantwoordelijke voor de persoonsgegevens op deze website.": "De Fokwijzer is an initiative of Dilie BV (being incorporated), Kazernelaan 357, 3530 Houthalen-Helchteren, Belgium. The company number follows after incorporation. Dilie BV is the controller of the personal data on this website.",
+    "De Fokwijzer is een initiatief van Dilie BV, ondernemingsnummer 046.514.885. Dilie BV is de verwerkingsverantwoordelijke voor de persoonsgegevens op deze website.": "De Fokwijzer is an initiative of Dilie BV, company number [NUMMER]. Dilie BV is the controller of the personal data on this website.",
     "Vragen over je gegevens of over deze verklaring? Mail naar defokwijzer@gmail.com.": "Questions about your data or this statement? Email defokwijzer@gmail.com.",
     "Welke gegevens we verwerken en waarom": "What data we process and why",
     "De Fokwijzer is een wikigids over paarden. De meeste gegevens op de site gaan over paarden, niet over mensen. Persoonsgegevens verwerken we enkel in de gevallen hieronder.": "De Fokwijzer is a wiki guide about horses. Most data on the site is about horses, not people. We only process personal data in the cases below.",
