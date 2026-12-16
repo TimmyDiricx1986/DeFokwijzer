@@ -1380,7 +1380,7 @@
     "We verkopen je gegevens nooit. We werken met deze dienstverleners, die enkel doen wat nodig is voor De Fokwijzer:": "We never sell your data. We work with these service providers, who only do what De Fokwijzer needs:",
     "Render": "Render",
     "de server en de database van de website, in een datacenter in Frankfurt (Duitsland).": "the website's server and database, in a data centre in Frankfurt (Germany).",
-    "Brevo of Resend": "Brevo or Resend",
+    "Resend": "Resend",
     "het versturen van de herinneringsmails en de bevestigingsmails.": "sending the reminder and confirmation emails.",
     "Anthropic": "Anthropic",
     "het AI-advies van de expertenraad en het opzoeken van paarden. Daarvoor sturen we enkel paardengegevens, nooit je naam of e-mailadres.": "the expert panel's AI advice and looking up horses. For this we only send horse data, never your name or email address.",
