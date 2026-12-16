@@ -104,5 +104,3 @@ table,.status,.count-badge,header.top #count,.num{font-variant-numeric:tabular-n
 .btn:active,nav.tabs button:active,.linkbtn:active,.fw-lnk:active{transform:translateY(1px)}
 .btn:disabled,button:disabled{opacity:.55;cursor:not-allowed}
 
-/* design 2 */
-.fw-tile,.fw-lang a,.fw-update,.fw-ios-tip{border-radius:2px}
