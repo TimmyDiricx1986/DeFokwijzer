@@ -1,0 +1,102 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-16",
+ "collecties": {
+  "paarden": {
+   "glasgow-w-van-het-merelsnest-2006": {
+    "dek": {
+     "dekgeld": "€ 1.500",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Pagina vermeldt dekgeld en vers en diepvries sperma met bestelknop. Seizoen niet vermeld. Nieuwsbericht meldt afscheid uit de sport en verder fokken bij VDL Stud.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Glasgow-van-t-Merelsnest-Nabab-de-Reve-x-Darco/",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://www.vdlstud.com/en/paarden/Glasgow-van-t-Merelsnest-Nabab-de-Reve-x-Darco/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   },
+   "contino-quick-ps": {
+    "dek": {
+     "dekgeld": "Inseminatiekosten € 400 + € 400 drachtigheidskosten, excl. btw",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Diepgevroren sperma. Beschikbaarheid en seizoen niet vermeld op de pagina.",
+     "station": "Schockemöhle",
+     "url": "https://shop.schockemoehle.com/en/Contino-Quick-PS-OLD/DE418185009715",
+     "bron": {
+      "naam": "Schockemöhle shop",
+      "url": "https://shop.schockemoehle.com/en/Contino-Quick-PS-OLD/DE418185009715"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   },
+   "contendros-2": {
+    "dek": {
+     "beschikbaar": "niet",
+     "toelichting": "Pagina noemt 'Contendros' (Contendro I x Diaspora, 2007), gearchiveerd: 'semen not available'. Geen dekgeld vermeld.",
+     "url": "https://superiorequinesires.com/contendros",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://superiorequinesires.com/contendros"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   },
+   "naxcel-v-d-20-2013": {
+    "dek": {
+     "dekgeld": "€ 1.000 diepvries met garantie, betaling op 1 oktober bij drachtige merrie (levend veulen-garantie)",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Pagina heeft een 'Bestel sperma nu'-knop; geen seizoen genoemd. Vader Balou du Rouet, moeder Qaroline, geboren 2013.",
+     "station": "Harrie Smolders (Smolders Sporthorses B.V.)",
+     "url": "https://www.harriesmolders.com/en/horses/details/naxcel-v",
+     "bron": {
+      "naam": "Harrie Smolders",
+      "url": "https://www.harriesmolders.com/en/horses/details/naxcel-v"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "comme-il-faut": "niet_gevonden",
+  "valentino": "niet_gevonden",
+  "orchid-s-bolero": "niet_gevonden",
+  "amadeus-2013": "niet_gevonden",
+  "konquistador-van-orchid-s": "niet_gevonden",
+  "glasgow-w-van-het-merelsnest-2006": "gevonden",
+  "cornado-nrw-2003": "niet_gevonden",
+  "lesotho": "niet_gevonden",
+  "racoon-2017": "niet_gevonden",
+  "contino-quick-ps": "gevonden",
+  "obi-wan-b": "niet_gevonden",
+  "landon-2013": "niet_gevonden",
+  "quanto-curo-v-h-bloemenhof-2013": "niet_gevonden",
+  "van-helsing-2007": "niet_gevonden",
+  "grande-2011": "niet_gevonden",
+  "ti-amo-van-prinseveld": "niet_gevonden",
+  "hero": "niet_gevonden",
+  "contendros-2": "gevonden",
+  "quartz-du-chanu-2004": "niet_gevonden",
+  "domino-2003": "niet_gevonden",
+  "white-face-vts": "niet_gevonden",
+  "rocco-vd-bisschop-2017": "niet_gevonden",
+  "nairobi-2015": "niet_gevonden",
+  "skywalker-van-het-klavertje": "niet_gevonden",
+  "naxcel-v-d-20-2013": "gevonden"
+ }
+}
