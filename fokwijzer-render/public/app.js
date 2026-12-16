@@ -748,7 +748,7 @@ const AZ="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""),CIJFERS="0123456789".split("");
 const letterVan=(h)=>{const c=norm(h&&h.naam).charAt(0).toUpperCase();return (c>="A"&&c<="Z")||(c>="0"&&c<="9")?c:"#"};
 function renderAz(basis){const box=$("az");if(!box)return;const heeft=new Set(basis.map(letterVan));const L=state.letter||"";
   const knop=(k,t,lbl)=>`<button type="button" data-az="${k}" aria-pressed="${L===k}"${k&&!heeft.has(k)?" disabled":""}${lbl?` aria-label="${lbl}"`:""}>${t}</button>`;
-  box.innerHTML=knop("","Alle","Alle beginletters")+AZ.map(c=>knop(c,c)).join("")+CIJFERS.map(c=>knop(c,c,"Begint met "+c)).join("")+(heeft.has("#")?knop("#","#","Begint met een ander teken"):"")}
+  box.innerHTML=`<div class="az-g">${knop("","Alle","Alle beginletters")+AZ.map(c=>knop(c,c)).join("")}</div><div class="az-g">${CIJFERS.map(c=>knop(c,c,"Begint met "+c)).join("")+(heeft.has("#")?knop("#","#","Begint met een ander teken"):"")}</div>`}
 function renderSearch(){const q=norm($("q").value),sx=$("fSex").value,sb=$("fStb").value,so=$("fSort").value;
   const basis=state.horses.filter(h=>(!sx||h.geslacht===sx)&&(!sb||h.stamboek===sb));
   if(state.letter&&!basis.some(h=>letterVan(h)===state.letter))state.letter="";renderAz(basis);const lt=state.letter||"";
@@ -757,7 +757,9 @@ function renderSearch(){const q=norm($("q").value),sx=$("fSex").value,sb=$("fStb
   const key={naam:(h)=>String(h.naam).toLowerCase(),niveau:(h)=>-(num(h.hoogste_niveau_cm)||0),fok:(h)=>-(zOf(h)==null?-99:zOf(h)),jaar:(h)=>-(num(h.geboortejaar)||0)}[so];
   let fuzzy=false;
   if(!list.length&&q){list=closeMatches($("q").value,state.horses.filter(h=>(!sx||h.geslacht===sx)&&(!sb||h.stamboek===sb)));fuzzy=list.length>0}
-  if(!fuzzy)list.sort((a,b)=>{const x=key(a),y=key(b);return x<y?-1:x>y?1:0});
+  // Bij typen: eerst namen die met de zoekterm beginnen, dan een woord in de naam, dan de rest van de naam, dan afstamming of nummers.
+  const rang=(h)=>{if(!q)return 0;const n=norm(h.naam);if(n.startsWith(q))return 0;if(String(h.naam||"").split(/[\s\-'.&]+/).some(w=>{const x=norm(w);return x&&x.startsWith(q)}))return 1;if(n.includes(q))return 2;return 3};
+  if(!fuzzy)list.sort((a,b)=>{const ra=rang(a),rb=rang(b);if(ra!==rb)return ra-rb;const x=key(a),y=key(b);return x<y?-1:x>y?1:0});
   if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML='<div class="empty">Paarden worden geladen...</div>';$("detail").innerHTML="";return}if(!list.length){$("results").innerHTML=`<div class="empty">Geen paarden gevonden. Pas je zoekterm of filters aan${state.demo?"":", of voeg een paard toe via Mijn Fokwijzer"}.</div>`}
   else $("results").innerHTML=(fuzzy?`<div class="small muted" style="padding:8px 14px;border-bottom:1px solid var(--line)">Geen exacte treffer. Deze namen lijken erop:</div>`:"")+list.map(h=>{const z=zOf(h);const tc=tcZien(h);return `<button class="item ritem${tc?" flag":""}" data-id="${esc(h.id)}" aria-current="${h.id===state.sel}">${sexChip(h)}
     <span style="min-width:0"><span class="nl"><span class="name">${esc(h.naam)}</span>${num(h.hoogste_niveau_cm)!=null?`<span class="lvl" title="Hoogste niveau">${fmtH(h.hoogste_niveau_cm)}</span>`:""}${z!=null?`<span class="lvl sd ${z>=.5?"good":""}" title="Fokwaarde t.o.v. gemiddelde">${fz(z)} SD</span>`:""}${(()=>{const sp=sponsorOf(h);return sp?`<span class="ad-badge" title="Gesponsord door ${esc(sp.naam)}">${adLogo(sp,16,16)}<span class="ad-tag" style="padding:2px 4px">Gesponsord</span></span>`:""})()}</span><span class="small muted sub">${esc(h.stamboom&&h.stamboom.v||"?")} x ${esc(h.stamboom&&h.stamboom.mv||"?")}, ${esc(h.stamboek||"stamboek onbekend")}${h.geboortejaar?", "+esc(h.geboortejaar):""}</span></span>${tc?'<span class="rflag" title="De gegevens van dit paard moeten nog gecontroleerd worden">Te controleren</span>':""}</button>`}).join("");
@@ -1961,8 +1963,9 @@ document.querySelector("nav.tabs").addEventListener("click",e=>{const b=e.target
 document.addEventListener("click",e=>{const b=e.target.closest(".subtabs [data-sub]");if(!b)return;const k=b.dataset.sub;
   if(k==="toevoegen"){if(state.tab==="aanvragen"||state.tab==="beheer")return;setTab(!$("reqBadge").hidden?"aanvragen":state.lastToev||"aanvragen");return}
   if(k==="aanvragen"||k==="beheer")state.lastToev=k;setTab(k)});
-["q","fSex","fStb","fSort"].forEach(id=>$(id).addEventListener("input",renderSearch));
-$("az").addEventListener("click",e=>{const b=e.target.closest("[data-az]");if(!b||b.disabled)return;const k=b.dataset.az;state.letter=state.letter===k?"":k;renderSearch();const r=$("results");if(r)r.scrollTop=0});
+["fSex","fStb","fSort"].forEach(id=>$(id).addEventListener("input",renderSearch));
+$("q").addEventListener("input",()=>{state.letter="";renderSearch();const r=$("results");if(r)r.scrollTop=0});
+$("az").addEventListener("click",e=>{const b=e.target.closest("[data-az]");if(!b||b.disabled)return;const k=b.dataset.az;state.letter=state.letter===k?"":k;if(state.letter)$("q").value="";renderSearch();const r=$("results");if(r)r.scrollTop=0});
 $("results").addEventListener("click",e=>{const b=e.target.closest(".item");if(!b)return;const r=$("results"),st=r.scrollTop;state.sel=b.dataset.id;state.detTab="overzicht";if(state.sel!==fwLastHorse&&!String(state.sel).startsWith("demo-")){fwLastHorse=state.sel;fwTrack("paard",state.sel)}renderSearch();r.scrollTop=st;if(window.matchMedia("(max-width:820px)").matches)requestAnimationFrame(()=>{const d=$("detail");if(d)d.scrollIntoView({behavior:"smooth",block:"start"})})});
 let armTimer=null;
 $("detail").addEventListener("click",e=>{const tb=e.target.closest("[data-dtab]");if(tb){state.detTab=tb.dataset.dtab;renderDetail();return}if(e.target.closest("#detMore"))openDetDialog()});
