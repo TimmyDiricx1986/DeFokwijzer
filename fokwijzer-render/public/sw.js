@@ -6,11 +6,11 @@
    - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
      verslagen, ...), links uit mails, en alle verzoeken die geen GET zijn.
    Een nieuwe versie wacht tot de gebruiker op "Vernieuwen" klikt. */
-const VERSIE = "aecece3ea7af";
+const VERSIE = "bac89a9f91b7";
 const STATISCH = "fw-statisch-" + VERSIE;
 const PAGINAS = "fw-paginas-" + VERSIE;
 const DATA = "fw-data-" + VERSIE;
-const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=67f4602b33", "/app.css?v=257146394b", "/i18n-en.js?v=dc509c7543", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=4975713f9e", "/app.js?v=9cd43283fd", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
+const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=67f4602b33", "/app.css?v=d85c9ee83e", "/i18n-en.js?v=dc509c7543", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=4975713f9e", "/app.js?v=9cd43283fd", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
 const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html"];
 const OPENBARE_LIJSTEN = ["/api/c/paarden", "/api/c/veilingen", "/api/c/council", "/api/c/fokkers"];
 
