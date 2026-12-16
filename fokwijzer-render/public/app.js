@@ -824,8 +824,8 @@ async function drawPedCard(h,opt){
   opt=opt||{};const W=Math.max(320,Math.round(opt.W||1123)),H=Math.max(220,Math.round(opt.H||794)),S=opt.S||2;
   let cv,c;if(opt.svg){cv={};c=new FwSvgCtx(W,H)}else{cv=document.createElement("canvas");cv.width=Math.round(W*S);cv.height=Math.round(H*S);c=cv.getContext("2d");c.scale(S,S)}if(window.fwI18n)c=window.fwI18n.wrapCtx(c);
   const GREEN="#13302A",GOLD="#B08A5A",GOLD2="#D9C3A0",CREAM="#FAF7F1",LINE="#E4DCCB",INK="#1F2420",MUTED="#6B6F66";
-  const DISP='"Spectral SC", Georgia, serif',BODY='"Source Sans 3", system-ui, sans-serif';
-  try{await Promise.all(["700 36px 'Spectral SC'","600 13px 'Spectral SC'","400 15px 'Source Sans 3'","600 15px 'Source Sans 3'","italic 400 15px 'Source Sans 3'"].map(f=>document.fonts.load(f)))}catch(_){}
+  const DISP='"Spectral SC", Georgia, serif',BODY='"Hanken Grotesk", system-ui, sans-serif';
+  try{await Promise.all(["700 36px 'Spectral SC'","600 13px 'Spectral SC'","400 15px 'Hanken Grotesk'","600 15px 'Hanken Grotesk'","italic 400 15px 'Hanken Grotesk'"].map(f=>document.fonts.load(f)))}catch(_){}
   const [emb,hor]=await Promise.all([fwImg(FW_EMBLEM),fwImg(FW_HORSES)]);
   const s=pedOf(h);
   // Zelfde ontwerp op elke grootte: afstanden schalen mee met de breedte, letters zo groot als past.
@@ -998,8 +998,8 @@ async function fokRapport(s,m){
   const mob=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent));
   const S=mob?2.4:3.2,W=794,H=1123,M=58,CW=W-2*M,BOT=H-70;
   const GREEN="#13302A",GOLD="#B08A5A",LINE="#E4DCCB",INK="#1F2420",MUTED="#6B6F66",SUNK="#F6F1E8",C={good:"#3E6B35",warn:"#855A10",bad:"#A33A2C"};
-  const DISP='"Spectral SC", Georgia, serif',BODY='"Source Sans 3", system-ui, sans-serif';
-  try{await Promise.all(["700 30px 'Spectral SC'","600 13px 'Spectral SC'","400 13px 'Source Sans 3'","600 13px 'Source Sans 3'","700 13px 'Source Sans 3'"].map(f=>document.fonts.load(f)))}catch(_){}
+  const DISP='"Spectral SC", Georgia, serif',BODY='"Hanken Grotesk", system-ui, sans-serif';
+  try{await Promise.all(["700 30px 'Spectral SC'","600 13px 'Spectral SC'","400 13px 'Hanken Grotesk'","600 13px 'Hanken Grotesk'","700 13px 'Hanken Grotesk'"].map(f=>document.fonts.load(f)))}catch(_){}
   const emb=await fwImg(FW_EMBLEM);const r=match(s,m),T=(x)=>fwT(String(x==null?"":x));
   const pages=[];let c,y=M;
   const font=(w,sz,f)=>{c.font=`${w} ${sz}px ${f||BODY}`};
@@ -1619,8 +1619,8 @@ $("dosOut").addEventListener("click",async e=>{const t=e.target;let b;
     catch(err){st.className="status err";st.textContent=err&&err.code==="declined"?"Download geannuleerd.":"Het agendabestand kon niet gemaakt worden."}}});
 async function dossierPdf(mid){const m=byId(mid),d=dosM(mid),info=d.info||{},naam=m?m.naam:(d.naam||"Merrie");
   const mob=/iPhone|iPad|iPod|Android/i.test(navigator.userAgent);const S=mob?2.4:3.2,W=794,H=1123,M=58,CW=W-2*M,BOT=H-70;
-  const GREEN="#13302A",GOLD="#B08A5A",LINE="#E4DCCB",INK="#1F2420",MUTED="#6B6F66";const DISP='"Spectral SC", Georgia, serif',BODY='"Source Sans 3", system-ui, sans-serif';
-  try{await Promise.all(["700 30px 'Spectral SC'","600 13px 'Spectral SC'","400 13px 'Source Sans 3'","600 13px 'Source Sans 3'","700 13px 'Source Sans 3'"].map(f=>document.fonts.load(f)))}catch(_){}
+  const GREEN="#13302A",GOLD="#B08A5A",LINE="#E4DCCB",INK="#1F2420",MUTED="#6B6F66";const DISP='"Spectral SC", Georgia, serif',BODY='"Hanken Grotesk", system-ui, sans-serif';
+  try{await Promise.all(["700 30px 'Spectral SC'","600 13px 'Spectral SC'","400 13px 'Hanken Grotesk'","600 13px 'Hanken Grotesk'","700 13px 'Hanken Grotesk'"].map(f=>document.fonts.load(f)))}catch(_){}
   const emb=await fwImg(FW_EMBLEM);const T=(x)=>fwT(String(x==null?"":x));const pages=[];let c,y=M;
   const font=(w,sz,f)=>{c.font=`${w} ${sz}px ${f||BODY}`};
   const newPage=()=>{const cv=document.createElement("canvas");cv.width=Math.round(W*S);cv.height=Math.round(H*S);c=cv.getContext("2d");c.scale(S,S);c.fillStyle="#fff";c.fillRect(0,0,W,H);pages.push({cv,w:595.28,h:841.89,c});
