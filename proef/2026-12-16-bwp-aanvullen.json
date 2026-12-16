@@ -1,0 +1,1138 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-16",
+ "collecties": {
+  "paarden": {
+   "abnormal-van-het-peggershof-2023": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Abnormal van het Peggershof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/abnormal-van-het-peggershof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "akiro-van-het-hippo-lux-2023": {
+    "stamboom": {
+     "m": "Kiara de la Pomme"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Akiro van het Hippo-lux",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/akiro-van-het-hippo-lux",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "all-in-van-t-klavertje-vier-2023": {
+    "stamboom": {
+     "m": "Regina van 't Klavertje Vier"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: All In van 't Klavertje Vier",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/all-van-t-klavertje-vier",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "all-paid-van-de-kampanje-2023": {
+    "stamboom": {
+     "m": "Twinney van de Kampanje"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: All Paid van de Kampanje",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/all-paid-van-de-kampanje",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "amaretto-van-de-lage-heide-2023": {
+    "stamboom": {
+     "m": "Mochito van de Lage Heide",
+     "mv": "Thunder van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Amaretto van de Lage Heide",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/amaretto-van-de-lage-heide",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "attack-t-2023": {
+    "stamboom": {
+     "m": "Maxima T"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Attack T",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/attack-t",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "bamako-de-muze-2001": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Bamako de Muze",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/bamako-de-muze",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "nld003200312838": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Big Star",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/big-star-0312838",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "breemeersen-adorado": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Breemeersen Adorado",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/breemeersen-adorado",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "clair-de-lune": {
+    "stamboom": {
+     "mv": "Largo Z"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Clair de Lune",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/clair-de-lune-8400037271107104",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2004,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "cote-d-or-z": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Cote d'Or Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/cote-dor-z-z55676616",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "crazy-in-love": {
+    "stamboom": {
+     "v": "Cahil",
+     "m": "G-anuschka",
+     "mv": "Clarimo"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Crazy In Love",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/crazy-love",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2021,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056007000d46334": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Dieu-merci van T&l",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/dieu-merci-van-tl-d46334",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "don-vhp-z-2004": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Don Vhp Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/don-vhp-z-don-van-het-parelshof-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "el-barone-111-z-2012": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: El Barone 111 Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/el-barone-111-z-z55770512",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "eldorado-van-de-zeshoek-2004": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Eldorado van de Zeshoek",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/eldorado-van-de-zeshoek",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "elvis-ter-putte-2004": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Elvis ter Putte",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/elvis-ter-putte",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "emerald-van-t-ruytershof-2004": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Emerald van 't Ruytershof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/emerald-van-t-ruytershof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00229163": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Erco van 't Roosakker",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/erco-van-t-roosakker",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "fra00114498350y": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Ermitage Kalone",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/ermitage-kalone-14498350y",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "extreme-d-emma-z": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Extreme d'Emma Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/extreme-demma-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "fantomas-de-muze-2005": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Fantomas de Muze",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/fantomas-de-muze",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "feromas-van-beek-z": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Feromas van Beek Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/feromas-van-beek-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "foncetti-vd-heffinck": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Foncetti vd Heffinck",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/foncetti-vd-heffinck-410370514",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "george-z": {
+    "stamboom": {
+     "v": "Kannan",
+     "m": "Usha van 't Roosakker",
+     "mv": "Chin Chin"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: George",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/george-g52037",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2012,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "gitano-2006": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Gitano",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/gitano",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00259772": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Halifax van het Kluizebos",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/halifax-van-het-kluizebos",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "happy-landais-2017": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Happy Landais",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/happy-landais-17530283t",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "hashtag-funky-f": {
+    "stamboom": {
+     "v": "Heartbreaker",
+     "m": "Funky Music",
+     "mv": "Vigo d'Arsouilles"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Hashtag Funky F Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/hashtag-funky-f-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2022,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00272677": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: I'm Special de Muze",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/im-special-de-muze",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "impress-k-van-t-kattenheye-z-2015": {
+    "stamboom": {
+     "mv": "Vagabond de la Pomme"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Impress-k van 't Kattenheye Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/impress-k-van-t-kattenheye-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00291706": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Jaguar E Type vd Vlasbloem",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/jaguar-e-type-vd-vlasbloem",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "jaguar-van-paemel-2009": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Jaguar van Paemel",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/jaguar-van-paemel",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00293639": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Jenson van 't Meulenhof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/jenson-van-t-meulenhof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00297452": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Kasanova de la Pomme",
+      "url": "https://www.belgian-warmblood.com/nl/node/170",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "kastell-an-taro-dk-2020": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Kastell An Taro DK",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/kastell-taro-dk",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "lavallino-ter-klomp-2011": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Lavallino ter Klomp",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/lavallino-ter-klomp",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "le-blue-diamond-van-t-ruytershof-2011": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Le Blue Diamond van 't Ruytershof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/le-blue-diamond-van-t-ruytershof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "leandro-vg": {
+    "stamboom": {
+     "m": "Corsica VG Z"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Leandro VG",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/leandro-vg",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2011,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "lesotho": {
+    "stamboom": {
+     "v": "Le Blue Diamond van 't Ruytershof",
+     "m": "O'varese",
+     "mv": "Contender"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Lesotho Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/lesotho-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "luigi-d-eclipse-2011": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Luigi d'Eclipse",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/luigi-declipse",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "mosito-van-het-hellehof-2012": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Mosito van het Hellehof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/mosito-van-het-hellehof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "nixon-van-t-meulenhof-2013": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Nixon van 't Meulenhof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/nixon-van-t-meulenhof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056015z55766716": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Nobel van de Vrombautshoeve Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/nobel-van-de-vrombautshoeve-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "minute-man-2014": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: O' Neill van 't Eigenlo",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/o-neill-van-t-eigenlo",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00314699": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Oscar the Homage",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/oscar-homage",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00311101": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Pegase van 't Ruytershof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/pegase-van-t-ruytershof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00310281": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Piece of Cake M",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/piece-cake-m",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "poker-de-mariposa-tn-2015": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Poker de Mariposa Tn",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/poker-de-mariposa-tn",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "premices-de-kreisker-z": {
+    "stamboom": {
+     "v": "Pegase van 't Ruytershof",
+     "m": "Somara",
+     "mv": "Murano"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Prémices de Kreisker Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/premices-de-kreisker-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2021,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00314345": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Qannando B. & V.",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/qannando-b-v",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "quickly-v-d-kruishoeve-2016": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Quickly v/d Kruishoeve",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/quickly-vd-kruishoeve",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056002w00315268": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Replay van 't Paradijs",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/replay-van-t-paradijs",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "sambucci-de-muze-2018": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Sambucci de Muze",
+      "url": "https://www.belgian-warmblood.com/nl/node/5349",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "sparkling-jw-van-de-moerhoeve-2018": {
+    "stamboom": {
+     "mv": "Jenson van 't Meulenhof"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Sparkling JW - van de Moerhoeve",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/sparkling-jw-van-de-moerhoeve",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "spitfire-v-2018": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Spitfire v",
+      "url": "https://www.belgian-warmblood.com/nl/node/5329",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "sunday-jm-2018": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Sunday JM",
+      "url": "https://www.belgian-warmblood.com/nl/node/5343",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "tabasco-111-st": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Tabasco 111 ST",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/tabasco-111-st",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "talent-van-de-berghoeve-2019": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Talent van de Berghoeve",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/talent-van-de-berghoeve",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "tangelo-van-de-zuuthoeve-1996": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Tangelo van de Zuuthoeve",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/tangelo-van-de-zuuthoeve",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "tartufo-de-muze": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Tartufo de Muze",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/tartufo-de-muze",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "tiger-van-t-ruytershof-2019": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Tiger van 't Ruytershof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/tiger-van-t-ruytershof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "056015z55725108": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Tobago Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/tobago-z-z55725108",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "toulon-1996": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Toulon",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/toulon",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "trouble-balou-fdv-2019": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Trouble Balou Fdv",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/trouble-balou-fdv",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "bel015z55724909": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Turbo Z",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/turbo-z",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "ube-vd-bisschop-2020": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Ube vd Bisschop",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/ube-vd-bisschop",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "ultra-star-jm-2020": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Ultra Star JM",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/ultra-star-jm",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "un-baron-van-de-zeshoek": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Un Baron van de Zeshoek",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/un-baron-van-de-zeshoek",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "uncle-joe-van-t-meulenhof": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Uncle Joe Van't Meulenhof",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/uncle-joe-vant-meulenhof",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "unicum-vd-donkhoeve-2020": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Unicum vd Donkhoeve",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/unicum-vd-donkhoeve",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "united-touch-s-2012": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: United Touch S",
+      "url": "https://www.belgian-warmblood.com/nl/node/5383",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "untouchable-2001": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Untouchable",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/untouchable-0103274",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "uranus-van-t-zorgvliet-2020": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Uranus van 't Zorgvliet",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/uranus-van-t-zorgvliet",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "uricas-van-de-kattevennen-2012": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Uricas vd Kattevennen",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/uricas-vd-kattevennen-79012",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "vitalis-js-van-het-hagenbroek-2021": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Vitalis Js van het Hagenbroek",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/vitalis-js-van-het-hagenbroek",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "wanando-ns-2022": {
+    "stamboom": {
+     "m": "Qaja J & L"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Wanando Ns",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/wanando-ns",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "watteau-de-piret-2022": {
+    "stamboom": {
+     "m": "Emma-flynn de Rialfo"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Watteau de Piret",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/watteau-de-piret",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "woody-van-t-roth-2022": {
+    "stamboom": {
+     "m": "Goldika van 't Roth"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Woody van ´t Roth",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/woody-van-t-roth",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "eternity-van-de-n-ranch": {
+    "stamboom": {
+     "v": "Benneton \"v\"",
+     "m": "Hariet 29186 K 84,5%",
+     "mv": "Vita Nova's Golden Boris"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Eternity van de N.ranch",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/eternity-van-de-nranch",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2000,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "goldfinger": {
+    "stamboom": {
+     "v": "Cadet",
+     "m": "Thamen's Rosa Munda 29279 A",
+     "mv": "Nachtegaal's Ambassador"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Goldfinger",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/goldfinger",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "geboortejaar": 2002,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   },
+   "goliath-van-de-groenweg-2002": {
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "BWP, goedgekeurde hengsten: Goliath van de Groenweg",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/goliath-van-de-groenweg",
+      "datum": "2026-12-16"
+     }
+    ],
+    "verrijken_weg": false,
+    "stamboek": "BWP",
+    "opmerking_toevoeging": "Aangevuld op 2026-12-16 via BWP."
+   }
+  }
+ }
+}
