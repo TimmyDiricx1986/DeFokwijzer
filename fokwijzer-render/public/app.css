@@ -1,4 +1,4 @@
-/* Hallmark · v2.0.0 · design 2b (draft) · redesign: full (Info) + restyle (app) · direction: custom, warm en landelijk (crème #F6F1E8, groen #13302A en #1E4639, goud #B08A5A, logo en paardenbeeld) · genre: editorial · signature: het paardenbeeld op de groene band, met de Hairline-oxer naast de index */
+/* Hallmark · v2.0.0 · design 2b (draft) · redesign: full (Info) + restyle (app) · direction: custom, warm en landelijk (crème #F6F1E8, groen #13302A en #1E4639, goud #B08A5A, logo en paardenbeeld) · genre: editorial · signature: het paardenbeeld op de groene band */
 /* critique: warm en landelijk zonder boerenkitsch: crème papier, zachte kaarten, een schreefletter voor de koppen, goud enkel als accent */
 /* waive 38iii: Spectral SC blijft voor het woordmerk en de stamboomkaart, dat is huisstijl */
 /* Layout: arena-scorebord. Smalle kop met tabbladen, daaronder één werkvlak per taak. */
@@ -660,22 +660,18 @@ a:hover{text-decoration-thickness:2px}
 #p-info .info-cta{align-self:flex-start;background:var(--cta);border-color:var(--cta);color:var(--cta-ink);font-weight:700;font-size:1rem;padding:12px 24px;border-radius:999px}
 #p-info .info-cta:hover{filter:brightness(1.05)}
 #p-info .info-horses{height:100%;max-width:46%;right:32px;opacity:1}
-#p-info .info-body{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:28px;align-items:start;margin-top:28px}
+#p-info .info-body{margin-top:28px}
 #p-info .info-index{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:6px 28px}
 #p-info .info-step{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 24px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}
 #p-info .info-step:last-child{border-bottom:0}
 #p-info .info-step h3{margin:0;font-size:1.35rem;color:var(--accent)}
 #p-info .info-step p{margin:0;max-width:60ch}
 #p-info .info-step .linkbtn{grid-column:2;justify-self:start;margin:0;padding:0;font-weight:600;color:var(--accent);text-decoration-color:var(--gold)}
-#p-info .info-fig{margin:0;position:sticky;top:16px;background:var(--sunk);border-radius:var(--r);padding:10px 10px 6px;--hairline-plate:var(--sunk);--hairline-hi:#13302A;--hairline-edge:#8E7A57;--hairline-mid:#BCA97F;--hairline-lo:#DCCFB2}
-:root[data-theme="dark"] #p-info .info-fig{--hairline-hi:#E9ECE8;--hairline-edge:#A18C66;--hairline-mid:#6B5D45;--hairline-lo:#3E372A}
-#p-info .info-fig figcaption{min-height:1.4em;text-align:right;color:var(--gold-ink);font-weight:600;font-size:.85rem;padding-right:6px}
-#p-info .info-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin:28px 0 8px}
+:root[data-theme="dark"] #p-info .info-foot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin:28px 0 8px}
 #p-info .info-note{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 24px}
 #p-info .info-note h3{margin:0 0 8px;font-size:1.2rem;color:var(--accent)}
 #p-info .info-soon{border:1px dashed var(--gold)}
-@media (max-width:980px){#p-info .info-body{grid-template-columns:minmax(0,1fr)}#p-info .info-fig{position:static;max-width:420px}}
-@media (max-width:820px){#p-info .info-hero{padding:34px 22px;min-height:0}#p-info .info-step{grid-template-columns:minmax(0,1fr)}#p-info .info-step .linkbtn{grid-column:1}#p-info .info-index{padding:4px 18px}#p-info .info-foot{grid-template-columns:minmax(0,1fr);gap:16px}}
+@media (max-width:980px){#p-info .info-body{grid-template-columns:minmax(0,1fr)}@media (max-width:820px){#p-info .info-hero{padding:34px 22px;min-height:0}#p-info .info-step{grid-template-columns:minmax(0,1fr)}#p-info .info-step .linkbtn{grid-column:1}#p-info .info-index{padding:4px 18px}#p-info .info-foot{grid-template-columns:minmax(0,1fr);gap:16px}}
 @media (prefers-reduced-motion:reduce){.btn:active,nav.tabs button:active,.linkbtn:active{transform:none}}
 
 /* Website */
