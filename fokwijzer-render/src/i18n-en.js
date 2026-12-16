@@ -825,10 +825,9 @@
     "Van dit paard zijn in de database nog geen moeder of nakomelingen langs de moederlijn bekend.": "No dam or offspring along the dam line are known in the database for this horse yet.",
 
     // ------------------------------------------------------------ Paard aanvragen
-    "Je kunt tot 5 paarden in één aanvraag zetten. Een link naar Horsetelex of een andere site, of een afbeelding of printscreen (bv. van een stamboom of een advertentie), helpt om het juiste paard te vinden. De data-agent zoekt afstamming, sport, gezondheid en identiteit op in de goedgekeurde bronnen en zet alles hier klaar. Jij controleert enkel en keurt goed.": "You can put up to 5 horses in one request. A link to Horsetelex or another site, or an image or screenshot (e.g. of a pedigree or an advert), helps to find the right horse. The data agent looks up pedigree, sport, health and identity in the approved sources and prepares everything here. You only check and approve.",
+    "Je kunt tot 5 paarden in één aanvraag zetten. Een link naar een stamboek of een andere site, of een afbeelding of printscreen (bv. van een stamboom of een advertentie), helpt om het juiste paard te vinden. De data-agent zoekt afstamming, sport, gezondheid en identiteit op in de goedgekeurde bronnen en zet alles hier klaar. Jij controleert enkel en keurt goed.": "You can put up to 5 horses in one request. A link to a studbook or another site, or an image or screenshot (e.g. of a pedigree or an advert), helps to find the right horse. The data agent looks up pedigree, sport, health and identity in the approved sources and prepares everything here. You only check and approve.",
     "Naam van het paard": "Name of the horse",
     "Bv. Dominator 2000 Z": "E.g. Dominator 2000 Z",
-    "horsetelex.com/...": "horsetelex.com/...",
     "+ Paard toevoegen": "+ Add horse",
     "Laat opzoeken": "Look it up",
     "Vul de naam van minstens één paard in.": "Enter the name of at least one horse.",
@@ -999,8 +998,8 @@
     "Kopieer alle opgeslagen paarden als JSON, als back-up of om door de data-agent te laten aanvullen.": "Copy all saved horses as JSON, as a back-up or to have the data agent complete them.",
     "JSON": "JSON",
     "Importeren via een link": "Import via a link",
-    "Plak de link naar een paard op Horsetelex, de FEI, een stamboek of een andere website. De data-agent leest die pagina, vult aan met andere bronnen en zet het resultaat klaar voor review in het tabblad Paard aanvragen.": "Paste the link to a horse on Horsetelex, the FEI, a studbook or another website. The data agent reads that page, adds information from other sources and prepares the result for review in the Request a horse tab.",
-    "https://www.horsetelex.com/horses/pedigree/...": "https://www.horsetelex.com/horses/pedigree/...",
+    "Plak de link naar een paard bij een stamboek, de FEI of een andere website. De data-agent leest die pagina, vult aan met andere bronnen en zet het resultaat klaar voor review in het tabblad Paard aanvragen.": "Paste the link to a horse at a studbook, the FEI or another website. The data agent reads that page, adds information from other sources and prepares the result for review in the Request a horse tab.",
+    "Links naar HorseTelex of Hippomundo kunnen langer duren: die sites controleren we grondiger.": "Links to HorseTelex or Hippomundo can take longer: we check those sites more thoroughly.",
     "Naam (optioneel)": "Name (optional)",
     "Link verwerken": "Process link",
     "Gegevens verzamelen...": "Collecting data...",

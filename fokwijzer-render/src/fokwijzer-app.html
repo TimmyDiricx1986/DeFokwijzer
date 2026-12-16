@@ -241,7 +241,8 @@ nav.tabs button[aria-selected="true"] .count-badge{background:var(--bg);color:va
 .reqform .field{flex:1 1 260px}
 .reqform input{font-size:1.05rem;padding:10px 12px}
 .req-rows{display:flex;flex-direction:column;gap:12px;width:100%}
-.req-row{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr) auto;grid-template-areas:"n naam link del" ". img img .";gap:8px 10px;align-items:end}
+.req-row{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr) auto;grid-template-areas:"n naam link del" ". img note .";gap:8px 10px;align-items:end}
+.req-row .req-note{grid-area:note;align-self:start;margin-top:-2px}
 .req-row .f-img{grid-area:img;flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:-2px}
 .req-imgbtn{position:relative;display:inline-flex;align-items:center;gap:6px;font-size:.88rem;padding:6px 10px;min-height:36px;cursor:pointer}
 .req-imgbtn input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
@@ -261,7 +262,7 @@ nav.tabs button[aria-selected="true"] .count-badge{background:var(--bg);color:va
 .req-foot{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;width:100%}
 .req-done{margin-top:10px;padding:12px 14px;border-radius:10px;background:var(--good-soft);color:var(--fg)}
 .req-done p{margin:4px 0}.req-done ul{margin:6px 0;padding-left:20px}
-@media (max-width:640px){.req-row{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"n naam del" ". link ." ". img ."}}
+@media (max-width:640px){.req-row{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"n naam del" ". link ." ". note ." ". img ."}}
 .sec-label{margin:18px 0 6px}
 sup.ref{font-family:var(--f-mono);font-size:.68rem;color:var(--accent);margin-left:2px}
 ol.srcs{margin:6px 0 0;padding-left:22px;font-size:.88rem}
@@ -621,6 +622,7 @@ header.top #adminLink[aria-current="page"]{text-decoration-thickness:2px}
   .dtabs::-webkit-scrollbar{display:none}
   .dtabs button{flex:none;white-space:nowrap}
 }
+.field-note{display:block;margin-top:4px;line-height:1.35}
 </style>
 
 <div class="wrap">
@@ -808,7 +810,7 @@ header.top #adminLink[aria-current="page"]{text-decoration-thickness:2px}
         <span class="small muted" id="aLimiet"></span>
       </form>
       <div class="small" id="aHint" style="margin-top:8px"></div>
-      <p class="small muted" style="margin:10px 0 0">Je kunt tot 5 paarden in één aanvraag zetten. Een link naar Horsetelex of een andere site, of een afbeelding of printscreen (bv. van een stamboom of een advertentie), helpt om het juiste paard te vinden. De data-agent zoekt afstamming, sport, gezondheid en identiteit op in de goedgekeurde bronnen en zet alles hier klaar. Jij controleert enkel en keurt goed.</p>
+      <p class="small muted" style="margin:10px 0 0">Je kunt tot 5 paarden in één aanvraag zetten. Een link naar een stamboek of een andere site, of een afbeelding of printscreen (bv. van een stamboom of een advertentie), helpt om het juiste paard te vinden. De data-agent zoekt afstamming, sport, gezondheid en identiteit op in de goedgekeurde bronnen en zet alles hier klaar. Jij controleert enkel en keurt goed.</p>
       <div class="status" id="aStatus" role="status"></div>
       <div class="actions" style="margin-top:8px">
         <button class="btn" type="button" id="runBtn" disabled>Start verwerking</button>
@@ -954,9 +956,9 @@ header.top #adminLink[aria-current="page"]{text-decoration-thickness:2px}
 
     <div class="card stack" style="margin-top:28px">
       <h3>Importeren via een link</h3>
-      <p class="small muted" style="margin:0">Plak de link naar een paard op Horsetelex, de FEI, een stamboek of een andere website. De data-agent leest die pagina, vult aan met andere bronnen en zet het resultaat klaar voor review in het tabblad Paard aanvragen.</p>
+      <p class="small muted" style="margin:0">Plak de link naar een paard bij een stamboek, de FEI of een andere website. De data-agent leest die pagina, vult aan met andere bronnen en zet het resultaat klaar voor review in het tabblad Paard aanvragen.</p>
       <div class="reqform">
-        <div class="field"><label class="label" for="lnkUrl">Link</label><input id="lnkUrl" type="url" inputmode="url" placeholder="https://www.horsetelex.com/horses/pedigree/..."></div>
+        <div class="field"><label class="label" for="lnkUrl">Link</label><input id="lnkUrl" type="url" inputmode="url" placeholder="https://..."><span class="small muted field-note">Links naar HorseTelex of Hippomundo kunnen langer duren: die sites controleren we grondiger.</span></div>
         <div class="field" style="flex:0 1 220px"><label class="label" for="lnkNaam">Naam (optioneel)</label><input id="lnkNaam" placeholder="Wordt uit de link gehaald"></div>
         <button class="btn" type="button" id="lnkBtn">Link verwerken</button>
       </div>
@@ -3048,7 +3050,7 @@ function syncReqRows(){document.querySelectorAll("#aRows [data-row]").forEach((r
 function renderReqRows(focus){const n=state.aRows.length,max=reqMax();
   $("aRows").innerHTML=state.aRows.map((r,i)=>`<div class="req-row" data-row="${i}"><span class="req-n" aria-hidden="true">${i+1}</span>`+
     `<div class="field f-naam"><label class="label" for="aNaam${i}">Naam van paard ${i+1}</label><input class="aNaam" id="aNaam${i}" autocomplete="off" maxlength="120" placeholder="${i?"Naam van het paard":"Bv. Dominator 2000 Z"}" value="${esc(r.naam)}"></div>`+
-    `<div class="field f-link"><label class="label" for="aLink${i}">Link (optioneel)</label><input class="aLink" id="aLink${i}" autocomplete="off" inputmode="url" maxlength="500" placeholder="horsetelex.com/..." value="${esc(r.link)}"></div>`+
+    `<div class="field f-link"><label class="label" for="aLink${i}">Link (optioneel)</label><input class="aLink" id="aLink${i}" autocomplete="off" inputmode="url" maxlength="500" placeholder="https://..." value="${esc(r.link)}"></div>`+(i?"":`<span class="small muted field-note req-note">Links naar HorseTelex of Hippomundo kunnen langer duren: die sites controleren we grondiger.</span>`)+
     `<div class="f-img">${r.img?`<span class="req-thumb"><img src="${esc(r.img.data)}" alt="Afbeelding bij paard ${i+1}"><span class="small muted">Afbeelding toegevoegd</span><button class="btn ghost" type="button" data-imgdel="${i}" aria-label="Afbeelding bij paard ${i+1} verwijderen" title="Afbeelding verwijderen">&#10005;</button></span>`:
       `<label class="btn ghost req-imgbtn"><span aria-hidden="true">&#128206;</span> Afbeelding of printscreen (optioneel)<input class="aImg" type="file" accept="image/png,image/jpeg,image/webp" data-img="${i}" aria-label="Afbeelding of printscreen toevoegen bij paard ${i+1} (optioneel)"></label><span class="small muted">of plak een printscreen met Ctrl+V</span>`}</div>`+
     (n>1?`<button class="btn ghost req-del" type="button" data-del="${i}" aria-label="Paard ${i+1} verwijderen" title="Verwijderen">&#10005;</button>`:`<span class="req-del" aria-hidden="true"></span>`)+`</div>`).join("");

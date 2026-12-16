@@ -236,7 +236,8 @@ nav.tabs button[aria-selected="true"] .count-badge{background:var(--bg);color:va
 .reqform .field{flex:1 1 260px}
 .reqform input{font-size:1.05rem;padding:10px 12px}
 .req-rows{display:flex;flex-direction:column;gap:12px;width:100%}
-.req-row{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr) auto;grid-template-areas:"n naam link del" ". img img .";gap:8px 10px;align-items:end}
+.req-row{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr) auto;grid-template-areas:"n naam link del" ". img note .";gap:8px 10px;align-items:end}
+.req-row .req-note{grid-area:note;align-self:start;margin-top:-2px}
 .req-row .f-img{grid-area:img;flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:-2px}
 .req-imgbtn{position:relative;display:inline-flex;align-items:center;gap:6px;font-size:.88rem;padding:6px 10px;min-height:36px;cursor:pointer}
 .req-imgbtn input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
@@ -256,7 +257,7 @@ nav.tabs button[aria-selected="true"] .count-badge{background:var(--bg);color:va
 .req-foot{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;width:100%}
 .req-done{margin-top:10px;padding:12px 14px;border-radius:10px;background:var(--good-soft);color:var(--fg)}
 .req-done p{margin:4px 0}.req-done ul{margin:6px 0;padding-left:20px}
-@media (max-width:640px){.req-row{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"n naam del" ". link ." ". img ."}}
+@media (max-width:640px){.req-row{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"n naam del" ". link ." ". note ." ". img ."}}
 .sec-label{margin:18px 0 6px}
 sup.ref{font-family:var(--f-mono);font-size:.68rem;color:var(--accent);margin-left:2px}
 ol.srcs{margin:6px 0 0;padding-left:22px;font-size:.88rem}
@@ -616,6 +617,7 @@ header.top #adminLink[aria-current="page"]{text-decoration-thickness:2px}
   .dtabs::-webkit-scrollbar{display:none}
   .dtabs button{flex:none;white-space:nowrap}
 }
+.field-note{display:block;margin-top:4px;line-height:1.35}
 
 /* Website */
 .fw-acct{display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:flex-end;font-size:.84rem;line-height:1.3}
