@@ -1,0 +1,42 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-16",
+ "samenvoegen": [
+  {
+   "houden": "hunter-s-scendro-2007",
+   "weg": "hunters-scendro-2007",
+   "reden": "Dubbel record: Hunter's Scendro en Hunters' Scendro, beide 2007, Scendix x Contendro I (BWP-nummer 316559307)."
+  },
+  {
+   "houden": "hunter-s-scendro-2007",
+   "weg": "scendro",
+   "naam_varianten_erbij": [
+    "Scendro"
+   ],
+   "reden": "Voorouder-record 'Scendro' (Scendix x Contendro) is Hunter's Scendro."
+  },
+  {
+   "houden": "le-blue-diamond-van-t-ruytershof-2011",
+   "weg": "le-blue-diamond-v-t-ruytershof",
+   "reden": "Dubbel record uit WBFSH-ranking (Le Blue Diamond v't Ruytershof)."
+  },
+  {
+   "houden": "le-blue-diamond-van-t-ruytershof-2011",
+   "weg": "le-blue-diamond-v-t-ruytedrsiahmoafnthina-2011",
+   "namen_niet_bewaren": true,
+   "reden": "Dubbel record met verminkte naam uit WBFSH-pdf (FEI 105LF38)."
+  },
+  {
+   "houden": "le-blue-diamond-van-t-ruytershof-2011",
+   "weg": "le-blue-diamond-v-t-ruytershdoifamanthina-2011",
+   "namen_niet_bewaren": true,
+   "reden": "Dubbel record met verminkte naam uit WBFSH-pdf (FEI 105LF38)."
+  },
+  {
+   "houden": "le-blue-diamond-van-t-ruytershof-2011",
+   "weg": "le-blue-diamond-v-t-ruytershodfiamanthina-2011",
+   "namen_niet_bewaren": true,
+   "reden": "Dubbel record met verminkte naam uit WBFSH-pdf (FEI 105LF38)."
+  }
+ ]
+}

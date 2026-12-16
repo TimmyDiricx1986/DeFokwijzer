@@ -1,0 +1,57 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-16",
+ "collecties": {
+  "paarden": {
+   "impress-k-van-t-kattenheye-z-2015": {
+    "dek": {
+     "dekgeld": "€ 300 + € 1.300 bij dracht op 1 oktober met levend veulengarantie; bevroren met dekgarantie € 1.600",
+     "sperma": [
+      "diepvries"
+     ],
+     "station": "Dwerse Hagen",
+     "toelichting": "Volgens BWP (Facebook, 16-12-2026, nieuwe BWP-ambassadeurs) staat hij ter dekking bij Dwerse Hagen. Dekgeld en bestelknop voor diepvriessperma op de pagina van Harrie Smolders; seizoen en btw niet vermeld.",
+     "url": "https://www.harriesmolders.com/nl/paarden/details/impress-k-van-t-kattenheye-z",
+     "bron": {
+      "naam": "Harrie Smolders",
+      "url": "https://www.harriesmolders.com/nl/paarden/details/impress-k-van-t-kattenheye-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   },
+   "le-blue-diamond-van-t-ruytershof-2011": {
+    "dek": {
+     "dekgeld": "€ 1.100 voor bevroren sperma met dekgarantie (€ 300 kosten en € 900 bij dracht op 1 oktober)",
+     "sperma": [
+      "diepvries"
+     ],
+     "station": "Lövsta Stuteri AB",
+     "toelichting": "Volgens BWP (Facebook, 16-12-2026, nieuwe BWP-ambassadeurs) wordt hij uitgebaat door Lövsta Stuteri AB. Diepvriessperma ook via Harrie Smolders; Elite Stallions vermeldt € 1.200 excl. btw voor max. drie pogingen.",
+     "url": "https://www.harriesmolders.com/nl/paarden/details/le-blue-diamond-van-t-ruytershof",
+     "bron": {
+      "naam": "Harrie Smolders",
+      "url": "https://www.harriesmolders.com/nl/paarden/details/le-blue-diamond-van-t-ruytershof"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   },
+   "hunter-s-scendro-2007": {
+    "dek": {
+     "beschikbaar": "niet",
+     "station": "De Brabander-Stal de Muze (laatste hengstenhouder)",
+     "toelichting": "Volgens BWP (Facebook, 16-12-2026, nieuwe BWP-ambassadeurs) is de hengst overleden; De Brabander-Stal de Muze staat als laatste hengstenhouder geregistreerd. Niets bekend over resterend diepvriessperma.",
+     "url": "https://www.belgian-warmblood.com/en/stallion/hunters-scendro-316559307",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://www.belgian-warmblood.com/en/stallion/hunters-scendro-316559307"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-16"
+    }
+   }
+  }
+ }
+}

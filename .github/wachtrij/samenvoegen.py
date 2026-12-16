@@ -70,7 +70,9 @@ def main():
         else:
             print(f"{wid} bestaat niet (meer); enkel stamboom nakijken.")
         varianten = list(h.get("naam_varianten") or [])
-        for n in [paarden.get(wid, {}).get("naam")] + list(paarden.get(wid, {}).get("naam_varianten") or []) + p.get("naam_varianten_erbij", []):
+        # "namen_niet_bewaren": true -> de (bv. verminkte) namen van "weg" niet als variant bewaren
+        wnamen = [] if p.get("namen_niet_bewaren") else [paarden.get(wid, {}).get("naam")] + list(paarden.get(wid, {}).get("naam_varianten") or [])
+        for n in wnamen + p.get("naam_varianten_erbij", []):
             if n and n.lower() != hnaam.lower() and n.lower() not in {x.lower() for x in varianten}:
                 varianten.append(n)
         h["naam_varianten"] = varianten
