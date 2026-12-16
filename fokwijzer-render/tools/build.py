@@ -129,7 +129,7 @@ def main():
     shutil.copy(SRC / "fokwijzer-api.js", PUB / "fokwijzer-api.js")
     for f in ["i18n.js", "i18n-en.js"]:
         shutil.copy(SRC / f, PUB / f)
-    for f in ["robots.txt", "favicon.png", "manifest.webmanifest", "offline.js", "pwa.js"]:
+    for f in ["robots.txt", "favicon.png", "manifest.webmanifest", "offline.js", "pwa.js", "hairline-oxer.js"]:
         shutil.copy(SRC / f, PUB / f)
     shutil.copytree(SRC / "icons", PUB / "icons")
     for f in ["privacy.html", "over.html", "404.html", "offline.html"]:
@@ -159,6 +159,7 @@ def main():
 <script src="/fokwijzer-api.js"></script>
 <script src="/app.js"></script>
 <script src="/pwa.js"></script>
+<script src="/hairline-oxer.js"></script>
 </body>
 </html>
 """
@@ -198,7 +199,7 @@ def versioned(html):
             return m.group(0)
         v = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
         return f'{m.group(1)}{m.group(2)}?v={v}"'
-    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js))"', sub, html)
+    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js|hairline-oxer\.js))"', sub, html)
 
 
 # Taalkeuze: vóór de pagina geladen, zodat Engelse bezoekers geen Nederlandse tekst zien flitsen.

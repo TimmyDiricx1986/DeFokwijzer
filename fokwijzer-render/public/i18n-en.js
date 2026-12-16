@@ -104,6 +104,7 @@
     // ------------------------------------------------------------ Info
     "Welkom bij": "Welcome to",
     "Welkom bij De Fokwijzer": "Welcome to De Fokwijzer",
+    "Een springhindernis: beweeg op en neer om de balken hoger of lager te leggen.": "A show-jumping fence: move up and down to raise or lower the rails.",
     "Afstamming, sport, fokwaarden en gezondheid van elk sportpaard, met bron.": "Pedigree, performance, breeding values and health of every sport horse, with sources.",
     "Een vrije wikigids over sportpaarden, gemaakt": "A free wiki guide to sport horses, made",
     "voor en door paardenfokkers": "by and for horse breeders",

@@ -6,11 +6,11 @@
    - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
      verslagen, ...), links uit mails, en alle verzoeken die geen GET zijn.
    Een nieuwe versie wacht tot de gebruiker op "Vernieuwen" klikt. */
-const VERSIE = "f37cc9122375";
+const VERSIE = "8ca08fd2fbe6";
 const STATISCH = "fw-statisch-" + VERSIE;
 const PAGINAS = "fw-paginas-" + VERSIE;
 const DATA = "fw-data-" + VERSIE;
-const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=9d87448a29", "/app.css?v=fc2a66c179", "/i18n-en.js?v=dc509c7543", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=4975713f9e", "/app.js?v=b004a0c2e9", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/ibm-plex-mono-latin-400-normal.woff2", "/fonts/ibm-plex-mono-latin-500-normal.woff2", "/fonts/ibm-plex-mono-latin-ext-400-normal.woff2", "/fonts/ibm-plex-mono-latin-ext-500-normal.woff2"];
+const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=9d87448a29", "/app.css?v=df61d9dee5", "/i18n-en.js?v=eebf56ed00", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=4975713f9e", "/app.js?v=b004a0c2e9", "/pwa.js?v=aefb920a10", "/hairline-oxer.js?v=57dd4e8429", "/offline.js?v=f95dff5f0a", "/fonts/ibm-plex-mono-latin-400-normal.woff2", "/fonts/ibm-plex-mono-latin-500-normal.woff2", "/fonts/ibm-plex-mono-latin-ext-400-normal.woff2", "/fonts/ibm-plex-mono-latin-ext-500-normal.woff2"];
 const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html"];
 const OPENBARE_LIJSTEN = ["/api/c/paarden", "/api/c/veilingen", "/api/c/council", "/api/c/fokkers"];
 
