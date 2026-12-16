@@ -1,0 +1,37 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-16",
+  "collecties": {
+    "aanvragen": {
+      "9f5f9b844c6daa5740cd": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-16T11:51:59+00:00",
+        "verwerkt_voor": "9f5f9b844c6daa5740cd|2026-12-16T11:11:00.215Z",
+        "agent_notitie": "De link van de gebruiker (Horsetelex 1841470) kon in deze run niet gelezen worden: Horsetelex weigerde de opvraging. Op de naam bestaan meerdere KWPN-paarden: H.Rubertha (Horsetelex 1841470, de link van de gebruiker), een tweede H.Rubertha (Horsetelex 2208489), H.Rubertha R 57 en H.Rubertha R 58 (hengst, sportnaam True Blue, 2012, v. Den Ham Blue R, m. A.Rubertha 11 v. Tolan R). Zonder de linkpagina zijn jaar en ouders niet te bevestigen, dus geen voorstel. Op de site bestaan enkel verwante namen (U. Rubertha 15, Murkas Rubert R), niet dit paard. Geen afbeelding meegestuurd. Graag opnieuw aanvragen of jaar en ouders toevoegen.",
+        "kandidaten": [
+          {
+            "naam": "H.Rubertha",
+            "bron": "https://www.horsetelex.com/horses/pedigree/1841470/h-rubertha"
+          },
+          {
+            "naam": "H.Rubertha",
+            "bron": "https://www.horsetelex.com/horses/pedigree/2208489/h-rubertha"
+          },
+          {
+            "naam": "H.Rubertha R 57",
+            "bron": "https://www.horsetelex.com/horses/pedigree/1586085/h-rubertha-r-57"
+          },
+          {
+            "naam": "H.Rubertha R 58 (True Blue)",
+            "jaar": 2012,
+            "vader": "Den Ham Blue R",
+            "moedersvader": "Tolan R",
+            "stamboek": "KWPN",
+            "bron": "https://www.hippomundo.com/en/pedigree/performance/851358-hrubertha-r-58"
+          }
+        ]
+      }
+    }
+  }
+}
