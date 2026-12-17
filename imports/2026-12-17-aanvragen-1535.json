@@ -1,0 +1,37 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-17",
+ "collecties": {
+  "aanvragen": {
+   "9f5f9b844c6daa5740cd": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2026-12-17T15:35:49+01:00",
+    "verwerkt_voor": "9f5f9b844c6daa5740cd|2026-12-17T14:32:44.167Z",
+    "agent_notitie": "Bewijsbestand niet beschikbaar: de download van het bewijsbestand van de beheerder werd geweigerd (HTTP 403, de website is vanuit de omgeving van de data-agent niet bereikbaar). Het bewijs bevat verder enkel de naam H.Rubertha, zonder links of extra gegevens. De link van de gebruiker (Horsetelex 1841470) en de tweede Horsetelex-pagina (2208489) waren niet leesbaar voor de agent. Op Horsetelex bestaan minstens twee paarden met de naam H.Rubertha, dus zonder leesbare bron kan de agent niet kiezen. Tip: zet geboortejaar, vader en moedersvader in bewijs.gegevens of plak de stamboomtekst in de toelichting.",
+    "kandidaten": [
+     {
+      "naam": "H.Rubertha",
+      "bron": "https://www.horsetelex.com/horses/pedigree/1841470/h-rubertha"
+     },
+     {
+      "naam": "H.Rubertha",
+      "bron": "https://www.horsetelex.com/horses/pedigree/2208489/h-rubertha"
+     },
+     {
+      "naam": "H.Rubertha R 57",
+      "bron": "https://www.horsetelex.com/horses/pedigree/1586085/h-rubertha-r-57"
+     },
+     {
+      "naam": "H.Rubertha R 58 (True Blue)",
+      "jaar": 2012,
+      "vader": "Den Ham Blue R",
+      "moedersvader": "Tolan R",
+      "stamboek": "KWPN",
+      "bron": "https://www.hippomundo.com/en/pedigree/performance/851358-hrubertha-r-58"
+     }
+    ]
+   }
+  }
+ }
+}
