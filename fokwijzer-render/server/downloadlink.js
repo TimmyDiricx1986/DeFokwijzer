@@ -1,5 +1,5 @@
 "use strict";
-// Beveiligde downloadlinks voor bijlagen (afbeeldingen bij aanvragen en stamboomtests).
+// Beveiligde downloadlinks voor bijlagen (afbeeldingen bij aanvragen en stamboomtests, en bewijs van de beheerder: afbeeldingen of PDF).
 // De GitHub-repository is openbaar, dus afbeeldingen mogen daar niet op komen. In de plaats maakt de
 // workflow "Wachtrij ophalen" (met het service-token) per afbeelding een link aan, die de geplande
 // Claude-taak zonder token kan downloaden. Een link:
@@ -13,6 +13,28 @@ const store = require("./store");
 const GELDIG_S = Math.min(Math.max(parseInt(process.env.DOWNLOADLINK_MINUTEN || "30", 10) || 30, 1), 180) * 60;
 const IMG_RE = /^data:image\/(png|jpeg|webp);base64,([A-Za-z0-9+/]+={0,2})$/;
 const ID_RE = /^[A-Za-z0-9][A-Za-z0-9_.\-]{0,159}$/;
+const B64_RE = /^[A-Za-z0-9+/]*={0,2}$/;
+
+// Inhoud van een bijlage: een afbeelding, of een PDF die in delen bewaard is (bewijs van de beheerder).
+function inhoud(id) {
+  const d = store.getDoc("bijlagen", id);
+  if (!d || !d.data) return null;
+  const m = IMG_RE.exec(d.data.afbeelding || "");
+  if (m) return { type: "image/" + m[1], buffer: Buffer.from(m[2], "base64") };
+  const n = d.data.delen;
+  if (d.data.type === "application/pdf" && Number.isInteger(n) && n >= 1 && n <= 40) {
+    let b64 = "";
+    for (let k = 0; k < n; k++) {
+      const x = store.getDoc("bijlagen", `${id}-d${k}`);
+      const part = x && x.data && typeof x.data.data === "string" ? x.data.data : null;
+      if (part === null || !B64_RE.test(part)) return null;
+      b64 += part;
+    }
+    const buffer = Buffer.from(b64, "base64");
+    return buffer.subarray(0, 5).toString("latin1") === "%PDF-" ? { type: "application/pdf", buffer } : null;
+  }
+  return null;
+}
 
 function sleutel() {
   const t = process.env.SERVICE_TOKEN || "";
@@ -32,8 +54,7 @@ function maak(ids) {
   const uit = {};
   for (const id of ids) {
     if (typeof id !== "string" || !ID_RE.test(id)) continue;
-    const d = store.getDoc("bijlagen", id);
-    if (!d || !d.data || !IMG_RE.test(d.data.afbeelding || "")) continue;
+    if (!inhoud(id)) continue;
     const nonce = crypto.randomBytes(9).toString("base64url");
     uit[id] = `/api/download/${encodeURIComponent(id)}?exp=${exp}&n=${nonce}&sig=${handtekening(k, id, exp, nonce)}`;
   }
@@ -55,11 +76,10 @@ function haal(id, q) {
   if (exp < nu || exp > nu + GELDIG_S + 60) return { status: 410, fout: "Deze link is verlopen." };
   opruimen(nu);
   if (gebruikt.has(sig)) return { status: 410, fout: "Deze link werd al gebruikt." };
-  const d = store.getDoc("bijlagen", id);
-  const m = d && d.data && IMG_RE.exec(d.data.afbeelding || "");
-  if (!m) return { status: 404, fout: "Niet gevonden." };
+  const r = inhoud(id);
+  if (!r) return { status: 404, fout: "Niet gevonden." };
   gebruikt.set(sig, exp);
-  return { type: "image/" + m[1], buffer: Buffer.from(m[2], "base64") };
+  return r;
 }
 
 module.exports = { maak, haal, GELDIG_S };

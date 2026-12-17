@@ -4,7 +4,10 @@ voor de geplande Claude-taak die de aanvragen verwerkt. Schrijft naar de map die
   aanvragen.json  - aanvragen met status "wachtrij" (zonder wie ze aanvroeg)
   stamboomtests.json - stamboomtests (Beheer) met status "wachtrij"; afbeelding in bijlagen/st-<id>.<ext>
   paarden.json    - id, naam, naamvarianten, geboortejaar, geslacht en ouders van elk paard
-  bijlagen/<id>.jpg|png|webp - afbeelding of printscreen die de aanvrager meestuurde, ENKEL als de
+  bewijs (per aanvraag) - wat de beheerder toevoegde bij "opnieuw laten zoeken": toelichting, links,
+                    gegevens en bestanden (printscreens of PDF), elk met "bijlage" en eventueel "download"
+                    zoals hieronder.
+  bijlagen/<id>.jpg|png|webp|pdf - afbeelding of printscreen die de aanvrager meestuurde, ENKEL als de
                     repository privé is (BIJLAGEN_DELEN=true). Is ze openbaar, dan blijven de afbeeldingen
                     op de website en krijgt elke aanvraag of test met afbeelding "bijlage": "link" en
                     "download": een beveiligde downloadlink (ondertekend, 30 minuten geldig, 1 keer bruikbaar).
@@ -19,6 +22,9 @@ EXT = {"png": "png", "jpeg": "jpg", "webp": "webp"}
 # Velden die de verwerking nodig heeft. Wie de aanvraag deed (aanvrager_id) gaat niet naar GitHub.
 VELDEN = ["naam", "link", "status", "aangevraagd_op", "gekozen_kandidaat", "opnieuw", "reden",
           "oorspronkelijke_naam", "vorige_poging", "kandidaten", "pakket_grootte"]
+# Bewijs dat de beheerder toevoegde bij "opnieuw laten zoeken": gegevens, links, toelichting en bestanden
+# (printscreens of PDF). De bestanden volgen dezelfde regels als de afbeelding van de aanvrager.
+BEWIJS_VELDEN = ["op", "toelichting", "links", "gegevens"]
 
 def get(url, token):
     for poging in range(4):
@@ -68,6 +74,30 @@ def main():
         if a.get("status") != "wachtrij": continue
         x = {k: a[k] for k in VELDEN if k in a}
         x["id"] = d["id"]
+        bw = a.get("bewijs")
+        if isinstance(bw, dict):
+            x["bewijs"] = {k: bw[k] for k in BEWIJS_VELDEN if k in bw}
+            x["bewijs"]["bestanden"] = [{"id": str(i), "bijlage": "niet_gedeeld"} for i in (bw.get("bestanden") or [])[:6]
+                                        if isinstance(i, str) and re.match(r"^bw-[A-Za-z0-9_-]{1,80}-\d$", i)]
+            if delen:
+                for f in x["bewijs"]["bestanden"]:
+                    try:
+                        b = (get(site + "/api/c/bijlagen/" + f["id"], token) or {}).get("data") or {}
+                        f["naam"] = str(b.get("naam") or "")[:120]
+                        m = IMG_RE.match(b.get("afbeelding") or "")
+                        if m:
+                            inhoud, ext = base64.b64decode(m.group(2)), EXT[m.group(1)]
+                        elif b.get("type") == "application/pdf":
+                            delen_b64 = [(get(site + f"/api/c/bijlagen/{f['id']}-d{k}", token) or {}).get("data", {}).get("data", "") for k in range(int(b.get("delen") or 0))]
+                            inhoud, ext = base64.b64decode("".join(delen_b64)), "pdf"
+                        else:
+                            continue
+                        os.makedirs(os.path.join(uit, "bijlagen"), exist_ok=True)
+                        with open(os.path.join(uit, "bijlagen", f["id"] + "." + ext), "wb") as fh:
+                            fh.write(inhoud)
+                        f["bijlage"] = "bijlagen/" + f["id"] + "." + ext
+                    except Exception as e:
+                        print(f"Bewijs {f['id']} niet opgehaald: {e}")
         x["sleutel"] = d["id"] + "|" + str(a.get("vorige_poging") or a.get("aangevraagd_op") or "")
         if a.get("bijlage"):
             x["bijlage"] = "niet_gedeeld"
@@ -112,7 +142,8 @@ def main():
                 print(f"Afbeelding bij stamboomtest {d['id']} niet opgehaald: {e}")
         tests.append(x)
     tests.sort(key=lambda x: x.get("opnieuw_op") or x.get("aangemaakt_op") or "")
-    links = 0 if delen else downloadlinks(site, token, aanvragen) + downloadlinks(site, token, tests, "st-")
+    bewijs = [f for a in aanvragen for f in (a.get("bewijs") or {}).get("bestanden", [])]
+    links = 0 if delen else downloadlinks(site, token, aanvragen) + downloadlinks(site, token, tests, "st-") + downloadlinks(site, token, bewijs)
     paarden = []
     for d in get(site + "/api/c/paarden", token):
         p = d.get("data") or {}
