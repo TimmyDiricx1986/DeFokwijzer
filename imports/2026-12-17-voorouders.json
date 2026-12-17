@@ -1,0 +1,75 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-17",
+ "collecties": {
+  "paarden": {
+   "timide": {
+    "naam": "Timide",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Epopee, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-17"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "stamboom": {
+     "v": "Haut de Chausse",
+     "m": "Miquette"
+    },
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-17",
+    "verrijken": true
+   },
+   "haut-de-chausse": {
+    "naam": "Haut de Chausse",
+    "naam_varianten": [],
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Epopee, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-17"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-17",
+    "verrijken": true
+   },
+   "miquette": {
+    "naam": "Miquette",
+    "naam_varianten": [],
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Epopee, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-17"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-17",
+    "verrijken": true
+   }
+  },
+  "systeem": {
+   "voorouders": {
+    "laatste_run": "2026-12-17T06:04:18Z",
+    "kandidaten_totaal": 3,
+    "toegevoegd": 3,
+    "met_online_bron": 0,
+    "enkel_uit_kaarten": 3,
+    "alias": 0,
+    "nog_te_doen": 0,
+    "samenvatting": "3 laatste voorouders zonder eigen record toegevoegd (Timide, Haut de Chausse, Miquette, uit de stamboom van Epopee), enkel uit de stamboomkaarten omdat Hippomundo geblokkeerd was; gemarkeerd om te verrijken. Alle voorouders uit de kaarten hebben nu een record."
+   }
+  }
+ }
+}
