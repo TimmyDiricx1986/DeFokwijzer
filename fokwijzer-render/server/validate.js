@@ -69,7 +69,8 @@ function checkValue(v, depth, where) {
   if (typeof v === "number") return Number.isFinite(v) ? null : `${where}: ongeldig getal`;
   if (typeof v === "string") {
     // Afbeeldingen als data-URL mogen langer zijn dan gewone tekst; de maximale grootte per collectie blijft gelden.
-    if (v.length <= 1.2e6 && /^data:image\/(png|jpeg|webp|gif);base64,[A-Za-z0-9+/=]+$/.test(v)) return null;
+    // Een PDF (bewijs van beheer) wordt net zo bewaard als een afbeelding.
+    if (v.length <= 1.2e6 && /^data:(image\/(png|jpeg|webp|gif)|application\/pdf);base64,[A-Za-z0-9+/=]+$/.test(v)) return null;
     if (v.length > 200000) return `${where}: tekst te lang`;
     if (badText(v)) return `${where}: HTML of scripts zijn niet toegestaan`;
     return null;
