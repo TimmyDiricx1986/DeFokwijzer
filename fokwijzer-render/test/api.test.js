@@ -403,7 +403,14 @@ test("downloadlink voor bewijs als PDF in delen", async () => {
   const d = await fetch(base + j.links["bw-x-0"]);
   assert.equal(d.status, 200);
   assert.equal(d.headers.get("content-type"), "application/pdf");
-  assert.deepEqual(Buffer.from(await d.arrayBuffer()), pdf);
+  assert.deepEqual(Buffer.from(await d.arrayBuffer()), pdf);  assert.equal((await zet("bw-x-3", { soort: "bewijs", type: "application/pdf", naam: "klein.pdf", afbeelding: "data:application/pdf;base64," + b64 })).status, 200, "een kleine PDF wordt bewaard zoals een afbeelding");
+  const j3 = await (await fetch(base + "/api/downloadlinks", { method: "POST", headers: S, body: JSON.stringify({ ids: ["bw-x-3"] }) })).json();
+  const d3 = await fetch(base + j3.links["bw-x-3"]);
+  assert.equal(d3.headers.get("content-type"), "application/pdf");
+  assert.deepEqual(Buffer.from(await d3.arrayBuffer()), pdf);
+  const groot = "A".repeat(190000);
+  assert.equal((await zet("bw-x-2-d0", { data: groot })).status, 200, "een deel van 190.000 tekens past (zo deelt de site een PDF op)");
+  assert.equal((await zet("bw-x-2-d1", { data: groot + "A".repeat(20000) })).status, 400, "langer dan 200.000 tekens wordt geweigerd");
 });
 
 test("mijn stal: enkel het eigen document, enkel voor Fokwijzer-profielen", async () => {

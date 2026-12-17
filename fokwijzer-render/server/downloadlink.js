@@ -12,6 +12,7 @@ const store = require("./store");
 
 const GELDIG_S = Math.min(Math.max(parseInt(process.env.DOWNLOADLINK_MINUTEN || "30", 10) || 30, 1), 180) * 60;
 const IMG_RE = /^data:image\/(png|jpeg|webp);base64,([A-Za-z0-9+/]+={0,2})$/;
+const PDF_RE = /^data:application\/pdf;base64,([A-Za-z0-9+/]+={0,2})$/;
 const ID_RE = /^[A-Za-z0-9][A-Za-z0-9_.\-]{0,159}$/;
 const B64_RE = /^[A-Za-z0-9+/]*={0,2}$/;
 
@@ -21,8 +22,10 @@ function inhoud(id) {
   if (!d || !d.data) return null;
   const m = IMG_RE.exec(d.data.afbeelding || "");
   if (m) return { type: "image/" + m[1], buffer: Buffer.from(m[2], "base64") };
+  const pm = PDF_RE.exec(d.data.afbeelding || "");
+  if (pm) return { type: "application/pdf", buffer: Buffer.from(pm[1], "base64") };
   const n = d.data.delen;
-  if (d.data.type === "application/pdf" && Number.isInteger(n) && n >= 1 && n <= 100) {
+  if (d.data.type === "application/pdf" && Number.isInteger(n) && n >= 1 && n <= 400) {
     let b64 = "";
     for (let k = 0; k < n; k++) {
       const x = store.getDoc("bijlagen", `${id}-d${k}`);
