@@ -484,7 +484,7 @@ function bijlageHtml(a){if(!a.bijlage)return"";const b=state.bijlagen[a.id];
   return`<div class="req-bijlage"><figure><button type="button" data-bijzoom aria-label="Afbeelding van de aanvrager vergroten of verkleinen"><img src="${esc(b)}" alt="Afbeelding die de aanvrager meestuurde bij ${esc(a.naam)}"></button><figcaption class="small muted">Afbeelding van de aanvrager. Klik om te vergroten.</figcaption></figure></div>`}
 function loadBijlage(id){if(!db){state.bijlagen[id]=null;return}const busy=loadBijlage.busy||(loadBijlage.busy={});if(busy[id])return;busy[id]=1;
   db.collection(BIJ_COLL).doc(id).get().then(s=>{const d=s&&s.exists?s.data():null;state.bijlagen[id]=d&&typeof d.afbeelding==="string"&&/^data:image\/(png|jpeg|webp);base64,/.test(d.afbeelding)?d.afbeelding:null})
-    .catch(()=>{state.bijlagen[id]=null}).finally(()=>{delete loadBijlage.busy[id];if(state.revSel===id)renderReview()})}
+    .catch(()=>{state.bijlagen[id]=null}).finally(()=>{delete loadBijlage.busy[id];if(state.revSel)renderReview()})}
 const STATUS={wachtrij:["In wachtrij",""],bezig:["Wordt opgezocht","warn"],klaar:["Klaar voor review","good"],niet_gevonden:["Niet gevonden","bad"],goedgekeurd:["Toegevoegd","good"],afgekeurd:["Afgekeurd",""]};
 const pill=(s)=>{const p=STATUS[s]||[s,""];return `<span class="chip ${p[1]}">${esc(p[0])}</span>`};
 const fmtDate=(iso)=>{if(!iso)return"";try{return new Date(iso).toLocaleString("nl-BE",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}catch(_){return""}};
@@ -536,14 +536,43 @@ function applyFixes(v,now){const fixed=[];const val=(id)=>{const el=$(id);return
   if(badFok(v)){const drop=v.fokwaarden.filter(f=>!f.systeem||f.waarde==null||f.gemiddelde==null||!f.sd);v.fokwaarden=v.fokwaarden.filter(f=>!drop.includes(f));v.opmerking=((v.opmerking||"")+" Weggelaten fokwaarden zonder schaal: "+drop.map(f=>`${f.systeem||"?"} ${f.waarde??"?"}`).join(", ")+".").trim();fixed.push("fokwaarden")}
   if(fixed.some(k=>k!=="fokwaarden")||b){const i=userSrc();v.herkomst=v.herkomst||{};fixed.filter(k=>k!=="fokwaarden"&&k!=="bron").forEach(k=>{v.herkomst[k]=i})}
   return fixed}
-function renderReview(){renderReview0();requestAnimationFrame(paintPedSlots)}
-function renderReview0(){const box=$("aReview");const a=state.aanvragen.find(x=>x.id===state.revSel);
+function renderReview(){ovBewaar();renderReview0();requestAnimationFrame(paintPedSlots)}
+// ---------- aanvraag overrulen met eigen bewijs (beheerder of paardenbeheerder) ----------
+const OV_STATUS=["niet_gevonden","afgekeurd","klaar","te_controleren","mislukt"];
+function ovBewaar(){const f=$("ovForm");if(!f)return;const d={open:$("ovDet")&&$("ovDet").open};f.querySelectorAll("[data-ov]").forEach(x=>{d[x.dataset.ov]=x.value});state.ovDraft=state.ovDraft||{};state.ovDraft[f.dataset.aid]=d}
+function ovHtml(a){if(!state.canWrite||!OV_STATUS.includes(a.status))return"";const v=a.voorstel||{},p=v.stamboom||{};const d=(state.ovDraft||{})[a.id]||{};
+  const w=(k,def)=>esc(d[k]!=null?d[k]:(def==null?"":def));const sx=d.sex!=null?d.sex:(v.geslacht||"");
+  const files=(state.ovFiles||{})[a.id]||[];
+  const veld=(k,l,def,extra)=>`<div class="field"><label class="label" for="ov-${k}">${l}</label><input id="ov-${k}" data-ov="${k}" value="${w(k,def)}"${extra||""}></div>`;
+  return`<details class="card ov" id="ovDet"${d.open?" open":""}><summary><b>Zelf goedkeuren met eigen bewijs</b> <span class="small muted">voor als de agent het paard niet (zeker) vond</span></summary>
+   <div id="ovForm" data-aid="${esc(a.id)}" class="stack" style="margin-top:10px">
+    <p class="small muted" style="margin:0">Vul aan of verbeter wat je zeker weet, en voeg links, printscreens of een toelichting toe als bewijs. Het paard wordt dan toegevoegd als nagekeken, met jouw bewijs als bron.</p>
+    <div class="grid2">
+     ${veld("naam","Naam",v.naam||a.naam)}
+     <div class="field"><label class="label" for="ov-sex">Geslacht</label><select id="ov-sex" data-ov="sex"><option value="">Kies...</option><option value="merrie"${sx==="merrie"?" selected":""}>Merrie</option><option value="hengst"${sx==="hengst"?" selected":""}>Hengst</option></select></div>
+     ${veld("jaar","Geboortejaar",v.geboortejaar,' inputmode="numeric"')}
+     ${veld("stamboek","Stamboek",v.stamboek)}
+     ${veld("ueln","UELN (15 tekens, of leeg)",v.ueln,' class="mono" maxlength="15"')}
+     ${veld("v","Vader",p.v)}
+     ${veld("m","Moeder",p.m)}
+     ${veld("mv","Vader van de moeder",p.mv)}
+    </div>
+    <div class="field"><label class="label" for="ov-links">Links als bewijs (één per regel)</label><textarea id="ov-links" data-ov="links" rows="3" placeholder="https://...">${w("links","")}</textarea></div>
+    <div class="field"><label class="label" for="ov-nota">Toelichting</label><textarea id="ov-nota" data-ov="nota" rows="2" placeholder="Bv. paspoort gezien, bevestigd door het stamboek">${w("nota","")}</textarea></div>
+    <div class="field"><span class="label">Printscreens</span><label class="btn ghost" style="align-self:flex-start;cursor:pointer">Printscreens kiezen<input type="file" id="ovFiles" accept="image/png,image/jpeg,image/webp" multiple hidden></label>
+     ${files.length?`<div class="ov-thumbs">${files.map((f,i)=>`<figure><img src="${esc(f.data)}" alt="Printscreen ${i+1}"><button class="linkbtn" type="button" data-ovdel="${i}">Verwijderen</button></figure>`).join("")}</div>`:""}</div>
+    <div class="actions"><button class="btn" type="button" data-ovact="approve">Goedkeuren met mijn bewijs</button><span class="status" id="ovStatus" role="status"></span></div>
+   </div></details>`}
+function ovToon(a){const o=a.overrule;if(!o)return"";const ps=(o.printscreens||[]).map(id=>{const b=state.bijlagen[id];if(b===undefined){loadBijlage(id);return""}return b?`<div class="req-bijlage"><button type="button" data-bijzoom aria-label="Printscreen vergroten of verkleinen"><img src="${esc(b)}" alt="Printscreen als bewijs"></button></div>`:""}).join("");
+  return`<div class="okbox small" style="margin-top:10px"><b>Zelf goedgekeurd met eigen bewijs</b> op ${esc(fmtDate(o.op))}.${o.toelichting?`<br>Toelichting: ${esc(o.toelichting)}`:""}${(o.links||[]).length?`<br>Links: ${o.links.map(l=>`<a href="${esc(safeUrl(l))}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">${esc(l)}</a>`).join(", ")}`:""}${ps?`<div class="ov-thumbs">${ps}</div>`:""}</div>`}
+function renderReview0(){const r=renderReview00();const a=state.aanvragen.find(x=>x.id===state.revSel);if(a){const h=ovHtml(a);if(h)$("aReview").insertAdjacentHTML("beforeend",h)}return r}
+function renderReview00(){const box=$("aReview");const a=state.aanvragen.find(x=>x.id===state.revSel);
   if(!a){box.innerHTML='<div class="card empty">Kies links een aanvraag om ze te bekijken.</div>';return}
   const wie=wieVroeg(a);const head=`<div class="label">Aanvraag voor "${esc(a.naam)}" &middot; ${esc(fmtDate(a.aangevraagd_op))}</div>${wie?`<div class="small">Aangevraagd door ${esc(wie)}</div>`:""}${a.link?`<div class="small" style="overflow-wrap:anywhere">Via link: <a href="${esc(safeUrl(a.link))}" target="_blank" rel="noopener">${esc(a.link)}</a></div>`:""}${bijlageHtml(a)}`;
   if(a.status==="wachtrij"||a.status==="bezig"){box.innerHTML=`<div class="card">${head}<h2 style="margin-top:4px">${esc(a.naam)}</h2><p>${pill(a.status)}</p><p class="muted">${a.status==="bezig"?"De data-agent is dit paard aan het opzoeken. Het resultaat verschijnt hier vanzelf, meestal binnen 5 tot 15 minuten.":"Deze aanvraag wacht op de data-agent. Klik bovenaan op <b>Start verwerking</b>; het resultaat verschijnt hier vanzelf."}</p><div class="actions"><button class="btn danger" type="button" data-ract="cancel">Aanvraag annuleren</button><span class="status" id="rStatus" role="status"></span></div></div>`;return}
   if(a.status==="niet_gevonden"){const ks=a.kandidaten||[];box.innerHTML=`<div class="card">${head}<h2 style="margin-top:4px">${esc(a.naam)}</h2><p>${pill(a.status)}</p><p>${esc(a.agent_notitie||"De agent vond dit paard niet in de goedgekeurde bronnen.")}</p>${ks.length?`<h3>Bedoelde je misschien</h3><p class="small muted" style="margin:2px 0 8px">Kies het juiste paard; de agent zoekt het dan volledig op.</p><div class="list">${ks.map((k,i)=>`<button class="item" type="button" data-ract="pick" data-k="${i}"><span class="sex">?</span><span style="min-width:0"><span class="name">${esc(kName(k))}</span>${kInfo(k)?`<br><span class="small muted">${esc(kInfo(k))}</span>`:""}</span><span class="chip">Kies</span></button>`).join("")}</div>`:""}<div class="actions"><button class="btn ghost" type="button" data-ract="retry">Opnieuw laten zoeken</button><button class="btn danger" type="button" data-ract="reject">Sluiten</button><span class="status" id="rStatus" role="status"></span></div></div>`;return}
   const v=a.voorstel||{};const o=v.nakomelingen||{};
-  if(a.status==="goedgekeurd"||a.status==="afgekeurd"){box.innerHTML=`<div class="card">${head}<h2 style="margin-top:4px">${esc(v.naam||a.naam)}</h2><p>${pill(a.status)} <span class="small muted">${esc(fmtDate(a.afgehandeld_op))}</span></p>${a.status==="goedgekeurd"&&a.paard_id?`<button class="btn ghost" type="button" data-ract="open">Bekijk in Zoeken</button>`:""}${a.reden?`<p class="small muted">Reden: ${esc(a.reden)}</p>`:""}</div>`;return}
+  if(a.status==="goedgekeurd"||a.status==="afgekeurd"){box.innerHTML=`<div class="card">${head}<h2 style="margin-top:4px">${esc(v.naam||a.naam)}</h2><p>${pill(a.status)} <span class="small muted">${esc(fmtDate(a.afgehandeld_op))}</span></p>${a.status==="goedgekeurd"&&a.paard_id?`<button class="btn ghost" type="button" data-ract="open">Bekijk in Zoeken</button>`:""}${a.reden?`<p class="small muted">Reden: ${esc(a.reden)}</p>`:""}${ovToon(a)}</div>`;return}
   const ex=existingFor(v);const conf=[...(a.conflicten||[])];if(v.record_status==="te_controleren"&&!conf.length)conf.push("De agent markeerde dit record als te controleren; zie de opmerking.");
   const miss=missingOf(v);const errs=validate(v);
   const row=(l,val,k)=>`<dt>${l}</dt><dd>${val}${k?ref(v,k):""}</dd>`;
@@ -2314,6 +2343,36 @@ $("lnkBtn").addEventListener("click",async()=>{const st=$("lnkStatus");let u=$("
 $("aLists").addEventListener("click",e=>{const b=e.target.closest("[data-req]");if(!b)return;state.revSel=b.dataset.req;renderAanvragen()});
 let rArm=null;
 $("aReview").addEventListener("click",e=>{const z=e.target.closest("[data-bijzoom]");if(z)z.closest(".req-bijlage").classList.toggle("groot")});
+$("aReview").addEventListener("change",async e=>{if(e.target.id!=="ovFiles")return;const f=$("ovForm");if(!f)return;const aid=f.dataset.aid,st=$("ovStatus");
+  state.ovFiles=state.ovFiles||{};const lijst=state.ovFiles[aid]=state.ovFiles[aid]||[];const fouten=[];
+  for(const file of [...e.target.files]){if(lijst.length>=6){fouten.push("hoogstens 6 printscreens");break}try{const im=await prepReqImg(file);lijst.push({data:im.data,naam:String(file.name||"printscreen").slice(0,120)})}catch(err){fouten.push((file.name||"afbeelding")+": "+err.message)}}
+  renderReview();const s2=$("ovStatus");if(s2&&fouten.length){s2.className="status err";s2.textContent="Niet gelukt: "+fouten.join("; ")}});
+$("aReview").addEventListener("click",async e=>{const del=e.target.closest("[data-ovdel]");const f=$("ovForm");
+  if(del&&f){(state.ovFiles[f.dataset.aid]||[]).splice(Number(del.dataset.ovdel),1);renderReview();return}
+  const b=e.target.closest("[data-ovact]");if(!b||!f)return;const a=state.aanvragen.find(x=>x.id===f.dataset.aid);const st=$("ovStatus");if(!a)return;
+  const err=(t)=>{st.className="status err";st.textContent=t;b.disabled=false};
+  if(!db||!state.canWrite)return err("Wijzigen is hier niet mogelijk.");
+  const g=(k)=>{const x=f.querySelector(`[data-ov="${k}"]`);return x?x.value.trim():""};
+  const links=g("links").split(/\s+/).filter(Boolean);const slecht=links.filter(u=>!okUrl(u));if(slecht.length)return err("Deze link klopt niet: "+slecht[0]+". Een link begint met http:// of https://.");
+  const nota=g("nota"),files=(state.ovFiles||{})[a.id]||[];
+  if(!links.length&&!files.length&&!nota)return err("Voeg minstens een link, een printscreen of een toelichting toe als bewijs.");
+  const now=new Date().toISOString(),dag=now.slice(0,10);
+  const h=JSON.parse(JSON.stringify(a.voorstel||{}));
+  h.naam=g("naam");h.geslacht=g("sex");const jr=num(g("jaar"));if(jr)h.geboortejaar=jr;else delete h.geboortejaar;
+  const sb=g("stamboek");if(sb)h.stamboek=sb;else delete h.stamboek;const u=g("ueln").toUpperCase().replace(/\s/g,"");if(u)h.ueln=u;else delete h.ueln;
+  h.stamboom=Object.assign({},h.stamboom||{});["v","m","mv"].forEach(k=>{const x=g(k);if(x)h.stamboom[k]=x;else delete h.stamboom[k]});
+  const host=(l)=>{try{return new URL(l).hostname.replace(/^www\./,"")}catch(_){return l}};
+  h.bronnen=(h.bronnen||[]).filter(x=>x&&!x.beheerder).concat(links.map(l=>({naam:host(l),url:l,datum:dag,beheerder:true})),[{naam:"Nagekeken door De Fokwijzer",datum:dag,beheerder:true}]);
+  const fout=validate(h);if(fout.length)return err("Nog aan te vullen: "+fout.join("; ")+".");
+  b.disabled=true;st.className="status";st.textContent="Bezig met opslaan...";
+  try{const ids=[];for(let i=0;i<files.length;i++){const id=`bw-${a.id}-${i}`;await db.collection(BIJ_COLL).doc(id).set({aanvraag_id:a.id,soort:"bewijs",naam:files[i].naam,afbeelding:files[i].data,aangemaakt_op:now});ids.push(id)}
+    const ov={op:now,toelichting:nota,links,printscreens:ids};
+    h.record_status="bevestigd";h.nagekeken_op=now;delete h.conflicten;
+    const ex=existingFor(h);const pid=ex?ex.id:docIdFor(h);delete h.id;h.bijgewerkt=dag;h.goedgekeurd_op=now;
+    await saveHorse(h,pid);await db.collection(REQ_COLL).doc(a.id).update({status:"goedgekeurd",afgehandeld_op:now,paard_id:pid,reden:"",overrule:ov});
+    if(state.ovFiles)delete state.ovFiles[a.id];if(state.ovDraft)delete state.ovDraft[a.id];
+    st.className="status ok";st.textContent=h.naam+" staat nu in de database, met jouw bewijs als bron."}
+  catch(x){err("Dat lukte niet: "+(x&&x.message||"onbekende fout"))}});
 $("aReview").addEventListener("click",async e=>{const b=e.target.closest("button[data-ract]");if(!b)return;const a=state.aanvragen.find(x=>x.id===state.revSel);if(!a)return;
   const st=$("rStatus");const act=b.dataset.ract;const reden=($("rReden")&&$("rReden").value.trim())||"";const now=new Date().toISOString();const ref=db&&db.collection(REQ_COLL).doc(a.id);
   const fail=(err)=>{if(st){st.className="status err";st.textContent="Dat lukte niet: "+(err&&err.message||"onbekende fout")}b.disabled=false};
