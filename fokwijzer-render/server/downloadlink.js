@@ -22,7 +22,7 @@ function inhoud(id) {
   const m = IMG_RE.exec(d.data.afbeelding || "");
   if (m) return { type: "image/" + m[1], buffer: Buffer.from(m[2], "base64") };
   const n = d.data.delen;
-  if (d.data.type === "application/pdf" && Number.isInteger(n) && n >= 1 && n <= 40) {
+  if (d.data.type === "application/pdf" && Number.isInteger(n) && n >= 1 && n <= 100) {
     let b64 = "";
     for (let k = 0; k < n; k++) {
       const x = store.getDoc("bijlagen", `${id}-d${k}`);
