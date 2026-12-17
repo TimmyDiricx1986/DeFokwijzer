@@ -1,0 +1,170 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-17",
+ "collecties": {
+  "aanvragen": {
+   "4e9a3849e4c6c2ba2830": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-17T09:52:41+00:00",
+    "verwerkt_voor": "4e9a3849e4c6c2ba2830|2026-12-17T08:52:43.393Z",
+    "voorstel": {
+     "naam": "Take A Chance On Me Z",
+     "naam_varianten": [
+      "Take A Chance Z",
+      "Take a Chance on Me"
+     ],
+     "geslacht": "hengst",
+     "geboortejaar": 2009,
+     "stamboek": "Zangersheide",
+     "stokmaat_cm": 167,
+     "stamboom": {
+      "v": "Taloubet Z",
+      "m": "Abba Z",
+      "vv": "Galoubet A",
+      "vm": "Krista",
+      "mv": "Aldatus Z",
+      "mm": "Dorilla",
+      "vvv": "Almé Z",
+      "vvm": "Viti",
+      "vmv": "Polydor",
+      "vmm": "Paquita",
+      "mvv": "Aldato",
+      "mvm": "Caprice",
+      "mmv": "Domspatz"
+     },
+     "niveau_label": "CSI5* Grand Prix en landenwedstrijden (Christian Ahlmann); winnaar FEI Sires of the World 1.50 m 2018",
+     "wffs": "N/N",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Hippomundo",
+       "url": "https://www.hippomundo.com/en/pedigree/genealogy/511452-take-a-chance-on-me-z/7",
+       "datum": "2026-12-17"
+      },
+      {
+       "naam": "Elite Stallions",
+       "url": "https://www.elitestallions.co.uk/stallion/Take%20A%20Chance%20On%20Me%20Z",
+       "datum": "2026-12-17"
+      },
+      {
+       "naam": "World of Showjumping",
+       "url": "https://www.worldofshowjumping.com/en/Events/World-Championships/Future-stars-with-famous-fathers-at-the-FEI-World-Breeding-Jumping-Championships.html",
+       "datum": "2026-12-17"
+      }
+     ],
+     "herkomst": {
+      "naam": 0,
+      "naam_varianten": 0,
+      "geslacht": 0,
+      "geboortejaar": [
+       0,
+       1
+      ],
+      "stamboek": 1,
+      "stokmaat_cm": 1,
+      "stamboom": [
+       0,
+       1
+      ],
+      "niveau_label": [
+       1,
+       2
+      ],
+      "wffs": 1
+     },
+     "opmerking": "Vos, goedgekeurd voor Z en ISH. Brons in de finale 6-jarigen op het WK Jonge Paarden 2015 in Lanaken. Bekende nakomelingen: Top Chance EDM Z, Tabasco Z, To The Point PS Z.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "Aangevraagd als 'Take a chance on me'; gevonden als Take A Chance On Me Z (Hippomundo noemt ook 'Take A Chance Z').",
+     "Moedersvader heet op Hippomundo 'Visa Aldatus Z'; geschreven als 'Aldatus Z' zoals op de site en bij Elite Stallions.",
+     "Moeder van Dorilla (mmm) onzeker: Hippomundo toont enkel een plaatshouder, Elite Stallions noemt 'Stute von Lavendel'; weggelaten.",
+     "WFFS 'clear' enkel volgens de hengstenpagina van Elite Stallions (geen officiële test gezien).",
+     "Paard staat nog niet op de site.",
+     "Afbeelding van de gebruiker niet beschikbaar (download geweigerd door netwerkinstellingen van deze run)."
+    ]
+   },
+   "bc5c4b1606a5d48afc6c": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-17T09:52:41+00:00",
+    "verwerkt_voor": "bc5c4b1606a5d48afc6c|2026-12-17T08:54:09.362Z",
+    "voorstel": {
+     "naam": "Come On",
+     "naam_varianten": [],
+     "geslacht": "hengst",
+     "geboortejaar": 1985,
+     "stamboek": "Holstein",
+     "stamboom": {
+      "v": "Cantus",
+      "m": "Sühne",
+      "vv": "Caletto I",
+      "vm": "Monoline",
+      "mv": "Landgraf I",
+      "mm": "Bühne",
+      "vvv": "Cor de la Bryère",
+      "vvm": "Deka",
+      "vmv": "Roman",
+      "vmm": "USA",
+      "mvv": "Ladykiller xx",
+      "mvm": "Warthburg",
+      "mmv": "Fokus II",
+      "mmm": "Hegia"
+     },
+     "niveau_label": "Grand Prix en landenwedstrijden (Ralf Schneider, prinses Haya van Jordanië)",
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Hippomundo",
+       "url": "https://www.hippomundo.com/en/pedigree/genealogy/11914-come-on_/7",
+       "datum": "2026-12-17"
+      },
+      {
+       "naam": "PZHK stamboekdatabank",
+       "url": "https://baza.pzhk.pl/en/horse/id/226186.html",
+       "datum": "2026-12-17"
+      },
+      {
+       "naam": "Horse Magazine (artikel over Cantus)",
+       "url": "https://www.horsemagazine.com/thm/2010/08/cantus/",
+       "datum": "2026-12-17"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       0,
+       1
+      ],
+      "geslacht": [
+       0,
+       1
+      ],
+      "geboortejaar": [
+       0,
+       1
+      ],
+      "stamboek": [
+       0,
+       1
+      ],
+      "stamboom": [
+       0,
+       1,
+       2
+      ],
+      "niveau_label": 2
+     },
+     "opmerking": "Schimmel, geboren 11 mei 1985 (PZHK). Bekendste goedgekeurde zoon van Cantus; goedgekeurd o.a. voor Holstein, Hann, Old, Westf, OS, SF.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "Paard staat al op de site (id come-on: Cantus x Sühne, 1985). Nieuw: volledige stamboom tot 14 posities, stamboek, niveau en bronnen.",
+     "Stamboomposities afgeleid uit de volgorde op Hippomundo en bevestigd door PZHK en de bekende ouders van Cantus, Caletto I en Landgraf I op de site.",
+     "Andere paarden met gelijkaardige naam: Come On Z (2017, id come-on-2017), Come On van Eeckelgem Z, Come On Gentleman PS. Gekozen voor de Holsteiner hengst omdat de naam exact overeenkomt; graag nakijken.",
+     "Afbeelding van de gebruiker niet beschikbaar (download geweigerd door netwerkinstellingen van deze run)."
+    ]
+   }
+  }
+ }
+}
