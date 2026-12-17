@@ -1,0 +1,145 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-17",
+ "collecties": {
+  "paarden": {
+   "cicave-du-talus": {
+    "dek": {
+     "dekgeld": "$1.700 (vermeld als Price)",
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Status Pre-Sales, sperma vooraf te bestellen. Seizoen en soort sperma niet vermeld op de pagina.",
+     "station": "Superior Equine Sires",
+     "url": "https://www.superiorequinesires.com/cicave-du-talus/",
+     "bron": {
+      "naam": "Superior Equine Sires",
+      "url": "https://www.superiorequinesires.com/cicave-du-talus/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   },
+   "rock-n-roll-semilly-2005": {
+    "dek": {
+     "dekgeld": "£1.518, split terms; overdracht naar volgend jaar mogelijk bij dierenartsverklaring voor 1 oktober, alleen met instemming station",
+     "toelichting": "Voorwaarden: EU Chilled Import, split terms. Seizoen en beschikbaarheid niet vermeld op de pagina.",
+     "station": "Haras De Semilly",
+     "url": "https://www.stallionai.co.uk/animals/stallion/rockn-roll-semilly-de-semilly",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/rockn-roll-semilly-de-semilly"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   },
+   "fuerst-romancier-2004": {
+    "dek": {
+     "dekgeld": "€500 excl. btw bij inseminatie plus €500 excl. btw bij dracht; splitsen van dekgeld mogelijk",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Seizoen en beschikbaarheid niet vermeld op de pagina. Locatie Mühlen, Duitsland.",
+     "station": "Paul Schockemöhle Pferdehaltung GmbH",
+     "url": "https://shop.schockemoehle.com/en/Fuerst-Romancier/DE433331650604",
+     "bron": {
+      "naam": "Schockemöhle shop",
+      "url": "https://shop.schockemoehle.com/en/Fuerst-Romancier/DE433331650604"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   },
+   "zambesi-2004": {
+    "dek": {
+     "dekgeld": "€ 1.250",
+     "toelichting": "Voorwaarden, soort sperma, beschikbaarheid en seizoen niet vermeld op de pagina (verwijst naar algemene voorwaarden). Hengst staat als Zambesi TN.",
+     "station": "Team Nijhof",
+     "url": "https://www.team-nijhof.nl/en/?p=9407",
+     "bron": {
+      "naam": "Team Nijhof",
+      "url": "https://www.team-nijhof.nl/en/?p=9407"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   },
+   "dubawi-2002": {
+    "dek": {
+     "dekgeld": "£350.000 (2026)",
+     "seizoen": "2026",
+     "toelichting": "Darley Europe maakt dekgelden 2026 bekend: Dubawi blijft op £350.000.",
+     "station": "Darley",
+     "url": "https://www.darleyeurope.com/index.php/node/43144",
+     "bron": {
+      "naam": "Darley Europe",
+      "url": "https://www.darleyeurope.com/index.php/node/43144"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   },
+   "a-united-touch-2023": {
+    "dek": {
+     "dekgeld": "EUR 950 excl. btw, onbeperkt aantal pogingen met vers sperma voor 1 merrie in 1 seizoen",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Aparte kosten EUR 175 excl. btw voor koerier en gezondheidspapieren. Bij niet-drachtig certificaat eind september EUR 700 + btw terug. Pagina vermeldt als naam A-United-Touch TN.",
+     "station": "Team Nijhof",
+     "url": "https://elitestallions.co.uk/stallion/A-United-Touch%20TN",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/A-United-Touch%20TN"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   },
+   "amazing-star-de-muze-2023": {
+    "dek": {
+     "dekgeld": "EUR 1000 excl. btw voor 1 merrie in 1 seizoen",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Koerier en gezondheidspapieren EUR 175 excl. btw extra. Bij niet-drachtig certificaat eind september EUR 750 + btw terug. Beschikbaar vanaf 15 april (jaar niet vermeld).",
+     "station": "Stal de Muze",
+     "url": "https://elitestallions.co.uk/stallion/Amazing%20Star%20de%20Muze",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/Amazing%20Star%20de%20Muze"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-17"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "cicave-du-talus": "gevonden",
+  "chardonnay": "niet_gevonden",
+  "lucky-won-v-h-bevrydthof-2011": "niet_gevonden",
+  "kozinsky-vd-dries-2010": "niet_gevonden",
+  "dexter-r-2008": "niet_gevonden",
+  "nia-domo-s-bolero": "niet_gevonden",
+  "upercut-kervec-2008": "niet_gevonden",
+  "scareface-de-mars-2006": "niet_gevonden",
+  "rock-n-roll-semilly-2005": "gevonden",
+  "vertigo-saint-benoit": "niet_gevonden",
+  "fuerst-romancier-2004": "gevonden",
+  "zambesi-2004": "gevonden",
+  "pacific-des-essarts-2003": "niet_gevonden",
+  "deep-impact-2002": "niet_gevonden",
+  "dubawi-2002": "gevonden",
+  "old-chap-tame-2002": "niet_gevonden",
+  "open-up-semilly-2002": "niet_gevonden",
+  "orient-express-2002": "niet_gevonden",
+  "oscar-des-fontaines-2002": "niet_gevonden",
+  "a-okay-vr-2023": "niet_gevonden",
+  "a-united-touch-2023": "gevonden",
+  "air-force-vd-heffinck-2023": "niet_gevonden",
+  "airborne-vd-heffinck-2023": "niet_gevonden",
+  "alexander-de-muze-2023": "niet_gevonden",
+  "amazing-star-de-muze-2023": "gevonden"
+ }
+}
