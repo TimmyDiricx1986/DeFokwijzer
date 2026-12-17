@@ -251,6 +251,7 @@ nav.tabs button[aria-selected="true"] .count-badge{background:var(--bg);color:va
 .ov summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .ov-thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .ov-thumbs figure{margin:0;display:flex;flex-direction:column;gap:2px}
+.ov-pdf{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;width:120px;height:90px;padding:4px;border:1px solid var(--line);border-radius:6px;background:var(--surface);font-weight:700;overflow:hidden;overflow-wrap:anywhere}
 .ov-thumbs img{width:120px;height:90px;object-fit:cover;border:1px solid var(--line);border-radius:6px}
 .req-bijlage figure{margin:0}
 .req-bijlage button{display:block;padding:0;border:1px solid var(--line);border-radius:8px;background:var(--surface);cursor:zoom-in;max-width:100%;overflow:hidden}
