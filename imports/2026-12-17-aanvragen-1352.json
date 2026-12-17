@@ -1,0 +1,86 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-17",
+ "collecties": {
+  "aanvragen": {
+   "c4d6404994eda3c39f4a": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-17T13:52:05+01:00",
+    "verwerkt_voor": "c4d6404994eda3c39f4a|2026-12-17T12:40:06.624Z",
+    "voorstel": {
+     "naam": "Jack The Robin xx",
+     "naam_varianten": [
+      "Jack the Robin xx",
+      "Jack The Robin"
+     ],
+     "geslacht": "hengst",
+     "geboortejaar": 2015,
+     "stamboek": "ISH",
+     "stokmaat_cm": 172,
+     "stamboom": {
+      "v": "Robin de la Maison xx",
+      "m": "Got A Coin xx",
+      "vv": "Robin des Champs xx",
+      "vm": "Knocka Beauty xx",
+      "mv": "Gothland xx",
+      "mm": "Spin A Coin xx",
+      "vvv": "Garde Royale xx",
+      "vvm": "Relayeuse xx",
+      "vmv": "Allegoric xx",
+      "vmm": "Latest Tangle xx",
+      "mvv": "Highest Honor xx",
+      "mvm": "Bid Fair xx",
+      "mmv": "Torus xx",
+      "mmm": "Credit Card xx"
+     },
+     "wffs": "N/N",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Horsetelex (link van gebruiker)",
+       "url": "https://www.horsetelex.nl/horses/pedigree/1985008/jack-the-robin-xx",
+       "datum": "2026-12-17"
+      },
+      {
+       "naam": "Elite Stallions",
+       "url": "https://www.elitestallions.co.uk/stallion/Jack%20The%20Robin%20xx",
+       "datum": "2026-12-17"
+      },
+      {
+       "naam": "Breeding News, 30-03-2025",
+       "url": "https://breedingnews.com/new-thoroughbred-sire-jack-the-robin-xx-available-in-germany/",
+       "datum": "2026-12-17"
+      }
+     ],
+     "herkomst": {
+      "naam": 1,
+      "geslacht": [
+       1,
+       2
+      ],
+      "geboortejaar": 1,
+      "stamboek": 1,
+      "stokmaat_cm": 1,
+      "stamboom": 1,
+      "wffs": 1,
+      "opmerking": [
+       1,
+       2
+      ]
+     },
+     "opmerking": "Volbloedhengst (100% xx), gefokt in Ierland door Ann Lambert, in 2018 voorgesteld op de ISH-hengstenkeuring. Goedgekeurd bij AES en BWP. Sinds maart 2025 mede-eigendom van de Landgestüte Celle, Marbach, Neustadt-Dosse en Warendorf; erkend door de Duitse rijpaardenstamboeken.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "De Horsetelex-link van de gebruiker kon niet gelezen worden (opvraging geweigerd); gegevens komen van Elite Stallions en Breeding News.",
+     "Niet op de site gevonden in paarden.json; nieuw paard.",
+     "Grootouders en overgrootouders staan op Elite Stallions zonder positielabels; de posities zijn afgeleid uit de standaardvolgorde van de stamboomtabel (vader en vaders vader en moeder bevestigd in de tekst). Graag nakijken op Horsetelex.",
+     "Kleur: Elite Stallions zegt Dark Brown, Breeding News dark-bay.",
+     "WFFS 'Clear' volgens het dekstation, niet bevestigd door een officieel stamboek.",
+     "Geen UELN of FEI-ID gevonden."
+    ]
+   }
+  }
+ }
+}
