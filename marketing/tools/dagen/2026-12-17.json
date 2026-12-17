@@ -1,0 +1,14 @@
+{
+  "frames": "/home/claude/frames-2026-12-17",
+  "scenes": [
+    {"id": "s1", "tekst": "Staat jouw paard erin?"},
+    {"id": "s2", "tekst": "Tik 1: typ de naam"},
+    {"id": "s3", "tekst": "Tik 2: de fiche met stamboom"},
+    {"id": "s4", "tekst": "Tik 3: de stamboomkaart. Deel en tag!"},
+    {"id": "s5", "tekst": "Niet gevonden? Laat het opzoeken"}
+  ],
+  "eindbeeld": "marketing/2026-12-17/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-17/fokwijzer-reel-2026-12-17.mp4",
+  "deuntje": true
+}
