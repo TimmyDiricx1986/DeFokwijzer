@@ -389,6 +389,23 @@ test("downloadlink voor een bijlage: alleen aan te maken met het service-token, 
   assert.equal((await fetch(base + link)).status, 410, "tweede keer geweigerd");
 });
 
+test("downloadlink voor bewijs als PDF in delen", async () => {
+  const S = { "content-type": "application/json", authorization: "Bearer " + "t".repeat(40) };
+  const pdf = Buffer.from("%PDF-1.4\n% test bewijs\n%%EOF\n");
+  const b64 = pdf.toString("base64"), half = Math.ceil(b64.length / 8) * 4;
+  const zet = (id, data) => fetch(base + "/api/c/bijlagen/" + id, { method: "PUT", headers: S, body: JSON.stringify({ data }) });
+  assert.equal((await zet("bw-x-0-d0", { data: b64.slice(0, half) })).status, 200);
+  assert.equal((await zet("bw-x-0-d1", { data: b64.slice(half) })).status, 200);
+  assert.equal((await zet("bw-x-0", { soort: "bewijs", type: "application/pdf", naam: "bewijs.pdf", delen: 2 })).status, 200);
+  assert.equal((await zet("bw-x-1", { soort: "bewijs", type: "application/pdf", naam: "kapot.pdf", delen: 3 })).status, 200);
+  const j = await (await fetch(base + "/api/downloadlinks", { method: "POST", headers: S, body: JSON.stringify({ ids: ["bw-x-0", "bw-x-1"] }) })).json();
+  assert.deepEqual(Object.keys(j.links), ["bw-x-0"], "een PDF met ontbrekende delen krijgt geen link");
+  const d = await fetch(base + j.links["bw-x-0"]);
+  assert.equal(d.status, 200);
+  assert.equal(d.headers.get("content-type"), "application/pdf");
+  assert.deepEqual(Buffer.from(await d.arrayBuffer()), pdf);
+});
+
 test("mijn stal: enkel het eigen document, enkel voor Fokwijzer-profielen", async () => {
   const cp = await login("bij@test.be", "Sterk-wachtwoord-456");
   const me = await (await fetch(base + "/api/me", { headers: { cookie: cp } })).json();
