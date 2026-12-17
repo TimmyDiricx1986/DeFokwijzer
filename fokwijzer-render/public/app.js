@@ -559,12 +559,19 @@ function ovHtml(a){if(!state.canWrite||!OV_STATUS.includes(a.status))return"";co
     </div>
     <div class="field"><label class="label" for="ov-links">Links als bewijs (één per regel)</label><textarea id="ov-links" data-ov="links" rows="3" placeholder="https://...">${w("links","")}</textarea></div>
     <div class="field"><label class="label" for="ov-nota">Toelichting</label><textarea id="ov-nota" data-ov="nota" rows="2" placeholder="Bv. paspoort gezien, bevestigd door het stamboek">${w("nota","")}</textarea></div>
-    <div class="field"><span class="label">Printscreens</span><label class="btn ghost" style="align-self:flex-start;cursor:pointer">Printscreens kiezen<input type="file" id="ovFiles" accept="image/png,image/jpeg,image/webp" multiple hidden></label>
-     ${files.length?`<div class="ov-thumbs">${files.map((f,i)=>`<figure><img src="${esc(f.data)}" alt="Printscreen ${i+1}"><button class="linkbtn" type="button" data-ovdel="${i}">Verwijderen</button></figure>`).join("")}</div>`:""}</div>
+    <div class="field"><span class="label">Printscreens en PDF's</span><label class="btn ghost" style="align-self:flex-start;cursor:pointer">Bestanden kiezen<input type="file" id="ovFiles" accept="image/png,image/jpeg,image/webp,application/pdf,.pdf" multiple hidden></label><span class="small muted">Afbeeldingen of PDF (tot 8 MB per PDF), hoogstens 6 bestanden.</span>
+     ${files.length?`<div class="ov-thumbs">${files.map((f,i)=>`<figure>${f.pdf?`<span class="ov-pdf">PDF<br><span class="small">${esc(f.naam)}</span></span>`:`<img src="${esc(f.data)}" alt="Printscreen ${i+1}">`}<button class="linkbtn" type="button" data-ovdel="${i}">Verwijderen</button></figure>`).join("")}</div>`:""}</div>
     <div class="actions"><button class="btn" type="button" data-ovact="approve">Goedkeuren met mijn bewijs</button><span class="status" id="ovStatus" role="status"></span></div>
    </div></details>`}
-function ovToon(a){const o=a.overrule;if(!o)return"";const ps=(o.printscreens||[]).map(id=>{const b=state.bijlagen[id];if(b===undefined){loadBijlage(id);return""}return b?`<div class="req-bijlage"><button type="button" data-bijzoom aria-label="Printscreen vergroten of verkleinen"><img src="${esc(b)}" alt="Printscreen als bewijs"></button></div>`:""}).join("");
+function ovToon(a){const o=a.overrule;if(!o)return"";const ps=(o.printscreens||[]).map(id=>{const m=(state.ovMeta||{})[id];if(m===undefined){ovMetaLaad(id);return""}if(m&&m.pdf)return`<button class="btn ghost" type="button" data-ovpdf="${esc(id)}">PDF openen: ${esc(m.naam||"bewijs")}</button>`;const b=state.bijlagen[id];if(b===undefined){loadBijlage(id);return""}return b?`<div class="req-bijlage"><button type="button" data-bijzoom aria-label="Printscreen vergroten of verkleinen"><img src="${esc(b)}" alt="Printscreen als bewijs"></button></div>`:""}).join("");
   return`<div class="okbox small" style="margin-top:10px"><b>Zelf goedgekeurd met eigen bewijs</b> op ${esc(fmtDate(o.op))}.${o.toelichting?`<br>Toelichting: ${esc(o.toelichting)}`:""}${(o.links||[]).length?`<br>Links: ${o.links.map(l=>`<a href="${esc(safeUrl(l))}" target="_blank" rel="noopener" style="overflow-wrap:anywhere">${esc(l)}</a>`).join(", ")}`:""}${ps?`<div class="ov-thumbs">${ps}</div>`:""}</div>`}
+function ovMetaLaad(id){state.ovMeta=state.ovMeta||{};if(id in state.ovMeta||!db)return;state.ovMeta[id]=null;
+  db.collection(BIJ_COLL).doc(id).get().then(x=>{const d=x&&x.exists?x.data():null;state.ovMeta[id]=d&&d.type==="application/pdf"?{pdf:true,naam:d.naam,delen:d.delen}:{}}).catch(()=>{state.ovMeta[id]={}}).finally(()=>{if(state.revSel)renderReview()})}
+async function ovPdfOpen(id){const m=(state.ovMeta||{})[id];if(!m||!m.pdf||!db)return;const w=window.open("","_blank");
+  try{let b64="";for(let k=0;k<(m.delen||0);k++){const x=await db.collection(BIJ_COLL).doc(`${id}-d${k}`).get();b64+=(x&&x.exists&&x.data().data)||""}
+    const bin=atob(b64),u8=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)u8[i]=bin.charCodeAt(i);
+    const url=URL.createObjectURL(new Blob([u8],{type:"application/pdf"}));if(w)w.location.href=url;else location.href=url;setTimeout(()=>URL.revokeObjectURL(url),60000)}
+  catch(e){if(w)w.close();const st=$("rStatus");if(st){st.className="status err";st.textContent="De PDF kon niet geopend worden."}}}
 function renderReview0(){const r=renderReview00();const a=state.aanvragen.find(x=>x.id===state.revSel);if(a){const h=ovHtml(a);if(h)$("aReview").insertAdjacentHTML("beforeend",h)}return r}
 function renderReview00(){const box=$("aReview");const a=state.aanvragen.find(x=>x.id===state.revSel);
   if(!a){box.innerHTML='<div class="card empty">Kies links een aanvraag om ze te bekijken.</div>';return}
@@ -2345,8 +2352,11 @@ let rArm=null;
 $("aReview").addEventListener("click",e=>{const z=e.target.closest("[data-bijzoom]");if(z)z.closest(".req-bijlage").classList.toggle("groot")});
 $("aReview").addEventListener("change",async e=>{if(e.target.id!=="ovFiles")return;const f=$("ovForm");if(!f)return;const aid=f.dataset.aid,st=$("ovStatus");
   state.ovFiles=state.ovFiles||{};const lijst=state.ovFiles[aid]=state.ovFiles[aid]||[];const fouten=[];
-  for(const file of [...e.target.files]){if(lijst.length>=6){fouten.push("hoogstens 6 printscreens");break}try{const im=await prepReqImg(file);lijst.push({data:im.data,naam:String(file.name||"printscreen").slice(0,120)})}catch(err){fouten.push((file.name||"afbeelding")+": "+err.message)}}
+  for(const file of [...e.target.files]){if(lijst.length>=6){fouten.push("hoogstens 6 bestanden");break}const naam=String(file.name||"bestand").slice(0,120);
+    try{if(file.type==="application/pdf"||/\.pdf$/i.test(file.name||"")){if(file.size>8e6)throw new Error("deze PDF is groter dan 8 MB");const d=await readAsDataUrl(file);const b64=String(d).split(",")[1]||"";if(!b64.startsWith("JVBER"))throw new Error("dit is geen geldige PDF");lijst.push({pdf:true,data:"data:application/pdf;base64,"+b64,naam})}
+      else{const im=await prepReqImg(file);lijst.push({data:im.data,naam})}}catch(err){fouten.push(naam+": "+err.message)}}
   renderReview();const s2=$("ovStatus");if(s2&&fouten.length){s2.className="status err";s2.textContent="Niet gelukt: "+fouten.join("; ")}});
+$("aReview").addEventListener("click",e=>{const p=e.target.closest("[data-ovpdf]");if(p)ovPdfOpen(p.dataset.ovpdf)});
 $("aReview").addEventListener("click",async e=>{const del=e.target.closest("[data-ovdel]");const f=$("ovForm");
   if(del&&f){(state.ovFiles[f.dataset.aid]||[]).splice(Number(del.dataset.ovdel),1);renderReview();return}
   const b=e.target.closest("[data-ovact]");if(!b||!f)return;const a=state.aanvragen.find(x=>x.id===f.dataset.aid);const st=$("ovStatus");if(!a)return;
@@ -2365,7 +2375,10 @@ $("aReview").addEventListener("click",async e=>{const del=e.target.closest("[dat
   h.bronnen=(h.bronnen||[]).filter(x=>x&&!x.beheerder).concat(links.map(l=>({naam:host(l),url:l,datum:dag,beheerder:true})),[{naam:"Nagekeken door De Fokwijzer",datum:dag,beheerder:true}]);
   const fout=validate(h);if(fout.length)return err("Nog aan te vullen: "+fout.join("; ")+".");
   b.disabled=true;st.className="status";st.textContent="Bezig met opslaan...";
-  try{const ids=[];for(let i=0;i<files.length;i++){const id=`bw-${a.id}-${i}`;await db.collection(BIJ_COLL).doc(id).set({aanvraag_id:a.id,soort:"bewijs",naam:files[i].naam,afbeelding:files[i].data,aangemaakt_op:now});ids.push(id)}
+  try{const ids=[];for(let i=0;i<files.length;i++){const id=`bw-${a.id}-${i}`,f2=files[i];
+      if(f2.pdf){const b64=f2.data.split(",")[1],D=700000,n=Math.ceil(b64.length/D);for(let k=0;k<n;k++)await db.collection(BIJ_COLL).doc(`${id}-d${k}`).set({aanvraag_id:a.id,soort:"bewijsdeel",deel:k,data:b64.slice(k*D,(k+1)*D)});
+        await db.collection(BIJ_COLL).doc(id).set({aanvraag_id:a.id,soort:"bewijs",type:"application/pdf",naam:f2.naam,delen:n,aangemaakt_op:now})}
+      else await db.collection(BIJ_COLL).doc(id).set({aanvraag_id:a.id,soort:"bewijs",naam:f2.naam,afbeelding:f2.data,aangemaakt_op:now});ids.push(id)}
     const ov={op:now,toelichting:nota,links,printscreens:ids};
     h.record_status="bevestigd";h.nagekeken_op=now;delete h.conflicten;
     const ex=existingFor(h);const pid=ex?ex.id:docIdFor(h);delete h.id;h.bijgewerkt=dag;h.goedgekeurd_op=now;
