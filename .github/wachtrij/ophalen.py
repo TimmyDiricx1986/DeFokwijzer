@@ -92,6 +92,8 @@ def main():
                         m = IMG_RE.match(b.get("afbeelding") or "")
                         if m:
                             inhoud, ext = base64.b64decode(m.group(2)), EXT[m.group(1)]
+                        elif (b.get("afbeelding") or "").startswith("data:application/pdf;base64,"):
+                            inhoud, ext = base64.b64decode(b["afbeelding"].split(",", 1)[1]), "pdf"
                         elif b.get("type") == "application/pdf":
                             delen_b64 = [(get(site + f"/api/c/bijlagen/{f['id']}-d{k}", token) or {}).get("data", {}).get("data", "") for k in range(int(b.get("delen") or 0))]
                             inhoud, ext = base64.b64decode("".join(delen_b64)), "pdf"
