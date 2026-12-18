@@ -633,7 +633,8 @@ dialog.fw-dlg.fw-wide{width:min(880px,96vw)}
 .fw-ug dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 12px;margin:0 0 8px}
 .fw-ug dt{color:var(--muted)}
 .fw-ug dd{margin:0}
-.az{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 12px}
+.az{display:flex;flex-wrap:wrap;gap:8px 16px;margin:12px 0 16px}
+#p-zoeken .row input,#p-zoeken .row select{min-height:44px;box-sizing:border-box}
 .az-g{display:flex;flex-wrap:wrap;gap:3px}
 .az button{min-width:30px;height:30px;padding:0 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer}
 .az button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}
