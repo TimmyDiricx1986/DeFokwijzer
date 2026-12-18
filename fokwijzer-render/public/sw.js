@@ -6,11 +6,11 @@
    - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
      verslagen, ...), links uit mails, en alle verzoeken die geen GET zijn.
    Een nieuwe versie wacht tot de gebruiker op "Vernieuwen" klikt. */
-const VERSIE = "b3d46ff3df66";
+const VERSIE = "ff4f6bade59a";
 const STATISCH = "fw-statisch-" + VERSIE;
 const PAGINAS = "fw-paginas-" + VERSIE;
 const DATA = "fw-data-" + VERSIE;
-const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=f5c0fd48a2", "/app.css?v=af866c4f9a", "/i18n-en.js?v=fe2039edd6", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=8b185a87b2", "/app.js?v=d05c27197e", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/bitter-latin-500-normal.woff2", "/fonts/bitter-latin-600-normal.woff2", "/fonts/bitter-latin-700-normal.woff2", "/fonts/bitter-latin-ext-500-normal.woff2", "/fonts/bitter-latin-ext-600-normal.woff2", "/fonts/bitter-latin-ext-700-normal.woff2", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
+const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=f5c0fd48a2", "/app.css?v=2f42f100aa", "/i18n-en.js?v=fe2039edd6", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=8b185a87b2", "/app.js?v=d05c27197e", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/bitter-latin-500-normal.woff2", "/fonts/bitter-latin-600-normal.woff2", "/fonts/bitter-latin-700-normal.woff2", "/fonts/bitter-latin-ext-500-normal.woff2", "/fonts/bitter-latin-ext-600-normal.woff2", "/fonts/bitter-latin-ext-700-normal.woff2", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
 const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html"];
 const OPENBARE_LIJSTEN = ["/api/c/paarden", "/api/c/veilingen", "/api/c/council", "/api/c/fokkers"];
 
