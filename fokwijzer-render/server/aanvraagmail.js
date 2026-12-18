@@ -1,7 +1,6 @@
 "use strict";
-// Mail naar wie een paard aanvroeg, zodra een beheerder de aanvraag afhandelt:
-// - "goedgekeurd": het paard staat nu op De Fokwijzer;
-// - "afgekeurd": het paard werd niet toegevoegd (met de reden als die er is).
+// Mail naar wie een paard aanvroeg, enkel zodra een beheerder de aanvraag goedkeurt
+// ("goedgekeurd": het paard staat nu op De Fokwijzer). Bij afkeuren gaat er geen mail weg.
 // Een ronde loopt om de paar minuten. Ze wacht WACHT_MIN minuten na het afhandelen, zodat alle paarden
 // uit één pakket (of die kort na elkaar afgehandeld worden) in één mail per gebruiker komen.
 // Wie zijn eigen aanvraag afhandelt, krijgt geen mail. Aanvragen die afgehandeld werden voor deze functie
@@ -17,7 +16,8 @@ const SOORT = "aanvraag";
 const MARKER = "aanvraagmail-vanaf";
 const WACHT_MIN = Math.max(0, parseInt(process.env.AANVRAAG_MAIL_WACHT_MIN || "5", 10) || 0);
 const UIT = /^(0|uit|false|nee)$/i.test(process.env.AANVRAAG_MAIL || "");
-const STATUSSEN = new Set(["goedgekeurd", "afgekeurd"]);
+const STATUSSEN = new Set(["goedgekeurd", "afgekeurd"]); // afhandeling vastleggen (index.js)
+const MAIL_STATUSSEN = new Set(["goedgekeurd"]); // enkel hiervoor gaat er een mail weg
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const sleutel = (id, status) => `${id}|${status}`;
 
@@ -27,7 +27,7 @@ function omhulsel(titel, inhoud) {
 <div style="font-family:Georgia,serif;letter-spacing:2px;color:#13302A;font-weight:700">DE FOKWIJZER</div>
 <div style="font-size:11px;letter-spacing:1px;color:#B08A5A;margin-bottom:16px">EEN WIKIGIDS VOOR EN DOOR PAARDENFOKKERS</div>
 <h1 style="font-family:Georgia,serif;font-size:22px;color:#13302A;margin:0 0 12px">${esc(titel)}</h1>${inhoud}</div>
-<p style="font-size:12px;color:#6B6F66;margin:14px 4px">Je krijgt deze mail omdat je op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a> een paard liet opzoeken. Je krijgt enkel een mail als een aanvraag afgehandeld is.</p></div></body></html>`;
+<p style="font-size:12px;color:#6B6F66;margin:14px 4px">Je krijgt deze mail omdat je op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a> een paard liet opzoeken. Je krijgt enkel een mail als een paard dat je aanvroeg, toegevoegd is.</p></div></body></html>`;
 }
 
 // Moment vanaf wanneer afgehandelde aanvragen een mail krijgen (bij de eerste ronde vastgelegd).
@@ -54,7 +54,7 @@ function teSturen(opts = {}) {
   const klaarVoorMail = new Map(); // gebruiker -> mag nu al (laatste afhandeling is oud genoeg)
   for (const d of store.listDocs("aanvragen")) {
     const a = d.data || {};
-    if (!STATUSSEN.has(a.status) || a.aanvrager_id == null || typeof a.afgehandeld_op !== "string") continue;
+    if (!MAIL_STATUSSEN.has(a.status) || a.aanvrager_id == null || typeof a.afgehandeld_op !== "string") continue;
     if (a.afgehandeld_op < start || al.has(sleutel(d.id, a.status))) continue;
     if (a.afgehandeld_door != null && String(a.afgehandeld_door) === String(a.aanvrager_id)) continue;
     const uid = String(a.aanvrager_id);
@@ -85,8 +85,8 @@ function inhoud(items) {
     text += `${nee.length === 1 ? "Dit paard konden we niet toevoegen:" : "Deze paarden konden we niet toevoegen:"}\n${nee.map((x) => `- ${naamTxt(x)}${x.reden ? ` (reden: ${x.reden})` : ""}`).join("\n")}\nEen link naar een stamboompagina of een printscreen van de stamboom helpt ons om het juiste paard te vinden als je het opnieuw aanvraagt.\n\n`;
   }
   html += `<p style="margin:22px 0"><a href="${esc(SITE())}" style="background:#13302A;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600;display:inline-block">Naar De Fokwijzer</a></p>
-<p style="font-size:13px;color:#6B6F66">Zie je iets dat niet klopt? Als bijdrager kun je bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.</p>`;
-  text += `Naar De Fokwijzer: ${SITE()}\nZie je iets dat niet klopt? Laat het ons weten via defokwijzer@gmail.com.`;
+<p style="font-size:13px;color:#6B6F66">Zie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.</p>`;
+  text += `Naar De Fokwijzer: ${SITE()}\nZie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.`;
   return { titel, html: omhulsel(titel, html), text: `${titel}\n\n${text}` };
 }
 
