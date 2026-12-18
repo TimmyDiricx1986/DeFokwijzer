@@ -4,8 +4,27 @@
   "link": "https://www.horsetelex.com/horses/pedigree/1724485/horta-van-t-russellhof",
   "status": "wachtrij",
   "aangevraagd_op": "2026-12-18T09:31:14.384Z",
+  "opnieuw": true,
+  "reden": "De beheerder voegde bewijs toe (zie bewijs): gebruik dat eerst.",
+  "vorige_poging": "2026-12-18T09:55:09.970Z",
+  "kandidaten": [],
   "pakket_grootte": 1,
   "id": "2db5ee579f9b6a532d54",
-  "sleutel": "2db5ee579f9b6a532d54|2026-12-18T09:31:14.384Z"
+  "bewijs": {
+   "op": "2026-12-18T09:55:09.970Z",
+   "toelichting": "",
+   "links": [],
+   "gegevens": {
+    "naam": "Horta van t russelhof"
+   },
+   "bestanden": [
+    {
+     "id": "bw-2db5ee579f9b6a532d54-0",
+     "bijlage": "link",
+     "download": "https://fokwijzer.onrender.com/api/download/bw-2db5ee579f9b6a532d54-0?exp=1797589549&n=f-CScPQfHYBO&sig=2jxce-Osc7RoXlmRfJ-X0QupPD7kT1j0UUD7ED1QikA"
+    }
+   ]
+  },
+  "sleutel": "2db5ee579f9b6a532d54|2026-12-18T09:55:09.970Z"
  }
 ]
