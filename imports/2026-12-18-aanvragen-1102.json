@@ -1,0 +1,116 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-18",
+ "collecties": {
+  "aanvragen": {
+   "2db5ee579f9b6a532d54": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-18T11:02:52+01:00",
+    "verwerkt_voor": "2db5ee579f9b6a532d54|2026-12-18T10:00:19.647Z",
+    "voorstel": {
+     "naam": "Horta van 't Russellhof",
+     "naam_varianten": [
+      "Horta van t Russelhof",
+      "Horta van T Russellhof",
+      "Horta van t Russellhof"
+     ],
+     "geslacht": "merrie",
+     "geboortejaar": 2007,
+     "stamboek": "BWP",
+     "ueln": "056002W00259420",
+     "fei_id": "103RV88",
+     "stamboom": {
+      "v": "Thunder van de Zuuthoeve",
+      "vv": "Argentinus",
+      "vm": "Jura van St Maarten",
+      "vvv": "Argentan I",
+      "vvm": "Dorle",
+      "vmv": "Nimmerdor",
+      "vmm": "Landlady"
+     },
+     "hoogste_niveau_cm": 145,
+     "niveau_label": "CSI2* 1m45 tot 1m50 (Hasselt 2016)",
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Horsetelex (link van gebruiker)",
+       "url": "https://www.horsetelex.com/horses/pedigree/1724485/horta-van-t-russellhof",
+       "datum": "2026-12-18"
+      },
+      {
+       "naam": "Rimondo",
+       "url": "https://www.rimondo.com/de/horse-details/1165352/horta-van-t-russellhof",
+       "datum": "2026-12-18"
+      },
+      {
+       "naam": "BWP hengstpagina Thunder van de Zuuthoeve",
+       "url": "https://www.belgian-warmblood.com/en/stallion/thunder-van-de-zuuthoeve",
+       "datum": "2026-12-18"
+      },
+      {
+       "naam": "Hippomundo Thunder van de Zuuthoeve",
+       "url": "https://www.hippomundo.com/en/pedigree/performance/28877-thunder-van-de-zuuthoeve",
+       "datum": "2026-12-18"
+      },
+      {
+       "naam": "Rimondo uitslag CSI2* Hasselt 2016",
+       "url": "https://www.rimondo.com/de/tournament-details/14399/fei-reitturnier-hasselt-bel-2016/showresults/251091/1",
+       "datum": "2026-12-18"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       1,
+       2
+      ],
+      "geslacht": 1,
+      "geboortejaar": [
+       1,
+       2
+      ],
+      "stamboek": [
+       1,
+       2
+      ],
+      "ueln": 1,
+      "fei_id": 1,
+      "stamboom.v": [
+       1,
+       2,
+       4
+      ],
+      "stamboom.vv": [
+       1,
+       3
+      ],
+      "stamboom.vm": 3,
+      "stamboom.vvv": 3,
+      "stamboom.vvm": 3,
+      "stamboom.vmv": [
+       2,
+       3
+      ],
+      "stamboom.vmm": 3,
+      "hoogste_niveau_cm": [
+       1,
+       4
+      ]
+     },
+     "opmerking": "Moederlijn niet gevonden op vrij toegankelijke pagina's; aan te vullen uit Horsetelex of het BWP-stamboek.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "Gevonden onder de naam Horta van 't Russellhof (aangevraagd: Horta van t russelhof)",
+     "Link van gebruiker (Horsetelex) kon niet gelezen worden door de agent; gegevens komen uit Rimondo, BWP en Hippomundo",
+     "Bewijsbestand niet beschikbaar (download geweigerd door het netwerk van de agent)",
+     "Bewijs van beheer bevatte enkel de naam, geen toelichting of links",
+     "Moeder en moederlijn (m, mv, mm en verder) niet gevonden",
+     "Stamboek: Rimondo vermeldt enkel Belgisch Warmbloed; geboortedatum 24-04-2007 staat in de BWP-lijst bij Thunder van de Zuuthoeve",
+     "Nog niet op de site (geen bestaand id gevonden)"
+    ]
+   }
+  }
+ }
+}
