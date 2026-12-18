@@ -85,8 +85,8 @@ function inhoud(items) {
     text += `${nee.length === 1 ? "Dit paard konden we niet toevoegen:" : "Deze paarden konden we niet toevoegen:"}\n${nee.map((x) => `- ${naamTxt(x)}${x.reden ? ` (reden: ${x.reden})` : ""}`).join("\n")}\nEen link naar een stamboompagina of een printscreen van de stamboom helpt ons om het juiste paard te vinden als je het opnieuw aanvraagt.\n\n`;
   }
   html += `<p style="margin:22px 0"><a href="${esc(SITE())}" style="background:#13302A;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600;display:inline-block">Naar De Fokwijzer</a></p>
-<p style="font-size:13px;color:#6B6F66">Zie je iets dat niet klopt? Als bijdrager kun je bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.</p>`;
-  text += `Naar De Fokwijzer: ${SITE()}\nZie je iets dat niet klopt? Laat het ons weten via defokwijzer@gmail.com.`;
+<p style="font-size:13px;color:#6B6F66">Zie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.</p>`;
+  text += `Naar De Fokwijzer: ${SITE()}\nZie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.`;
   return { titel, html: omhulsel(titel, html), text: `${titel}\n\n${text}` };
 }
 
