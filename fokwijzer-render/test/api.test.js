@@ -577,7 +577,7 @@ test("app (PWA): manifest, service worker en offline-pagina", async () => {
   assert.match(html, /apple-touch-icon/);
 });
 
-test("mail naar de aanvrager als een paardaanvraag afgehandeld is (één mail per gebruiker, niet bij eigen afhandeling)", async () => {
+test("mail naar de aanvrager enkel als een paardaanvraag goedgekeurd is (één mail per gebruiker, niet bij afkeuren of eigen afhandeling)", async () => {
   const mail = require("../server/mail");
   const am = require("../server/aanvraagmail");
   await am.ronde({ direct: true }); // legt het startmoment vast
@@ -605,7 +605,8 @@ test("mail naar de aanvrager als een paardaanvraag afgehandeld is (één mail pe
   const m = mail.verzonden[mail.verzonden.length - 1];
   assert.equal(m.to, "aanvrager@test.be");
   assert.match(m.text, /Mailpaard I \(aangevraagd als Mailpaard Een\)/);
-  assert.match(m.text, /Mailpaard Twee \(reden: Niet gevonden in de stamboeken\)/);
+  assert.doesNotMatch(m.text, /Mailpaard Twee/, "geen mail over een afgekeurde aanvraag");
+  assert.match(m.subject, /Mailpaard I staat op De Fokwijzer/);
   assert.equal((await am.ronde({ direct: true })).verstuurd, 0, "niet twee keer");
   // wie zijn eigen aanvraag afhandelt, krijgt geen mail
   const r2 = await fetch(base + "/api/aanvraag", { method: "POST", headers: Object.assign({}, H, { cookie: cbij }), body: JSON.stringify({ paarden: [{ naam: "Eigen paard" }] }) });
