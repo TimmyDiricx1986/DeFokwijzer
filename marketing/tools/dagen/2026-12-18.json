@@ -1,0 +1,12 @@
+{
+  "frames": "/tmp/claude-0/-home-claude-defokwijzer/bf314995-2b97-52ef-b6ac-95e7fd91492f/scratchpad/frames",
+  "scenes": [
+    {"id": "s1", "tekst": "Allebei van Diamant de Semilly. Mag dat?"},
+    {"id": "s2", "tekst": "Inteelt veulen 12,5%: uitgesloten"},
+    {"id": "s3", "tekst": "Andere hengst: 0,24%"}
+  ],
+  "eindbeeld": "marketing/2026-12-18/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-18/fokwijzer-reel-2026-12-18.mp4",
+  "deuntje": true
+}
