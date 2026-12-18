@@ -1,0 +1,16 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-18",
+  "collecties": {
+    "aanvragen": {
+      "2db5ee579f9b6a532d54": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-18T09:56:38+00:00",
+        "verwerkt_voor": "2db5ee579f9b6a532d54|2026-12-18T09:55:09.970Z",
+        "agent_notitie": "Het bewijs van beheer bevatte enkel de naam en een bewijsbestand. Dat bewijsbestand was niet beschikbaar: de download naar fokwijzer.onrender.com werd geweigerd door de netwerkinstellingen van de agent (HTTP 403). De Horsetelex-link van de gebruiker (pedigree 1724485) kon de agent niet lezen, omdat de ophaaltool de pagina weigerde. Zoeken op de naam en varianten (Horta van 't Russelhof, Horta van 't Russellhof, Horta van het Russelhof) leverde geen pagina over dit paard op. Er zijn dus geen gegevens die op een bezochte pagina staan. Tip: zet de stamboomgegevens (vader, moeder, moedersvader, geboortejaar) in bewijs.gegevens, dan kan de volgende run die overnemen.",
+        "kandidaten": []
+      }
+    }
+  }
+}
