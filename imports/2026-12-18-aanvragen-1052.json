@@ -1,0 +1,16 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-18",
+  "collecties": {
+    "aanvragen": {
+      "2db5ee579f9b6a532d54": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-18T09:52:20+00:00",
+        "verwerkt_voor": "2db5ee579f9b6a532d54|2026-12-18T09:31:14.384Z",
+        "agent_notitie": "De opgegeven Horsetelex-link (link van gebruiker) kon in deze run niet gelezen worden: de leestool weigerde de pagina en Horsetelex is vanuit de werkomgeving geblokkeerd. Zoeken op 'Horta van t Russelhof' en varianten (Russellhof, Russelhof, van 't) leverde geen bevestigde pagina van dit paard op, ook niet op Hippomundo. Het paard staat nog niet op de site. Opnieuw aanvragen kan helpen; een printscreen van de stamboom of een Hippomundo-link maakt het makkelijker.",
+        "kandidaten": []
+      }
+    }
+  }
+}
