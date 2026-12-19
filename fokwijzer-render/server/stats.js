@@ -41,7 +41,7 @@ function saltFor(day) {
   return r.salt;
 }
 const BOT = /bot|crawl|spider|slurp|facebookexternalhit|preview|monitor|uptime|curl|wget|python-requests/i;
-const KINDS = { load: 40, tab: 40, paard: 160 };
+const KINDS = { load: 40, tab: 40, paard: 160, bron: 40 }; // bron: binnengekomen via een eigen link (?bron=jm)
 
 function record(req, t, v) {
   if (!Object.hasOwn(KINDS, t)) return false;
@@ -58,7 +58,7 @@ function record(req, t, v) {
     q.hvisitor.run(hour, vid);
   }
   q.count.run(day, t, key);
-  if (t !== "paard") q.hcount.run(hour, t);
+  if (t !== "paard" && t !== "bron") q.hcount.run(hour, t);
   return true;
 }
 
@@ -79,6 +79,7 @@ function report(days, horseName) {
     periode: { bezoekers: som("bezoekers", n), paginas: som("paginas", n) },
     onderdelen: q.topKind.all(from, "tab", 12).map((r) => ({ naam: r.key, n: r.n })),
     paarden: q.topKind.all(from, "paard", 10).map((r) => ({ id: r.key, naam: horseName(r.key) || r.key, n: r.n })),
+    bronnen: q.topKind.all(from, "bron", 12).map((r) => ({ naam: r.key, n: r.n })),
   };
 }
 // Per uur: de laatste 24, 72 of 168 uur, plus het patroon per uur van de dag over die periode.

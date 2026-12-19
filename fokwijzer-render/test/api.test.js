@@ -290,6 +290,8 @@ test("bezoekersstatistieken: uniek per dag, zonder beheerders, alleen leesbaar v
   await post({ t: "tab", v: "zoeken" });
   await post({ t: "paard", v: "p1" });
   await post({ t: "load" }, { "user-agent": "Googlebot/2.1" });
+  await post({ t: "bron", v: "jm" });
+  await post({ t: "bron", v: "<script>" });
   assert.equal((await fetch(base + "/api/stats")).status, 401);
   const cb = await login("beheer@test.be", "Sterk-wachtwoord-123");
   await post({ t: "load" }, { cookie: cb, "user-agent": "Mozilla/5.0 Beheerder" });
@@ -297,6 +299,7 @@ test("bezoekersstatistieken: uniek per dag, zonder beheerders, alleen leesbaar v
   assert.equal(r.vandaag.bezoekers, 1, "zelfde bezoeker telt één keer; bot en beheerder tellen niet");
   assert.equal(r.vandaag.paginas, 3);
   assert.equal(r.paarden[0].id, "p1");
+  assert.deepEqual(r.bronnen, [{ naam: "jm", n: 1 }], "eigen link ?bron= telt apart, ongeldige waarden niet");
   assert.equal(r.perDag.length, 7);
 });
 
