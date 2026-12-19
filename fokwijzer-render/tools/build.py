@@ -132,8 +132,8 @@ def main():
     for f in ["robots.txt", "favicon.png", "manifest.webmanifest", "offline.js", "pwa.js"]:
         shutil.copy(SRC / f, PUB / f)
     shutil.copytree(SRC / "icons", PUB / "icons")
-    shutil.copytree(SRC / "mechelen", PUB / "mechelen")
-    for f in ["privacy.html", "over.html", "404.html", "offline.html", "mechelen.html"]:
+    shutil.copytree(SRC / "jm", PUB / "jm")
+    for f in ["privacy.html", "over.html", "404.html", "offline.html", "jm.html"]:
         page = (SRC / f).read_text(encoding="utf-8")
         page = rep(page, "</head>", PWA_HEAD + I18N + "</head>")
         if f != "offline.html":
@@ -165,7 +165,7 @@ def main():
 """
     page = versioned(page)
     (PUB / "index.html").write_text(page, encoding="utf-8")
-    for f in ["privacy.html", "over.html", "404.html", "offline.html", "mechelen.html"]:
+    for f in ["privacy.html", "over.html", "404.html", "offline.html", "jm.html"]:
         (PUB / f).write_text(versioned((PUB / f).read_text(encoding="utf-8")), encoding="utf-8")
     build_sw()
     print("Klaar: public/ opgebouwd.")

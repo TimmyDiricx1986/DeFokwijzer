@@ -542,8 +542,8 @@ app.use("/.well-known", express.static(path.join(PUB, ".well-known"), { dotfiles
 // Engelse versie: fokwijzer.onrender.com/en (de taal wordt in de browser gekozen en onthouden)
 app.get(["/en", "/en/"], (req, res) => res.redirect(302, "/?lang=en"));
 app.get(["/nl", "/nl/"], (req, res) => res.redirect(302, "/?lang=nl"));
-// Jumping Mechelen: fokwijzer.onrender.com/mechelen (de link op de kaartjes telt mee als bron "jm")
-app.get(["/mechelen", "/mechelen/"], (req, res) => res.redirect(302, "/mechelen.html"));
+// Jumping Mechelen: fokwijzer.onrender.com/jm (ook /mechelen werkt)
+app.get(["/jm", "/jm/", "/JM", "/mechelen", "/mechelen/"], (req, res) => res.redirect(302, "/jm.html"));
 app.use(express.static(PUB, {
   index: "index.html",
   dotfiles: "deny",
