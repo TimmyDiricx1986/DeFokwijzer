@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Beheer · De Fokwijzer</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/app.css">
+<link rel="stylesheet" href="/beheer/beheer.css?v={{css}}">
+<link rel="icon" href="/favicon.png" type="image/png">
+<meta name="theme-color" content="#1E4639">
+</head>
+<body>
+<main class="bh" translate="no">
+  <header class="bh-kop">
+    <div>
+      <p class="bh-kicker"><a href="/">De Fokwijzer</a> · Beheer</p>
+      <h1>Opvolging</h1>
+      <p class="bh-lede" id="bh-samenvatting">Cijfers worden geladen…</p>
+    </div>
+    <div class="bh-acties">
+      <button type="button" class="bh-knop" id="bh-vernieuw">Vernieuwen</button>
+      <span class="bh-klein" id="bh-tijd"></span>
+    </div>
+  </header>
+  <p class="bh-fout" id="bh-fout" hidden></p>
+
+  <section class="bh-sec" id="bezoekers">
+    <h2>Bezoekers</h2>
+    <p class="bh-sub">Unieke bezoekers per dag, zonder cookies of IP-adressen. Beheerders en zoekmachines tellen niet mee.</p>
+    <div class="bh-tegels" id="bh-tegels-bezoekers"></div>
+    <div class="bh-kaart">
+      <h3>Unieke bezoekers per dag, laatste 30 dagen</h3>
+      <div class="bh-grafiek" id="bh-grafiek-bezoekers"></div>
+    </div>
+    <div class="bh-twee">
+      <div class="bh-kaart"><h3>Meest bekeken paarden</h3><div id="bh-lijst-paarden"></div></div>
+      <div class="bh-kaart"><h3>Binnengekomen via een eigen link</h3><div id="bh-lijst-bronnen"></div></div>
+    </div>
+  </section>
+
+  <section class="bh-sec" id="database">
+    <h2>Database</h2>
+    <p class="bh-sub">Paarden, aanvragen en partners zoals ze nu in De Fokwijzer staan.</p>
+    <div class="bh-tegels" id="bh-tegels-database"></div>
+    <div class="bh-twee">
+      <div class="bh-kaart">
+        <h3>Nieuwe paarden per week, laatste 12 weken</h3>
+        <div class="bh-grafiek" id="bh-grafiek-paarden"></div>
+      </div>
+      <div class="bh-kaart"><h3>Aanvragen per status</h3><div id="bh-lijst-aanvragen"></div>
+        <h3 class="bh-tussen">Paarden per controlestatus</h3><div id="bh-lijst-status"></div></div>
+    </div>
+  </section>
+
+  <section class="bh-sec" id="gebruikers">
+    <h2>Gebruikers</h2>
+    <div class="bh-tegels" id="bh-tegels-gebruikers"></div>
+    <div class="bh-twee">
+      <div class="bh-kaart">
+        <h3>Nieuwe accounts per week, laatste 12 weken</h3>
+        <div class="bh-grafiek" id="bh-grafiek-gebruikers"></div>
+      </div>
+      <div class="bh-kaart"><h3>Accounts per rol</h3><div id="bh-lijst-rollen"></div></div>
+    </div>
+  </section>
+
+  <section class="bh-sec" id="ontwikkeling">
+    <h2>Ontwikkeling</h2>
+    <p class="bh-sub">Uit de GitHub-repository. Een samengevoegde pull request gaat live op Render.</p>
+    <p class="bh-klein" id="bh-gh-melding" hidden></p>
+    <div class="bh-tegels" id="bh-tegels-github"></div>
+    <div class="bh-twee" id="bh-github-details">
+      <div class="bh-kaart">
+        <h3>Wijzigingen live per week, laatste 8 weken</h3>
+        <div class="bh-grafiek" id="bh-grafiek-github"></div>
+      </div>
+      <div class="bh-kaart"><h3>Laatste pull requests</h3><div id="bh-lijst-prs"></div></div>
+    </div>
+  </section>
+
+  <section class="bh-sec" id="instagram">
+    <h2>Instagram</h2>
+    <div class="bh-kaart bh-noot">
+      <p>De cijfers van @fokwijzer staan in Metricool en komen hier nog niet automatisch binnen.</p>
+      <p><a href="{{metricool}}" target="_blank" rel="noopener">Open Metricool</a></p>
+    </div>
+  </section>
+</main>
+<script src="/beheer/beheer.js?v={{js}}"></script>
+</body>
+</html>
