@@ -1,0 +1,31 @@
+{
+  "evenement": "Jumping Mechelen 2026",
+  "locatie": "Nekkerhal, Mechelen",
+  "datums": "2026-12-26 tot 2026-12-30",
+  "laatst_gecontroleerd": "2026-12-19",
+  "opmerking": "2026-12-19: nog geen startlijsten of inschrijvingen voor de editie van december 2026 gevonden. jumpingmechelen.be kon niet worden gelezen (toestemming voor ophalen niet verleend).",
+  "startlijst_urls": [
+    "https://www.jumpingmechelen.be/",
+    "https://www.clipmyhorse.tv/en_EU/events/15938/fei-world-cup-jumping-dressage-driving-2025-2026-i-wel-mechelen",
+    "https://www.worldofshowjumping.com/World-Cup-events/The-horses-and-riders-for-CSI5-W-Jumping-Mechelen-2025.html",
+    "https://equnews.com/article/business/horses-and-riders-for-the-csi5w-mechelen"
+  ],
+  "gecontroleerde_urls": [
+    {
+      "url": "https://www.jumpingmechelen.be/",
+      "datum": "2026-12-19",
+      "resultaat": "niet gelezen"
+    },
+    {
+      "url": "https://www.clipmyhorse.tv/en_EU/events/15938/fei-world-cup-jumping-dressage-driving-2025-2026-i-wel-mechelen",
+      "datum": "2026-12-19",
+      "resultaat": "editie 2025, geen tijdschema of startlijst"
+    },
+    {
+      "url": "https://www.worldofshowjumping.com/World-Cup-events/The-horses-and-riders-for-CSI5-W-Jumping-Mechelen-2025.html",
+      "datum": "2026-12-19",
+      "resultaat": "editie 2025, geen link naar 2026"
+    }
+  ],
+  "paarden": []
+}
