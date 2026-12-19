@@ -1,0 +1,39 @@
+/* Pagina JM (Jumping Mechelen): onepager met menu. Elke sectie toont apart; zonder keuze de eerste. */
+.jm{max-width:760px;margin:0 auto;padding:20px 16px 40px;line-height:1.55}
+.jm-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
+.jm-top a{color:var(--accent)}
+.jm-kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:700;color:#B08A5A;margin:0}
+.jm h1{font-family:var(--f-display);color:var(--accent);margin:4px 0 2px;font-size:1.7rem;line-height:1.15}
+.jm-slogan{font-weight:700;margin:0 0 12px}
+.jm-nav{position:sticky;top:0;z-index:5;background:var(--bg,#F3F2EE);display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:0 0 6px;border-bottom:1px solid rgba(176,138,90,.35);scrollbar-width:none}
+.jm-nav::-webkit-scrollbar{display:none}
+.jm-nav a{flex:0 0 auto;padding:7px 12px;border-radius:999px;border:1.5px solid #13302A;color:#13302A;text-decoration:none;font-weight:600;font-size:.95rem;background:#fff}
+.jm-sec{display:none;scroll-margin-top:70px;padding-top:6px}
+.jm-sec:target{display:block}
+.jm:not(:has(.jm-sec:target)) #vergelijk{display:block}
+.jm-sec h2{font-family:var(--f-display);font-size:1.25rem;margin:8px 0 6px}
+.jm-sec ol,.jm-sec ul{margin:6px 0 10px;padding-left:22px}
+.jm-sec li{margin:2px 0}
+.jm-btn{display:inline-block;background:#13302A;color:#F6F1E8;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:600;margin:4px 0 8px}
+.jm-btn.licht{background:#fff;color:#13302A;border:1.5px solid #13302A}
+.jm-tip{font-size:.88rem;opacity:.8;margin:6px 0 0}
+.jm-prijzen{display:grid;grid-template-columns:3fr 2fr;gap:12px;margin:8px 0}
+.jm-prijzen figure{margin:0}
+.jm-prijzen img{width:100%;height:auto;border-radius:10px;display:block}
+.jm-prijzen figcaption{font-size:.8rem;opacity:.75;margin-top:4px;line-height:1.35}
+.jm-bingo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:10px 0;max-width:480px}
+.jm-bingo div{border:2px solid #B08A5A;border-radius:10px;padding:10px 6px;text-align:center;font-weight:600;background:#F6F1E8;font-size:.9rem;min-height:52px;display:flex;align-items:center;justify-content:center}
+.jm-regels{font-size:.88rem}
+.jm-regels li{margin:4px 0}
+@media (max-width:520px){.jm h1{font-size:1.45rem}.jm-prijzen{grid-template-columns:1fr 1fr}}
+/* Het gekozen onderdeel in het menu donker kleuren (zonder JavaScript) */
+.jm:not(:has(.jm-sec:target)) .jm-nav a[href="#vergelijk"],
+.jm:has(#vergelijk:target) .jm-nav a[href="#vergelijk"],
+.jm:has(#wedstrijd:target) .jm-nav a[href="#wedstrijd"],
+.jm:has(#prijzen:target) .jm-nav a[href="#prijzen"],
+.jm:has(#bingo:target) .jm-nav a[href="#bingo"],
+.jm:has(#reglement:target) .jm-nav a[href="#reglement"]{background:#13302A;color:#F6F1E8;border-color:#B08A5A}
+/* Het menu past altijd op één rij, ook op een smalle gsm */
+.jm-nav{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;overflow:visible}
+.jm-nav a{padding:7px 2px;text-align:center;font-size:.85rem;white-space:nowrap}
+@media (min-width:600px){.jm-nav a{font-size:.95rem;padding:8px 6px}}
