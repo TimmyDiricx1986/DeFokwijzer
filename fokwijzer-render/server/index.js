@@ -527,6 +527,9 @@ app.get("/api/download/:id", downloadLimit, (req, res) => {
   res.type(r.type).send(r.buffer);
 });
 
+// Beheer-dashboard op /beheer (enkel voor beheerders), met zijn eigen API-route.
+require("./beheer").routes(app);
+
 app.use("/api/", (req, res) => res.status(404).json({ fout: "Niet gevonden." }));
 // Foutafhandeling zonder interne details te tonen.
 app.use((err, req, res, next) => {

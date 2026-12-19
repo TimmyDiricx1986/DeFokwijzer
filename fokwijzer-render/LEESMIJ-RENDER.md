@@ -76,6 +76,7 @@ Je hebt Python 3 nodig op je computer (op een Mac is het meestal al aanwezig).
 | Nieuwe versie online zetten | Bestanden in GitHub vervangen. Render bouwt en publiceert automatisch. |
 | Back-ups | Automatisch: Render maakt elke dag een momentopname van de schijf, en de app zelf bewaart 14 dagelijkse kopieën in `/data/backups` |
 | Terugzetten | Render-dashboard, **Disks**, kies een momentopname |
+| Opvolging (bezoekers, database, gebruikers, ontwikkeling) | `/beheer`, bv. fokwijzer.onrender.com/beheer. Enkel voor beheerders: wie niet als beheerder ingelogd is, ziet geen cijfers. Optioneel: zet `GITHUB_TOKEN` (een token met enkel leesrecht) als GitHub te veel verzoeken weigert. |
 
 ## Goed om te weten
 

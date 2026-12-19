@@ -618,3 +618,33 @@ test("mail naar de aanvrager enkel als een paardaanvraag goedgekeurd is (één m
   assert.equal((await am.ronde({ direct: true })).verstuurd, 0, "geen mail bij eigen afhandeling");
   assert.equal((await fetch(base + "/api/mail/aanvragen", { method: "POST", headers: Object.assign({}, H, { cookie: ca }) })).status, 403);
 });
+
+test("beheer-dashboard (/beheer) enkel voor beheerders", async () => {
+  // Zonder account: geen pagina, geen script, geen cijfers.
+  const anon = await fetch(base + "/beheer");
+  assert.equal(anon.status, 401);
+  assert.ok(!(await anon.text()).includes("beheer.js"));
+  assert.equal((await fetch(base + "/beheer/beheer.js")).status, 404);
+  assert.equal((await fetch(base + "/api/beheer/overzicht")).status, 401);
+  // Paarden-beheerder en gebruiker: ook niet.
+  for (const [e, p] of [["bij@test.be", "Sterk-wachtwoord-456"], ["lees@test.be", "Sterk-wachtwoord-789"]]) {
+    const c = await login(e, p);
+    assert.equal((await fetch(base + "/beheer", { headers: { cookie: c } })).status, 403);
+    assert.equal((await fetch(base + "/beheer/beheer.css", { headers: { cookie: c } })).status, 404);
+    assert.equal((await fetch(base + "/api/beheer/overzicht", { headers: { cookie: c } })).status, 403);
+  }
+  // Beheerder: pagina en cijfers, nooit in een cache.
+  const c = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  const pagina = await fetch(base + "/beheer", { headers: { cookie: c } });
+  assert.equal(pagina.status, 200);
+  assert.match(pagina.headers.get("cache-control"), /no-store/);
+  assert.ok((await pagina.text()).includes("/beheer/beheer.js?v="));
+  assert.equal((await fetch(base + "/beheer/beheer.js", { headers: { cookie: c } })).status, 200);
+  const r = await fetch(base + "/api/beheer/overzicht", { headers: { cookie: c } });
+  assert.equal(r.status, 200);
+  const d = await r.json();
+  assert.equal(typeof d.database.paarden, "number");
+  assert.equal(typeof d.gebruikers.totaal, "number");
+  assert.ok(Array.isArray(d.bezoekers.perDag));
+  assert.ok(d.github && (d.github.fout || Array.isArray(d.github.livePerWeek)));
+});

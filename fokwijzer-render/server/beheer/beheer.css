@@ -1,0 +1,46 @@
+/* Beheer-dashboard (/beheer). Gebruikt de kleuren en lettertypen van app.css. */
+.bh{max-width:1120px;margin:0 auto;padding:24px 20px 64px;color:var(--fg);font-family:var(--f-body);display:flex;flex-direction:column;gap:36px}
+.bh a{color:var(--accent)}
+.bh h1{font-family:var(--f-display);font-weight:600;font-size:clamp(1.8rem,4vw,2.4rem);margin:4px 0 0;line-height:1.15}
+.bh h2{font-family:var(--f-display);font-weight:600;font-size:1.35rem;margin:0 0 4px}
+.bh h3{font-size:1rem;font-weight:600;margin:0 0 10px}
+.bh-kop{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px}
+.bh-kicker{margin:0;font-size:.85rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.bh-kicker a{color:inherit;text-decoration:none}
+.bh-lede{margin:10px 0 0;max-width:62ch;color:var(--muted);line-height:1.5;font-size:1.05rem}
+.bh-lede b{color:var(--fg);font-weight:600;font-variant-numeric:tabular-nums}
+.bh-acties{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.bh-knop{font:inherit;font-weight:600;background:var(--btn);color:var(--accent-ink);border:1px solid var(--btn-line);border-radius:var(--r);padding:8px 14px;cursor:pointer}
+.bh-knop:disabled{opacity:.6;cursor:default}
+.bh-knop:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bh-klein{font-size:.85rem;color:var(--muted)}
+.bh-fout{background:var(--bad-soft);color:var(--bad);border-radius:var(--r);padding:10px 14px;margin:0}
+.bh-sub{margin:0 0 14px;color:var(--muted);font-size:.9rem}
+.bh-tegels{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:12px}
+.bh-kaart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px;min-width:0}
+.bh-tegel .l{font-size:.85rem;color:var(--muted)}
+.bh-tegel .v{font-family:var(--f-display);font-weight:600;font-size:1.9rem;font-variant-numeric:tabular-nums;margin:4px 0 2px;line-height:1.1}
+.bh-tegel .s{font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.bh-op{color:var(--good)} .bh-neer{color:var(--bad)}
+.bh-twee{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.bh-tussen{margin-top:18px !important}
+.bh-grafiek{position:relative;min-height:190px}
+.bh-grafiek svg{display:block;width:100%;height:auto}
+.bh-grafiek .grid{stroke:var(--line);stroke-width:1}
+.bh-grafiek .as{fill:var(--muted);font-size:11px;font-family:var(--f-body)}
+.bh-grafiek .staaf{fill:var(--accent)}
+.bh-grafiek .staaf.aan{fill:var(--bar)}
+.bh-grafiek .raak{fill:transparent;cursor:default}
+.bh-tip{position:absolute;top:0;transform:translateX(-50%);pointer-events:none;background:var(--surface);border:1px solid var(--line);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:6px;padding:4px 8px;font-size:.82rem;white-space:nowrap}
+.bh-tabel{width:100%;border-collapse:collapse;font-size:.92rem}
+.bh-tabel th{text-align:left;font-weight:600;color:var(--muted);font-size:.8rem;padding:4px 6px;border-bottom:1px solid var(--line)}
+.bh-tabel td{padding:6px;border-bottom:1px solid var(--line);vertical-align:top}
+.bh-tabel .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bh-tabelwrap{overflow-x:auto}
+.bh-leeg{color:var(--muted);font-size:.9rem;margin:0}
+.bh-label{display:inline-block;font-size:.78rem;padding:1px 7px;border-radius:999px;background:var(--sunk);color:var(--muted)}
+.bh-label.live{background:var(--good-soft);color:var(--good)}
+.bh-label.open{background:var(--warn-soft);color:var(--warn)}
+.bh-noot p{margin:0 0 8px;color:var(--muted)} .bh-noot p:last-child{margin:0}
+@media (max-width:560px){.bh-acties{align-items:flex-start}}
+@media print{.bh-acties{display:none}}
