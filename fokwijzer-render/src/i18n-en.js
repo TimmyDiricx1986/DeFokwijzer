@@ -325,6 +325,8 @@
     "Reden": "Reason",
     "Behandeling": "Treatment",
     "Opvolging": "Follow-up",
+    "Bezoekers, database, gebruikers en ontwikkeling samen op één pagina. Enkel voor beheerders.": "Visitors, database, users and development together on one page. Administrators only.",
+    "Open het beheer-dashboard": "Open the admin dashboard",
     "Start": "Start",
     "Dosis en duur": "Dose and duration",
     "Einde": "End",

@@ -547,6 +547,11 @@
         if (al) box.appendChild(al);
         var ax = document.getElementById("adminExtra");
         if (ax && !ax.firstChild) {
+          // Link naar het beheer-dashboard (/beheer): alle cijfers op één pagina.
+          ax.appendChild(el("div", { class: "card", style: "margin-bottom:12px" }, [
+            el("h3", { text: "Opvolging", style: "margin:0" }),
+            el("p", { class: "small muted", style: "margin:6px 0 10px", text: "Bezoekers, database, gebruikers en ontwikkeling samen op één pagina. Enkel voor beheerders." }),
+            el("a", { class: "btn", href: "/beheer", style: "display:inline-block;text-decoration:none", text: "Open het beheer-dashboard" })]));
           statsCard(ax);
           var acard = el("div", { class: "card", style: "margin-bottom:12px" }, [el("h3", { text: "AI-advies (council)", style: "margin:0" }), el("p", { class: "small muted", style: "margin:6px 0 10px", text: m.ai ? "Er is een API-sleutel ingesteld. Test of de sleutel en het model werken." : "Er is nog geen API-sleutel ingesteld (ANTHROPIC_API_KEY in Render)." })]);
           var ast = status();
