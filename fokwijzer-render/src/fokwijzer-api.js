@@ -713,11 +713,24 @@
         body.appendChild(el("div", { class: "fw-stat-grid" }, [
           table("Populaire onderdelen", r.onderdelen.map(function (o) { return [TAB_NAAM[o.naam] || o.naam, o.n]; }), "Onderdeel"),
           table("Meest bekeken paarden", r.paarden.map(function (o) { return [o.naam, o.n]; }), "Paard")]));
+        var bl = table("Binnengekomen via een eigen link", (r.bronnen || []).map(function (o) { return ["?bron=" + o.naam, o.n]; }), "Link");
+        bl.querySelector("th:last-child").textContent = "Bezoeken";
+        bl.appendChild(el("p", { class: "small muted", style: "margin:6px 0 0", text: "Zet ?bron= achter het adres in een post of story, bv. fokwijzer.onrender.com/?bron=jm. Elke bezoeker telt één keer per sessie." }));
+        body.appendChild(el("div", { class: "fw-stat-grid", style: "margin-top:12px" }, [bl]));
       }, function (e) { body.textContent = ""; var st = status(); fail(st, e); body.appendChild(st); });
     }
     load();
   }
 
   function ready(fn) { if (document.readyState !== "loading") fn(); else document.addEventListener("DOMContentLoaded", fn); }
-  ready(function () { me.then(mountAccount); window.__fwTrack("load"); });
+  // Eigen link per campagne (bv. fokwijzer.onrender.com/?bron=jm): één keer per sessie geteld, daarna weg uit de adresbalk.
+  function telBron() {
+    try {
+      var u = new URL(location.href), b = (u.searchParams.get("bron") || "").toLowerCase().replace(/[^a-z0-9_.\-]/g, "").slice(0, 40);
+      if (!u.searchParams.has("bron")) return;
+      if (/^[a-z0-9]/.test(b)) { var k = "fw-bron-" + b, al = null; try { al = sessionStorage.getItem(k); sessionStorage.setItem(k, "1"); } catch (_) {} if (!al) window.__fwTrack("bron", b); }
+      u.searchParams.delete("bron"); history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+    } catch (_) {}
+  }
+  ready(function () { me.then(mountAccount); window.__fwTrack("load"); telBron(); });
 })();
