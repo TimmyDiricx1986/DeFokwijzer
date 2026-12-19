@@ -1,0 +1,33 @@
+{
+  "frames": "/tmp/claude-0/-home-claude-defokwijzer/c4461b7e-9b36-5ccb-95c9-9dde67b4781a/scratchpad/frames19",
+  "scenes": [
+    {
+      "id": "s0",
+      "tekst": "Wie heeft de meeste nakomelingen? Top 5"
+    },
+    {
+      "id": "s1",
+      "tekst": "5. For Pleasure: 26"
+    },
+    {
+      "id": "s2",
+      "tekst": "4. Heartbreaker: 28"
+    },
+    {
+      "id": "s3",
+      "tekst": "3. Cornet Obolensky: 32"
+    },
+    {
+      "id": "s4",
+      "tekst": "2. Chacco-Blue: 39"
+    },
+    {
+      "id": "s5",
+      "tekst": "1. Diamant de Semilly: 40 nakomelingen"
+    }
+  ],
+  "eindbeeld": "marketing/2026-12-19/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-19/fokwijzer-reel-2026-12-19.mp4",
+  "deuntje": true
+}
