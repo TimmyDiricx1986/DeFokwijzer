@@ -20,7 +20,7 @@ def maak(W, H, story):
     y += 350
     if story:
         y += 420  # lege zone voor de poll
-    for t in ["Zoek ter plaatse elk paard op dat je ziet springen,", "met afstamming en bron. Gratis, ook als app."]:
+    for t in ["Zoek ter plaatse de hengsten en merries op die je", "ziet springen, met afstamming. Gratis, ook als app."]:
         d.text((90, y), t, font=sans(36), fill=C); y += 52
     d.text((90, y + 40), "fokwijzer.onrender.com · link in bio", font=sansb(40), fill=GO)
     return im
