@@ -1,0 +1,71 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-21",
+ "collecties": {
+  "paarden": {
+   "victus-vd-horne-2021": {
+    "dek": {
+     "dekgeld": "$1000 (breeding fee); semen $1,000, multi dose option $2000",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Beschikbaarheid en seizoen niet vermeld. Identiteit bevestigd: v. Blue Hors Farrell, geboren 8 mei 2021.",
+     "station": "Stone Columns Stables",
+     "url": "https://www.stonecolumnsstables.com/victus",
+     "bron": {
+      "naam": "Stone Columns Stables",
+      "url": "https://www.stonecolumnsstables.com/victus"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-21"
+    }
+   },
+   "viento-de-muze-2021": {
+    "dek": {
+     "dekgeld": "£893 (EU chilled import; £669 + BTW, terug te betalen bij niet-drachtigverklaring dierenarts)",
+     "sperma": [
+      "vers"
+     ],
+     "toelichting": "Gekoeld sperma (chilled), vader Quickly VD Kruishoeve, geboortejaar 2021 komt overeen. Beschikbaarheid en seizoen niet vermeld.",
+     "station": "Stal De Muze",
+     "url": "https://www.stallionai.co.uk/animals/stallion/viento-de-muze",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/viento-de-muze"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-21"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "v-unprecedented-hm-2021": "niet_gevonden",
+  "va-va-voom-2021": "niet_gevonden",
+  "valencio-2021": "niet_gevonden",
+  "valente-van-ter-royen-2021": "niet_gevonden",
+  "vanchacco-dc-2021": "niet_gevonden",
+  "vedet-vd-bisschop-2021": "niet_gevonden",
+  "velvet-begijnhoeve-2021": "niet_gevonden",
+  "velvet-k-van-kattenheye-2021": "niet_gevonden",
+  "versailles-vd-heffinck-d-25-2021": "niet_gevonden",
+  "vesper-van-t-veer-2021": "niet_gevonden",
+  "vialli-de-kalvarie-2021": "niet_gevonden",
+  "victoire-jw-2021": "niet_gevonden",
+  "victus-vd-horne-2021": "gevonden",
+  "viento-de-muze-2021": "gevonden",
+  "viking-van-het-bokt-2021": "niet_gevonden",
+  "vinnie-v-2021": "niet_gevonden",
+  "vinnie-van-het-netehof-2021": "niet_gevonden",
+  "vino-d-emma-2021": "niet_gevonden",
+  "vino-for-fun-2021": "niet_gevonden",
+  "virtuoso-vh-bloemenhof-2021": "niet_gevonden",
+  "vision-of-love-jw-2021": "niet_gevonden",
+  "vlademir-van-de-beuzerik-2021": "niet_gevonden",
+  "volt-vd-bisschop-2021": "niet_gevonden",
+  "vonthargos-kms-2021": "niet_gevonden",
+  "agalord-kcx-berghoeve-2020": "niet_gevonden"
+ }
+}
