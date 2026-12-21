@@ -2,8 +2,8 @@
   "evenement": "Jumping Mechelen 2026",
   "locatie": "Nekkerhal, Mechelen",
   "datums": "2026-12-26 tot 2026-12-30",
-  "laatst_gecontroleerd": "2026-12-20",
-  "opmerking": "2026-12-20: nog geen startlijsten of inschrijvingen gevonden. Volgens de ridsportkalender (via.tt.se, 15-12-2026) verschijnen startlijsten en uitslagen op longinestiming.com. jumpingmechelen.be en longinestiming.com konden niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-19: nog geen startlijsten of inschrijvingen voor de editie van december 2026 gevonden. jumpingmechelen.be kon niet worden gelezen (toestemming voor ophalen niet verleend).",
+  "laatst_gecontroleerd": "2026-12-21",
+  "opmerking": "2026-12-21: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (zoekresultaten tonen enkel editie 2025). jumpingmechelen.be en longinestiming.com konden opnieuw niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-20: nog geen startlijsten of inschrijvingen gevonden. Volgens de ridsportkalender (via.tt.se, 15-12-2026) verschijnen startlijsten en uitslagen op longinestiming.com. jumpingmechelen.be en longinestiming.com konden niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-19: nog geen startlijsten of inschrijvingen voor de editie van december 2026 gevonden. jumpingmechelen.be kon niet worden gelezen (toestemming voor ophalen niet verleend).",
   "startlijst_urls": [
     "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen",
     "https://www.jumpingmechelen.be/",
@@ -41,6 +41,21 @@
       "url": "https://via.tt.se/pressmeddelande/4687894/ridsport-tavlingskalender-vecka-51-2026-vecka-2-2027?publisherId=3236996",
       "datum": "2026-12-20",
       "resultaat": "kalender: CSI5*-W/CSI2*/CDI-W 26-30 dec, link naar longinestiming, geen startlijst"
+    },
+    {
+      "url": "https://www.jumpingmechelen.be/",
+      "datum": "2026-12-21",
+      "resultaat": "niet gelezen (toestemming voor ophalen niet verleend)"
+    },
+    {
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen",
+      "datum": "2026-12-21",
+      "resultaat": "niet gelezen (toestemming voor ophalen niet verleend)"
+    },
+    {
+      "url": "https://www.clipmyhorse.tv/en_US/news/593c02d8-e65b-492c-aec8-69a524ec0b40",
+      "datum": "2026-12-21",
+      "resultaat": "artikel over Ocala 2026, niets over Mechelen"
     }
   ],
   "paarden": []
