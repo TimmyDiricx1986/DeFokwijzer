@@ -1,7 +1,9 @@
 # Reel 21/12/2026 "Zie je deze trui op Jumping Mechelen?" en story met het antwoord op de zondagsquiz.
 # Trui: fokwijzer-render/public/jm/prijs-trui.jpg (main). Scherm: /jm op de nabouw (jm-scherm.png, 1080x1920).
 # Feit van de site (/jm): "Op dinsdag 29 december lopen we rond in de trui van De Fokwijzer, met een QR-code op de rug."
-# Gebruik: python3 marketing/tools/dagen/2026-12-21-reel.py <pad naar prijs-trui.jpg>
+# Versie 3 (op vraag van Timmy): digitale versie van de echte trui, zonder achtergrond (trui-digitaal.png,
+# gemaakt met marketing/tools/trui-digitaal.py uit Timmy's foto trui-echt.jpg).
+# Gebruik: python3 marketing/tools/dagen/2026-12-21-reel.py
 import subprocess, os, sys, qrcode
 from PIL import Image, ImageDraw, ImageFont
 OUT="marketing/2026-12-21"; os.makedirs(OUT,exist_ok=True)
@@ -18,7 +20,10 @@ URL="https://fokwijzer.onrender.com/jm?bron=jm"
 def qr(size):
     q=qrcode.QRCode(border=2,box_size=10,error_correction=qrcode.constants.ERROR_CORRECT_M);q.add_data(URL);q.make()
     return q.make_image(fill_color=(19,48,42),back_color=(246,241,232)).convert("RGB").resize((size,size),Image.NEAREST)
-trui=Image.open(sys.argv[1]).convert("RGB")
+subprocess.run(["python3","marketing/tools/trui-digitaal.py",f"{OUT}/trui-echt.jpg",f"{OUT}/trui-digitaal.png"],check=True)
+dig=Image.open(f"{OUT}/trui-digitaal.png").convert("RGB")
+trui=dig.crop((20,40,1180,1240))
+rug=dig.crop((280,200,920,1000))
 def base(kop):
     im=Image.new("RGB",(W,H),G);d=ImageDraw.Draw(im)
     d.text((90,230),kop,font=sansb(36),fill=GO); d.line((90,290,330,290),fill=GO,width=4)
@@ -33,7 +38,7 @@ im,d=base("JUMPING MECHELEN · NEKKERHAL")
 y=360
 for t in ["Zie je deze trui","op Jumping","Mechelen?"]:
     d.text((90,y),t,font=lora(104),fill=C); y+=125
-y=truikaart(im,y+40,760)
+y=truikaart(im,y+30,690)
 d.text((W//2,y+70),"Dinsdag 29 december",font=lora(60,600),fill=GO,anchor="mm")
 im.save(f"{OUT}/reel-1.png")
 # 2: QR op de rug
@@ -44,8 +49,9 @@ for t in ["Op de rug:","een QR-code."]:
 y+=40
 for t in ["Scan en zoek elk paard op","dat je ziet springen."]:
     d.text((90,y),t,font=sans(46),fill=GO); y+=64
-q=qr(560); d.rounded_rectangle((250,y+50,830,y+630),radius=28,fill=C); im.paste(q,(260,y+60))
-d.text((W//2,y+700),"Of scan hier al.",font=sans(40),fill=MUTE,anchor="mm")
+r=rug.resize((600,int(600*rug.height/rug.width)),Image.LANCZOS)
+m=Image.new("L",r.size,0);ImageDraw.Draw(m).rounded_rectangle((0,0,*r.size),radius=30,fill=255)
+im.paste(r,(240,y+40),m)
 im.save(f"{OUT}/reel-2.png")
 # 3: het scherm van /jm
 im,d=base("ZO ZIE JE HET OP JE GSM")
@@ -66,6 +72,7 @@ for t in ["Spot de trui.","Scan.","Spreek ons aan."]:
 y+=30
 for t in ["Doe mee met #droomveulen,","van 26/12 tot en met 3/1."]:
     d.text((90,y),t,font=sans(46),fill=GO); y+=64
+d.text((W//2,y+30),"Of scan hier al:",font=sans(34),fill=MUTE,anchor="mm"); y+=20
 q=qr(420); d.rounded_rectangle((320,y+50,760,y+490),radius=24,fill=C); im.paste(q,(330,y+60))
 d.text((W//2,y+580),"De Fokwijzer",font=lora(76),fill=C,anchor="mm")
 d.text((W//2,y+655),"Gratis wikigids voor fokkers",font=sans(36),fill=MUTE,anchor="mm")
