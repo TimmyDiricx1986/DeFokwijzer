@@ -23,7 +23,7 @@ def qr(size):
 subprocess.run(["python3","marketing/tools/trui-digitaal.py",f"{OUT}/trui-echt.jpg",f"{OUT}/trui-digitaal.png"],check=True)
 dig=Image.open(f"{OUT}/trui-digitaal.png").convert("RGB")
 trui=dig.crop((20,40,1180,1240))
-rug=dig.crop((280,200,920,1000))
+rug=dig.crop((345,200,855,1010))
 def base(kop):
     im=Image.new("RGB",(W,H),G);d=ImageDraw.Draw(im)
     d.text((90,230),kop,font=sansb(36),fill=GO); d.line((90,290,330,290),fill=GO,width=4)
@@ -49,9 +49,9 @@ for t in ["Op de rug:","een QR-code."]:
 y+=40
 for t in ["Scan en zoek elk paard op","dat je ziet springen."]:
     d.text((90,y),t,font=sans(46),fill=GO); y+=64
-r=rug.resize((600,int(600*rug.height/rug.width)),Image.LANCZOS)
+r=rug.resize((480,int(480*rug.height/rug.width)),Image.LANCZOS)
 m=Image.new("L",r.size,0);ImageDraw.Draw(m).rounded_rectangle((0,0,*r.size),radius=30,fill=255)
-im.paste(r,(240,y+40),m)
+im.paste(r,(300,y+40),m)
 im.save(f"{OUT}/reel-2.png")
 # 3: het scherm van /jm
 im,d=base("ZO ZIE JE HET OP JE GSM")
