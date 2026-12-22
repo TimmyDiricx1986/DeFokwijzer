@@ -1,0 +1,12 @@
+{
+  "frames": "/home/claude/frames-2026-12-22",
+  "scenes": [
+    {"id": "s1", "tekst": "Je hele stal op één plek. 15 seconden."},
+    {"id": "s2", "tekst": "1. Typ de naam, tik erop"},
+    {"id": "s3", "tekst": "2. Je merrie erbij. Klaar."}
+  ],
+  "eindbeeld": "marketing/2026-12-22/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-22/fokwijzer-reel-2026-12-22.mp4",
+  "deuntje": true
+}
