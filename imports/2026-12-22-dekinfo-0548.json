@@ -1,0 +1,70 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-22",
+ "collecties": {
+  "paarden": {
+   "excelsior-optimus-2020": {
+    "dek": {
+     "dekgeld": "£1.072 (gespreide voorwaarden), excl. btw; EU-import vers: £804 plus btw, terugbetaald bij niet-drachtigverklaring dierenarts",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Britse verdeler Stallion AI biedt vers en diepvries aan, maar meldt geen voorraad voor het gekozen leveringsland. Seizoen niet vermeld.",
+     "station": "Optimus Agro",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/excelsior-optimus-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-22"
+    }
+   },
+   "urianto-van-den-dries-2020": {
+    "dek": {
+     "dekgeld": "$1,250 (booking fee included)",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Aangeboden in Noord-Amerika, enkel diepvries (verzonden). De pagina noemt geen dekseizoen.",
+     "station": "Brass Stables, Wilmore, KY (VS)",
+     "url": "https://kwpn-na.org/stallion/urianto-vd-dries",
+     "bron": {
+      "naam": "KWPN-NA",
+      "url": "https://kwpn-na.org/stallion/urianto-vd-dries"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-22"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "banana-moon-v-h-rozendaelhof-d-26-2020": "niet_gevonden",
+  "berlino-by-5c-2020": "niet_gevonden",
+  "binero-prinseveld-dsc-2020": "niet_gevonden",
+  "boliath-the-best-2020": "niet_gevonden",
+  "bono-vhs-2020": "niet_gevonden",
+  "cayvado-2020": "niet_gevonden",
+  "celangelo-2020": "niet_gevonden",
+  "chacco-s-touch-srk-2020": "niet_gevonden",
+  "eikon-tsh-2020": "niet_gevonden",
+  "excelsior-optimus-2020": "gevonden",
+  "jillan-jasper-2020": "niet_gevonden",
+  "kamaki-de-blonde-2020": "niet_gevonden",
+  "keep-my-secret-2020": "niet_gevonden",
+  "potion-magique-si-2020": "niet_gevonden",
+  "theo-v-i-2020": "niet_gevonden",
+  "under-pressure-van-loheky-2020": "niet_gevonden",
+  "underscore-vh-bloemenhof-2020": "niet_gevonden",
+  "unicum-h-2020": "niet_gevonden",
+  "united-pele-van-het-netehof-2020": "niet_gevonden",
+  "united-vd-heffinck-2020": "niet_gevonden",
+  "urbanus-van-d-abelendreef-2020": "niet_gevonden",
+  "urianto-van-den-dries-2020": "gevonden",
+  "ustino-vd-bisschop-2020": "niet_gevonden",
+  "viva-niro-2020": "niet_gevonden"
+ }
+}
