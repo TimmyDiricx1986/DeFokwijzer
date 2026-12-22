@@ -1,0 +1,353 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-22",
+ "collecties": {
+  "paarden": {
+   "adinda-van-de-pereboom-2023": {
+    "naam": "Adinda van de Pereboom",
+    "geslacht": "merrie",
+    "geboortejaar": 2023,
+    "stamboek": "BWP",
+    "kleur": "Bruin",
+    "stamboom": {
+     "v": "Nixon van 't Meulenhof",
+     "mv": "Thunder van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Adinda-van-de-Pereboom",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 1).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "cherry-vd-withoeve-z-2022": {
+    "naam": "Cherry vd Withoeve Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2022,
+    "stamboek": "Zangersheide",
+    "kleur": "Bruin",
+    "stamboom": {
+     "v": "Cote d'Or Z",
+     "mv": "Lord Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Cherry-vd-Withoeve-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 3).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "beltorrea-92-2024": {
+    "naam": "Beltorrea 92",
+    "geslacht": "merrie",
+    "geboortejaar": 2024,
+    "stamboek": "BWP",
+    "kleur": "Schimmel",
+    "stamboom": {
+     "v": "El Torreo de Muze",
+     "mv": "Q'Chacco Blue van Essene"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Beltorrea-92",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 10).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "dancing-star-z-2023": {
+    "naam": "Dancing Star Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2023,
+    "stamboek": "Zangersheide",
+    "kleur": "Bruin",
+    "stamboom": {
+     "v": "Dourkhan Hero Z",
+     "mv": "Wunder Boy van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Dancing-Star-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 14).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "delicia-jlb-z-2024": {
+    "naam": "Delicia JLB Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2024,
+    "stamboek": "Zangersheide",
+    "kleur": "Bruin",
+    "stamboom": {
+     "v": "Sea Coast Don't Touch Tiji Hero",
+     "mv": "Clearway"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Delicia-JLB-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Ondertitel kavel: nauw verwant aan Clinton. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 16).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "explosive-z-2024": {
+    "naam": "Explosive Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2024,
+    "stamboek": "Zangersheide",
+    "kleur": "Bruin",
+    "stamboom": {
+     "v": "Emerald",
+     "mv": "Quidado"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Explosive-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 20).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "utah-de-rase-2020": {
+    "naam": "Utah de Rase",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "kleur": "Bruin",
+    "stamboom": {
+     "v": "Kasanova de la Pomme",
+     "mv": "Kannan"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Utah-de-Rase",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 22).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "aisha-van-de-heyveldhoeve-2023": {
+    "naam": "Aïsha van de Heyveldhoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2023,
+    "stamboek": "BWP",
+    "kleur": "Donker bruin",
+    "stamboom": {
+     "v": "Comdero I van Beek Z",
+     "mv": "Ermitage Kalone"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Asha-van-de-Heyveldhoeve",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Kavelpagina toont de stamboom enkel via een ingebedde Hippomundo-viewer (robots niet toegelaten, niet gelezen); geen UELN/FEI-ID op de pagina. Vader en moedervader uit veilinggegevens. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 24).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "udo-h-2024": {
+    "naam": "Udo H",
+    "geslacht": "hengst",
+    "geboortejaar": 2024,
+    "stamboek": "Westfalen",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Untouched LB",
+     "mv": "Vancouver d'Auvray"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Udo-H",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 2).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "azalea-van-het-lindehof-2023": {
+    "naam": "Azalea van het Lindehof",
+    "geslacht": "merrie",
+    "geboortejaar": 2023,
+    "stamboek": "BWP",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Heidelberg van het Lindehof",
+     "mv": "Dominator 2000 Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Azalea-van-het-Lindehof",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 8).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "dialou-nc-z-2020": {
+    "naam": "Dialou NC Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "Zangersheide",
+    "kleur": "vos",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "mv": "Bamako de Muze"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Dialou-NC-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 11).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "emericella-dw-z-2020": {
+    "naam": "Emericella DW Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "Zangersheide",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Emerald",
+     "mv": "Mylord Carthago"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Emericella-DW-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Zoekresultaat toont Hippomundo-pagina https://www.hippomundo.com/en/pedigree/performance/1107714-emericella-dw-z (niet geopend, geen gegevens overgenomen). Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 15).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "ulla-de-kalvarie-2020": {
+    "naam": "Ulla de Kalvarie",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Echo van 't Spieveld",
+     "mv": "Arezzo VDL"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Ulla-de-Kalvarie",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Kavelpagina: 'GP quality closely related to Gatoucha van 't Roosakker'. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 18).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "juicy-van-t-ameldonk-z-2023": {
+    "naam": "Juicy van 't Ameldonk Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2023,
+    "stamboek": "Zangersheide",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Jaguar vd Berghoeve",
+     "mv": "Horion de Libersart"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Juicy-van-t-Ameldonk-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 21).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   },
+   "tabamatu-by-goodstar-z-2023": {
+    "naam": "Tabamatu by Goodstar Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2023,
+    "stamboek": "Zangersheide",
+    "kleur": "donker vos",
+    "stamboom": {
+     "v": "Tartufo de Muze",
+     "mv": "Zirocco Blue VDL"
+    },
+    "bronnen": [
+     {
+      "naam": "Auction Mechelen",
+      "url": "https://www.auction-mechelen.com/veiling/Tabamatu-by-Goodstar-Z",
+      "datum": "2026-12-22"
+     }
+    ],
+    "opmerking": "Enkel vader en moedervader bekend (van de veiling); moeder en overige voorouders staan niet als tekst op de kavelpagina, geen UELN/FEI-ID gevonden. Te koop op Auction Mechelen 2026 (online veiling 27 december 2026, kavel 23).",
+    "record_status": "te_controleren",
+    "herkomst": "Collectie Auction Mechelen 2026",
+    "bijgewerkt": "2026-12-22",
+    "verrijken": true
+   }
+  }
+ }
+}
