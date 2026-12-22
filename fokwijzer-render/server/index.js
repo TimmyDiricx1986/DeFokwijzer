@@ -547,6 +547,8 @@ app.get(["/en", "/en/"], (req, res) => res.redirect(302, "/?lang=en"));
 app.get(["/nl", "/nl/"], (req, res) => res.redirect(302, "/?lang=nl"));
 // Jumping Mechelen: fokwijzer.onrender.com/jm (ook /mechelen werkt)
 app.get(["/jm", "/jm/", "/JM", "/mechelen", "/mechelen/"], (req, res) => res.redirect(302, "/jm.html"));
+// Veilingpaarden Auction Mechelen: fokwijzer.onrender.com/veiling
+app.get(["/veiling", "/veiling/", "/auction"], (req, res) => res.redirect(302, "/veiling.html"));
 app.use(express.static(PUB, {
   index: "index.html",
   dotfiles: "deny",
