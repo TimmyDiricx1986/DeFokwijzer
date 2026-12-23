@@ -1,0 +1,86 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-23",
+ "collecties": {
+  "paarden": {
+   "don-julio-de-regor-t40-2020": {
+    "dek": {
+     "station": "Stallions AS 111",
+     "url": "https://as111.be/en/hengsten",
+     "toelichting": "Dekstation volgens de BWP-hengstenpagina; dekgeld en sperma staan daar niet vermeld.",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://www.belgian-warmblood.com/en/stallion/don-julio-de-regor-t40-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-23"
+    }
+   },
+   "nabeau-dh-2019": {
+    "dek": {
+     "station": "De Winter Jeroen",
+     "toelichting": "Dekstation volgens de BWP-hengstenpagina; dekgeld en sperma staan daar niet vermeld.",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://www.belgian-warmblood.com/en/stallion/nabeau-dh-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-23"
+    }
+   },
+   "notting-hill-s-2019": {
+    "dek": {
+     "station": "GWH / Gregory Wathelet",
+     "toelichting": "Dekstation volgens de BWP-hengstenpagina; geen als dekgeld benoemd bedrag, soort sperma of seizoen vermeld.",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/notting-hill-s"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-23"
+    }
+   },
+   "tattoo-h-db-tn-2019": {
+    "dek": {
+     "dekgeld": "€900",
+     "station": "Team Nijhof",
+     "url": "https://team-nijhof.nl/en/?p=34685",
+     "bron": {
+      "naam": "Team Nijhof",
+      "url": "https://team-nijhof.nl/en/?p=34685"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-23"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "dancing-star-z-2023": "niet_gevonden",
+  "tabamatu-by-goodstar-z-2023": "niet_gevonden",
+  "don-julio-de-regor-t40-2020": "gevonden",
+  "vooki-du-temple-2020": "niet_gevonden",
+  "all-star-van-het-klavertje-2019": "niet_gevonden",
+  "apple-juice-v-h-rozendaelhof-2019": "niet_gevonden",
+  "carlyle-hero-2019": "niet_gevonden",
+  "castleberrys-red-dragon-2019": "niet_gevonden",
+  "coolio-2019": "niet_gevonden",
+  "diamond-2019": "niet_gevonden",
+  "nabeau-dh-2019": "gevonden",
+  "notting-hill-s-2019": "gevonden",
+  "red-bull-33-vdh-2019": "niet_gevonden",
+  "tattoo-h-db-tn-2019": "gevonden",
+  "tcicero-van-scherpen-donder-2019": "niet_gevonden",
+  "thor-van-t-swillenhof-2019": "niet_gevonden",
+  "thunderflip-de-muze-2019": "niet_gevonden",
+  "timon-vd-begijnakker-2019": "niet_gevonden",
+  "tjesto-dc-2019": "niet_gevonden",
+  "tomano-tf-2019": "niet_gevonden",
+  "topgun-ns-2019": "niet_gevonden",
+  "toscane-s-cornet-2019": "niet_gevonden",
+  "triomf-van-t-roth-d-22-2019": "niet_gevonden",
+  "true-color-van-t-ruytershof-2019": "niet_gevonden",
+  "true-colors-de-la-liniere-2019": "niet_gevonden"
+ }
+}
