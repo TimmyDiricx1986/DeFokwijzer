@@ -2,8 +2,8 @@
   "evenement": "Jumping Mechelen 2026",
   "locatie": "Nekkerhal, Mechelen",
   "datums": "2026-12-26 tot 2026-12-30",
-  "laatst_gecontroleerd": "2026-12-23",
-  "opmerking": "2026-12-23: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (4 zoekopdrachten tonen enkel editie 2025). jumpingmechelen.be en jumping-mechelen.com/programme/jumping/ konden niet worden gelezen (toestemming voor ophalen niet verleend). Beat Tickets toont 'Vlaanderens Kerstjumping 2026' zonder deelnemers. 2026-12-22: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (4 zoekopdrachten tonen enkel editie 2025). longinestiming.com is een JavaScript-pagina zonder leesbare gegevens; jumpingmechelen.be kon niet worden gelezen (robots.txt onbereikbaar). 2026-12-21: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (zoekresultaten tonen enkel editie 2025). jumpingmechelen.be en longinestiming.com konden opnieuw niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-20: nog geen startlijsten of inschrijvingen gevonden. Volgens de ridsportkalender (via.tt.se, 15-12-2026) verschijnen startlijsten en uitslagen op longinestiming.com. jumpingmechelen.be en longinestiming.com konden niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-19: nog geen startlijsten of inschrijvingen voor de editie van december 2026 gevonden. jumpingmechelen.be kon niet worden gelezen (toestemming voor ophalen niet verleend).",
+  "laatst_gecontroleerd": "2026-12-24",
+  "opmerking": "2026-12-24: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (4 zoekopdrachten tonen enkel editie 2025). equnews.com-artikel bevat enkel de preview van editie 2025 (21-12-2025). longinestiming.com en jumping-mechelen.com/programme/jumping/ konden niet worden gelezen (toestemming voor ophalen niet beantwoord). 2026-12-23: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (4 zoekopdrachten tonen enkel editie 2025). jumpingmechelen.be en jumping-mechelen.com/programme/jumping/ konden niet worden gelezen (toestemming voor ophalen niet verleend). Beat Tickets toont 'Vlaanderens Kerstjumping 2026' zonder deelnemers. 2026-12-22: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (4 zoekopdrachten tonen enkel editie 2025). longinestiming.com is een JavaScript-pagina zonder leesbare gegevens; jumpingmechelen.be kon niet worden gelezen (robots.txt onbereikbaar). 2026-12-21: nog geen startlijsten of inschrijvingen voor de editie 2026 gevonden (zoekresultaten tonen enkel editie 2025). jumpingmechelen.be en longinestiming.com konden opnieuw niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-20: nog geen startlijsten of inschrijvingen gevonden. Volgens de ridsportkalender (via.tt.se, 15-12-2026) verschijnen startlijsten en uitslagen op longinestiming.com. jumpingmechelen.be en longinestiming.com konden niet worden gelezen (toestemming voor ophalen niet verleend). 2026-12-19: nog geen startlijsten of inschrijvingen voor de editie van december 2026 gevonden. jumpingmechelen.be kon niet worden gelezen (toestemming voor ophalen niet verleend).",
   "startlijst_urls": [
     "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen",
     "https://www.jumpingmechelen.be/",
@@ -92,7 +92,10 @@
       "url": "https://www.beat-tickets.be/en/event/jumping-mechelen-3f1103db",
       "datum": "2026-12-23",
       "resultaat": "Vlaanderens Kerstjumping 2026, geen deelnemers"
-    }
+    },
+    "https://equnews.com/article/showjumping-en/horses-and-rider-for-the-csi5w-jumping-mechelen",
+    "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen",
+    "https://www.jumping-mechelen.com/programme/jumping/"
   ],
   "paarden": []
 }
