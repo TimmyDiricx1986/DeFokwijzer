@@ -1,0 +1,120 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-24",
+ "collecties": {
+  "paarden": {
+   "santiago-de-chili-2018": {
+    "dek": {
+     "toelichting": "Dekstation volgens de BWP-stamboekpagina. Dekgeld, sperma en beschikbaarheid niet vermeld.",
+     "station": "Jorissen, Waremme",
+     "bron": {
+      "naam": "BWP",
+      "url": "https://belgian-warmblood.com/en/stallion/santiago-de-chili"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   },
+   "stanny-hr-2018": {
+    "dek": {
+     "toelichting": "Dekstation volgens de BWP-stamboekpagina. Dekgeld, sperma en beschikbaarheid niet vermeld.",
+     "station": "JV-Horses BVBA, Wuustwezel",
+     "bron": {
+      "naam": "BWP",
+      "url": "https://www.belgian-warmblood.com/nl/node/5337"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   },
+   "stavros-van-de-barlebuis-2018": {
+    "dek": {
+     "toelichting": "Dekstation volgens de BWP-stamboekpagina. Dekgeld, sperma en beschikbaarheid niet vermeld.",
+     "station": "Dekstation T. & L. NV en Veho Trading, Moerbeke-Waas",
+     "bron": {
+      "naam": "BWP",
+      "url": "https://belgian-warmblood.com/nl/node/5323"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   },
+   "storm-s-twinkeling-2018": {
+    "dek": {
+     "toelichting": "Dekstation volgens de BWP-stamboekpagina. Dekgeld, sperma en beschikbaarheid niet vermeld.",
+     "station": "CSM Equestrian Sports S.L., Villanueva del Pardillo (Spanje)",
+     "bron": {
+      "naam": "BWP",
+      "url": "https://belgian-warmblood.com/nl/node/5345"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   },
+   "valentino-boy-2018": {
+    "dek": {
+     "station": "De Brabander - Stal De Muze",
+     "toelichting": "Dekstation volgens de BWP-hengstenpagina; dekgeld, soort sperma en seizoen worden daar niet als zodanig vermeld.",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://belgian-warmblood.com/nl/node/5392"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   },
+   "vivace-2018": {
+    "dek": {
+     "station": "Loheky BV",
+     "toelichting": "Dekstation volgens de BWP-hengstenpagina; dekgeld, soort sperma en seizoen worden daar niet als zodanig vermeld.",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://www.belgian-warmblood.com/en/stallion/vivace-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   },
+   "ambrosio-tms-2017": {
+    "dek": {
+     "station": "Tal Milstein Stallions",
+     "toelichting": "Dekstation volgens de BWP-hengstenpagina; dekgeld, soort sperma en seizoen worden daar niet als zodanig vermeld.",
+     "bron": {
+      "naam": "BWP hengstenpagina",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/ambrosio-tms-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-24"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "true-prince-van-t-heike-2019": "niet_gevonden",
+  "try-me-k-van-kattenheye-2019": "niet_gevonden",
+  "tuur-m-2019": "niet_gevonden",
+  "conner-de-la-vie-2018": "niet_gevonden",
+  "el-cid-2018": "niet_gevonden",
+  "neil-2018": "niet_gevonden",
+  "santiago-de-chili-2018": "gevonden",
+  "santos-for-a-star-2018": "niet_gevonden",
+  "son-et-lumiere-obf-2018": "niet_gevonden",
+  "stanny-hr-2018": "gevonden",
+  "stavros-van-de-barlebuis-2018": "gevonden",
+  "storm-s-twinkeling-2018": "gevonden",
+  "sunnyboy-van-de-kempenhoeve-2018": "niet_gevonden",
+  "super-star-van-t-keikelhof-2018": "niet_gevonden",
+  "tijd-vlijts-zorro-2018": "niet_gevonden",
+  "valentino-boy-2018": "gevonden",
+  "vivace-2018": "gevonden",
+  "ambrosio-tms-2017": "gevonden",
+  "d-umbra-de-la-hart-2017": "niet_gevonden",
+  "deluxe-2017": "niet_gevonden",
+  "gin-flip-de-muze-2017": "niet_gevonden",
+  "karan-vd-heffinck-2017": "niet_gevonden",
+  "little-star-d-alam-2017": "niet_gevonden",
+  "orchard-hill-finer-by-far-2017": "niet_gevonden",
+  "rio-vd-withoeve-2017": "niet_gevonden"
+ }
+}
