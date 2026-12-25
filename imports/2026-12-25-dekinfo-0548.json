@@ -1,0 +1,53 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-25",
+ "collecties": {
+  "paarden": {
+   "jack-the-robin-xx-2015": {
+    "dek": {
+     "dekgeld": "€700.00 excl. btw (£625.00); chilled courier en gezondheidspapieren €175.00 (£200.00) extra",
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Vers (gekoeld) sperma via het inseminatiestation van Landgestüt Celle (nieuwsbericht maart 2025). Elite Stallions noemt geen seizoensjaar.",
+     "station": "Landgestüt Celle",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://www.elitestallions.co.uk/stallion/Jack%20The%20Robin%20xx"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-25"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "silvester-van-t-ameldonk-2017": "niet_gevonden",
+  "commander-bond-2016": "niet_gevonden",
+  "gangster-montdesir-2016": "niet_gevonden",
+  "qalisto-28-2016": "niet_gevonden",
+  "quality-gold-van-het-farasohof-2016": "niet_gevonden",
+  "quatre-mai-l-2016": "niet_gevonden",
+  "quito-de-mariposa-2016": "niet_gevonden",
+  "skaergardens-celtic-night-2016": "niet_gevonden",
+  "umami-castri-2016": "niet_gevonden",
+  "wildzang-s-seren-geti-2016": "niet_gevonden",
+  "alaska-2015": "niet_gevonden",
+  "fellini-de-la-leziere-2015": "niet_gevonden",
+  "fides-du-mas-garnier-2015": "niet_gevonden",
+  "fringan-de-vesquerie-2015": "niet_gevonden",
+  "jack-the-robin-xx-2015": "gevonden",
+  "pepper-van-het-oosthof-2015": "niet_gevonden",
+  "phil-v-d-wezelse-heihoeve-2015": "niet_gevonden",
+  "picasso-van-den-bruel-2015": "niet_gevonden",
+  "picco-2015": "niet_gevonden",
+  "tibi-castri-2015": "niet_gevonden",
+  "tipperary-boy-shaday-2015": "niet_gevonden",
+  "tongerenhof-cullinan-2015": "niet_gevonden",
+  "tout-beau-de-la-cure-2015": "niet_gevonden",
+  "tsigan-van-de-nieuwe-heide-2015": "niet_gevonden",
+  "calvino-ii-de-nyze-2014": "niet_gevonden"
+ }
+}
