@@ -20,7 +20,7 @@
     knoppen.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.f === f)); });
     [].forEach.call(document.querySelectorAll(".jp-rij"), function (r) {
       var g = r.dataset.g;
-      r.hidden = f === "ruin" ? false : f === "fok" ? g === "ruin" : g !== f;
+      r.hidden = f !== "fok" && g !== f;
     });
   }
   knoppen.forEach(function (b) { b.addEventListener("click", function () { filter(b.dataset.f); }); });

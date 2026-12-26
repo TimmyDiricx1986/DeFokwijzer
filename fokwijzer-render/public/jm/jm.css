@@ -51,7 +51,7 @@
 .vl-voet{font-size:.8rem;opacity:.7;border-top:1px solid rgba(176,138,90,.35);padding-top:10px}
 @media (min-width:600px){.vl-nav a{font-size:.95rem;padding:8px 6px}}
 /* Proefpagina's (/jm/<proef>): startlijst met tikbare paarden en een venster met de combinaties */
-.jp-filter{position:sticky;top:0;z-index:5;background:var(--bg,#F3F2EE);display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:10px 0;border-bottom:1px solid rgba(176,138,90,.35)}
+.jp-filter{position:sticky;top:0;z-index:5;background:var(--bg,#F3F2EE);display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:10px 0;border-bottom:1px solid rgba(176,138,90,.35)}
 .jp-filter button{min-height:44px;padding:6px 2px;border-radius:999px;border:1.5px solid #13302A;background:#fff;color:#13302A;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer}
 .jp-filter button[aria-pressed="true"]{background:#13302A;color:#F6F1E8;border-color:#B08A5A}
 .jp-lijst{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:6px}
