@@ -1,0 +1,12 @@
+{
+  "frames": "/home/claude/frames-2026-12-26",
+  "scenes": [
+    {"id": "s1", "tekst": "Je merrie erin. Meteen haar beste hengsten."},
+    {"id": "s2", "tekst": "1. Maak een gratis account"},
+    {"id": "s3", "tekst": "2. Typ de naam van je merrie"}
+  ],
+  "eindbeeld": "marketing/2026-12-26/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-26/fokwijzer-reel-2026-12-26.mp4",
+  "deuntje": true
+}
