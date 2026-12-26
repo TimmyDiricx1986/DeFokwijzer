@@ -37,6 +37,19 @@
 .jm-nav{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;overflow:visible}
 .jm-nav a{padding:7px 2px;text-align:center;font-size:.85rem;white-space:nowrap}
 @media (min-width:600px){.jm-nav a{font-size:.95rem;padding:8px 6px}}
+/* Uitslagen (/jm/uitslagen): per dag en per proef openklappen */
+.ju-dagen{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:0 0 4px}
+.ju-dagen button{min-height:44px;padding:6px 2px;border-radius:10px;border:1.5px solid #B08A5A;background:#fff;color:#13302A;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer}
+.ju-dagen button[aria-pressed="true"]{background:#13302A;color:#F6F1E8}
+.ju-proef{border-bottom:1px solid rgba(176,138,90,.45);scroll-margin-top:70px}
+.ju-proef summary{cursor:pointer;padding:12px 0;min-height:44px}
+.ju-proef summary span{display:block;font-size:.88rem;color:#4d5a55}
+.ju-rij{box-sizing:border-box;display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:10px;border:1px solid rgba(176,138,90,.45);background:#fff;color:#13302A;text-decoration:none;line-height:1.3}
+.ju-rij.dof{background:transparent;color:#4d5a55}
+.ju-rij .jp-pijl{white-space:normal;max-width:6.2rem;text-align:right}
+.ju-score{display:block;font-size:.85rem;font-variant-numeric:tabular-nums}
+.ju-rij:focus-visible,.ju-dagen button:focus-visible,.ju-proef summary:focus-visible{outline:3px solid #B08A5A;outline-offset:2px}
+.jp-plaats{display:block;font-size:.85rem;font-weight:700;color:#7A5A30}
 /* Pagina veiling (Auction Mechelen): alle onderdelen onder elkaar, menu springt naar het onderdeel */
 .vl-nav{position:sticky;top:0;z-index:5;background:var(--bg,#F3F2EE);display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:10px 0;margin:0 0 6px;border-bottom:1px solid rgba(176,138,90,.35)}
 .vl-nav a{padding:7px 2px;text-align:center;border-radius:999px;border:1.5px solid #13302A;color:#13302A;text-decoration:none;font-weight:600;font-size:.85rem;white-space:nowrap;background:#fff}
@@ -88,36 +101,24 @@
 .jp-dlg h3{font-family:var(--f-display);font-size:1.08rem;margin:18px 0 0}
 .jp-dlg .jp-rij button{grid-template-columns:1.4rem minmax(0,1fr) auto}
 
-/* Kersttoets: dennentak met kerstballen in de kop en boven de proefpagina's; de proeven per dag met dunne gouden lijnen */
-.jm-kerst{position:relative;background:#13302A;color:#F6F1E8;text-align:center;padding:24px 24px 32px;margin:8px 0 14px;border-bottom:4px solid #A3262A}
-.jm-kerst::after{content:"";position:absolute;inset:9px;border:1px solid rgba(201,160,99,.6);pointer-events:none}
-.jm-kerst::before,.jm.jp::before{content:"";display:block;width:320px;max-width:100%;height:auto;aspect-ratio:320/98;margin:0 auto 14px;background:url(/jm/kerst-tak.svg) no-repeat center/contain}
-.jm.jp::before{width:260px;margin:0 auto 6px}
+/* Kersttoets: slinger bovenaan (ook op de proefpagina's), kop in kerstgroen en de proeven per dag met een kerstbal */
+.jm:not(.vl)::before{content:"";display:block;height:78px;margin:-20px -24px 0;background:url(/jm/kerst-slinger.svg) repeat-x center top;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.jm-kerst{background:#13302A;color:#F6F1E8;border-radius:14px;border-bottom:4px solid #9B2C2C;padding:18px 18px 16px;margin:6px 0 10px}
 .jm-kerst .jm-kicker{color:#D9B36C}
-.jm-kerst h1{color:#F6F1E8;font-weight:500;margin:10px 0 12px}
-.jm-kerst .jm-slogan{margin:0 auto;max-width:34ch;font-weight:400}
-.jm-dagen{display:grid;gap:30px;margin:24px 0 32px}
-.jm-dag h3{margin:0;padding:0 0 12px;font-family:var(--f-display);font-weight:500;font-size:1.55rem;line-height:1.15;color:var(--accent);border-bottom:1px solid #B08A5A;background:url(/jm/kerst-bal-rood.svg) no-repeat right 6px top}
-.jm-dag:nth-child(even) h3{background-image:url(/jm/kerst-bal-goud.svg)}
-.jm-dag h3 small{display:block;font-family:var(--f-body,inherit);font-weight:400;font-size:.95rem;margin-bottom:2px;color:var(--ink,inherit)}
-.jm-dag a{display:grid;grid-template-columns:3.4rem 1fr auto;gap:12px;align-items:center;min-height:44px;padding:14px 4px;border-bottom:1px solid rgba(176,138,90,.4);color:inherit;text-decoration:none}
-.jm-dag time{font-family:var(--f-display);font-size:1.08rem;font-variant-numeric:tabular-nums}
-.jm-dag b{display:block;font-weight:600;line-height:1.3}
-.jm-dag a small{display:block;font-size:.88rem;opacity:.8}
-.jm-dag i{font-style:normal;font-size:1.4rem;line-height:1;color:#B08A5A}
-.jm-dag a:hover,.jm-dag a:focus-visible{background:rgba(201,160,99,.14)}
-.jm-dag a:focus-visible{outline:2px solid #B08A5A;outline-offset:2px}
-@media (min-width:700px){.jm-kerst{padding:30px 40px 40px}.jm-kerst::before{width:400px}.jm-dagen{grid-template-columns:1fr 1fr;gap:36px;align-items:start}}
-/* Uitslagen (/jm/uitslagen): per dag en per proef openklappen */
-.ju-dagen{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin:0 0 4px}
-.ju-dagen button{min-height:44px;padding:6px 2px;border-radius:10px;border:1.5px solid #B08A5A;background:#fff;color:#13302A;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer}
-.ju-dagen button[aria-pressed="true"]{background:#13302A;color:#F6F1E8}
-.ju-proef{border-bottom:1px solid rgba(176,138,90,.45);scroll-margin-top:70px}
-.ju-proef summary{cursor:pointer;padding:12px 0;min-height:44px}
-.ju-proef summary span{display:block;font-size:.88rem;color:#4d5a55}
-.ju-rij{box-sizing:border-box;display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;gap:10px;align-items:center;min-height:56px;padding:8px 12px;border-radius:10px;border:1px solid rgba(176,138,90,.45);background:#fff;color:#13302A;text-decoration:none;line-height:1.3}
-.ju-rij.dof{background:transparent;color:#4d5a55}
-.ju-rij .jp-pijl{white-space:normal;max-width:6.2rem;text-align:right}
-.ju-score{display:block;font-size:.85rem;font-variant-numeric:tabular-nums}
-.ju-rij:focus-visible,.ju-dagen button:focus-visible,.ju-proef summary:focus-visible{outline:3px solid #B08A5A;outline-offset:2px}
-.jp-plaats{display:block;font-size:.85rem;font-weight:700;color:#7A5A30}
+.jm-kerst h1{color:#F6F1E8}
+.jm-kerst .jm-slogan{margin-bottom:0;font-weight:400}
+.jm-dagen{display:grid;gap:14px;margin:16px 0 20px}
+.jm-dag{background:#fff;border:1.5px solid rgba(176,138,90,.55);border-radius:14px;overflow:hidden}
+.jm-dag h3{display:flex;align-items:center;gap:14px;margin:0;padding:14px 16px 12px;font-family:var(--f-display);font-size:1.15rem;line-height:1.2;color:#13302A;background:#F6F1E8}
+.jm-dag small{display:block;font-family:var(--f-body,inherit);font-weight:400;font-size:.88rem;color:#4A5C55}
+.jm-bal{position:relative;flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;font-weight:700;color:#fff;background:#9B2C2C;margin-top:6px}
+.jm-bal::before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:7px;margin-left:-6px;border-radius:2px 2px 0 0;background:#B08A5A}
+.jm-dag.goud .jm-bal{background:#D9B36C;color:#13302A}
+.jm-dag a{display:grid;grid-template-columns:3.2rem 1fr auto;gap:12px;align-items:center;min-height:44px;padding:12px 16px;border-top:1px solid rgba(176,138,90,.35);color:#13302A;text-decoration:none}
+.jm-dag time{font-weight:700;color:#9B2C2C;font-variant-numeric:tabular-nums}
+.jm-dag b{display:block;line-height:1.25}
+.jm-dag i{font-style:normal;font-size:1.5rem;line-height:1;color:#7A5A2E}
+.jm-dag a:hover,.jm-dag a:focus-visible{background:#F6F1E8}
+.jm-dag a:focus-visible{outline:3px solid #9B2C2C;outline-offset:-3px}
+@media (min-width:800px){.jm:not(.vl)::before{margin:-20px -16px 0}}
+@media (min-width:700px){.jm-dagen{grid-template-columns:1fr 1fr;align-items:start}}
