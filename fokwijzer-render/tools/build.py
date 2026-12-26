@@ -206,7 +206,7 @@ def versioned(html):
             return m.group(0)
         v = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
         return f'{m.group(1)}{m.group(2)}?v={v}"'
-    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js|jm/jm\.css|jm/proef\.js|jm/uitslagen\.js))"', sub, html)
+    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js|jm/jm\.css|jm/proef\.js|jm/uitslagen\.js|jm/dagen\.js))"', sub, html)
 
 
 # Taalkeuze: vóór de pagina geladen, zodat Engelse bezoekers geen Nederlandse tekst zien flitsen.
