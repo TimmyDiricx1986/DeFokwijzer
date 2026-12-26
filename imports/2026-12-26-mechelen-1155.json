@@ -1,0 +1,499 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "saladin-s-2018": {
+    "naam": "Saladin 'S'",
+    "geslacht": "hengst",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Ducati van Schuttershof",
+     "m": "T-Usambara",
+     "vv": "Kashmir van Schuttershof",
+     "vm": "Narcotique Schuttershof",
+     "mv": "Cash",
+     "mm": "Naomi XIX",
+     "vvv": "Nabab de Reve",
+     "vvm": "Fines van Kameren",
+     "vmv": "Tenor Manciais",
+     "vmm": "Qerly Chin",
+     "mvv": "Cor de la Bryère",
+     "mvm": "G-Landgräfin",
+     "mmv": "Cento",
+     "mmm": "Camita II"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/879415-saladin-s_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Zangersheide nieuws",
+      "url": "https://www.zangersheide.com/en/news/deja-vu-in-mechelen-with-gilles-thomas-and-saladin-s-now-also-at-the-top-among-7-year-old-stallions",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Zangersheide noemt de moeder 'Cash from the Hens' (fokker Hens-Verhelst); Hippomundo: T-Usambara (v. Cash). Posities van de overgrootouders afgeleid uit de paginavolgorde. Start op Jumping Mechelen 2026 met Gilles Thomas (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056015z55294320": {
+    "naam": "Le Belle Homme Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "Z",
+    "ueln": "056015Z55294320",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Le Blue Diamond van 't Ruytershof",
+     "m": "Cheerleader B&I Z",
+     "vv": "Plot Blue",
+     "vm": "Diamanthina v/h Ruytershof",
+     "mv": "Chellsini Z",
+     "mm": "Erin van T Aertshof",
+     "vvv": "Mr. Blue",
+     "vvm": "Ilotte",
+     "vmv": "Diamant de Semilly",
+     "vmm": "Carthina Z",
+     "mvv": "Chellano Z",
+     "mvm": "Cassira Z",
+     "mmv": "Tamura van 't Heike D'07",
+     "mmm": "Jessy"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1128956-le-belle-homme-z_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Anglo European Studbook",
+      "url": "https://angloeuropeanstudbook.com/database/056015Z55294320",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Stamboom volgens Hippomundo (posities afgeleid uit de paginavolgorde). De AES-pagina geeft in de moederlijn en bij de grootmoeder van vaderszijde andere namen (o.a. Fayence, Acarla). Start op Jumping Mechelen 2026 met Robin Van Thillo (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "naam_varianten": [
+     "Le belle homme Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "energy-guy-z-2020": {
+    "naam": "Energy Guy Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "Z",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Energy van 't Breezerhof Z",
+     "m": "Iron Lady van 't Breezerhof",
+     "vv": "Cantura III",
+     "vm": "Emerald",
+     "mv": "Canturo",
+     "mm": "K-See-See",
+     "vvv": "Diamant de Semilly",
+     "vvm": "Carthina Z",
+     "vmv": "Bentley vd Heffinck",
+     "vmm": "Elite vd Ruitershoeve",
+     "mvv": "Cantus",
+     "mvm": "Fara",
+     "mmv": "Alcatraz",
+     "mmm": "L-Resi"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1107079-energy-guy-z_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de paginavolgorde. Start op Jumping Mechelen 2026 met Guy Janssens (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056002w00325380": {
+    "naam": "Unico van de Helle",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "ueln": "056002W00325380",
+    "stokmaat_cm": 170,
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Untouchable",
+     "m": "Diamanthina van 't Ruytershof",
+     "vv": "Hors La Loi II",
+     "vm": "Promesse",
+     "mv": "Diamant de Semilly",
+     "mm": "Carthina"
+    },
+    "bronnen": [
+     {
+      "naam": "Anglo European Studbook",
+      "url": "https://angloeuropeanstudbook.com/database/056002w00325380-unico-van-de-helle",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "AES-goedgekeurde hengst. Start op Jumping Mechelen 2026 met Sander Everaert (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056015z55758021": {
+    "naam": "Castaar vd Cobbaertshoeve Z",
+    "naam_varianten": [
+     "Castaar van de Cobbaertshoeve Z"
+    ],
+    "geslacht": "hengst",
+    "geboortejaar": 2021,
+    "stamboek": "AES",
+    "ueln": "056015Z55758021",
+    "stamboom": {
+     "v": "Costello T Z",
+     "m": "Grazie",
+     "vv": "Comme Il Faut",
+     "vm": "Rabanna van Costersveld",
+     "mv": "Roadster"
+    },
+    "bronnen": [
+     {
+      "naam": "Anglo European Studbook database",
+      "url": "https://angloeuropeanstudbook.com/database/056015Z55758021",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336503",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Pagina toont de stamboom onregelmatig; moeder van moeder (vermoedelijk Malta) en derde generatie weggelaten. Start op Jumping Mechelen 2026 met Joeline Faut (Klasse 1336503 (equipe) (27-12, 16:25))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "tant-mieux-s-2019": {
+    "naam": "Tant Mieux S",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Udarco van Overis",
+     "m": "Evita"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1061049-tant-mieux-s_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Enkel vader en moeder betrouwbaar uit de pagina af te leiden. Start op Jumping Mechelen 2026 met Jip Grootegoed (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "pay-back-dw-z-2019": {
+    "naam": "Pay Back DW Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Plato de Muze Z",
+     "m": "Haiti DW Z",
+     "vv": "Plot Blue",
+     "vm": "Iphigeneia de Muze",
+     "mv": "Halifax van het Kluizebos",
+     "mm": "Finesse van Paemel",
+     "vvv": "Mr. Blue",
+     "vvm": "Ilotte",
+     "vmv": "Erco van 't Roosakker",
+     "vmm": "Exellentia de Muze",
+     "mvv": "Heartbreaker",
+     "mvm": "MoM's Dalida vd Heffinck",
+     "mmv": "Cicero Z van Paemel",
+     "mmm": "Traviata"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1083511-pay-back-dw-z_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de volgorde van de stamboomtabel, niet gelabeld op de pagina. Start op Jumping Mechelen 2026 met Thomas De Wit (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "dominguez-van-sappenleen-z-2019": {
+    "naam": "Dominguez van Sappenleen Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Dominator 2000 Z",
+     "m": "Valencia van Sappenleen",
+     "vv": "Diamant de Semilly",
+     "vm": "Cephale 2000",
+     "mv": "Numero Uno",
+     "mm": "Olympic Fire",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Cassini I",
+     "vmm": "Nephale",
+     "mvv": "Libero H",
+     "mvm": "Jolanda",
+     "mmv": "Iroko",
+     "mmm": "Carolien"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1053957-dominguez-van-sappenleen-z_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Thibeau Spits (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "den-joss-d-z-2019": {
+    "naam": "Den Joss D Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Dominator 2000 Z",
+     "m": "Joss D",
+     "vv": "Diamant de Semilly",
+     "vm": "Cephale 2000",
+     "mv": "Bubalu VDL",
+     "mm": "Outlaw D",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Cassini I",
+     "vmm": "Nephale",
+     "mvv": "Baloubet du Rouet",
+     "mvm": "Zancara",
+     "mmv": "Lux Z",
+     "mmm": "Kassian"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1048509-den-joss-d-z_/6",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de volgorde van de stamboomtabel, niet gelabeld op de pagina. Start op Jumping Mechelen 2026 met Matthias Hens (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "echo-d-fee-sauveniere-z-2019": {
+    "naam": "Echo d'Fee Sauveniere Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Echo van 't Spieveld",
+     "m": "Baby Fee des Hazalles",
+     "vv": "Heartbreaker",
+     "vm": "Tequila van Spieveld",
+     "mv": "President",
+     "mm": "MoM's Reine-Fee des Hazalles",
+     "vvv": "Nimmerdor",
+     "vvm": "Bacarole",
+     "vmv": "Capital",
+     "vmm": "Quina van Spieveld",
+     "mvv": "Clinton",
+     "mvm": "Gudrun",
+     "mmv": "Alcatraz",
+     "mmm": "Valfee des Hazalles"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1068345-echo-dfee-sauveniere-z/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de volgorde van de stamboomtabel, niet gelabeld op de pagina. Start op Jumping Mechelen 2026 met Jorik Vervoort (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "naam_varianten": [
+     "Echo D Fee Sauveniere Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "thor-l-2019": {
+    "naam": "Thor L",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Prestige van het Kluizebos",
+     "m": "Hadise L",
+     "vv": "Halifax van het Kluizebos",
+     "vm": "MS Franziska",
+     "mv": "Massimo",
+     "mm": "Chenouck L",
+     "vvv": "Heartbreaker",
+     "vvm": "MoM's Dalida vd Heffinck",
+     "vmv": "Corrado I",
+     "vmm": "Urte I",
+     "mvv": "Cassini I",
+     "mvm": "Dona V",
+     "mmv": "Skippy II",
+     "mmm": "Iris"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1060782-thor-l/6",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de volgorde van de stamboomtabel, niet gelabeld op de pagina. Koppeling met de ruiter niet op de pagina bevestigd. Start op Jumping Mechelen 2026 met Louise Lenaerts (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "hamilton-van-sappenleen-z-2019": {
+    "naam": "Hamilton van Sappenleen Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Heartbreaker",
+     "m": "Tika Troubadour Z",
+     "vv": "Nimmerdor",
+     "vm": "Bacarole",
+     "mv": "Troubadour by Wisbecq",
+     "mm": "Miss Butterfly",
+     "vvv": "Farn",
+     "vvm": "Ramonaa",
+     "vmv": "Silvano",
+     "vmm": "Orchidee",
+     "mvv": "Aiglon Rouge",
+     "mvm": "Viola van de Rilro",
+     "mmv": "Massimo",
+     "mmm": "Volumia C"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1054108-hamilton-van-sappenleen-z_/6",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Robin Van Thillo (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "the-lewis-van-het-heidehof-2019": {
+    "naam": "The Lewis van het Heidehof",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Udarco van Overis",
+     "m": "Djindjin",
+     "vv": "Darco",
+     "vm": "Courage",
+     "mv": "Chin Chin",
+     "mm": "Charisma de Sjiem",
+     "vvv": "Lugano van la Roche",
+     "vvm": "Ocoucha",
+     "vmv": "Ramiro Z",
+     "vmm": "Ureina",
+     "mvv": "Constant",
+     "mvm": "Larese",
+     "mmv": "Cassini I",
+     "mmm": "Chahut"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1172620-the-lewis-van-het-heidehof_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Gilles Thomas (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
