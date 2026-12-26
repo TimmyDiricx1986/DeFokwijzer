@@ -1,52 +1,32 @@
 [
  {
-  "naam": "Ryana",
-  "link": "https://kwpn.nl/kwpn-media/database/?paard=P-657696",
+  "naam": "Inschalla",
   "status": "wachtrij",
-  "aangevraagd_op": "2026-12-26T11:39:55.376Z",
+  "aangevraagd_op": "2026-12-26T15:41:14.614Z",
   "gekozen_kandidaat": {
-   "naam": "Ryana",
-   "bron": "https://www.horsetelex.nl/horses/pedigree/2383963/ryana"
+   "naam": "Inschalla",
+   "bron": "https://www.horsetelex.de/horses/pedigree/2056931/inschalla"
   },
   "opnieuw": true,
   "reden": "De gebruiker koos deze kandidaat.",
-  "oorspronkelijke_naam": "Ryana",
-  "vorige_poging": "2026-12-26T15:49:48.350Z",
+  "oorspronkelijke_naam": "Inschalina",
+  "vorige_poging": "2026-12-26T15:56:34.866Z",
   "kandidaten": [
    {
-    "naam": "Ryana",
-    "bron": "https://www.horsetelex.nl/horses/pedigree/2383963/ryana"
+    "naam": "Inschalla",
+    "bron": "https://www.horsetelex.de/horses/pedigree/2056931/inschalla"
    },
    {
-    "naam": "Ryana",
-    "bron": "https://horsetelex.nl/horses/pedigree/2317184/ryana"
+    "naam": "Inschalla C Z",
+    "bron": "https://www.horsetelex.de/horses/pedigree/1702085/inschalla-c-z"
    },
    {
-    "naam": "Ryana",
-    "bron": "https://www.horsetelex.nl/horses/pedigree/2219625/ryana"
-   },
-   {
-    "naam": "Ryanna",
-    "bron": "https://www.horsetelex.nl/horses/pedigree/2346642/ryanna"
+    "naam": "Inschala",
+    "bron": "https://www.horsetelex.de/horses/pedigree/1849576/inschala"
    }
   ],
   "pakket_grootte": 1,
-  "id": "dfb19f561a8a36c496d6",
-  "bewijs": {
-   "op": "2026-12-26T15:45:27.322Z",
-   "toelichting": "",
-   "links": [],
-   "gegevens": {
-    "naam": "Ryana"
-   },
-   "bestanden": [
-    {
-     "id": "bw-dfb19f561a8a36c496d6-0",
-     "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-dfb19f561a8a36c496d6-0?exp=1798302050&n=ceSSRyaIm5pl&sig=SySvW8qhTOtIKOMc8XZIVf-3CRkSKS6JWL5JnsxaF2A"
-    }
-   ]
-  },
-  "sleutel": "dfb19f561a8a36c496d6|2026-12-26T15:49:48.350Z"
+  "id": "d2022aafa5a767d23e7e",
+  "sleutel": "d2022aafa5a767d23e7e|2026-12-26T15:56:34.866Z"
  }
 ]
