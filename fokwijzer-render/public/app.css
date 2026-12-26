@@ -691,6 +691,22 @@ nav.tabs button[aria-selected=true]{font-weight:600}
   #p-info .info-step{padding:16px}
 }
 
+/* Tijdelijke banner Jumping Mechelen (kersttoets), verdwijnt vanzelf na 30 december 2026 */
+.xmas-band{--xb-rood:#9B2C2C;--xb-goud:#D9B36C;--xb-groen:#13302A;--xb-creme:#F6F1E8;display:flex;align-items:center;gap:8px;margin:0 0 12px;background:var(--xb-groen);border-bottom:3px solid var(--xb-rood);border-radius:12px;color:var(--xb-creme);font-size:var(--fs-sm,.875rem)}
+.xmas-band[hidden]{display:none}
+.xmas-band a{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;color:inherit;text-decoration:none;border-radius:12px}
+.xmas-band a:hover .xb-ga{text-decoration:underline}
+.xmas-band a:focus-visible,.xmas-band .xb-x:focus-visible{outline:2px solid var(--xb-goud);outline-offset:2px}
+.xmas-band b{color:var(--xb-goud);font-weight:600;white-space:nowrap}
+.xb-txt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xb-ga{margin-left:auto;font-weight:600;white-space:nowrap}
+.xb-bal{position:relative;flex:0 0 auto;width:14px;height:14px;margin-top:4px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#C75050,var(--xb-rood) 65%)}
+.xb-bal::before{content:"";position:absolute;left:4px;top:-5px;width:6px;height:4px;border-radius:2px 2px 0 0;background:var(--xb-goud)}
+.xb-x{flex:0 0 auto;width:36px;height:36px;margin-right:4px;border:0;border-radius:8px;background:transparent;color:var(--xb-creme);font-size:1.25rem;line-height:1;cursor:pointer}
+.xb-x:hover{background:rgba(246,241,232,.12)}
+@media (max-width:640px){.xb-txt{display:none}.xmas-band a{gap:8px}.xb-x{width:44px;height:44px}}
+@media print{.xmas-band{display:none}}
+
 /* Website */
 .fw-acct{display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:flex-end;font-size:.875rem;line-height:1.3}
 .fw-lnk{font:inherit;font-size:.875rem;background:none;border:0;padding:0;color:var(--accent);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
