@@ -1,0 +1,37 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "alice-de-poteau-z-2018": {
+    "naam": "Alice de Poteau Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "Zangersheide",
+    "fei_id": "108ZS60",
+    "kleur": "vos",
+    "stamboom": {
+     "v": "Aganix du Seigneur",
+     "m": "Donna Casalla de Poteau",
+     "mv": "Casall"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108ZS60/Alice-De-Poteau-Z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Pieter Devos (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
