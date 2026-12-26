@@ -92,9 +92,30 @@
   dlg.addEventListener("close", function () { try { history.replaceState(null, "", location.pathname + location.search); } catch (_) {} });
   if (/^#\d+$/.test(location.hash)) toon(location.hash.slice(1));
 
+  // ---- uitslag erbij zodra die er is (document systeem/jm-uitslag-<datum>, zie uitslagen.js)
+  ["2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29", "2026-12-30"].forEach(function (d) {
+    function lees(id) { return fetch("/api/c/systeem/" + id).then(function (r) { return r.ok ? r.json() : { data: null }; }).then(function (j) { return j.data; }); }
+    function verwerk(x) {
+      ((x && x.proeven) || []).filter(function (p) { return p.pagina === proef; }).forEach(function (p) {
+        var bij = {};
+        p.rijen.forEach(function (r) { if (r.id && /^\d+$/.test(r.pl)) bij[r.id] = r.pl; });
+        [].forEach.call(document.querySelectorAll("button[data-p]"), function (b) {
+          var h = D.p[b.dataset.p], t = b.querySelector(".jp-tekst");
+          if (h && t && bij[h.i]) t.appendChild(el("span", { class: "jp-plaats", text: "Uitslag: " + bij[h.i] + "e plaats" }));
+        });
+        var sl = document.querySelector(".jm-slogan");
+        if (sl) sl.insertAdjacentElement("afterend", el("a", { class: "jm-btn licht", href: "/jm/uitslagen#" + encodeURIComponent(p.code), text: "Bekijk de volledige uitslag" }));
+      });
+    }
+    lees("jm-uitslag-" + d).then(function (x) {
+      verwerk(x);
+      for (var i = 2; x && i <= (x.delen || 1); i++) lees("jm-uitslag-" + d + "-" + i).then(verwerk);
+    }).catch(function () {});
+  });
+
   // Eén bezoek per sessie tellen (zelfde telling als ?bron= in de app).
   try {
     var b = (new URLSearchParams(location.search).get("bron") || "jm-" + proef).toLowerCase().replace(/[^a-z0-9_.\-]/g, "").slice(0, 40), k = "fw-bron-" + b;
-    if (/^[a-z0-9]/.test(b) && !sessionStorage.getItem(k)) { sessionStorage.setItem(k, "1"); fetch("/api/stat", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ t: "bron", v: b }), keepalive: true }).catch(function () {}); }
+    if (/^[a-z0-9]/.test(b) && !sessionStorage.getItem(k)) { sessionStorage.setItem(k, "1"); fetch("/api/stat", { method: "POST", headers: { "content-type": "application/json", "x-fokwijzer": "1" }, body: JSON.stringify({ t: "bron", v: b }), keepalive: true }).catch(function () {}); }
   } catch (_) {}
 })();
