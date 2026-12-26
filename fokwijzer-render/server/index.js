@@ -268,6 +268,21 @@ app.post("/api/mail/stop", auth.need("paardenbeheerder"), (req, res) => { if (ei
 app.post("/api/mail/ronde", auth.need("beheerder"), async (req, res) => res.json(await herinneringen.ronde({ altijd: !!(req.body && req.body.altijd) })));
 // Mails over afgehandelde paardaanvragen meteen versturen (zonder de gewone wachttijd).
 app.post("/api/mail/aanvragen", auth.need("beheerder"), async (req, res) => res.json(await aanvraagmail.ronde({ direct: true })));
+// Bij een niet gevonden paard: de aanvrager per mail vragen welke gegevens hij kan meegeven (knop in de beoordeling).
+const gegevensLimit = rateLimit({ windowMs: 10 * 60e3, limit: 60, standardHeaders: "draft-7", legacyHeaders: false, message: { fout: "Even te veel mails verstuurd. Probeer het straks opnieuw." } });
+const GEGEVENS_CODES = { onbekend: 404, al_gevraagd: 409, niet_ingesteld: 501 };
+app.post("/api/aanvragen/:id/gegevens-vragen", gegevensLimit, auth.need("beheerder"), async (req, res) => {
+  const b = req.body || {};
+  const notitie = typeof b.notitie === "string" ? b.notitie.slice(0, aanvraagmail.MAX_NOTITIE) : "";
+  try {
+    const r = await aanvraagmail.vraagGegevens(req.params.id, req.actor, { notitie, opnieuw: b.opnieuw === true });
+    if (r.ok) broadcast("aanvragen", req.params.id);
+    res.status(r.fout ? GEGEVENS_CODES[r.code] || 400 : 200).json(r);
+  } catch (e) {
+    console.error("[aanvraagmail] gegevens", e.message);
+    res.status(502).json({ fout: "De mail kon niet verstuurd worden. Probeer het later opnieuw." });
+  }
+});
 const linkLimit = rateLimit({ windowMs: 10 * 60e3, limit: 60, standardHeaders: "draft-7", legacyHeaders: false });
 app.get("/mail/ontvangen/:token", linkLimit, (req, res) => { const r = herinneringen.linkPagina(req.params.token); res.status(r.status).type("html").send(r.html); });
 app.post("/mail/ontvangen/:token", linkLimit, (req, res) => { const r = herinneringen.bevestig(req.params.token); res.status(r.status).type("html").send(r.html); });

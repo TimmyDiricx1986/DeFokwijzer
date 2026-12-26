@@ -1,5 +1,5 @@
 "use strict";
-// Mail naar wie een paard aanvroeg, enkel zodra een beheerder de aanvraag goedkeurt
+// Mail naar wie een paard aanvroeg, zodra een beheerder de aanvraag goedkeurt
 // ("goedgekeurd": het paard staat nu op De Fokwijzer). Bij afkeuren gaat er geen mail weg.
 // Een ronde loopt om de paar minuten. Ze wacht WACHT_MIN minuten na het afhandelen, zodat alle paarden
 // uit één pakket (of die kort na elkaar afgehandeld worden) in één mail per gebruiker komen.
@@ -29,7 +29,7 @@ function omhulsel(titel, inhoud) {
 <div style="font-family:Georgia,serif;letter-spacing:2px;color:#13302A;font-weight:700">DE FOKWIJZER</div>
 <div style="font-size:11px;letter-spacing:1px;color:#B08A5A;margin-bottom:16px">EEN WIKIGIDS VOOR EN DOOR PAARDENFOKKERS</div>
 <h1 style="font-family:Georgia,serif;font-size:22px;color:#13302A;margin:0 0 12px">${esc(titel)}</h1>${inhoud}</div>
-<p style="font-size:12px;color:#6B6F66;margin:14px 4px">Je krijgt deze mail omdat je op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a> een paard liet opzoeken. Je krijgt enkel een mail als een paard dat je aanvroeg, toegevoegd is.</p></div></body></html>`;
+<p style="font-size:12px;color:#6B6F66;margin:14px 4px">Je krijgt deze mail omdat je op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a> een paard liet opzoeken. Je krijgt enkel een mail als een paard dat je aanvroeg, toegevoegd is, of als we meer gegevens nodig hebben om het te vinden.</p></div></body></html>`;
 }
 
 // Moment vanaf wanneer afgehandelde aanvragen een mail krijgen (bij de eerste ronde vastgelegd).
@@ -102,6 +102,70 @@ async function stuur(uid, items) {
   return true;
 }
 
+// ---------------------------------------------------------------- meer gegevens vragen
+// Een beheerder kan bij een aanvraag met status "niet_gevonden" met één knop een mail sturen naar de aanvrager:
+// we vonden het paard niet (of vonden er meerdere met die naam) en vragen welke gegevens hij kan meegeven.
+// De aanvraag blijft open; de server legt vast wanneer de mail vertrok (gegevens_gevraagd_op), zodat ze niet
+// per ongeluk twee keer vertrekt. Antwoorden op de mail komen in de mailbox van De Fokwijzer.
+const GEGEVENS_SOORT = "gegevens";
+const ANTWOORD_AAN = process.env.AANVRAAG_MAIL_ANTWOORD === undefined ? "defokwijzer@gmail.com" : process.env.AANVRAAG_MAIL_ANTWOORD.trim();
+const MAX_NOTITIE = 1000;
+
+// Wat een aanvrager kan meegeven, met een voorbeeld. Ook gebruikt in de beheerpagina (via /api).
+const VOORBEELDEN = [
+  ["Geboortejaar", "bv. 2015"],
+  ["Vader en moedersvader", "bv. vader Chacco-Blue, moedersvader Cassini I"],
+  ["Naam van de moeder", "bv. Ulina"],
+  ["Stamboek", "bv. BWP, KWPN, Zangersheide, sBs, Holsteiner, Hannoveraner of SF"],
+  ["UELN (levensnummer, 15 tekens)", "bv. 056002W00123456, staat in het paspoort"],
+  ["FEI-ID, als het paard internationaal liep", "bv. 106AB12"],
+  ["Andere namen", "bv. de sportnaam, de naam met of zonder toevoeging (Z, VDL, PS) of een vroegere naam"],
+  ["Een link naar het paard", "bv. de pagina bij het stamboek, op Hippomundo, Horsetelex of de FEI-site"],
+  ["Een foto of printscreen", "bv. van de afstammingsbladzijde in het paspoort, de stamboom of een verkoopadvertentie"],
+];
+
+function gegevensInhoud(naam, notitie) {
+  const titel = `We hebben meer gegevens nodig voor ${naam}`;
+  const intro = `Je liet het paard ${naam} opzoeken op De Fokwijzer. We hebben goed gezocht, maar vonden het niet, of we vonden meerdere paarden met die naam en weten niet welk je bedoelt.`;
+  const vraag = "Met een of meer van deze gegevens vinden we het juiste paard:";
+  const hoe = "Vraag het paard opnieuw aan op De Fokwijzer en voeg een link of een printscreen toe. Of antwoord gewoon op deze mail met wat je weet; dan zoeken wij verder.";
+  const privacy = "Een chipnummer of gegevens van de eigenaar of fokker hebben we niet nodig. Staan die op een printscreen, dan mag je ze gerust afdekken.";
+  const n = notitie ? String(notitie).trim().slice(0, MAX_NOTITIE) : "";
+  let html = `<p>${esc(intro)}</p>`;
+  if (n) html += `<div style="background:#F6F1E8;border-left:3px solid #B08A5A;padding:10px 14px;margin:14px 0;white-space:pre-line">${esc(n)}</div>`;
+  html += `<p>${esc(vraag)}</p><ul style="padding-left:20px">${VOORBEELDEN.map(([k, v]) => `<li style="margin:5px 0"><b>${esc(k)}</b><br><span style="color:#6B6F66;font-size:13px">${esc(v)}</span></li>`).join("")}</ul>
+<p>${esc(hoe)}</p>
+<p style="margin:22px 0"><a href="${esc(SITE())}" style="background:#13302A;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600;display:inline-block">Opnieuw aanvragen</a></p>
+<p style="font-size:13px;color:#6B6F66">${esc(privacy)}</p>`;
+  let text = `${titel}\n\n${intro}\n\n`;
+  if (n) text += `${n}\n\n`;
+  text += `${vraag}\n${VOORBEELDEN.map(([k, v]) => `- ${k} (${v})`).join("\n")}\n\n${hoe}\nOpnieuw aanvragen: ${SITE()}\n\n${privacy}`;
+  return { titel, html: omhulsel(titel, html), text };
+}
+
+// Geeft { ok, verzonden_op } of { fout, code } (code: onbekend, status, geen_account, al_gevraagd, niet_ingesteld).
+async function vraagGegevens(id, actor, opts = {}) {
+  const d = store.getDoc("aanvragen", String(id || ""));
+  if (!d) return { fout: "Deze aanvraag bestaat niet.", code: "onbekend" };
+  const a = d.data || {};
+  if (a.status !== "niet_gevonden") return { fout: "Dit kan enkel bij een aanvraag die niet gevonden werd.", code: "status" };
+  if (a.aanvrager_id == null) return { fout: "Deze aanvraag is niet gekoppeld aan een account.", code: "geen_account" };
+  const u = auth.userById(Number(a.aanvrager_id));
+  if (!u || !u.email) return { fout: "Het account van de aanvrager heeft geen e-mailadres (meer).", code: "geen_account" };
+  if (a.gegevens_gevraagd_op && !opts.opnieuw) return { fout: "Deze mail werd al verstuurd.", code: "al_gevraagd", verzonden_op: a.gegevens_gevraagd_op };
+  if (!mail.ingesteld()) return { fout: "Mail is niet ingesteld op deze server.", code: "niet_ingesteld" };
+  const naam = a.oorspronkelijke_naam || a.naam || "je paard";
+  const m = gegevensInhoud(naam, opts.notitie);
+  await mail.verstuur({ to: u.email, bcc: BCC || undefined, replyTo: ANTWOORD_AAN || undefined, subject: `De Fokwijzer: ${m.titel}`, html: m.html, text: m.text });
+  const nu = new Date().toISOString();
+  // Opnieuw lezen: tijdens het versturen kan de agent of een andere beheerder de aanvraag gewijzigd hebben.
+  const cur = store.getDoc("aanvragen", d.id);
+  const data = Object.assign({}, (cur && cur.data) || a, { gegevens_gevraagd_op: nu, gegevens_gevraagd_door: actor.userId != null ? actor.userId : null });
+  store.writeDoc("aanvragen", d.id, data, actor);
+  store.writeDoc("maillog", `${a.aanvrager_id}-${crypto.randomBytes(6).toString("hex")}`, { user_id: Number(a.aanvrager_id), email: u.email, soort: GEGEVENS_SOORT, verzonden_op: nu, items: [{ sleutel: sleutel(d.id, GEGEVENS_SOORT), t: GEGEVENS_SOORT, merrie: naam }] }, ACTOR);
+  return { ok: true, verzonden_op: nu };
+}
+
 let bezig = false;
 async function ronde(opts = {}) {
   if (UIT || bezig || !mail.ingesteld()) return { verstuurd: 0, overgeslagen: true };
@@ -120,4 +184,4 @@ function startPlanner() {
   setTimeout(() => ronde().catch(() => {}), 90e3).unref();
 }
 
-module.exports = { ronde, startPlanner, teSturen, inhoud, STATUSSEN };
+module.exports = { ronde, startPlanner, teSturen, inhoud, STATUSSEN, vraagGegevens, gegevensInhoud, VOORBEELDEN, MAX_NOTITIE };

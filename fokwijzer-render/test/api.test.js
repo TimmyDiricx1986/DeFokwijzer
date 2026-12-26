@@ -620,6 +620,44 @@ test("mail naar de aanvrager enkel als een paardaanvraag goedgekeurd is (één m
   assert.equal((await fetch(base + "/api/mail/aanvragen", { method: "POST", headers: Object.assign({}, H, { cookie: ca }) })).status, 403);
 });
 
+test("beheerder vraagt per mail meer gegevens bij een niet gevonden paard", async () => {
+  const mail = require("../server/mail");
+  await auth.createUser("gegevens@test.be", "Gegevens", "Sterk-wachtwoord-654", "gebruiker");
+  const ca = await login("gegevens@test.be", "Sterk-wachtwoord-654");
+  const cb = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  const cbij = await login("bij@test.be", "Sterk-wachtwoord-456");
+  const r = await fetch(base + "/api/aanvraag", { method: "POST", headers: Object.assign({}, H, { cookie: ca }), body: JSON.stringify({ paarden: [{ naam: "Onvindbaar" }] }) });
+  const id = (await r.json()).ids[0];
+  const url = base + "/api/aanvragen/" + id + "/gegevens-vragen";
+  const post = (c, b) => fetch(url, { method: "POST", headers: Object.assign({}, H, { cookie: c }), body: JSON.stringify(b || {}) });
+  const get = async () => (await (await fetch(base + "/api/c/aanvragen/" + id, { headers: { cookie: cb } })).json()).data;
+  assert.equal((await post(cb)).status, 400, "nog niet als niet gevonden gemarkeerd");
+  assert.equal((await put("/api/c/aanvragen/" + id, Object.assign({}, await get(), { status: "niet_gevonden", agent_notitie: "Meerdere paarden" }), cb)).status, 200);
+  assert.equal((await post(ca)).status, 403, "de aanvrager zelf mag dit niet");
+  assert.equal((await post(cbij)).status, 403, "een paarden-beheerder ook niet");
+  assert.equal((await fetch(base + "/api/aanvragen/bestaatniet/gegevens-vragen", { method: "POST", headers: Object.assign({}, H, { cookie: cb }), body: "{}" })).status, 404);
+  const n0 = mail.verzonden.length;
+  const ok = await post(cb, { notitie: "Er zijn drie merries met deze naam. <b>Welk jaar?</b>" });
+  assert.equal(ok.status, 200);
+  assert.equal(mail.verzonden.length, n0 + 1);
+  const m = mail.verzonden[mail.verzonden.length - 1];
+  assert.equal(m.to, "gegevens@test.be");
+  assert.equal(m.replyTo, "defokwijzer@gmail.com");
+  assert.match(m.subject, /meer gegevens nodig voor Onvindbaar/);
+  assert.match(m.text, /Geboortejaar/);
+  assert.match(m.text, /Vader en moedersvader/);
+  assert.match(m.text, /UELN/);
+  assert.match(m.text, /Er zijn drie merries met deze naam/);
+  assert.ok(m.html.includes("&lt;b&gt;Welk jaar?&lt;/b&gt;"), "boodschap van de beheerder wordt ge-escaped");
+  assert.doesNotMatch(m.text + m.html, /\u2014/, "geen em-dashes");
+  const na = await get();
+  assert.equal(na.status, "niet_gevonden", "de aanvraag blijft open");
+  assert.equal(typeof na.gegevens_gevraagd_op, "string");
+  assert.equal((await post(cb)).status, 409, "niet per ongeluk twee keer");
+  assert.equal((await post(cb, { opnieuw: true })).status, 200, "bewust opnieuw mag");
+  assert.equal(mail.verzonden.length, n0 + 2);
+});
+
 test("beheer-dashboard (/beheer) enkel voor beheerders", async () => {
   // Zonder account: geen pagina, geen script, geen cijfers.
   const anon = await fetch(base + "/beheer");
