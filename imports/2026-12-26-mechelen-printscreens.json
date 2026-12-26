@@ -1,0 +1,901 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "steel-hearts-2016": {
+    "naam": "Steel Hearts",
+    "geslacht": "hengst",
+    "geboortejaar": 2016,
+    "stamboek": "HANN",
+    "ueln": "276431312305116",
+    "fei_id": "107XV17",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 155,
+    "stamboom": {
+     "v": "Clinton's Heart",
+     "m": "Stella",
+     "vv": "Clinton",
+     "vm": "Wanja",
+     "mv": "Stolzenberg",
+     "mm": "Gianna",
+     "vvv": "Corrado I",
+     "vvm": "Urte",
+     "vmv": "Heartbreaker",
+     "vmm": "Katja",
+     "mvv": "Stakkato",
+     "mvm": "Sancerre",
+     "mmv": "Graf Top I",
+     "mmm": "Casaretta"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Steel%20Hearts",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "iwatch-van-t-ameldonk-z-2016": {
+    "naam": "Iwatch van T'ameldonk Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55583816",
+    "fei_id": "107CK49",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 150,
+    "stamboom": {
+     "v": "I'm Special de Muze",
+     "m": "Virginia van't Ameldonck",
+     "vv": "Emerald van 't Ruytershof",
+     "vm": "Exquis Walnut de Muze",
+     "mv": "Orlando",
+     "mm": "Rendez Vous",
+     "vvv": "Diamant de Semilly",
+     "vvm": "Carthina Z",
+     "vmv": "Nabab de Reve",
+     "vmm": "Qerly Chin",
+     "mvv": "Heartbreaker",
+     "mvm": "Nefista vd Ruitershoeve",
+     "mmv": "Clinton",
+     "mmm": "Dolce"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Iwatch%20van%20T'ameldonk%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "sisley-van-de-hazenhoek-2018": {
+    "naam": "Sisley van de Hazenhoek",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "ueln": "056002W00320651",
+    "fei_id": "108LJ58",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Malito de Reve",
+     "m": "Oilily van de Hazenhoek",
+     "vv": "Cumano",
+     "vm": "Dira Courcelle",
+     "mv": "Echo van 't Spieveld",
+     "mm": "Lancome",
+     "vvv": "Cassini I",
+     "vvm": "Chanell II",
+     "vmv": "Muguet du Manoir",
+     "vmm": "Valse de la Croix",
+     "mvv": "Heartbreaker",
+     "mvm": "Tequila van Spieveld",
+     "mmv": "Eldorado van de Zeshoek TN",
+     "mmm": "Havanna van de Doornhaag"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Sisley%20van%20de%20Hazenhoek",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "amelia-van-t-heike-z-2019": {
+    "naam": "Amelia van 't Heike Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55428719",
+    "fei_id": "108YD74",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 120,
+    "stamboom": {
+     "v": "Aktion Pur Z",
+     "m": "Esmeralda van't Heike",
+     "vv": "Ars Vivendi",
+     "vm": "Parodie",
+     "mv": "Nabab de Reve",
+     "mm": "Quanina van 't Heike",
+     "vvv": "Acord II",
+     "vvm": "Zerzie",
+     "vmv": "Pilot",
+     "vmm": "Galathe",
+     "mvv": "Quidam de Revel",
+     "mvm": "Melodie en Fa",
+     "mmv": "Lys de Darmen",
+     "mmm": "Golympia"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Amelia%20van%20't%20Heike%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "light-fly-2018": {
+    "naam": "Light Fly",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "HANN",
+    "ueln": "276431310370418",
+    "fei_id": "109HG07",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Light on OLD",
+     "m": "Shaprise",
+     "vv": "Lordanos",
+     "vm": "Love Girl",
+     "mv": "Sir Shutterfly",
+     "mm": "Caprice 216",
+     "vvv": "Landos I",
+     "vvm": "W-Ashley",
+     "vmv": "Landadel",
+     "vmm": "Farina",
+     "mvv": "Silvio I",
+     "mvm": "Famm",
+     "mmv": "Capitol II",
+     "mmm": "Grandessa"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Light%20Fly",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "carla-2015": {
+    "naam": "Carla",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "AES",
+    "ueln": "826002150875548",
+    "fei_id": "108WS93",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Casalito",
+     "m": "Casa",
+     "vv": "Casall",
+     "vm": "Lalique II",
+     "mv": "Caretino",
+     "mm": "Januar",
+     "vvv": "Caretino",
+     "vvm": "Kira XVII",
+     "vmv": "Landgraf I",
+     "vmm": "Dimona",
+     "mvv": "Caletto II",
+     "mvm": "Isidor",
+     "mmv": "Corofino I",
+     "mmm": "Dezember"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Carla",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "queen-v-d-hunters-2016": {
+    "naam": "Queen v/d Hunters",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "ueln": "056002W00313998",
+    "fei_id": "108WQ75",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Excellent van de Zuuthoeve",
+     "m": "Jersey vd Hunters",
+     "vv": "Tangelo van de Zuuthoeve",
+     "vm": "Gloria van Zuuthoeve",
+     "mv": "Scendix",
+     "mm": "Endless",
+     "vvv": "Narcos II",
+     "vvm": "Olympia van de Krekebeke",
+     "vmv": "Thunder van de Zuuthoeve",
+     "vmm": "Glorieuze",
+     "mvv": "Stakkato",
+     "mvm": "Dixie",
+     "mmv": "Canadian River",
+     "mmm": "Hunter's Chapline Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Queen%20v%2Fd%20Hunters",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "heart-of-nabab-2012": {
+    "naam": "Heart of Nabab",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "KWPN",
+    "ueln": "528003201209526",
+    "fei_id": "107EH54",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Nabab de Reve",
+     "m": "Wish",
+     "vv": "Quidam de Revel",
+     "vm": "Melodie en Fa",
+     "mv": "Heartbreaker",
+     "mm": "Bastaard",
+     "vvv": "Jalisco B",
+     "vvm": "Dirka",
+     "vmv": "Artichaut",
+     "vmm": "Caravelle",
+     "mvv": "Nimmerdor",
+     "mvm": "Bacarole",
+     "mmm": "Flicona"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Heart%20of%20Nabab",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026. mmv op Horsetelex enkel 'W' (KWPN 1980), niet overgenomen",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "sapphire-van-stal-petit-breck-2018": {
+    "naam": "Sapphire van Stal Petit Breck",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "ueln": "056002W00321329",
+    "fei_id": "108KS74",
+    "kleur": "zwart",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "m": "Otile of Colors O",
+     "vv": "Diamant de Semilly",
+     "vm": "Ukase ter Putte",
+     "mv": "Eros Platiere",
+     "mm": "Futile Ardente",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Darco",
+     "vmm": "Quinette ter Putte",
+     "mvv": "Papillon Rouge",
+     "mvm": "Sophia Platiere",
+     "mmv": "Lou Piguet xx",
+     "mmm": "Utile Ardente"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Sapphire%20van%20Stal%20Petit%20Breck",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "koriana-lvp-z-2018": {
+    "naam": "Koriana LVP Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55513718",
+    "fei_id": "109FW54",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Kannan",
+     "m": "Boriana du Maillet Z",
+     "vv": "Voltaire",
+     "vm": "Cemeta",
+     "mv": "Bamako de Muze",
+     "mm": "Uriana van Klapscheut",
+     "vvv": "Furioso II",
+     "vvm": "Gogo Moeve",
+     "vmv": "Nimmerdor",
+     "vmm": "Wozieta",
+     "mvv": "Darco",
+     "mvm": "Fragance de Chalus",
+     "mmv": "Heartbreaker",
+     "mmm": "Elandra"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Koriana%20LVP%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "sapphire-2018": {
+    "naam": "Sapphire",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "ueln": "056002W00319342",
+    "fei_id": "108YF05",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Favorit ASK",
+     "m": "Lady Kolibri",
+     "vv": "Diamant de Semilly",
+     "vm": "Ukase ter Putte",
+     "mv": "King Kolibri",
+     "mm": "Emilion's Girl",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Darco",
+     "vmm": "Quinette ter Putte",
+     "mvv": "Kolibri",
+     "mvm": "Fixdesign Athletica",
+     "mmv": "Emilion",
+     "mmm": "Askara"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Sapphire",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026. Longines noemt de vader Favorit ter Putte en de moedersvader Emilion",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "silver-van-t-keikelhof-2018": {
+    "naam": "Silver van 't Keikelhof",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "ueln": "056002W00320952",
+    "fei_id": "108LK53",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "m": "Olympia van 't Keikelhof",
+     "vv": "Clinton",
+     "vm": "Rabanna van Costersveld",
+     "mv": "For Pleasure",
+     "mm": "Adeline",
+     "vvv": "Corrado I",
+     "vvm": "Urte",
+     "vmv": "Heartbreaker",
+     "vmm": "Holivea van Costersveld",
+     "mvv": "Furioso II",
+     "mvm": "Gigantin",
+     "mmv": "Power Light",
+     "mmm": "Quirinal"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Silver%20van%20't%20Keikelhof",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "saphira-st-ghyvan-2018": {
+    "naam": "Saphira St'Ghyvan",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "ueln": "056002W00321353",
+    "fei_id": "109JW41",
+    "kleur": "vos",
+    "stokmaat_cm": 180,
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Asca Z",
+     "m": "Oceans Diamond",
+     "vv": "Askari",
+     "vm": "Krokusbluete",
+     "mv": "Kannan",
+     "mm": "Quasina III St'Gyvan Z",
+     "vvv": "Acord II",
+     "vvm": "Elypse I",
+     "vmv": "Carthago",
+     "vmm": "Weisse Rose",
+     "mvv": "Voltaire",
+     "mvm": "Cemeta",
+     "mmv": "Quidam de Revel",
+     "mmm": "Rassina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Saphira%20St'Ghyvan",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "nadja-a-van-de-nachtegaele-2013": {
+    "naam": "Nadja A van de Nachtegaele",
+    "geslacht": "merrie",
+    "geboortejaar": 2013,
+    "stamboek": "BWP",
+    "ueln": "056002W00304571",
+    "fei_id": "106ZG99",
+    "kleur": "donkerbruin",
+    "stokmaat_cm": 169,
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Action-Breaker",
+     "m": "Radjanin Vlasbloemhoeve",
+     "vv": "Heartbreaker",
+     "vm": "Jarme van't Steentje",
+     "mv": "Camus",
+     "mm": "Korina Adina d'Ofen",
+     "vvv": "Nimmerdor",
+     "vvm": "Bacarole",
+     "vmv": "Lys de Darmen",
+     "vmm": "Freja",
+     "mvv": "Calypso I",
+     "mvm": "Toxy",
+     "mmv": "Ofen",
+     "mmm": "Adina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Nadja%20A%20van%20de%20Nachtegaele",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "lola-jay-es-2016": {
+    "naam": "Lola-Jay ES",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "KWPN",
+    "ueln": "528003201603217",
+    "fei_id": "108KT82",
+    "kleur": "schimmel",
+    "stokmaat_cm": 170,
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Glen",
+     "m": "O-Jay",
+     "vv": "Zirocco Blue VDL",
+     "vm": "Uthalina-M",
+     "mv": "Jumbo-Jet",
+     "mm": "Karville",
+     "vvv": "Mr. Blue",
+     "vvm": "Licorne des Forets",
+     "vmv": "Julio Mariner xx",
+     "vmm": "Nathalina M",
+     "mvv": "Concorde",
+     "mvm": "Delkate",
+     "mmv": "Casimir",
+     "mmm": "Anita"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Lola-Jay%20ES",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026. Longines noemt de vader Golden Dream",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "delicious-diana-z-2018": {
+    "naam": "Delicious Diana Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55252318",
+    "fei_id": "108WW81",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Iliana",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Cardento",
+     "mm": "Destiny",
+     "vvv": "Grand Veneur",
+     "vvm": "Venue du Tot",
+     "vmv": "Elf III",
+     "vmm": "Miss des Cresles",
+     "mvv": "Capitol I",
+     "mvm": "B-Estelle",
+     "mmv": "Gentleman",
+     "mmm": "Kiovili D"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Delicious%20Diana%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "chyva-kmh-z-2015": {
+    "naam": "Chyva KMH Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55834515",
+    "fei_id": "108XY17",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Cavalo Z",
+     "m": "Rijola",
+     "vv": "Carthago",
+     "vm": "Leva",
+     "mv": "Animo",
+     "mm": "Moonlight",
+     "vvv": "Capitol I",
+     "vvm": "Perra",
+     "vmv": "Levisto Z",
+     "vmm": "Kurta",
+     "mvv": "Alme",
+     "mvm": "Irene",
+     "mmv": "Damiro",
+     "mmm": "Flaumweich"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Chyva%20KMH%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "quarco-b-2016": {
+    "naam": "Quarco B",
+    "geslacht": "hengst",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "ueln": "056002W00314755",
+    "fei_id": "107GR88",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Udarco van Overis",
+     "m": "Used To Be B",
+     "vv": "Darco",
+     "vm": "Courage",
+     "mv": "Landaris",
+     "mm": "Jenousca",
+     "vvv": "Lugano van la Roche",
+     "vvm": "Ocoucha",
+     "vmv": "Ramiro Z",
+     "vmm": "Ureina",
+     "mvv": "Landgraf I",
+     "mvm": "Utah I",
+     "mmv": "Lys de Darmen",
+     "mmm": "Enousca"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Quarco%20B",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "calua-vd-withoeve-z-2018": {
+    "naam": "Calua vd Withoeve Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55428718",
+    "fei_id": "109HB80",
+    "kleur": "donkervos",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Copycat Z",
+     "m": "Diva vd Withoeve Z",
+     "vv": "Comilfo Plus Z",
+     "vm": "Carry Z",
+     "mv": "Sea Coast Don't Touch Tiji Hero",
+     "mm": "Chellana I Z",
+     "vvv": "Comme il Faut",
+     "vvm": "Baronesse",
+     "vmv": "Caretano Z",
+     "vmm": "Cherry Z",
+     "mvv": "Diamant de Semilly",
+     "mvm": "China Touch Hero",
+     "mmv": "Chellano Z",
+     "mmm": "Repelsteeltje"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Calua%20vd%20Withoeve%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "extraction-van-de-kattevennen-z-2017": {
+    "naam": "Extraction van de Kattevennen Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55315717",
+    "fei_id": "107YZ63",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Extra",
+     "m": "Burberry du Chateau Hollogne",
+     "vv": "Berlin",
+     "vm": "Wucinda",
+     "mv": "Canturo",
+     "mm": "Amber",
+     "vvv": "Cassini I",
+     "vvm": "Estia",
+     "vmv": "Heartbreaker",
+     "vmm": "Pucinda",
+     "mvv": "Cantus",
+     "mvm": "Fara",
+     "mmv": "Nonstop",
+     "mmm": "Famosa Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Extraction%20van%20de%20Kattevennen%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026. Geslacht te bevestigen: hengst volgens FEI, Equipe en Longines; ruin volgens Horsetelex",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "cumana-z-2018": {
+    "naam": "Cumana Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55634218",
+    "fei_id": "108YK70",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Cumano",
+     "m": "Gitta van de Wezelseheihoeve",
+     "vv": "Cassini I",
+     "vm": "Chanell II",
+     "mv": "Heartbreaker",
+     "mm": "Angela vd Wezelse Heihoeve",
+     "vvv": "Capitol I",
+     "vvm": "Wisma",
+     "vmv": "Landgraf I",
+     "vmm": "Weisse Dame",
+     "mvv": "Nimmerdor",
+     "mvm": "Bacarole",
+     "mmv": "Darco",
+     "mmm": "Showtime van de Wezelse Heihoeve"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Cumana%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "mabelle-2012": {
+    "naam": "Mabelle",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "BWP",
+    "fei_id": "109XY01",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "m": "Usschi W",
+     "vv": "Diamant de Semilly",
+     "vm": "Carthina Z",
+     "mv": "Quorum de Laubry",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Carthago",
+     "vmm": "Tanagra 'S' van het Darohof"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/109XY01",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026. Niet op Horsetelex gevonden; niet verwarren met Mabel de Kwakenbeek (105MR53)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "marble-arch-2013": {
+    "naam": "Marble Arch",
+    "geslacht": "merrie",
+    "geboortejaar": 2013,
+    "stamboek": "DWB",
+    "ueln": "208333201304902",
+    "fei_id": "106RL73",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Zirocco Blue VDL",
+     "m": "Carola",
+     "vv": "Mr. Blue",
+     "vm": "Licorne des Forets",
+     "mv": "Coronado I",
+     "mm": "Capriole",
+     "vvv": "Couperus",
+     "vvm": "Acarla",
+     "vmv": "Voltaire",
+     "vmm": "Gekas des Forets",
+     "mvv": "Corrado I",
+     "mvm": "Zaala",
+     "mmv": "Cannon Row xx",
+     "mmm": "Bitten"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Marble%20Arch",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}

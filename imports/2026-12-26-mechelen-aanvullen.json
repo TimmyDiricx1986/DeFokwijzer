@@ -1,0 +1,148 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "udarco-van-overis": {
+    "geboortejaar": 1997,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Darco",
+     "m": "Courage",
+     "vv": "Lugano van la Roche",
+     "vm": "Ocoucha",
+     "mv": "Ramiro Z",
+     "mm": "Ureina"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Udarco%20van%20Overis",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "landaris": {
+    "geboortejaar": 1989,
+    "stamboek": "HOLST",
+    "stamboom": {
+     "v": "Landgraf I",
+     "m": "Utah I"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Landaris",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "eros-platiere": {
+    "geboortejaar": 1992,
+    "stamboek": "SF",
+    "stamboom": {
+     "v": "Papillon Rouge",
+     "m": "Sophia Platiere"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Eros%20Platiere",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "scendix": {
+    "stamboek": "HANN",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Scendix",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "stolzenberg-1999": {
+    "stamboek": "HANN",
+    "stamboom": {
+     "v": "Stakkato"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Stolzenberg",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "boriana-du-maillet-z": {
+    "geboortejaar": 2013,
+    "stamboek": "ZANG",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Boriana%20du%20Maillet%20Z",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "uriana-van-klapscheut": {
+    "geboortejaar": 1997,
+    "stamboek": "BWP",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Uriana%20van%20Klapscheut",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "olympia-van-t-keikelhof": {
+    "geboortejaar": 2014,
+    "stamboek": "BWP",
+    "stamboom": {
+     "m": "Adeline",
+     "vv": "Furioso II",
+     "vm": "Gigantin",
+     "mv": "Power Light",
+     "mm": "Quirinal"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Olympia%20van%20't%20Keikelhof",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "destiny": {
+    "geboortejaar": 2008,
+    "stamboek": "KWPN",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Destiny",
+      "datum": "2026-12-26"
+     }
+    ]
+   },
+   "ecuador-dw-z-2015": {
+    "stamboom": {
+     "mv": "Quasimodo vd Molendreef"
+    },
+    "bronnen": [
+     {
+      "naam": "Equipe",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ]
+   }
+  }
+ }
+}
