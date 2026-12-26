@@ -1,0 +1,53 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-26",
+  "collecties": {
+    "aanvragen": {
+      "dfb19f561a8a36c496d6": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-26T15:47:30+00:00",
+        "verwerkt_voor": "dfb19f561a8a36c496d6|2026-12-26T15:45:27.322Z",
+        "agent_notitie": "Het bewijs van beheer kon niet gebruikt worden: het bewijsbestand was niet beschikbaar (de agent kreeg geen toegang tot de downloadlink van de website, HTTP 403 via het netwerk van de agent) en bewijs.gegevens bevat enkel de naam Ryana, zonder toelichting of links. De link van de gebruiker (KWPN-database, P-657696) was niet leesbaar voor de agent, en de Horsetelex-pagina's van de kandidaten evenmin. Er bestaan meerdere merries met de naam Ryana, dus de agent kiest niet zelf. Tip: vul in het bewijs geboortejaar, vader en moedersvader in (bewijs.gegevens), dan kan het paard gericht gezocht worden.",
+        "kandidaten": [
+          {
+            "naam": "Ryana",
+            "bron": "https://www.horsetelex.nl/horses/pedigree/2383963/ryana"
+          },
+          {
+            "naam": "Ryana",
+            "bron": "https://horsetelex.nl/horses/pedigree/2317184/ryana"
+          },
+          {
+            "naam": "Ryana",
+            "bron": "https://www.horsetelex.nl/horses/pedigree/2219625/ryana"
+          },
+          {
+            "naam": "Ryanna",
+            "bron": "https://www.horsetelex.nl/horses/pedigree/2346642/ryanna"
+          }
+        ]
+      },
+      "d2022aafa5a767d23e7e": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-26T15:47:30+00:00",
+        "verwerkt_voor": "d2022aafa5a767d23e7e|2026-12-26T15:41:14.614Z",
+        "agent_notitie": "Geen paard met de naam Inschalina gevonden via zoekmachines; de Horsetelex-zoekpagina en -stamboompagina's waren niet leesbaar voor de agent. Er zijn wel paarden met een gelijkaardige naam (Inschalla, Inschalla C Z, Inschala), maar zonder gegevens kan niet bepaald worden of een ervan bedoeld is. Geef bij een nieuwe aanvraag graag geboortejaar, vader of moedersvader, of een link mee.",
+        "kandidaten": [
+          {
+            "naam": "Inschalla",
+            "bron": "https://www.horsetelex.de/horses/pedigree/2056931/inschalla"
+          },
+          {
+            "naam": "Inschalla C Z",
+            "bron": "https://www.horsetelex.de/horses/pedigree/1702085/inschalla-c-z"
+          },
+          {
+            "naam": "Inschala",
+            "bron": "https://www.horsetelex.de/horses/pedigree/1849576/inschala"
+          }
+        ]
+      }
+    }
+  }
+}
