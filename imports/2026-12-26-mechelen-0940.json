@@ -1,0 +1,695 @@
+{
+  "formaat": "fokwijzer-export",
+  "datum": "2026-12-26",
+  "collecties": {
+    "paarden": {
+      "blaire-ter-doorn": {
+        "naam": "Blaire Ter Doorn",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Don't Touch",
+          "m": "Hero For Fun ter Doorn",
+          "mv": "For Pleasure"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bamboleo-jc": {
+        "naam": "Bamboleo JC",
+        "geslacht": "hengst",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Ermitage Kalone"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Moeder en moedervader weggelaten: de lijst geeft \"Pannatella C Glasbow / Van t Merelsnest\", de scheiding tussen beide namen lijkt fout. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bijou-van-de-hemel-2024": {
+        "naam": "Bijou van de Hemel",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Tangelo van de Zuuthoeve",
+          "vv": "Narcos II",
+          "vm": "Olympia van de Krekebeke",
+          "m": "Nequistra van de Hemel",
+          "mv": "Equistro van de Mispelaere",
+          "mm": "Esprit van de Hemel",
+          "mmv": "Toulon"
+        },
+        "bronnen": [
+          {
+            "naam": "BWP catalogus Fokkerijdag Evergem 2024",
+            "url": "https://www.belgian-warmblood.com/sites/default/files/2024-08/Evergem_cataloog_2024_0.pdf",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Catalogus noemt de posities niet; toewijzing afgeleid uit de volgorde. Geboortedatum volgens catalogus 05-05-2024. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "geboortejaar": 2024,
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "maharajah-pommex": {
+        "naam": "Maharajah Pommex",
+        "geslacht": "hengst",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Mylord carthago",
+          "m": "Erenice Horta",
+          "mv": "Diamant de Semilly"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bijou-van-het-steentje": {
+        "naam": "Bijou Van het Steentje",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Emerald van't Ruytershof",
+          "m": "Olivia Van het Steentje",
+          "mv": "Chacco Blue"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "belle-fleur-vh-molenhof": {
+        "naam": "Belle Fleur vh Molenhof",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Kasanova de la Pomme",
+          "m": "Ariel Z",
+          "mv": "Air King"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bliss-ter-doorn": {
+        "naam": "Bliss Ter Doorn",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Demonic Z",
+          "m": "For Fun ter Doorn",
+          "mv": "For Pleasure"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "lancelot-vd-molendreef": {
+        "naam": "Lancelot vd Molendreef",
+        "geslacht": "hengst",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Lanzarote de Muze",
+          "m": "Another Way vd Molendreef",
+          "mv": "Amadeo van 't Vossenhof"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "didalou-2024": {
+        "naam": "Didalou",
+        "geslacht": "merrie",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Darry Lou Z",
+          "m": "Emerine Z",
+          "mv": "Emerald v't Ruytershof"
+        },
+        "bronnen": [
+          {
+            "naam": "Zangersheide nieuws",
+            "url": "https://www.zangersheide.com/en/news/didalou-z-and-dr-julius-erving-h-m-z-are-the-winners-of-day-1",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Zangersheide vermeldt Didalou Z (vosmerrie, veulen 2024, Darry Lou uit de lijn van Emerine Z). Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "geboortejaar": 2024,
+        "naam_varianten": [
+          "Didalou Z"
+        ],
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "comme-celle-la": {
+        "naam": "Comme Celle-là",
+        "geslacht": "merrie",
+        "stamboek": "DVO Z",
+        "stamboom": {
+          "v": "Comilfo plus Z",
+          "m": "Doncella Eh Z",
+          "mv": "Don VHP Z"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bastille-van-de-calaigne-2024": {
+        "naam": "Bastille van de Calaigne",
+        "geslacht": "hengst",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Burberry DK Z",
+          "vv": "By Ceira d'Ick",
+          "vm": "Teekitiezzy de Muze",
+          "m": "Una van de Leco",
+          "mv": "Corydon van T&L",
+          "mm": "Rilana van de Denneboeve",
+          "mmv": "Toulon"
+        },
+        "bronnen": [
+          {
+            "naam": "BWP catalogus Fokkerijdag Evergem 2024",
+            "url": "https://www.belgian-warmblood.com/sites/default/files/2024-08/Evergem_cataloog_2024_0.pdf",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Catalogus noemt de posities niet; toewijzing afgeleid uit de volgorde. Geboortedatum 11-04-2024. Catalogus schrijft 'Una van de Leco Stables' en 'Corydon van T&L'. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "geboortejaar": 2024,
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "di-rani-d-uidekrij": {
+        "naam": "Di-Rani d'Uidekrij",
+        "geslacht": "merrie",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Devil 2000 Z",
+          "m": "Illis",
+          "mv": "Radco d'Houtveld"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bora-vd-bisschop": {
+        "naam": "Bora Vd Bisschop",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Diamant Semilly",
+          "m": "Olleke Bolleke JW vd Moerhoeve",
+          "mv": "Kannan"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "bella-donna-vd-polderblues": {
+        "naam": "Bella Donna vd Polderblues",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Chacco Blue",
+          "m": "Kheerany Hero Z",
+          "mv": "Kheros van't Hoogeinde"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "babette-van-de-kloosterbos": {
+        "naam": "Babette Van De Kloosterbos",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Corlou PS B",
+          "m": "Johanna Casall",
+          "mv": "Johan De Dyn"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "butterfly-van-t-klavertje-vier": {
+        "naam": "Butterfly van 't Klavertje Vier",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Mosito van het Hellehof",
+          "m": "Vigo's flip de Muze Z",
+          "mv": "Vigo D'Arsouilles"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "auriske-d-aubry": {
+        "naam": "Auriske d'Aubry",
+        "geslacht": "merrie",
+        "stamboek": "AES",
+        "stamboom": {
+          "v": "Querido VG Z",
+          "m": "Lutetia d'Aubry",
+          "mv": "Quintus D'09"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "dynamiet-van-de-molenberg": {
+        "naam": "Dynamiet van de Molenberg",
+        "geslacht": "hengst",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Diamant de Semilly",
+          "m": "Carenta vd Molenberg",
+          "mv": "Cardento"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "jersey-esm": {
+        "naam": "Jersey ESM",
+        "geslacht": "merrie",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Jenson Van Meulenhof",
+          "m": "Andora ESM Z",
+          "mv": "Air Jordan"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "baron-vd-oostdijkhoeve": {
+        "naam": "Baron vd Oostdijkhoeve",
+        "geslacht": "hengst",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Ermitage Kalone",
+          "m": "Sunshine vd Oostdijkhoeve",
+          "mv": "Tangelo vd Zuuthoeve"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "balance-van-de-polderblues": {
+        "naam": "Balance van de Polderblues",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Baltic VDL",
+          "m": "Sunshine van't Roosakker",
+          "mv": "O'Neill van't Eigenlo"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "ermiana-van-winfin": {
+        "naam": "Ermiana Van WinFin",
+        "geslacht": "merrie",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Ermitage Kalone",
+          "m": "Rosana Van Klapscheut",
+          "mv": "Mugano Van Klapscheut"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "amourette-dsl": {
+        "naam": "Amourette DSL",
+        "geslacht": "merrie",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Astronomic vh Legitahof",
+          "m": "Z Aphrodite",
+          "mv": "Abke"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "blunt-1707": {
+        "naam": "Blunt 1707",
+        "geslacht": "hengst",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Hadchich d'Albain",
+          "m": "Valence vh Overlede",
+          "mv": "Goed Qartoon de Muze"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "belle-vh-appelsvoordehof": {
+        "naam": "Belle vh Appelsvoordehof",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Uncle Joe van't Meulenhof",
+          "m": "Beau Reve van Orti",
+          "mv": "Quidam de Revel"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "barcelona-van-t-smisveld": {
+        "naam": "Barcelona van't Smisveld",
+        "geslacht": "hengst",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Chacco blue",
+          "m": "Louise van het dalemhof",
+          "mv": "Nabab de reve"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "babacar-vd-bisschop": {
+        "naam": "Babacar VD Bisschop",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Mossito van het Hellehof",
+          "m": "Olleke Bolleke JW vd Moerhoeve",
+          "mv": "Kannan"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "brize-de-regor": {
+        "naam": "Brize De Regor",
+        "geslacht": "merrie",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "Balou du Reverton",
+          "m": "Centa de Muze",
+          "mv": "Cento"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "by-passa-qc": {
+        "naam": "By Passa QC",
+        "geslacht": "hengst",
+        "stamboek": "Z",
+        "stamboom": {
+          "v": "By Ceira d'Ick",
+          "m": "Passa doble QC Z",
+          "mv": "Emerald van 't Rruytershof"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      },
+      "binaki-van-den-dael": {
+        "naam": "Binaki Van Den Dael",
+        "geslacht": "merrie",
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "Unicum vd Donkhoeve",
+          "m": "Inaki Van Den Dael",
+          "mv": "Eros Platiere"
+        },
+        "bronnen": [
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Enkel gegevens van de finalistenlijst. Start op Jumping Mechelen 2026 in de Finale vrijspringen 2-jarige paarden (27-12-2026, zonder ruiter)",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "verrijken": true
+      }
+    }
+  }
+}
