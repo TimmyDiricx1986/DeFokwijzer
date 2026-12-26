@@ -698,6 +698,7 @@ test("proefpagina's van Jumping Mechelen staan op /jm/<proef>", async () => {
     for (const x of Object.values(d.p)) assert.equal(x.s.length, (x.g === "merrie" ? d.h : d.m).length, x.n);
   }
   assert.match(await (await fetch(base + "/jm/uitslagen")).text(), /\/jm\/uitslagen\.js/);
+  assert.match(await (await fetch(base + "/jm.html")).text(), /\/jm\/dagen\.js/);
   assert.equal((await fetch(base + "/jm/bestaat-niet")).status, 404);
   assert.equal((await fetch(base + "/jm/..%2f..%2fserver%2findex")).status, 404);
   assert.equal((await fetch(base + "/jm/jm.css")).status, 200);

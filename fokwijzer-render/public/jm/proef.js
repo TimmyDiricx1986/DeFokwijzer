@@ -12,6 +12,7 @@
     (k || []).forEach(function (c) { if (c) e.appendChild(c); });
     return e;
   }
+  function plat(s) { return String(s).normalize("NFD").toLowerCase().replace(/[^a-z0-9]/g, ""); }
   function komma(x) { return String(x).replace(".", ","); }
 
   // ---- filter
@@ -103,6 +104,21 @@
           var h = D.p[b.dataset.p], t = b.querySelector(".jp-tekst");
           if (h && t && bij[h.i]) t.appendChild(el("span", { class: "jp-plaats", text: "Uitslag: " + bij[h.i] + "e plaats" }));
         });
+        // Merries en hengsten die wel startten maar niet op de startlijst stonden: onderaan erbij.
+        var staat = {}, lijst = document.querySelector(".jp-lijst");
+        Object.keys(D.p).forEach(function (k) { staat[D.p[k].i] = 1; staat[plat(D.p[k].n)] = 1; });
+        p.rijen.forEach(function (r) {
+          if ((r.g !== "merrie" && r.g !== "hengst") || (r.id && staat[r.id]) || staat[plat(r.n)]) return;
+          var link = r.id && (r.sg === "merrie" || r.sg === "hengst"), num = /^\d+$/.test(r.pl);
+          lijst.appendChild(el("li", { class: "jp-rij", "data-g": link ? r.sg : r.g }, [el(link ? "a" : "div", link ? { class: "ju-rij", href: "/?bron=jm-" + proef + "&" + r.sg + "=" + encodeURIComponent(r.id) } : { class: "ju-rij dof" }, [
+            el("span", { class: "jp-nr", text: num ? r.pl + "e" : "–" }),
+            el("span", { class: "jp-tekst" }, [el("b", { text: r.n }), r.r ? el("span", { class: "jp-ruiter", text: " " + r.r }) : null,
+              el("span", { class: "jp-af", text: [r.v && r.mv ? r.v + " x " + r.mv : r.v, r.g + (r.j ? " " + r.j : "")].filter(Boolean).join(" · ") }),
+              el("span", { class: "jp-plaats", text: num ? "Uitslag: " + r.pl + "e plaats" : r.pl === "EL" ? "Uitgesloten" : r.pl === "RT" ? "Opgegeven" : r.pl })]),
+            el("span", { class: "jp-pijl", text: link ? "bekijk ›" : "nog niet in De Fokwijzer" })
+          ])]));
+        });
+        knoppen.forEach(function (b) { if (b.getAttribute("aria-pressed") === "true") filter(b.dataset.f); });
         var sl = document.querySelector(".jm-slogan");
         if (sl) sl.insertAdjacentElement("afterend", el("a", { class: "jm-btn licht", href: "/jm/uitslagen#" + encodeURIComponent(p.code), text: "Bekijk de volledige uitslag" }));
       });
