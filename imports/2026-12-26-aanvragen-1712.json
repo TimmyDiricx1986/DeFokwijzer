@@ -1,0 +1,88 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-26",
+  "collecties": {
+    "aanvragen": {
+      "d2022aafa5a767d23e7e": {
+        "status": "klaar",
+        "verwerkt_op": "2026-12-26T17:12:17+01:00",
+        "verwerkt_voor": "d2022aafa5a767d23e7e|2026-12-26T15:56:34.866Z",
+        "voorstel": {
+          "naam": "Inschalla",
+          "naam_varianten": [
+            "Inschalina"
+          ],
+          "geslacht": "merrie",
+          "geboortejaar": 1985,
+          "stamboek": "BWP",
+          "ueln": "056002W00079916",
+          "stamboom": {
+            "v": "Alcanar xx",
+            "m": "Blauwbloeme",
+            "vv": "Abdos xx",
+            "vm": "Floriana xx",
+            "mv": "Flügel van la Roche",
+            "mm": "Rebecca",
+            "vvv": "Arbar xx",
+            "vvm": "Pretty Lady xx",
+            "vmv": "Pharis xx",
+            "vmm": "Tourzima xx",
+            "mvv": "Firnis",
+            "mvm": "Ferno",
+            "mmv": "Goldfalk",
+            "mmm": "Judika"
+          },
+          "wffs": "onbekend",
+          "ocd": "onbekend",
+          "bronnen": [
+            {
+              "naam": "Horsetelex, stamboompagina Inschalla (printscreen van de beheerder)",
+              "url": "https://www.horsetelex.com/horses/pedigree/2056931/inschalla",
+              "datum": "2026-12-26"
+            },
+            {
+              "naam": "Bewijs van beheer",
+              "url": "",
+              "datum": "2026-12-26"
+            }
+          ],
+          "herkomst": {
+            "naam": [
+              0,
+              1
+            ],
+            "geslacht": [
+              0,
+              1
+            ],
+            "geboortejaar": [
+              0,
+              1
+            ],
+            "stamboek": [
+              0,
+              1
+            ],
+            "ueln": [
+              0,
+              1
+            ],
+            "stamboom": [
+              0,
+              1
+            ]
+          },
+          "opmerking": "Kleur volgens Horsetelex: vos. Moeder Blauwbloeme (BWP 1978) uit Rebecca, 1.30m springen.",
+          "record_status": "te_controleren"
+        },
+        "conflicten": [
+          "Gevonden onder de naam Inschalla (oorspronkelijk aangevraagd: Inschalina)",
+          "Enkel in het bewijs van beheer: alle gegevens komen van een printscreen van de Horsetelex-stamboompagina die de beheerder aanleverde; Horsetelex zelf kon niet automatisch gelezen worden",
+          "Vervangt het eerdere resultaat niet_gevonden van deze run",
+          "Moedersvader geschreven als Flügel van la Roche, zoals op de site (Horsetelex: Flugel van la Roche)"
+        ]
+      }
+    }
+  }
+}
