@@ -1,0 +1,33 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-26",
+ "collecties": {
+  "aanvragen": {
+   "dfb19f561a8a36c496d6": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2026-12-26T16:52:24+01:00",
+    "verwerkt_voor": "dfb19f561a8a36c496d6|2026-12-26T15:49:48.350Z",
+    "agent_notitie": "Gekozen kandidaat Ryana (Horsetelex 2383963, KWPN P-657696) kon niet nagekeken worden. De link van de gebruiker (KWPN-database) en de Horsetelex-stamboompagina waren niet leesbaar voor de agent (geweigerd door de site of de ophaaltool). Het bewijsbestand van de beheerder was niet beschikbaar: de download werd geweigerd (HTTP 403, de netwerkinstellingen van deze sessie laten fokwijzer.onrender.com niet toe). Het bewijs bevat verder enkel de naam, zonder toelichting, links of gegevens, dus het juiste paard is niet te bevestigen. Tip: zet geboortejaar, vader en moedersvader in bewijs.gegevens of voeg een leesbare link toe (bv. Hippomundo). Niet op de site gevonden in paarden.json.",
+    "kandidaten": [
+     {
+      "naam": "Ryana",
+      "bron": "https://www.horsetelex.nl/horses/pedigree/2383963/ryana"
+     },
+     {
+      "naam": "Ryana",
+      "bron": "https://horsetelex.nl/horses/pedigree/2317184/ryana"
+     },
+     {
+      "naam": "Ryana",
+      "bron": "https://www.horsetelex.nl/horses/pedigree/2219625/ryana"
+     },
+     {
+      "naam": "Ryanna",
+      "bron": "https://www.horsetelex.nl/horses/pedigree/2346642/ryanna"
+     }
+    ]
+   }
+  }
+ }
+}
