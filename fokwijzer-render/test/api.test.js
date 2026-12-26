@@ -697,7 +697,18 @@ test("proefpagina's van Jumping Mechelen staan op /jm/<proef>", async () => {
     assert.ok(Object.keys(d.p).length > 5, "paarden met combinaties");
     for (const x of Object.values(d.p)) assert.equal(x.s.length, (x.g === "merrie" ? d.h : d.m).length, x.n);
   }
+  assert.match(await (await fetch(base + "/jm/uitslagen")).text(), /\/jm\/uitslagen\.js/);
   assert.equal((await fetch(base + "/jm/bestaat-niet")).status, 404);
   assert.equal((await fetch(base + "/jm/..%2f..%2fserver%2findex")).status, 404);
   assert.equal((await fetch(base + "/jm/jm.css")).status, 200);
+});
+
+test("uitslagen van Jumping Mechelen: iedereen leest, enkel de importtaak schrijft", async () => {
+  const id = "jm-uitslag-2026-12-26", data = { datum: "2026-12-26", proeven: [{ code: "A", naam: "Proef A", rijen: [{ pl: "1", n: "Testpaard", g: "merrie" }] }] };
+  const url = base + "/api/c/systeem/" + id;
+  assert.equal((await (await fetch(url)).json()).data, null, "nog geen uitslag: leeg, geen fout");
+  assert.equal((await put("/api/c/systeem/" + id, data)).status, 401);
+  const r = await fetch(base + "/api/bulk", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + "t".repeat(40) }, body: JSON.stringify({ docs: [{ coll: "systeem", id, data }] }) });
+  assert.equal((await r.json()).resultaat[0].ok, true);
+  assert.deepEqual((await (await fetch(url)).json()).data, data);
 });
