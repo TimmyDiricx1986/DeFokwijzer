@@ -1,0 +1,121 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "geronimo-de-leau-2014": {
+    "naam": "Géronimo de Léau",
+    "geslacht": "hengst",
+    "geboortejaar": 2014,
+    "stamboek": "sBs",
+    "stamboom": {
+     "v": "Gem of India",
+     "m": "Quinte de l'Eau",
+     "vv": "Graf Grannus",
+     "vm": "Cleopatra",
+     "mv": "Mr. Blue",
+     "mm": "Ubice de l'Eau",
+     "vvv": "Grannus",
+     "vvm": "Goldmädel",
+     "vmv": "Calypso II",
+     "vmm": "Prinzessin",
+     "mvv": "Couperus",
+     "mvm": "Acarla",
+     "mmv": "Ferro",
+     "mmm": "Quadrophenia de l'Eau"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/887378-geronimo-de-leau/5",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336515",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur volgens bron: schimmel. Stamboek op de pagina als SCSL (sBs) vermeld. Geslacht volgens Hippomundo hengst; een latere castratie is niet uit te sluiten. Start op Jumping Mechelen 2026 met Lander Bas (Klasse 1336515 (equipe) (26-12, 17:01))",
+    "naam_varianten": [
+     "Geronimo de Léau",
+     "Géronimo De Léau"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "love-picobello-z-2016": {
+    "naam": "Love Picobello Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2016,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Levisto Z",
+     "m": "Catana Z",
+     "vv": "Leandro",
+     "vm": "Hirtin",
+     "mv": "Crown Z",
+     "mm": "Atlanta Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/821914-love-picobello-z_/7",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336515",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur volgens bron: bruin. Vader/moeder-posities afgeleid uit de indeling van de pagina (niet expliciet gelabeld). Geslacht volgens Hippomundo hengst; na te kijken. Start op Jumping Mechelen 2026 met Cilou Gysbrechts (Klasse 1336515 (equipe) (26-12, 17:01))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "adorable-vt-leeuwerikenhof-z-2017": {
+    "naam": "Adorable vt Leeuwerikenhof Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Aimar van het Polderhof",
+     "m": "Wolga-Lore van 't Paradijs",
+     "vv": "Kashmir van Schuttershof",
+     "vm": "Bleu de Toi van het Polderhof",
+     "mv": "Nabab de Reve",
+     "mm": "Nikita van Spieveld",
+     "vvv": "Nabab de Reve",
+     "vvm": "Fines van Kameren",
+     "vmv": "Chatman",
+     "vmm": "Urquelle Deux vh Polderhof",
+     "mvv": "Quidam de Revel",
+     "mvm": "Melodie en Fa",
+     "mmv": "Lys de Darmen",
+     "mmm": "Ugana"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/853640-adorable-vt-leeuwerikenhof-z_/6",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336515",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur volgens bron: vos. Start op Jumping Mechelen 2026 met Emma Ponnet (Klasse 1336515 (equipe) (26-12, 17:01))",
+    "naam_varianten": [
+     "Adorable Van het Leeuwerikenhof Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
