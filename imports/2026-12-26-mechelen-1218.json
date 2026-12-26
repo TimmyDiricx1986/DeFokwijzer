@@ -1,0 +1,73 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "hunter-s-conlypso-ii": {
+    "naam": "Hunter's Conlypso II",
+    "naam_varianten": [
+     "Hunters Conlypso II"
+    ],
+    "geslacht": "hengst",
+    "stamboek": "Hannoveraner",
+    "stamboom": {
+     "v": "Contendro I"
+    },
+    "bronnen": [
+     {
+      "naam": "Equnews",
+      "url": "https://equnews.com/article/varia/david-malfaits-hunters-conlypso-sold-to-america",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Bron is een artikel van 11-06-2017: toen 9-jarig (geboortejaar vermoedelijk rond 2008, niet ingevuld), in België gefokt, 1m45 onder David Malfait, en verkocht naar Amerika. Te controleren of het paard op de startlijst van 2026 hetzelfde is. Start op Jumping Mechelen 2026 met David Malfait (landenwedstrijd, 27-12).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "facebook-des-4-vents-z-2013": {
+    "naam": "Facebook des 4 Vents Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2013,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "For Passion d'Ive Z",
+     "m": "Sarina",
+     "vv": "For Pleasure",
+     "vm": "Bellissima d'Ive",
+     "mv": "Mr. Blue",
+     "mm": "Isarina",
+     "vvv": "Furioso II",
+     "vvm": "Gigantin",
+     "vmv": "Quidam de Revel",
+     "vmm": "Birke III",
+     "mvv": "Couperus",
+     "mvm": "Acarla",
+     "mmv": "Nimmerdor",
+     "mmm": "Warina"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/593395-facebook-des-4-vents-z_/5",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur vos. Posities afgeleid uit de volgorde op de stamboompagina (geen expliciete labels). Geen niveau vermeld. Start op Jumping Mechelen 2026 met Nina Gatez (landenwedstrijd, 27-12).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
