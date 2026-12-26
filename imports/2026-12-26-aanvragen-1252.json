@@ -1,0 +1,33 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-26",
+ "collecties": {
+  "aanvragen": {
+   "dfb19f561a8a36c496d6": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2026-12-26T12:52:09+01:00",
+    "verwerkt_voor": "dfb19f561a8a36c496d6|2026-12-26T11:39:55.376Z",
+    "agent_notitie": "De link van de gebruiker (KWPN-database, paard P-657696) was niet leesbaar: de KWPN-site en Horsetelex waren in deze run niet bereikbaar voor de agent. Op naam alleen staan meerdere paarden 'Ryana' op Horsetelex, zonder gegevens die de keuze eenduidig maken. Geen afbeelding meegestuurd. Graag opnieuw aanvragen met bewijs (printscreen van de KWPN-pagina of geboortejaar, vader en moedersvader).",
+    "kandidaten": [
+     {
+      "naam": "Ryana",
+      "bron": "https://www.horsetelex.nl/horses/pedigree/2383963/ryana"
+     },
+     {
+      "naam": "Ryana",
+      "bron": "https://horsetelex.nl/horses/pedigree/2317184/ryana"
+     },
+     {
+      "naam": "Ryana",
+      "bron": "https://www.horsetelex.nl/horses/pedigree/2219625/ryana"
+     },
+     {
+      "naam": "Ryanna",
+      "bron": "https://www.horsetelex.nl/horses/pedigree/2346642/ryanna"
+     }
+    ]
+   }
+  }
+ }
+}
