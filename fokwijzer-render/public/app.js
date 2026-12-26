@@ -2564,3 +2564,12 @@ buildPedInputs();$("dekFields").innerHTML=dekFormHtml("h");$("h-geslacht").addEv
   renderAll();
 }catch(_){state.dbState="none";if(!state.loaded){state.horses=DEMO;state.demo=true}renderAll()}})();
 })();
+
+
+// Tijdelijke banner naar /jm (Jumping Mechelen), tot en met 30 december 2026; wegklikken wordt onthouden.
+(function(){const b=document.getElementById("jmBand");if(!b)return;
+  let weg=false;try{weg=localStorage.getItem("jmBand-weg")==="1"}catch(_){}
+  if(weg||Date.now()>=Date.parse("2026-12-31T00:00:00+01:00"))return;
+  b.hidden=false;
+  document.getElementById("jmBandX").addEventListener("click",()=>{b.hidden=true;try{localStorage.setItem("jmBand-weg","1")}catch(_){}});
+})();

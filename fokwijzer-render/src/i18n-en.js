@@ -883,7 +883,6 @@
     "Bedoelde je misschien": "Did you perhaps mean",
     "Kies het juiste paard; de agent zoekt het dan volledig op.": "Choose the right horse; the agent will then look it up in full.",
     "Opnieuw laten zoeken": "Search again",
-    "Sluiten": "Close",
     "Bekijk in Zoeken": "View in Search",
     "De agent markeerde dit record als te controleren; zie de opmerking.": "The agent marked this record as to be checked; see the comment.",
     "Afkeuren": "Reject",
@@ -1345,6 +1344,9 @@
     // ------------------------------------------------------------ Over, privacy en 404
     "Terug naar De Fokwijzer": "Back to De Fokwijzer",
     "Naar De Fokwijzer": "Go to De Fokwijzer",
+    "Kijk mee per proef en zie met wie elk paard past": "Follow along per class and see which horses each one matches",
+    "Naar de proeven": "See the classes",
+    "Sluiten": "Close",
     "Over De Fokwijzer": "About De Fokwijzer",
     "Deze pagina bestaat niet": "This page does not exist",
     "De Fokwijzer is een wikigids voor en door paardenfokkers. Fokkers vullen samen de gegevens van springpaarden aan: afstamming, sportniveau, fokwaarden, gezondheid en veilingprijzen.": "De Fokwijzer is a wiki guide by and for horse breeders. Together, breeders complete the data of show jumpers: pedigree, sport level, breeding values, health and auction prices.",

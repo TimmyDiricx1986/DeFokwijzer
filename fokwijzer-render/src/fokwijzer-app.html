@@ -695,9 +695,26 @@ nav.tabs button[aria-selected=true]{font-weight:600}
   h2{font-size:var(--fs-xl)}
   #p-info .info-step{padding:16px}
 }
+
+/* Tijdelijke banner Jumping Mechelen (kersttoets), verdwijnt vanzelf na 30 december 2026 */
+.xmas-band{--xb-rood:#9B2C2C;--xb-goud:#D9B36C;--xb-groen:#13302A;--xb-creme:#F6F1E8;display:flex;align-items:center;gap:8px;margin:0 0 12px;background:var(--xb-groen);border-bottom:3px solid var(--xb-rood);border-radius:12px;color:var(--xb-creme);font-size:var(--fs-sm,.875rem)}
+.xmas-band[hidden]{display:none}
+.xmas-band a{flex:1;min-width:0;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;color:inherit;text-decoration:none;border-radius:12px}
+.xmas-band a:hover .xb-ga{text-decoration:underline}
+.xmas-band a:focus-visible,.xmas-band .xb-x:focus-visible{outline:2px solid var(--xb-goud);outline-offset:2px}
+.xmas-band b{color:var(--xb-goud);font-weight:600;white-space:nowrap}
+.xb-txt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.xb-ga{margin-left:auto;font-weight:600;white-space:nowrap}
+.xb-bal{position:relative;flex:0 0 auto;width:14px;height:14px;margin-top:4px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#C75050,var(--xb-rood) 65%)}
+.xb-bal::before{content:"";position:absolute;left:4px;top:-5px;width:6px;height:4px;border-radius:2px 2px 0 0;background:var(--xb-goud)}
+.xb-x{flex:0 0 auto;width:36px;height:36px;margin-right:4px;border:0;border-radius:8px;background:transparent;color:var(--xb-creme);font-size:1.25rem;line-height:1;cursor:pointer}
+.xb-x:hover{background:rgba(246,241,232,.12)}
+@media (max-width:640px){.xb-txt{display:none}.xmas-band a{gap:8px}.xb-x{width:44px;height:44px}}
+@media print{.xmas-band{display:none}}
 </style>
 
 <div class="wrap">
+  <div class="xmas-band" id="jmBand" hidden><a href="/jm.html?bron=banner"><span class="xb-bal" aria-hidden="true"></span><b>Jumping Mechelen</b><span class="xb-txt">Kijk mee per proef en zie met wie elk paard past</span><span class="xb-ga">Naar de proeven</span></a><button type="button" class="xb-x" id="jmBandX" aria-label="Sluiten" title="Sluiten">&times;</button></div>
   <header class="top">
     <div class="brandrow">
       <img class="logo" id="fwLogo" alt="De Fokwijzer" width="76" height="66">
@@ -3625,5 +3642,13 @@ buildPedInputs();$("dekFields").innerHTML=dekFormHtml("h");$("h-geslacht").addEv
 }catch(_){state.dbState="none";renderAll()}})();
 })();
 
+
+// Tijdelijke banner naar /jm (Jumping Mechelen), tot en met 30 december 2026; wegklikken wordt onthouden.
+(function(){const b=document.getElementById("jmBand");if(!b)return;
+  let weg=false;try{weg=localStorage.getItem("jmBand-weg")==="1"}catch(_){}
+  if(weg||Date.now()>=Date.parse("2026-12-31T00:00:00+01:00"))return;
+  b.hidden=false;
+  document.getElementById("jmBandX").addEventListener("click",()=>{b.hidden=true;try{localStorage.setItem("jmBand-weg","1")}catch(_){}});
+})();
 </script>
 
