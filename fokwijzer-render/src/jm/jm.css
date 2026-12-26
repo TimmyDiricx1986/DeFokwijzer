@@ -87,6 +87,25 @@
 .jp-dlg .jm-btn{margin-bottom:0}
 .jp-dlg h3{font-family:var(--f-display);font-size:1.08rem;margin:18px 0 0}
 .jp-dlg .jp-rij button{grid-template-columns:1.4rem minmax(0,1fr) auto}
-.jm-proeven{display:grid;gap:8px;margin:8px 0 14px}
-.jm-proeven a{display:block;background:#fff;border:1.5px solid #13302A;border-radius:10px;padding:12px 14px;color:#13302A;text-decoration:none;font-weight:700}
-.jm-proeven span{display:block;font-weight:400;font-size:.88rem}
+
+/* Kersttoets: slinger bovenaan (ook op de proefpagina's), kop in kerstgroen en de proeven per dag met een kerstbal */
+.jm:not(.vl)::before{content:"";display:block;height:78px;margin:-20px -24px 0;background:url(/jm/kerst-slinger.svg) repeat-x center top;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.jm-kerst{background:#13302A;color:#F6F1E8;border-radius:14px;border-bottom:4px solid #9B2C2C;padding:18px 18px 16px;margin:6px 0 10px}
+.jm-kerst .jm-kicker{color:#D9B36C}
+.jm-kerst h1{color:#F6F1E8}
+.jm-kerst .jm-slogan{margin-bottom:0;font-weight:400}
+.jm-dagen{display:grid;gap:14px;margin:16px 0 20px}
+.jm-dag{background:#fff;border:1.5px solid rgba(176,138,90,.55);border-radius:14px;overflow:hidden}
+.jm-dag h3{display:flex;align-items:center;gap:14px;margin:0;padding:14px 16px 12px;font-family:var(--f-display);font-size:1.15rem;line-height:1.2;color:#13302A;background:#F6F1E8}
+.jm-dag small{display:block;font-family:var(--f-body,inherit);font-weight:400;font-size:.88rem;color:#4A5C55}
+.jm-bal{position:relative;flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:1.2rem;font-weight:700;color:#fff;background:#9B2C2C;margin-top:6px}
+.jm-bal::before{content:"";position:absolute;top:-6px;left:50%;width:12px;height:7px;margin-left:-6px;border-radius:2px 2px 0 0;background:#B08A5A}
+.jm-dag.goud .jm-bal{background:#D9B36C;color:#13302A}
+.jm-dag a{display:grid;grid-template-columns:3.2rem 1fr auto;gap:12px;align-items:center;min-height:44px;padding:12px 16px;border-top:1px solid rgba(176,138,90,.35);color:#13302A;text-decoration:none}
+.jm-dag time{font-weight:700;color:#9B2C2C;font-variant-numeric:tabular-nums}
+.jm-dag b{display:block;line-height:1.25}
+.jm-dag i{font-style:normal;font-size:1.5rem;line-height:1;color:#7A5A2E}
+.jm-dag a:hover,.jm-dag a:focus-visible{background:#F6F1E8}
+.jm-dag a:focus-visible{outline:3px solid #9B2C2C;outline-offset:-3px}
+@media (min-width:800px){.jm:not(.vl)::before{margin:-20px -16px 0}}
+@media (min-width:700px){.jm-dagen{grid-template-columns:1fr 1fr;align-items:start}}
