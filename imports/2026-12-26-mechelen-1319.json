@@ -1,0 +1,998 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "nasty-boy-de-muze-2013": {
+    "naam": "Nasty Boy de Muze",
+    "geslacht": "hengst",
+    "geboortejaar": 2013,
+    "stamboek": "BWP",
+    "kleur": "vos",
+    "fei_id": "106MK31",
+    "stamboom": {
+     "v": "Bamako de Muze",
+     "m": "Handy van HD",
+     "mv": "Tinka's Boy"
+    },
+    "bronnen": [
+     {
+      "name": "",
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/106MK31/",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Louise Ameeuw (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "528003201001079": {
+    "naam": "Falve",
+    "geslacht": "merrie",
+    "geboortejaar": 2010,
+    "stamboek": "KWPN",
+    "kleur": "Braun",
+    "ueln": "528003201001079",
+    "fei_id": "105LE52",
+    "stamboom": {
+     "v": "Vleut",
+     "m": "Palve",
+     "mv": "Zeoliet"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/de/horse-details/1256613/falve",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Elke Appeltans vermeld. Start op Jumping Mechelen 2026 met Elke Appeltans (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "stargazing-2017": {
+    "naam": "Stargazing",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "AES",
+    "kleur": "Chestnut",
+    "fei_id": "108EO26",
+    "stamboom": {
+     "v": "Ibrahim Bs",
+     "m": "Gina Royal Bs",
+     "mv": "Glasgow-w Van 't Merelsnest"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108EO26/Stargazing",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Lucille Billet staat bij het paard. Start op Jumping Mechelen 2026 met Lucille Billet (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "276473730265615": {
+    "naam": "Capri Sun 5",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Württemberger",
+    "kleur": "Grey",
+    "ueln": "276473730265615",
+    "fei_id": "107AW79",
+    "stamboom": {
+     "v": "Cellestial",
+     "m": "Zienna",
+     "mv": "Clarimo Ask"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/1506166/capri-sun-5",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Maxime Boelaert vermeld. Start op Jumping Mechelen 2026 met Maxime Boelaert (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "lisbonne-de-la-haie-2017": {
+    "naam": "Lisbonne de la Haie",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "SBS",
+    "kleur": "schimmel",
+    "fei_id": "108LU74",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "m": "Isis de la Haie",
+     "mv": "Diamant de Semilly"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108LU74/Lisbonne-De-La-Haie",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Debora Burgherr (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "lambada-d-2011": {
+    "naam": "Lambada D",
+    "geslacht": "merrie",
+    "geboortejaar": 2011,
+    "stamboek": "BWP",
+    "kleur": "Bay",
+    "fei_id": "106JO91",
+    "stamboom": {
+     "v": "Edjaz van 't Merelsnest",
+     "mv": "Diamant de Semilly"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/106JO91",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "FEI vermeldt de moeder enkel als 'Id 1' (geen naam). Start op Jumping Mechelen 2026 met Geoffrey Cobbaut (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "nikita-ck-z-2018": {
+    "naam": "Nikita Ck Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "kleur": "bruin",
+    "fei_id": "108XP59",
+    "stamboom": {
+     "v": "Nixon van het Meulenhof",
+     "m": "Best of de Roy",
+     "mv": "Diamant de Semilly"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108XP59/Nikita-Ck-Z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Jeroen de Winter (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "tannine-vd-heffinck-2019": {
+    "naam": "Tannine vd Heffinck",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Chacco-Blue",
+     "m": "Maquinn vd Heffinck",
+     "mv": "Quinn van de Heffinck"
+    },
+    "bronnen": [
+     {
+      "naam": "Sporthorse-data",
+      "url": "https://sporthorse-data.com/pedigree/quitie-vd-heffinck",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Uit de nakomelingentabel van moeder Maquinn op de pagina van halfzus Quitie vd Heffinck; geen eigen paardenpagina en ruiter niet vermeld. Start op Jumping Mechelen 2026 met Jules Denutte (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "rainbow-van-t-zorgvliet-2017": {
+    "naam": "Rainbow van't Zorgvliet",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "kleur": "bruin",
+    "fei_id": "108CX07",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "mv": "Vagabond de la Pomme"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2026/2692/docs/s_04.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht S (hengst) op de startlijst; geboortejaar afgeleid uit leeftijd 9 in 2026. FEI-ID is de code op de startlijst. Start op Jumping Mechelen 2026 met Pieter Devos (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "born-to-win-ap-z-2010": {
+    "naam": "Born to Win Ap Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2010,
+    "stamboek": "ZANG",
+    "kleur": "Grey",
+    "fei_id": "104RN59",
+    "stamboom": {
+     "v": "Bentley",
+     "m": "Ekita",
+     "mv": "Toulon"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/104RN59",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Lara Eggermont (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "mien-viola-2017": {
+    "naam": "Mien-Viola",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "KWPN",
+    "kleur": "schimmel",
+    "fei_id": "108WS61",
+    "stamboom": {
+     "v": "Cohinoor VDL",
+     "mv": "Kojak"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2026/2633/docs/s_387.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht M (merrie) op de startlijst; geboortejaar afgeleid uit leeftijd 9 in 2026. FEI-ID is de code op de startlijst. Start op Jumping Mechelen 2026 met Logan Fiechter (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "moonshine-van-t-ameldonk-z-2015": {
+    "naam": "Moonshine van T Ameldonk Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "ZANG",
+    "kleur": "Chestnut",
+    "fei_id": "107KW74",
+    "stamboom": {
+     "v": "Marius Claudius",
+     "m": "Chipie Van 'tameldonk Z",
+     "mv": "Casall"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/107KW74",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Victoria Gulliksen vermeld. Start op Jumping Mechelen 2026 met Victoria Gulliksen (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "princess-naila-2017": {
+    "naam": "Princess Naila",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "SWB",
+    "kleur": "Bay",
+    "fei_id": "109EI97",
+    "stamboom": {
+     "v": "Nintender",
+     "m": "Thisbe",
+     "mv": "Lux Z"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/109EI97/Princess-Naila",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Selma Hundborg Dresler (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "leonardo-van-de-kapel-2017": {
+    "naam": "Leonardo van de Kapel",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "SBS",
+    "kleur": "Bay",
+    "fei_id": "107UT98",
+    "stamboom": {
+     "v": "Mithras de Regor",
+     "m": "Elize de la Pomme",
+     "mv": "Nabab de Reve"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/107UT98/Leonardo-Van-De-Kapel",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "FEI ruiter",
+      "url": "https://www.fei.org/athlete/10077017/JACOBS-Paige",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Paige Jacobs (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "quianna-ter-wijnen-2016": {
+    "naam": "Quianna ter Wijnen",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "kleur": "schimmel",
+    "fei_id": "107XE18",
+    "stamboom": {
+     "v": "Cardento",
+     "mv": "Erco van't Roosakker"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2026/2663/docs/s_06.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht M (merrie) op de startlijst; geboortejaar afgeleid uit leeftijd 10 in 2026. FEI-ID is de code op de startlijst. Start op Jumping Mechelen 2026 met Kevin Jochems (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "528003201709247": {
+    "naam": "Milestone T",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "KWPN",
+    "kleur": "Bay",
+    "ueln": "528003201709247",
+    "stamboom": {
+     "v": "Finishing Touch Wareslage",
+     "m": "Glory T",
+     "mv": "Quality Time"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/2199458/milestone-t",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Juulia Jyläs (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056002w00302757": {
+    "naam": "Mijou de Hulst",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "Belgian Warmblood",
+    "kleur": "bruin",
+    "ueln": "056002W00302757",
+    "fei_id": "107GP25",
+    "stamboom": {
+     "v": "Der Senaat",
+     "m": "Jokawa de Baugy",
+     "mv": "Papillon Rouge"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/1695903/mijou-de-hulst",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Pieter Kenis (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "gem-vd-riloo-z-2015": {
+    "naam": "Gem vd Riloo Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2015,
+    "stamboek": "ZANG",
+    "kleur": "Grey",
+    "fei_id": "106VZ05",
+    "stamboom": {
+     "v": "Gemini",
+     "m": "Thyrzah",
+     "mv": "Concorde"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/106VZ05/Gem-Vd-Riloo-Z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Siebe Leemans (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "joker-ask-2015": {
+    "naam": "Joker Ask",
+    "geslacht": "hengst",
+    "geboortejaar": 2015,
+    "stamboek": "SBS",
+    "kleur": "Chestnut",
+    "fei_id": "107GJ77",
+    "stamboom": {
+     "v": "Zinedine",
+     "m": "Dora Van De Veldhoeve",
+     "mv": "Ugano Sitte"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/107GJ77/Joker-Ask",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "naam_varianten": [
+     "Joker ASK"
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Eoin McMahon (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056002w00306646": {
+    "naam": "Derryglen Othello",
+    "geslacht": "hengst",
+    "geboortejaar": 2014,
+    "stamboek": "Belgian Warmblood",
+    "kleur": "Bay",
+    "ueln": "056002W00306646",
+    "fei_id": "106WW46",
+    "stamboom": {
+     "v": "Kafka vd Heffinck",
+     "m": "Korinatwee van de Vlasbloemhoeve",
+     "mv": "Bisquet Balou C"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/1663027/derryglen-othello",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Rimondo vermeldt ook de naam Othello van de Vlasbloemhoeve. Stamboek is daar als ras vermeld. Start op Jumping Mechelen 2026 met Deirdre Reilly (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "irivola-del-maset-2015": {
+    "naam": "Irivola del Maset",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "CDE",
+    "kleur": "Bay",
+    "fei_id": "107RF84",
+    "stamboom": {
+     "v": "Indret Del Maset",
+     "m": "Uvettas",
+     "mv": "Quidam De Revel"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/107RF84/Irivola-Del-Maset",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Imma Roquet Autonell vermeld. Start op Jumping Mechelen 2026 met Imma Roquet Autonell (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "276421000116717": {
+    "naam": "Million's Grey",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "Holsteiner",
+    "kleur": "Grey",
+    "ueln": "276421000116717",
+    "fei_id": "108HP90",
+    "stamboom": {
+     "v": "Million Dollar",
+     "m": "A-Contagia",
+     "mv": "Colman"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/1758459/millions-grey",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Thomas Ryan vermeld. Start op Jumping Mechelen 2026 met Thomas Ryan (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "honolulu-des-forets-2017": {
+    "naam": "Honolulu des Forêts",
+    "naam_varianten": [
+     "Honolulu des Forets",
+     "Honolulu des Forets"
+    ],
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboom": {
+     "v": "Cicero Z van Paemel",
+     "m": "Si Belle des Forêts",
+     "mv": "Quaprice Boimargot*Quincy"
+    },
+    "bronnen": [
+     {
+      "naam": "Grandprix.info",
+      "url": "https://grandprix.info/fr/67999/Honolulu-des-Forets-Harry-de-Beaufour-et-Casemira-Z-champions-des-six-ans/",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geboortejaar afgeleid: zes jaar in 2023. Ruiter niet op de bronpagina bevestigd. Start op Jumping Mechelen 2026 met Harrie Smolders (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056002w00312496": {
+    "naam": "Quelle Diamant Mxl",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "Belgisches Warmblut",
+    "kleur": "Braun",
+    "ueln": "056002W00312496",
+    "fei_id": "108ND34",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "La Dolce Vita Mxl",
+     "mv": "Bamako de Muze"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/de/horse-details/2044066/quelle-diamant-mxl",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Louis-Victor Stockman vermeld. Start op Jumping Mechelen 2026 met Louis-Victor Stockman (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056002w00299805": {
+    "naam": "Luna van het Dennehof",
+    "geslacht": "merrie",
+    "geboortejaar": 2011,
+    "kleur": "Bay",
+    "ueln": "056002W00299805",
+    "fei_id": "105XV15",
+    "stamboom": {
+     "v": "Prince van de Wolfsakker",
+     "m": "Valencia",
+     "mv": "Quidam de Revel"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/1401038/luna-van-het-dennehof",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Gilles Thomas vermeld. Start op Jumping Mechelen 2026 met Gilles Thomas (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "brexit-2018": {
+    "naam": "Brexit",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "SWB",
+    "kleur": "Bay",
+    "fei_id": "109JW35",
+    "stamboom": {
+     "v": "Saint Amour",
+     "m": "Bexley",
+     "mv": "Stakkato"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/109JW35/Brexit",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Oscar van den Berghe (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "senorita-d-axey-db-2018": {
+    "naam": "Senorita d'Axey & DB",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "kleur": "vos",
+    "stamboom": {
+     "v": "Nadal Hero & DB",
+     "m": "Mezina D.B.",
+     "mv": "Inshallah de Muze"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/879907-senorita-daxey-db",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de volgorde op de pagina. Ruiter niet op de bronpagina bevestigd. Start op Jumping Mechelen 2026 met Oscar van den Berghe (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "top-gun-van-het-bisthof-2019": {
+    "naam": "Top Gun van het Bisthof",
+    "naam_varianten": [
+     "Top Gun van't Bisthof",
+     "Top Gun van't Bisthof"
+    ],
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "kleur": "vos",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "m": "Power Fee van het Bisthof",
+     "mv": "Thunder van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Rimondo",
+      "url": "https://www.rimondo.com/de/horse-details/1649739/top-gun-van-het-bisthof",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ras Belgisch warmbloed. Ruiter niet op de bronpagina bevestigd. Start op Jumping Mechelen 2026 met Elise van Regenmortel (CSIYJ-A)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "merryweather-vt-leeuwerikenhof-2012": {
+    "naam": "Merryweather Vt Leeuwerikenhof",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "BWP",
+    "fei_id": "106FI01",
+    "stamboom": {
+     "v": "Emerald van't Ruytershof"
+    },
+    "bronnen": [
+     {
+      "naam": "Belgian Warmblood",
+      "url": "https://www.belgian-warmblood.com/nl/nieuws/merryweather-vt-leeuwerikenhof-en-koen-vereecke-belgisch-kampioen",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "FEI (ID uit zoekresultaat)",
+      "url": "https://www.fei.org/horse/106FI01",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geboortejaar afgeleid uit 'veertienjarige' in 2026. Artikel zegt 'dochter van Emerald van't Ruytershof uit Tenor Manciais'; niet expliciet of Tenor Manciais de moeder of moedersvader is. FEI-pagina niet gelezen door limiet. Start op Jumping Mechelen 2026 met Koen Vereecke (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "vivace-vd-kattevennen-z": {
+    "naam": "Vivace vd Kattevennen Z",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Vivaldi du Seigneur",
+     "mv": "Cassini I"
+    },
+    "bronnen": [
+     {
+      "naam": "Equnews",
+      "url": "https://equnews.be/article/showjumping/lebasi-ruiter-wim-vinckx-en-vivace-vd-kattevennen-z-winnen-beker-van-belgie-zevenjarigen",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/nl/news/de-kampioenen-van-de-belgische-hengstencompetitie-2025",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Wim Vinckx. Hippomundo noteert 'Vivaldi du Seigneur x Cassini I' (Cassini I als moedersvader). Zevenjarig in 2025; geboortejaar niet expliciet vermeld. Start op Jumping Mechelen 2026 met Wim Vinckx (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "victory-music-z": {
+    "naam": "Victory Music Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Vigo d'Arsouilles",
+     "mv": "Emerald van't Ruytershof"
+    },
+    "bronnen": [
+     {
+      "naam": "Chevaux.info",
+      "url": "https://www.chevaux.info/victory-music-z-change-de-cavalier-et-rejoint-henrik-von-eckermann/",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Pagina vermeldt 'Vigo d'Arsouilles x Emerald van't Ruytershof' (moeder niet genoemd) en dat ze naar Henrik von Eckermann gaat; acht jaar oud in het artikel, geboortejaar niet expliciet vermeld. Start op Jumping Mechelen 2026 met Henrik von Eckermann (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "herald-d-emeraude-2017": {
+    "naam": "Herald d'Emeraude",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "Selle Français",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof"
+    },
+    "bronnen": [
+     {
+      "naam": "Equnews",
+      "url": "https://equnews.com/article/showjumping-en/new-talent-for-gregory-wathelet-2",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geboortejaar afgeleid: acht jaar in december 2025. L'arc de Triomphe wordt op de pagina mogelijk als moeder genoemd, niet overgenomen. Start op Jumping Mechelen 2026 met Gregory Wathelet (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "lakoniek-2016": {
+    "naam": "Lakoniek",
+    "geslacht": "hengst",
+    "geboortejaar": 2016,
+    "stamboek": "KWPN",
+    "kleur": "Bay",
+    "fei_id": "107BQ31",
+    "stamboom": {
+     "v": "Eldorado Vd Zeshoek",
+     "m": "Unique",
+     "mv": "Calato"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/107BQ31",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Sofia Westborg (CSI2*)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "libelle-asborne-z-2018": {
+    "naam": "Libelle Asborne Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "kleur": "Bay",
+    "fei_id": "108MD24",
+    "stamboom": {
+     "v": "Lector Vd Bisschop",
+     "m": "Chicca Asborne Z",
+     "mv": "Calvaro Z"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108MD24",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Rugnummerlijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Seppe Wouters vermeld. Start op Jumping Mechelen 2026 met Seppe Wouters (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
