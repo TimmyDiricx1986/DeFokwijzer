@@ -1,0 +1,67 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-27",
+  "collecties": {
+    "aanvragen": {
+      "fa7fc36a83ad19af211a": {
+        "status": "klaar",
+        "conflicten": [
+          "De link van de gebruiker kon niet rechtstreeks gelezen worden (fetch-tool weigerde de URL); identiteit bevestigd via de familiepagina van Horsetelex, die naar exact hetzelfde id 2161927 linkt.",
+          "Geslacht merrie afgeleid uit de merriepredicaten prok en VB op Horsetelex; stamboom enkel vader bekend."
+        ],
+        "voorstel": {
+          "naam": "Klazine A",
+          "naam_varianten": [
+            "KLAZINE A"
+          ],
+          "geslacht": "merrie",
+          "stamboom": {
+            "v": "Johnson"
+          },
+          "wffs": "onbekend",
+          "ocd": "onbekend",
+          "bronnen": [
+            {
+              "naam": "Horsetelex stamboom Klazine A (link van gebruiker)",
+              "url": "https://www.horsetelex.nl/horses/pedigree/2161927/klazine-a",
+              "datum": "2026-12-26"
+            },
+            {
+              "naam": "Horsetelex, De familie van MADE OF DREAMS AVO",
+              "url": "https://www.horsetelex.nl/horses/family/2313028",
+              "datum": "2026-12-26"
+            }
+          ],
+          "herkomst": {
+            "naam": [
+              0,
+              1
+            ],
+            "naam_varianten": 1,
+            "geslacht": 1,
+            "stamboom.v": 1
+          },
+          "opmerking": "Op de Horsetelex-familiepagina van MADE OF DREAMS AVO staat KLAZINE A v. JOHNSON met de kenmerken prok, VB, B-drs (geslacht merrie afgeleid uit de merriepredicaten prok en VB). B-drs wijst op dressuur, niet op springsport. Geboortejaar, moeder en verdere stamboom konden niet gelezen worden omdat de stamboompagina niet ophaalbaar was; geen vermelding gevonden op Hippomundo, KWPN, FEI of via zoekmachines. Johnson en Klazine A staan niet in paarden.json.",
+          "record_status": "te_controleren"
+        },
+        "verwerkt_op": "2026-12-26T23:53:29+00:00",
+        "verwerkt_voor": "fa7fc36a83ad19af211a|2026-12-26T23:19:11.287Z"
+      },
+      "504a5790983478c4f901": {
+        "status": "niet_gevonden",
+        "agent_notitie": "Geen enkel paard met de naam 'Cézanne du Romarin' gevonden, ook niet onder varianten (Cezanne, Cezane, Cesanne du Romarin, met of zonder Z) via WebSearch op Hippomundo, Horsetelex, IFCE (infochevaux), FEI en algemeen web. Ook het suffix 'du Romarin' als fokkersaffix leverde geen paarden op. De Horsetelex-zoekpagina (https://www.horsetelex.com/horses/search?name=cezanne%20du%20romarin) kon niet worden opgehaald (URL geweigerd door de fetch-tool, geen 429). Wel gevonden, zonder enig verband met 'du Romarin': FEI-paarden Cezanne Z (104VK99), Cezanne 30 (GER41939), Engerupgaards Cezanne (105TF30), Cezanne B (107ZG76), Cesanne (102MZ57), en bij IFCE een veulen 'O Mlle de Lor Cezanne' (SF, 2024). Geen van deze is aannemelijk hetzelfde paard; ouders niet gecontroleerd, daarom niet als kandidaat opgenomen. Advies: gebruiker vragen naar geboortejaar, vader of UELN, of de Horsetelex/IFCE-zoekpagina handmatig controleren.",
+        "kandidaten": [],
+        "verwerkt_op": "2026-12-26T23:53:29+00:00",
+        "verwerkt_voor": "504a5790983478c4f901|2026-12-26T23:06:28.180Z"
+      },
+      "0c6d6ef1554b9c8dcb5e": {
+        "status": "niet_gevonden",
+        "agent_notitie": "Geen paard met de naam Inschalina gevonden. Gezocht via WebSearch op Inschalina, Inschallina, Inshalina, Inshallina en combinaties met Hippomundo, Horsetelex, FEI, KWPN, Holsteiner, Hannoveraner, Oldenburger, BWP en Zangersheide: geen enkele treffer met deze naam. De Horsetelex-zoekpagina kon niet worden geopend (URL geweigerd door de fetch-tool, geen 429). Gecontroleerde pagina's met verwante namen bleken andere paarden: Inshallah de Muze (2008, BWP, v. Nabab de Reve, mv. For Pleasure, hengst), Inshana van de Zuuthoeve Z (2020, Z, v. Inshallah van de Zuuthoeve, mv. Quintero ASK), Inulina (1994, PZHK, v. Gall), Inga I (2016, Holst, v. Casall). Geen van deze ligt binnen 1-2 letters van de aangevraagde naam, dus niet als kandidaat opgenomen. Advies: gebruiker vragen naar geboortejaar, vader of stamboek, of de afbeelding opnieuw aanleveren. De afbeelding van de gebruiker was niet beschikbaar (download geweigerd).",
+        "kandidaten": [],
+        "verwerkt_op": "2026-12-26T23:53:29+00:00",
+        "verwerkt_voor": "0c6d6ef1554b9c8dcb5e|2026-12-26T23:05:54.824Z"
+      }
+    }
+  }
+}
