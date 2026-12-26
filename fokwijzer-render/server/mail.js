@@ -13,21 +13,23 @@ const verzonden = []; // enkel bij MAIL_PROVIDER=test
 
 const ingesteld = () => PROVIDER === "test" || (!!KEY && !!FROM && (PROVIDER === "brevo" || PROVIDER === "resend"));
 
-async function verstuur({ to, subject, html, text }) {
-  if (PROVIDER === "test") { verzonden.push({ to, subject, html, text }); return { ok: true }; }
+// bcc: optioneel adres dat een verborgen kopie krijgt (bv. de mailbox van De Fokwijzer).
+async function verstuur({ to, subject, html, text, bcc }) {
+  const kopie = bcc && String(bcc).toLowerCase() !== String(to).toLowerCase() ? String(bcc) : "";
+  if (PROVIDER === "test") { verzonden.push({ to, subject, html, text, bcc: kopie || undefined }); return { ok: true }; }
   if (!ingesteld()) throw Object.assign(new Error("Mail is niet ingesteld op deze server."), { code: "niet_ingesteld" });
   let r;
   if (PROVIDER === "brevo") {
     r = await fetch("https://api.brevo.com/v3/smtp/email", {
       method: "POST", signal: AbortSignal.timeout(20000),
       headers: { "api-key": KEY, "content-type": "application/json", accept: "application/json" },
-      body: JSON.stringify({ sender: { email: FROM, name: FROM_NAME }, to: [{ email: to }], subject, htmlContent: html, textContent: text }),
+      body: JSON.stringify(Object.assign({ sender: { email: FROM, name: FROM_NAME }, to: [{ email: to }], subject, htmlContent: html, textContent: text }, kopie ? { bcc: [{ email: kopie }] } : {})),
     });
   } else {
     r = await fetch("https://api.resend.com/emails", {
       method: "POST", signal: AbortSignal.timeout(20000),
       headers: { authorization: "Bearer " + KEY, "content-type": "application/json" },
-      body: JSON.stringify({ from: `${FROM_NAME} <${FROM}>`, to: [to], subject, html, text }),
+      body: JSON.stringify(Object.assign({ from: `${FROM_NAME} <${FROM}>`, to: [to], subject, html, text }, kopie ? { bcc: [kopie] } : {})),
     });
   }
   if (!r.ok) {

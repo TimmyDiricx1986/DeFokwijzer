@@ -16,6 +16,8 @@ const SOORT = "aanvraag";
 const MARKER = "aanvraagmail-vanaf";
 const WACHT_MIN = Math.max(0, parseInt(process.env.AANVRAAG_MAIL_WACHT_MIN || "5", 10) || 0);
 const UIT = /^(0|uit|false|nee)$/i.test(process.env.AANVRAAG_MAIL || "");
+// Verborgen kopie van elke aanvraagmail naar de mailbox van De Fokwijzer. Leeg zetten (AANVRAAG_MAIL_BCC=) schakelt het uit.
+const BCC = process.env.AANVRAAG_MAIL_BCC === undefined ? "defokwijzer@gmail.com" : process.env.AANVRAAG_MAIL_BCC.trim();
 const STATUSSEN = new Set(["goedgekeurd", "afgekeurd"]); // afhandeling vastleggen (index.js)
 const MAIL_STATUSSEN = new Set(["goedgekeurd"]); // enkel hiervoor gaat er een mail weg
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -94,7 +96,7 @@ async function stuur(uid, items) {
   const u = auth.userById(Number(uid));
   if (!u || !u.email) return false;
   const m = inhoud(items);
-  await mail.verstuur({ to: u.email, subject: `De Fokwijzer: ${m.titel}`, html: m.html, text: m.text });
+  await mail.verstuur({ to: u.email, bcc: BCC || undefined, subject: `De Fokwijzer: ${m.titel}`, html: m.html, text: m.text });
   const id = `${uid}-${crypto.randomBytes(6).toString("hex")}`;
   store.writeDoc("maillog", id, { user_id: Number(uid), email: u.email, soort: SOORT, verzonden_op: new Date().toISOString(), items: items.map((x) => ({ sleutel: sleutel(x.id, x.status), t: x.status, merrie: x.naam })) }, ACTOR);
   return true;

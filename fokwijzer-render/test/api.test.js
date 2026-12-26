@@ -607,6 +607,7 @@ test("mail naar de aanvrager enkel als een paardaanvraag goedgekeurd is (één m
   assert.equal(mail.verzonden.length, n0 + 1);
   const m = mail.verzonden[mail.verzonden.length - 1];
   assert.equal(m.to, "aanvrager@test.be");
+  assert.equal(m.bcc, "defokwijzer@gmail.com", "verborgen kopie naar de mailbox van De Fokwijzer");
   assert.match(m.text, /Mailpaard I \(aangevraagd als Mailpaard Een\)/);
   assert.doesNotMatch(m.text, /Mailpaard Twee/, "geen mail over een afgekeurde aanvraag");
   assert.match(m.subject, /Mailpaard I staat op De Fokwijzer/);
