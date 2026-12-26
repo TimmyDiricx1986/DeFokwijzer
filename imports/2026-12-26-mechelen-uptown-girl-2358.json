@@ -1,0 +1,50 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "uptown-girl-vde-2020": {
+    "naam": "Uptown Girl VDE",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 120,
+    "stamboom": {
+     "v": "Pegase van 't Ruytershof",
+     "m": "Fine Fleur Hero",
+     "mv": "Querlybet Hero",
+     "vv": "Comme Il Faut 5",
+     "vm": "Gianthina van 't Ruytershof",
+     "vvv": "Cornet Obolensky",
+     "vvm": "Ratina Z",
+     "vmv": "Cartani",
+     "vmm": "Diamanthina van 't Ruytershof"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, Opfokbedrijf Van den Eynde",
+      "url": "https://www.hippomundo.com/nl/userlink/4134-opfokbedrijf-van-den-eynde-bv",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "BWP, nakomelingen van Pegase van 't Ruytershof",
+      "url": "https://www.belgian-warmblood.com/en/stallion/pegase-van-t-ruytershof",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Longines Timing, Super Cup 6 jaar",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N05.html",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Super Cup, 6 jaar). Geboren op 2 juni 2020 volgens BWP. De lijn van de vader komt uit zijn eigen fiche in De Fokwijzer.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
