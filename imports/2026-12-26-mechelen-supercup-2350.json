@@ -1,0 +1,84 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "056002w00325439": {
+    "naam": "Uraya van 't Recht Eind",
+    "naam_varianten": [
+     "Uraya v't Recht Eind",
+     "Uraya v. 't Recht Eind"
+    ],
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "ueln": "056002W00325439",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Warrior",
+     "m": "Telux",
+     "vv": "Tangelo van de Zuuthoeve",
+     "vm": "Philliane A",
+     "mv": "Lux Z",
+     "mm": "Karida",
+     "vvv": "Narcos II",
+     "vvm": "Olympia van de Krekebeke",
+     "vmv": "Heartbreaker",
+     "vmm": "Karlien",
+     "mvv": "Lord Calando",
+     "mvm": "Apocalypte Z",
+     "mmv": "Phantom",
+     "mmm": "Farida"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Uraya&year=2020",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Longines Timing, Super Cup 6 jaar",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N05.html",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Super Cup, 6 jaar).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "utta-v-2020": {
+    "naam": "Utta V",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboom": {
+     "v": "Lector van den Bisschop",
+     "vv": "Bamako de Muze",
+     "vm": "Cordula de Laubry",
+     "vvv": "Darco",
+     "vvm": "Fragance de Chalus",
+     "vmv": "For Pleasure",
+     "vmm": "Uganda de Laubry",
+     "mv": "Thunder van de Zuuthoeve",
+     "mvv": "Argentinus",
+     "mvm": "Jura van St Maarten"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, Super Cup 6 jaar",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N05.html",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Super Cup, 6 jaar). Moeder nog niet gekend: enkel vader en moedersvader staan op de startlijst. De lijnen van vader en moedersvader komen uit hun eigen fiche in De Fokwijzer.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
