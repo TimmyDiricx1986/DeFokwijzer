@@ -1,0 +1,178 @@
+{
+  "formaat": "fokwijzer-export",
+  "datum": "2026-12-26",
+  "collecties": {
+    "paarden": {
+      "ladana-vh-venushof-z-2017": {
+        "naam": "Ladana vh Venushof Z",
+        "geslacht": "merrie",
+        "geboortejaar": 2017,
+        "stamboek": "Zangersheide",
+        "stamboom": {
+          "v": "Le Blue Diamond van 't Ruytershof",
+          "m": "E.Zermie CDC",
+          "vv": "Plot Blue",
+          "vm": "Diamanthina v/h Ruytershof",
+          "mv": "Coupe de Coeur",
+          "mm": "H.Zermie 5",
+          "vvv": "Mr. Blue",
+          "vvm": "Ilotte",
+          "vmv": "Diamant de Semilly",
+          "vmm": "Carthina Z",
+          "mvv": "Calido I",
+          "mvm": "Adele",
+          "mmv": "Joost",
+          "mmm": "Zermie"
+        },
+        "bronnen": [
+          {
+            "naam": "Hippomundo",
+            "url": "https://www.hippomundo.com/en/pedigree/genealogy/821905-ladana-vh-venushof-z/5",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+            "datum": "2026-12-26"
+          }
+        ],
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26",
+        "opmerking": "Start op Jumping Mechelen 2026 met Biebuyck, Camille (BEL) (CSIYJ-A (rugnummer 163))"
+      },
+      "pepita-van-t-meulenhof-br-2015": {
+        "naam": "Pepita van 't Meulenhof BR",
+        "naam_varianten": [
+          "Pepita van T Meulenhof BR",
+          "Pepita van T Meulenhof BR"
+        ],
+        "geslacht": "merrie",
+        "geboortejaar": 2015,
+        "stamboek": "BWP",
+        "stamboom": {
+          "v": "El Torreo de Muze",
+          "m": "Carthina Z",
+          "vv": "Taran de la Pomme",
+          "vm": "MoM's Funky Music",
+          "mv": "Carthago Z",
+          "mm": "Tanagra S van het Darohof",
+          "vvv": "Callaho's Tolano",
+          "vvm": "Ta Belle van Sombeke",
+          "vmv": "Vigo d'Arsouilles",
+          "vmm": "Lhasa",
+          "mvv": "Capitol I",
+          "mvm": "Perra",
+          "mmv": "Lys de Darmen",
+          "mmm": "Gesina van het Darohof"
+        },
+        "bronnen": [
+          {
+            "naam": "Hippomundo",
+            "url": "https://www.hippomundo.com/en/pedigree/performance/813325-pepita-van-t-meulenhof-br",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Kleur vos. Posities van generatie 2 en 3 afgeleid uit de volgorde van de stamboomlijst op de pagina (niet expliciet gelabeld). Start op Jumping Mechelen 2026 met Deusser, Daniel (GER) (CSI5*-W (rugnummer 520))",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26"
+      },
+      "camilla-van-de-helle-2014": {
+        "naam": "Camilla van de Helle",
+        "geslacht": "merrie",
+        "geboortejaar": 2014,
+        "stamboek": "Holsteiner",
+        "stamboom": {
+          "v": "Crumble",
+          "mv": "Casall"
+        },
+        "bronnen": [
+          {
+            "naam": "Holsteiner Verband",
+            "url": "https://holsteiner-verband.de/en/verband/news/holsteiner-des-monats-september-camilla-van-de-helle",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Geboortejaar afgeleid: artikel van september 2025 spreekt van elf jaar geleden. Naam van de moeder niet vermeld, enkel dat ze van Casall is. Fokker Klaus Thiedemann. Start op Jumping Mechelen 2026 met Jochems, Kevin (NED) (CSI5*-W (rugnummer 574))",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26"
+      },
+      "florie-de-la-pierre-2015": {
+        "naam": "Florie de la Pierre",
+        "geslacht": "merrie",
+        "geboortejaar": 2015,
+        "stamboek": "SF",
+        "stamboom": {
+          "v": "Vigo Cece",
+          "mv": "Flipper d'Elle"
+        },
+        "bronnen": [
+          {
+            "naam": "Cian O'Connor",
+            "url": "https://www.cianoconnor.com/florie-de-la-pierre",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Afstamming vermeld als Vigo Cece x Flipper d'Elle. Kleur volgens pagina bruin. Ruiter Eoin McMahon niet genoemd op de pagina; identificatie op de unieke naam. Pagina vermeldt niveau CSI4*, geen hoogte als niveau. Start op Jumping Mechelen 2026 met McMahon, Eoin (IRL) (CSI5*-W (rugnummer 518))",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26"
+      },
+      "pikachu-30-2017": {
+        "naam": "Pikachu 30",
+        "geslacht": "hengst",
+        "geboortejaar": 2017,
+        "stamboek": "Westfalen",
+        "stamboom": {
+          "v": "Plot Blue",
+          "m": "Chantal",
+          "vv": "Mr. Blue",
+          "vm": "Ilotte",
+          "mv": "Cambridge",
+          "mm": "Grand Dame",
+          "vvv": "Couperus",
+          "vvm": "Acarla",
+          "vmv": "Pilot",
+          "vmm": "Santa Fee",
+          "mvv": "Caletto I",
+          "mvm": "Hilgunde",
+          "mmv": "Cascavelle",
+          "mmm": "B-Clematis"
+        },
+        "bronnen": [
+          {
+            "naam": "Hippomundo",
+            "url": "https://www.hippomundo.com/en/pedigree/genealogy/1217992-pikachu-30_/5",
+            "datum": "2026-12-26"
+          },
+          {
+            "naam": "Startlijst Jumping Mechelen 2026",
+            "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+            "datum": "2026-12-26"
+          }
+        ],
+        "opmerking": "Posities afgeleid uit de gebruikelijke volgorde van de Hippomundo-stamboom. Geslacht volgens Hippomundo hengst (niet bij stamboek gecontroleerd). Ruiter niet genoemd; identificatie op de naam met nummer. Kleur bruin. Start op Jumping Mechelen 2026 met Pfurtscheller, Vanessa (AUT) (CSI5*-W (rugnummer 515))",
+        "record_status": "te_controleren",
+        "herkomst": "Startlijst Jumping Mechelen 2026",
+        "bijgewerkt": "2026-12-26"
+      }
+    }
+  }
+}
