@@ -1,0 +1,216 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "stb-silvio-van-de-koekelberg-2018": {
+    "naam": "STB Silvio van de Koekelberg",
+    "geslacht": "hengst",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "ueln": "056002W00319233",
+    "fei_id": "108HM07",
+    "kleur": "schimmel",
+    "stokmaat_cm": 178,
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Ducati van Schuttershof",
+     "m": "Jardenti van de Koekelberg",
+     "vv": "Kashmir van Schuttershof",
+     "vm": "Narcotique Schuttershof",
+     "mv": "Cardento",
+     "mm": "STB Fleuri van de Koekelberg",
+     "vvv": "Nabab de Reve",
+     "vvm": "Fines van Kameren",
+     "vmv": "Tenor Manciais",
+     "vmm": "Qerly Chin",
+     "mvv": "Capitol I",
+     "mvm": "B-Estelle",
+     "mmv": "Winningmood",
+     "mmm": "Quelle Veine-C.R."
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=STB%20Silvio%20van%20de%20Koekelberg",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "koh-i-noor-sitte-2016": {
+    "naam": "Koh-I-Noor Sitte",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "SBS",
+    "ueln": "056007000K57707",
+    "fei_id": "108GC52",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Dollar de Fremis",
+     "m": "Erle Sitte",
+     "vv": "Ugano Sitte",
+     "vm": "C-Zeflien de Fremis",
+     "mv": "Calvaro Z",
+     "mm": "Ialta Sitte",
+     "vvv": "Clinton",
+     "vvm": "Ialta Sitte",
+     "vmv": "Orlando",
+     "vmm": "Arnica Houssoi Z",
+     "mvv": "Caletto I",
+     "mvm": "Rixa",
+     "mmv": "Avontuur",
+     "mmm": "Insel Sitte"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Koh-I-Noor%20Sitte",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "picasso-van-de-veldstraat-2015": {
+    "naam": "Picasso van de Veldstraat",
+    "geslacht": "hengst",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "ueln": "056002W00309349",
+    "fei_id": "106UI27",
+    "kleur": "bruin",
+    "stokmaat_cm": 170,
+    "hoogste_niveau_cm": 155,
+    "stamboom": {
+     "v": "Toulon",
+     "m": "Junifen vd Burkelslag",
+     "vv": "Heartbreaker",
+     "vm": "Nikita",
+     "mv": "Thunder van de Zuuthoeve",
+     "mm": "Belona van de Pereboom",
+     "vvv": "Nimmerdor",
+     "vvm": "Bacarole",
+     "vmv": "Jokinal de Bornival",
+     "vmm": "Hayland-L",
+     "mvv": "Argentinus",
+     "mvm": "Jura van St. Maarten",
+     "mmv": "Upsilon van de Heffinck",
+     "mmm": "Odessa van de Pereboom"
+    },
+    "dek": {
+     "station": "Tilleman & Lenaerts, Moerbeke",
+     "toelichting": "Station volgens HorseTelex; dekgeld niet vermeld.",
+     "bron": {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Picasso%20van%20de%20Veldstraat",
+      "datum": "2026-12-26"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-26"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Picasso%20van%20de%20Veldstraat",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "kaliber-2015": {
+    "naam": "Kaliber",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "KWPN",
+    "ueln": "528003201508093",
+    "fei_id": "107RM17",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 155,
+    "stamboom": {
+     "v": "Verdi TN",
+     "m": "Twister",
+     "vv": "Quidam de Revel",
+     "vm": "Clarissa",
+     "mv": "Baloubet du Rouet",
+     "mm": "Madeleine",
+     "vvv": "Jalisco B",
+     "vvm": "Dirka",
+     "vmv": "Landgraf I",
+     "vmm": "Renaissance",
+     "mvv": "Galoubet A",
+     "mvm": "Mesange du Rouet",
+     "mmv": "Voltaire",
+     "mmm": "Hariadne"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Kaliber",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "rubel-vh-ijzerenlindenhof-2017": {
+    "naam": "Rubel vh Ijzerenlindenhof",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "ueln": "056002W00317098",
+    "fei_id": "108GL27",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 150,
+    "stamboom": {
+     "v": "Quint vh Maarlo Z",
+     "m": "Ideale vh Ijzeren Lindehof",
+     "vv": "Quidam de Revel",
+     "vm": "Selien",
+     "mv": "Nevado van de Rostal",
+     "mm": "Amora",
+     "vvv": "Jalisco B",
+     "vvm": "Dirka",
+     "vmv": "Landetto",
+     "vmm": "Nachtegaal",
+     "mvv": "Acorado I",
+     "mvm": "Odyssee I",
+     "mmv": "Grand Amour",
+     "mmm": "Goldika"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Rubel%20vh%20Ijzerenlindenhof",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
