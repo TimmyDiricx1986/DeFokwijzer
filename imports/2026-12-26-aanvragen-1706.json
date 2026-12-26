@@ -1,0 +1,31 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-26",
+  "collecties": {
+    "aanvragen": {
+      "d2022aafa5a767d23e7e": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-26T17:06:45+01:00",
+        "verwerkt_voor": "d2022aafa5a767d23e7e|2026-12-26T15:56:34.866Z",
+        "agent_notitie": "De gekozen kandidaat (Horsetelex-id 2056931, Inschalla) kon niet gelezen worden: Horsetelex weigerde het automatisch ophalen van de stamboompagina (.de en .com). Op Hippomundo en Rimondo vond ik geen merrie Inschalla die overeenkomt, enkel Inschalla C Z (Zangersheide, ruin, 2013) en Inschallah (AA-hengst, 1968, staat al op de site als inschallah-1968). Zonder leesbare bron vul ik niets in. Een printscreen van de Horsetelex-stamboom, of bewijs van beheer, zou de verwerking mogelijk maken.",
+        "kandidaten": [
+          {
+            "naam": "Inschalla",
+            "bron": "https://www.horsetelex.com/horses/pedigree/2056931/inschalla"
+          },
+          {
+            "naam": "Inschalla C Z",
+            "jaar": 2013,
+            "stamboek": "Zangersheide",
+            "bron": "https://www.horsetelex.com/horses/pedigree/1702085/inschalla-c-z"
+          },
+          {
+            "naam": "Inschala",
+            "bron": "https://www.horsetelex.com/horses/pedigree/1849576/inschala"
+          }
+        ]
+      }
+    }
+  }
+}
