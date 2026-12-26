@@ -1,0 +1,37 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "solidat-2012": {
+    "naam": "Solidat",
+    "geslacht": "hengst",
+    "geboortejaar": 2012,
+    "stamboek": "Hannoveraner",
+    "kleur": "bruin",
+    "fei_id": "105UA70",
+    "stamboom": {
+     "v": "Semper Fi 4",
+     "m": "C-Preciosa II",
+     "mv": "Chacco-Blue"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/105UA70/Solidat",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Deelnemerslijst FEI Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Rodrigo Giesteira Almeida (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
