@@ -1,0 +1,44 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "lavesther-2016": {
+    "naam": "Lavesther",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "KWPN",
+    "fei_id": "108KI41",
+    "stamboom": {
+     "v": "Elvis Ter Putte",
+     "m": "Vesther",
+     "mv": "Vink Guidam",
+     "mm": "Esther",
+     "mmv": "Quidam de Revel",
+     "mmm": "Fougère"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108KI41/Lavesther",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Hippomundo (Vesther)",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/512995-vesther_",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur volgens FEI: vos. UELN, stokmaat en niveau niet vermeld. mm/mmv/mmm komen van de Hippomundo-pagina van moeder Vesther (KWPN 2002, daar 'Guidam', SF 1988, als vader); Lavesther zelf wordt daar niet genoemd. Ouders van Elvis Ter Putte en Guidam niet (eenduidig) opgehaald. Start op Jumping Mechelen 2026 met Sheikh Fahad Jassim H K Al Thani (CSIYJ-A).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
