@@ -1,0 +1,131 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "voila-dk-z-2014": {
+    "naam": "Voila DK Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2014,
+    "stamboek": "Z",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/587313-voila-dk-z/4",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://jumping-mechelen.com/programme/jumping/",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur op de bron: donkerbruin. Koppeling met ruiter Thibeau Spits niet op de pagina vermeld. Stamboom niet ingevuld omdat de pagina geen posities aangeeft; ruwe volgorde van de 14 voorouders: Vagrant Z (2009), Fortune (2002), Vagabond de la Pomme, Careful Z, TNT Andiamo Z, Bellafleur, Vigo d'Arsouilles, Sauterelle de la Pomme STX, Carthago Z, Siendefie Z, Animo, Taj Mahal, Omega, Lideke. Vermoedelijk per generatie (v, m, vv, vm, mv, mm, vvv ...), nog te controleren. Start op Jumping Mechelen 2026 met Spits, Thibeau (BEL) (CSI5*-W (rugnummer 629))",
+    "naam_varianten": [
+     "Voila Dk Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "elon-van-beek-z-2013": {
+    "naam": "Elon van Beek Z",
+    "naam_varianten": [
+     "Elon von Beek Z"
+    ],
+    "geslacht": "hengst",
+    "geboortejaar": 2013,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "El Salvador",
+     "m": "Elvira",
+     "vv": "SIEC Vigaro",
+     "vm": "Antartica",
+     "mv": "Toulon",
+     "mm": "Verona"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo (pagina van nakomeling Elon Habanix van Beek Z)",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1084215-elon-habanix-van-beek-z_/5",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://jumping-mechelen.com/programme/jumping/",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Gegevens afgeleid van de stamboom van een nakomeling; koppeling met de startlijst berust op de naam (von/van). Geslacht volgt uit vaderpositie. Start op Jumping Mechelen 2026 met van Dyck, Jens (BEL) (CSI2* (rugnummer 225))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "comme-elle-faut-odth-z-2015": {
+    "naam": "Comme Elle Faut ODTH Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Comme il Faut",
+     "m": "Chianti PS Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/728918-comme-elle-faut-odth-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Zangersheide",
+      "url": "https://www.zangersheide.com/en/news/silver-for-comme-elle-faut-odth-z-in-the-csi3-gp-of-brussels",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://jumping-mechelen.com/programme/jumping/",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur volgens Hippomundo: bruin. Zangersheide noemt als moeder 'Canabis Z' (vermoedelijk moedersvader); posities van grootouders niet eenduidig, daarom weggelaten. Start op Jumping Mechelen 2026 met van Olst, Mike (BEL) (CSI5*-W (rugnummer 622))",
+    "naam_varianten": [
+     "Comme Elle Faut Odth Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "quasi-perfect-de-regor-2016": {
+    "naam": "Quasi Perfect de Regor",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Vigo d'Arsouilles",
+     "m": "Latisha de Regor",
+     "vv": "Nabab de Reve",
+     "vm": "Illico d'Arsouilles",
+     "mv": "Diamant de Semilly",
+     "mm": "MoM's Imogen de Regor"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/815935-quasi-perfect-de-regor",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://jumping-mechelen.com/programme/jumping/",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur: vos. Derde generatie niet eenduidig gepositioneerd. Start op Jumping Mechelen 2026 met Vermeir, Steven (BEL) (CSI2* (rugnummer 294))",
+    "naam_varianten": [],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
