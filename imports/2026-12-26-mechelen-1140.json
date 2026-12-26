@@ -1,0 +1,191 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "ecuador-dw-z-2015": {
+    "naam": "Ecuador DW Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2015,
+    "stamboek": "Z",
+    "opmerking": "Kleur bruin. De posities van de overige voorouders waren op de pagina niet betrouwbaar te bepalen, daarom alleen de vader. Ruiter niet op de bronpagina bevestigd. Start op Jumping Mechelen 2026 met Thomas De Wit (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "stamboom": {
+     "v": "El Torreo de Muze"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/728427-ecuador-dw-z/4",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "naam_varianten": [
+     "Ecuador Dw Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "massimo-z-2017": {
+    "naam": "Massimo Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "Z",
+    "opmerking": "Kleur zwartbruin. Ruiter niet op de bronpagina bevestigd. Start op Jumping Mechelen 2026 met Jean-Christophe De Grande (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "stamboom": {
+     "v": "Menko vd Wellington",
+     "m": "Chou Chou Ter Linden Z",
+     "vv": "Echo van 't Spieveld",
+     "vm": "Exclusief van d'Abdijhoeve",
+     "mv": "Ceasar Ter Linden",
+     "mm": "Kartouche d'Avontuur",
+     "vvv": "Heartbreaker",
+     "vvm": "Tequila van Spieveld",
+     "vmv": "Clinton",
+     "vmm": "Ginette van het Carelshof",
+     "mvv": "King",
+     "mvm": "Lianne",
+     "mmv": "Thunder van de Zuuthoeve",
+     "mmm": "Olympia-Cerise"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/854465-massimo-z_/4",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "magic-van-t-hulgenrode-z-2015": {
+    "naam": "Magic van't Hulgenrode Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Z",
+    "opmerking": "Kleur donkerbruin. Posities van de voorouders afgeleid uit de volgorde op de pagina. Start op Jumping Mechelen 2026 met Robin Vermeir (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "stamboom": {
+     "v": "Midas vh Endhouse",
+     "m": "Miracle van 't Hulgenrode",
+     "vv": "Cooper van de Heffinck",
+     "vm": "Dorina M",
+     "mv": "Vigo d'Arsouilles",
+     "mm": "Gentiane de la Pomme",
+     "vvv": "Caretino",
+     "vvm": "Erle",
+     "vmv": "Clinton",
+     "vmm": "Cora II",
+     "mvv": "Nabab de Reve",
+     "mvm": "Illico d'Arsouilles",
+     "mmv": "Shindler de Muze",
+     "mmm": "Duchesse de la Pomme"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/733838-magic-vant-hulgenrode-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "rosa-kc-2017": {
+    "naam": "Rosa KC",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "opmerking": "Kleur bruin. Ruiter niet op de bronpagina bevestigd. Start op Jumping Mechelen 2026 met Daan Bernaerts (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Kirby de Muze",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Nabab de Reve",
+     "mm": "Heroine de Muze",
+     "vvv": "Grand Veneur",
+     "vvm": "Venue du Tot",
+     "vmv": "Elf III",
+     "vmm": "Miss des Cresles",
+     "mvv": "Quidam de Revel",
+     "mvm": "Melodie en Fa",
+     "mmv": "Tinka's Boy",
+     "mmm": "Exellentia de Muze"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/875807-rosa-kc/5",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "pippa-van-de-zandhoeve-2015": {
+    "naam": "Pippa van de Zandhoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Marius Claudius",
+     "m": "France Gall",
+     "vv": "Concorde",
+     "vm": "Icara",
+     "mv": "Nonstop",
+     "mm": "Losandra",
+     "vvv": "Voltaire",
+     "vvm": "Flyer",
+     "vmv": "Nimmerdor",
+     "vmm": "Anoeskacara",
+     "mvv": "Darco",
+     "mvm": "Glorca vh Schuttershof",
+     "mmv": "Rebel Z I",
+     "mmm": "Vivi"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/842203-pippa-van-de-zandhoeve",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kleur volgens Hippomundo: bruin. Start op Jumping Mechelen 2026 met Brecht Goossens (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "naam_varianten": [
+     "Pippa Van De Zandhoeve"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
