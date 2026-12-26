@@ -1,0 +1,762 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "corleone-tour-vidal-2012": {
+    "naam": "Corleone Tour Vidal",
+    "geslacht": "hengst",
+    "geboortejaar": 2012,
+    "stamboek": "SF",
+    "kleur": "Bay",
+    "fei_id": "106CX63",
+    "stamboom": {
+     "v": "Mylord Carthago Hn",
+     "m": "Duchesse De La Tour Vidal",
+     "mv": "Sisley De La Tour Vidal"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/106CX63/Corleone-Tour-Vidal",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "naam_varianten": [
+     "Corleone tour vidal"
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Leon Brutsaert (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "kaffee-au-lait-leeuwerikenhof-z-2014": {
+    "naam": "Kaffee Au Lait Leeuwerikenhof Z",
+    "naam_varianten": [
+     "Kaffeeaulait Leeuwerikenhof Z"
+    ],
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "ZANG",
+    "kleur": "Bay",
+    "fei_id": "106ZC00",
+    "stamboom": {
+     "v": "Kashmir Van Schuttershof",
+     "m": "Urquelle Deux Vh Polderhof",
+     "mv": "Tenor Manciais"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/106ZC00/Kaffee-Au-Lait-Leeuwerikenhof-Z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Koen Vereecke (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "skylla-de-regor-2018": {
+    "naam": "Skylla de Regor",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "kleur": "Chestnut",
+    "fei_id": "109IX82",
+    "stamboom": {
+     "v": "Kannan",
+     "m": "Centa De Muze",
+     "mv": "Cento"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/109IX82/Skylla-De-Regor",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Pieter Kenis (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "high-speed-d-anchat-2017": {
+    "naam": "High Speed d'Anchat",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "Selle Français",
+    "kleur": "Grey",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "m": "Top Speed du Plessis",
+     "mv": "Kashmir Van't Schuttershof"
+    },
+    "bronnen": [
+     {
+      "naam": "Haras des Coudrettes",
+      "url": "https://www.harasdescoudrettes.com/chevaux/high-speed-danchat/?lang=en",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "FEI ruiter",
+      "url": "https://www.fei.org/athlete/10212398/WOUTERS-Seppe",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht volgens verkooppagina (colt, intussen verkocht); huidig geslacht niet bevestigd. Seppe Wouters heeft het paard in zijn FEI-lijst, zonder FEI-ID. Start op Jumping Mechelen 2026 met Seppe Wouters (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "jaxon-de-leau-z-2024": {
+    "naam": "Jaxon de Léau Z",
+    "naam_varianten": [
+     "Jaxon de Léau"
+    ],
+    "geslacht": "hengst",
+    "geboortejaar": 2024,
+    "stamboek": "Z",
+    "kleur": "Donkerbruin",
+    "stamboom": {
+     "v": "Jenson van 't Meulenhof Z",
+     "m": "Opium JW vd Moerhoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Zangersheide Auction",
+      "url": "https://www.zangersheide.com/nl/auctions/zangersheide-online-auction-foals-sired-by-zangersheide-stallions/jaxon-de-leau-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://jumping-mechelen.com/wp-content/uploads/2026/12/27-12-Finalisten_Vrijspringen_JM_2026.pdf",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Naam en geboortejaar (2-jarige) passen. Volgorde van de stamboom wijst op Exclusief van d'Abdijhoeve als moedersvader, niet gelabeld. Start op Jumping Mechelen 2026 (Finale vrijspringen 2-jarige paarden (27-12, 09:00))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "helios-van-de-helle": {
+    "naam": "Helios van de Helle",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Hym d'Isigny",
+     "mv": "Colman"
+    },
+    "bronnen": [
+     {
+      "naam": "Horses.nl",
+      "url": "https://www.horses.nl/fokkerij/bwp/belgische-hengstencompetitie-uomo-de-regor-en-helios-van-de-helle-tip-top-van-t-roosakker-en-invictus-monneret-winnen/",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/nl/news/de-kampioenen-van-de-belgische-hengstencompetitie-2025",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Vijfjarige in de hengstencompetitie 2025. Moedersvader uit notatie 'Hym d'Isigny x Colman'. Start op Jumping Mechelen 2026 met Sander Everaert (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056015z55290620": {
+    "naam": "D'Avion v/d Blokvenhoeve Z",
+    "naam_varianten": [
+     "D avion v/d blokvenhoeve Z"
+    ],
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "kleur": "Dark bay",
+    "ueln": "056015Z55290620",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Amber"
+    },
+    "bronnen": [
+     {
+      "naam": "AES",
+      "url": "https://angloeuropeanstudbook.com/database/056015z55290620-d-avion-v-d-blokvenhoeve-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Faldo staat onder Amber, maar niet gelabeld als moedersvader. Start op Jumping Mechelen 2026 met Thibault Philippaerts (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "uncle-ben-s-van-de-wildakker": {
+    "naam": "Uncle Ben's van de Wildakker",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "mv": "Andiamo Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/nl/news/de-kampioenen-van-de-belgische-hengstencompetitie-2025",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Vijfjarige in 2025 (past bij de 6-jarigen). Toen gereden door Daisy Bruyninx. Fokker: An Pluym. Start op Jumping Mechelen 2026 met Dirk Adriaensen (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "urocco-red-wine-2020": {
+    "naam": "Urocco Red Wine",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "kleur": "Grey",
+    "stamboom": {
+     "v": "United Touch S",
+     "m": "Delphine Red Wine",
+     "mv": "Cornet Obolensky"
+    },
+    "bronnen": [
+     {
+      "naam": "AES",
+      "url": "https://angloeuropeanstudbook.co.uk/database/de418180547020-urocco-red-wine",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "UELN op de pagina (DE418180547020) telt geen 15 tekens, weggelaten. Start op Jumping Mechelen 2026 met Thimo Stegen (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "uranis-vd-brouwershoeve": {
+    "naam": "Uranis vd Brouwershoeve",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Balou du Reventon",
+     "mv": "Indoctro"
+    },
+    "bronnen": [
+     {
+      "naam": "Horseman",
+      "url": "https://horseman.be/nl/77608/Achttien-kampioenen-bij-de-4jarige-hengsten/",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Kampioen 4-jarige hengsten (jaar niet vermeld), toen onder Liesje Vanderwegen. Moedersvader uit notatie 'x Indoctro'. Start op Jumping Mechelen 2026 met Neal Vanderwegen (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "naam_varianten": [
+     "Uranis VD Brouwershoeve"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "diamant-touched-lb-2020": {
+    "naam": "Diamant Touched LB",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "WESTF",
+    "kleur": "Bay",
+    "fei_id": "109KY05",
+    "stamboom": {
+     "v": "Diamant De Semilly",
+     "m": "Cascada",
+     "mv": "Cornet Obelensky"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/109KY05/Diamant-Touched-Lb",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Schrijfwijze 'Obelensky' zoals op de FEI-pagina. Start op Jumping Mechelen 2026 met Nick Vrins (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056015z55370220": {
+    "naam": "Glamour de Villée Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "kleur": "Bay",
+    "ueln": "056015Z55370220",
+    "stamboom": {
+     "v": "Grandorado TN",
+     "m": "Luccia de Villee",
+     "mv": "Chestnut Comme Il Faut"
+    },
+    "bronnen": [
+     {
+      "naam": "AES",
+      "url": "https://angloeuropeanstudbook.co.uk/database/056015z55370220-glamour-de-villee-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336501",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter niet op de pagina; naam en geboortejaar passen. Start op Jumping Mechelen 2026 met Jordy Oostvogels (6-jarige hengsten 1m30 Zangersheide (27-12, 15:22))",
+    "naam_varianten": [
+     "Glamour De Villée Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "roxy-van-t-hof-ter-dale-2017": {
+    "naam": "Roxy Van 't Hof Ter Dale",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "kleur": "Dark bay",
+    "stamboom": {
+     "v": "Lavallino ter Klomp"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/nl/pedigree/performance/875409-roxy-van-t-hof-ter-dale",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336503",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Exacte naam; ruiter niet op de pagina vermeld, geen FEI-pagina gevonden. Vader volgens de omschrijving merrie van Lavallino ter Klomp. Start op Jumping Mechelen 2026 met Ylana Van Wassenhove (Klasse 1336503 (equipe) (27-12, 16:25))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "katanga-dwerse-hagen-2010": {
+    "naam": "Katanga Dwerse Hagen",
+    "geslacht": "merrie",
+    "geboortejaar": 2010,
+    "stamboek": "BWP",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Va-Vite",
+     "mv": "Conquest Van De Helle"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2023/2380/docs/r_n14.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336503",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht op de pagina als code M, gelezen als merrie (geen legende). Afstamming staat zonder labels op de pagina; tweede naam gelezen als vader van de moeder. Ruiter Demy Bouchier komt overeen. Geboortejaar berekend uit leeftijd 13 in 2023. FEI-pagina niet gevonden. Start op Jumping Mechelen 2026 met Demy Bouchier (Klasse 1336503 (equipe) (27-12, 16:25))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "cardhu-thor-2019": {
+    "naam": "Cardhu Thor",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "WESTF",
+    "kleur": "bruin",
+    "fei_id": "108SR93",
+    "stamboom": {
+     "v": "Comme Il Faut",
+     "m": "Donna Du Lys",
+     "mv": "Don Diarado"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/108SR93/Cardhu-Thor",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Mathieu Bourdeaud'Hui staat bij het paard. Start op Jumping Mechelen 2026 met Mathieu Bourdeaud'hui (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056015z55404819": {
+    "naam": "El Chapo DW Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "kleur": "schimmel",
+    "ueln": "056015Z55404819",
+    "stamboom": {
+     "v": "El Torreo de Muze",
+     "m": "Ice Twin Girl DW Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Anglo European Studbook",
+      "url": "https://angloeuropeanstudbook.co.uk/database/056015z55404819-el-chapo-dw-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336502",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter staat niet op de pagina; volledige naam komt overeen en eigenaar/fokker is DW Stables (Laura de Wit). Stamboek niet duidelijk vermeld. FEI-ruiterpagina van Thomas De Wit (10029198) niet gelezen (limiet van de ophaaldienst). Start op Jumping Mechelen 2026 met Thomas De Wit (Klasse 1336502 (equipe) (27-12, 17:15))",
+    "naam_varianten": [
+     "El chapo DW Z"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "pippa-2015": {
+    "naam": "Pippa",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Couterro U",
+     "mv": "Bigarreau Du Cap"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2024/2481/docs/r_n11.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336504",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht op de pagina als code M, gelezen als merrie (geen legende). Afstamming staat zonder labels op de pagina; tweede naam gelezen als vader van de moeder. Ruiter Tuur De Vos komt overeen. Geboortejaar uit leeftijd 9 in 2024. De code 108AX36 bij BWP is mogelijk het FEI-ID, niet nagekeken. Start op Jumping Mechelen 2026 met Tuur De Vos (Klasse 1336504 (equipe) (27-12, 19:37))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "shining-diamond-gj-2018": {
+    "naam": "Shining Diamond GJ",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "El Torreo de Muze",
+     "mv": "Thunder van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2025/2549/docs/s_n21.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336504",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht op de pagina als code M, gelezen als merrie (geen legende). Afstamming staat zonder labels op de pagina; tweede naam gelezen als vader van de moeder. Ruiter Stefanie Grootjans komt overeen. Geboortejaar uit leeftijd 7 in 2025. Start op Jumping Mechelen 2026 met Stefanie Grootjans (Klasse 1336504 (equipe) (27-12, 19:37))",
+    "naam_varianten": [
+     "Shining diamond GJ"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "donna-alve-z-2019": {
+    "naam": "Donna Alve Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Don VHP Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Horseman",
+      "url": "https://horseman.be/nl/153068/Paul-Scheirs-grijpt-zege-bij-de-7jarigen-met-Donna-Alve-Z/",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336504",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Paul Scheirs komt overeen. Geboortejaar uit leeftijd 7 in 2026. Start op Jumping Mechelen 2026 met Paul Scheirs (Klasse 1336504 (equipe) (27-12, 19:37))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "starlina-de-tiji-2018": {
+    "naam": "Starlina de Tiji",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Ducati vh Schuttershof",
+     "mv": "Don't Touch Tiji Hero"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2025/2549/docs/r_n20.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336504",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht op de pagina als code M, gelezen als merrie (geen legende). Afstamming staat zonder labels op de pagina; tweede naam gelezen als vader van de moeder. Ruiter Anna-Laure Van Dijck komt overeen. Geboortejaar uit leeftijd 7 in 2025. Start op Jumping Mechelen 2026 met Anna-Laure Van Dijck (Klasse 1336504 (equipe) (27-12, 19:37))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "cancellara-v-sappenleen-z-2010": {
+    "naam": "Cancellara v Sappenleen Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2010,
+    "stamboek": "ZANG",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Cardento",
+     "mv": "Caretano Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippodata",
+      "url": "https://results.hippodata.de/2024/2481/docs/s_n29_1.pdf",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336504",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Geslacht op de pagina als code M, gelezen als merrie (geen legende). Afstamming staat zonder labels op de pagina; tweede naam gelezen als vader van de moeder. Ruiter Marie Hiele komt overeen. Geboortejaar uit leeftijd 14 in 2024. Start op Jumping Mechelen 2026 met Marie Hiele (Klasse 1336504 (equipe) (27-12, 19:37))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "marcotique-dnl-2012": {
+    "naam": "Marcotique Dnl",
+    "geslacht": "hengst",
+    "geboortejaar": 2012,
+    "stamboek": "BWP",
+    "kleur": "Vos",
+    "fei_id": "105SM14",
+    "stamboom": {
+     "v": "For Passion D'ive Z",
+     "m": "Harcotique Dnl",
+     "mv": "Eros Platiere"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/105SM14/Marcotique-Dnl",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Charlotte Gigounon vermeld. Start op Jumping Mechelen 2026 met Charlotte Gigounon (Klasse 1336505 (equipe, landenwedstrijd) (27-12))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056007000l58424": {
+    "naam": "Lalyphard de l'Escaille",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "sBs",
+    "ueln": "056007000L58424",
+    "stamboom": {
+     "v": "Hapilly du Seigneur",
+     "m": "Caretane Z",
+     "mv": "Caretano"
+    },
+    "bronnen": [
+     {
+      "naam": "SBS stamboek",
+      "url": "https://www.sbsnet.be/sbs/en/horses/l58424",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Unieke naam en leeftijd passend; de stamboekpagina vermeldt geen ruiter. Start op Jumping Mechelen 2026 met Lea Lebon (Klasse 1336505 (equipe, landenwedstrijd) (27-12))",
+    "naam_varianten": [
+     "LALYPHARD DE L'ESCAILLE"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056015z55566420": {
+    "naam": "Checkmate V.V. Z",
+    "naam_varianten": [
+     "CHECKMATE V.V."
+    ],
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "Anglo European Studbook",
+    "kleur": "Bay",
+    "ueln": "056015Z55566420",
+    "stamboom": {
+     "v": "Chacco-Blue",
+     "m": "Ligie",
+     "mv": "Royal Feu"
+    },
+    "bronnen": [
+     {
+      "naam": "Anglo European Studbook",
+      "url": "https://angloeuropeanstudbook.co.uk/database/056015z55566420-checkmate-v-v-z",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Evelyne Van Vreckom staat vermeld als fokker (Stud V.V.). Start op Jumping Mechelen 2026 met Evelyne Van Vreckom (Klasse 1336505 (equipe, landenwedstrijd) (27-12))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "056002w00310670": {
+    "naam": "Phassia vd Bisschop",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Belgian Warmblood",
+    "kleur": "Grey",
+    "ueln": "056002W00310670",
+    "fei_id": "108LD17",
+    "stamboom": {
+     "v": "Comme il Faut",
+     "m": "Jinta van den Bisschop",
+     "mv": "Eurocommerce Berlin"
+    },
+    "bronnen": [
+     {
+      "naam": "rimondo",
+      "url": "https://www.rimondo.com/en/horse-details/1690683/phassia-vd-bisschop",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Ruiter Nell Delgouffe vermeld. Start op Jumping Mechelen 2026 met Nell Delgouffe (Klasse 1336505 (equipe, landenwedstrijd) (27-12))",
+    "naam_varianten": [
+     "Phassia Vd Bisschop"
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "cascada-2018": {
+    "naam": "Cascada",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ESH",
+    "kleur": "schimmel",
+    "fei_id": "109HN16",
+    "stamboom": {
+     "v": "Cascadello",
+     "m": "Geesche",
+     "mv": "Calido I"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI",
+      "url": "https://www.fei.org/horse/109HN16/Cascada",
+      "datum": "2026-12-26"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336498",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Tim Prouve (Belgium Indoor Kampioenschap 1m45 (26-12, 19:33))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
