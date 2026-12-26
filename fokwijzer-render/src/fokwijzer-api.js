@@ -177,6 +177,10 @@
   window.fokwijzerGebruikers = {
     namen: function () { return api("GET", "/api/users").then(function (l) { var m = {}; (l || []).forEach(function (u) { m[String(u.id)] = u.name + (u.email ? " (" + u.email + ")" : ""); }); return m; }); },
   };
+  // Bij een niet gevonden paard de aanvrager per mail om meer gegevens vragen (enkel beheerders).
+  window.fokwijzerAanvraagMail = {
+    vraagGegevens: function (id, b) { return api("POST", "/api/aanvragen/" + encodeURIComponent(id) + "/gegevens-vragen", b || {}); },
+  };
   // Verslagen van de dierenarts (merriedossier) en herinneringen per mail.
   window.fokwijzerVerslag = {
     upload: function (b) { return api("POST", "/api/verslagen", b); },
