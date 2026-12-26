@@ -6,12 +6,12 @@
    - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
      verslagen, ...), links uit mails, en alle verzoeken die geen GET zijn.
    Een nieuwe versie wacht tot de gebruiker op "Vernieuwen" klikt. */
-const VERSIE = "af65f6d70c2d";
+const VERSIE = "095e2f86c988";
 const STATISCH = "fw-statisch-" + VERSIE;
 const PAGINAS = "fw-paginas-" + VERSIE;
 const DATA = "fw-data-" + VERSIE;
-const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=f5c0fd48a2", "/app.css?v=2283c33f77", "/i18n-en.js?v=63ab536c74", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=3cde8c296c", "/app.js?v=d05c27197e", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/bitter-latin-500-normal.woff2", "/fonts/bitter-latin-600-normal.woff2", "/fonts/bitter-latin-700-normal.woff2", "/fonts/bitter-latin-ext-500-normal.woff2", "/fonts/bitter-latin-ext-600-normal.woff2", "/fonts/bitter-latin-ext-700-normal.woff2", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
-const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html", "/jm.html", "/veiling.html"];
+const VOORAF = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png", "/fonts/fonts.css?v=f5c0fd48a2", "/app.css?v=2283c33f77", "/i18n-en.js?v=63ab536c74", "/i18n.js?v=12c9bae90f", "/fokwijzer-api.js?v=3cde8c296c", "/app.js?v=0e49120be9", "/pwa.js?v=aefb920a10", "/offline.js?v=f95dff5f0a", "/fonts/bitter-latin-500-normal.woff2", "/fonts/bitter-latin-600-normal.woff2", "/fonts/bitter-latin-700-normal.woff2", "/fonts/bitter-latin-ext-500-normal.woff2", "/fonts/bitter-latin-ext-600-normal.woff2", "/fonts/bitter-latin-ext-700-normal.woff2", "/fonts/source-sans-3-latin-400-normal.woff2", "/fonts/source-sans-3-latin-600-normal.woff2", "/fonts/source-sans-3-latin-700-normal.woff2", "/fonts/source-sans-3-latin-ext-400-normal.woff2", "/fonts/source-sans-3-latin-ext-600-normal.woff2", "/fonts/source-sans-3-latin-ext-700-normal.woff2"];
+const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html", "/jm.html", "/veiling.html"].concat(["/jm/belgisch-kampioenschap", "/jm/csij-yr-1m40"]);
 const OPENBARE_LIJSTEN = ["/api/c/paarden", "/api/c/veilingen", "/api/c/council", "/api/c/fokkers"];
 
 self.addEventListener("install", (e) => {

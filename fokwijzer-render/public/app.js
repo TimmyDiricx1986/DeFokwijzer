@@ -824,6 +824,9 @@ function pedC(h,mode){const s=pedOf(h);
   PC_G2.forEach((k,i)=>o+=cell(k,3,1+i*2,2));
   PC_G3.forEach((k,i)=>o+=cell(k,4,1+i,1));
   return o+`<div class="pc-rule"></div></div>`}
+// Rechtstreekse link naar een combinatie, bv. /?hengst=<id>&merrie=<id> (één van beide mag ook).
+function openCombi(){if(state.combiLink||state.demo)return;state.combiLink=true;try{const q=new URLSearchParams(location.search),s=byId(q.get("hengst")||""),m=byId(q.get("merrie")||"");
+  const h=s&&s.geslacht==="hengst"?s:null,r=m&&m.geslacht==="merrie"?m:null;if(!h&&!r)return;fillSelects();$("cS").value=h?h.id:"";$("cM").value=r?r.id:"";setTab("vergelijken")}catch(_){}}
 function foalOf(s,m){const a=pedOf(s),b=pedOf(m);
   return {id:"__veulen",naam:s.naam+" x "+m.naam,geslacht:"virtueel veulen",stamboom:{v:s.naam,m:m.naam,vv:a.v,vm:a.m,mv:b.v,mm:b.m,vvv:a.vv,vvm:a.vm,vmv:a.mv,vmm:a.mm,mvv:b.vv,mvm:b.vm,mmv:b.mv,mmm:b.mm}}}
 function pedCHead(h){return `<div class="pc-hd"><span></span><span>Ouders</span><span>Grootouders</span><span>Overgrootouders</span></div><button type="button" class="pc-dl" data-act="card" data-id="${esc(h.id)}" title="Download de stamboomkaart als afbeelding of PDF">Stamboomkaart</button>`}
@@ -2534,7 +2537,7 @@ buildPedInputs();$("dekFields").innerHTML=dekFormHtml("h");$("h-geslacht").addEv
     if(state.meId&&state.platformWrite){const ref=db.collection(LEDEN_COLL).doc(state.meId);ref.get().then(d=>{const cur=d&&d.exists?d.data():null;const want={laatst:new Date().toISOString().slice(0,10)};if(!cur)want.rol=state.isOwner?"beheerder":"gebruiker";if(!cur||cur.laatst!==want.laatst)return cur?ref.update(want):ref.set(Object.assign({sinds:want.laatst},want))}).catch(()=>{})}
   }
   db.collection(DB_COLL).onSnapshot(snap=>{const real=snap.docs.map(d=>Object.assign({},d.data(),{id:d.id}));
-    state.horses=real.length?real:DEMO;state.demo=!real.length;state.loaded=true;if(state.sel&&!byId(state.sel))state.sel=null;renderAll()},
+    state.horses=real.length?real:DEMO;state.demo=!real.length;state.loaded=true;if(state.sel&&!byId(state.sel))state.sel=null;renderAll();openCombi()},
    err=>{state.dbState="none";if(!state.loaded){state.horses=DEMO;state.demo=true}renderAll()});
   db.collection(REQ_COLL).onSnapshot(snap=>{state.aanvragen=snap.docs.map(d=>Object.assign({},d.data(),{id:d.id}));updateBadge();if(state.tab==="aanvragen")renderAanvragen()},err=>{});
   db.collection(V_COLL).onSnapshot(snap=>{state.veilingen=snap.docs.map(d=>Object.assign({},d.data(),{id:d.id}));buildLots();if(state.tab==="veilingen")renderVeilingen();if(state.tab==="zoeken")renderDetail();if(state.tab==="vergelijken")renderCompare()},err=>{});

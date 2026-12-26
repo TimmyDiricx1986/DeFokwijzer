@@ -139,6 +139,10 @@ def main():
         if f != "offline.html":
             page = rep(page, "</body>", '<script src="/pwa.js"></script>\n</body>')
         (PUB / f).write_text(page, encoding="utf-8")
+    for p in sorted((SRC / "jm-proeven").glob("*.html")):
+        page = rep(p.read_text(encoding="utf-8"), "</head>", PWA_HEAD + I18N + "</head>")
+        page = rep(page, "</body>", '<script src="/pwa.js"></script>\n</body>')
+        (PUB / "jm" / p.name).write_text(page, encoding="utf-8")
     (PUB / ".well-known").mkdir()
     shutil.copy(SRC / "security.txt", PUB / ".well-known" / "security.txt")
     build_fonts()
@@ -167,6 +171,8 @@ def main():
     (PUB / "index.html").write_text(page, encoding="utf-8")
     for f in ["privacy.html", "over.html", "404.html", "offline.html", "jm.html", "veiling.html"]:
         (PUB / f).write_text(versioned((PUB / f).read_text(encoding="utf-8")), encoding="utf-8")
+    for p in sorted((PUB / "jm").glob("*.html")):
+        p.write_text(versioned(p.read_text(encoding="utf-8")), encoding="utf-8")
     build_sw()
     print("Klaar: public/ opgebouwd.")
 
@@ -187,6 +193,7 @@ def build_sw():
     sw = (SRC / "sw.js").read_text(encoding="utf-8")
     sw = rep(sw, "__VERSIE__", h.hexdigest()[:12])
     sw = rep(sw, "__VOORAF__", json.dumps(vooraf))
+    sw = rep(sw, "__PROEVEN__", json.dumps(["/jm/" + p.stem for p in sorted((PUB / "jm").glob("*.html"))]))
     (PUB / "sw.js").write_text(sw, encoding="utf-8")
 
 
@@ -199,7 +206,7 @@ def versioned(html):
             return m.group(0)
         v = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
         return f'{m.group(1)}{m.group(2)}?v={v}"'
-    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js))"', sub, html)
+    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js|jm/jm\.css|jm/proef\.js))"', sub, html)
 
 
 # Taalkeuze: vóór de pagina geladen, zodat Engelse bezoekers geen Nederlandse tekst zien flitsen.
