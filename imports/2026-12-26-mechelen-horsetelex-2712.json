@@ -1,0 +1,712 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-26",
+ "collecties": {
+  "paarden": {
+   "quinta-van-t-zorgvliet-2016": {
+    "naam": "Quinta van't Zorgvliet",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "ueln": "056002W00312706",
+    "fei_id": "109YD35",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "For Pleasure",
+     "m": "Le Reve van 't Zorgvliet",
+     "vv": "Furioso II",
+     "vm": "Gigantin",
+     "mv": "Nabab de Reve",
+     "mm": "Contesse van 't Zorgvliet",
+     "vvv": "Furioso xx",
+     "vvm": "Dame de Ranville",
+     "vmv": "Grannus",
+     "vmm": "Goldi",
+     "mvv": "Quidam de Revel",
+     "mvm": "Melodie en Fa",
+     "mmv": "Heartbreaker",
+     "mmm": "Verona van 't Zorgvliet"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Quinta%20van't%20Zorgvliet",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "hoki-doki-d-udine-z-2018": {
+    "naam": "Hoki Doki d'Udine Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "ueln": "25000118781074N",
+    "fei_id": "108QP80",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Hortaxe du Seigneur",
+     "m": "Donatella de Nike's Hof",
+     "vv": "Curby du Seigneur",
+     "vm": "Atabelle du Seigneur",
+     "mv": "Sire Major de la Cour",
+     "mm": "Madonna van de Grundeval",
+     "vvv": "Doree van de Moskifarm",
+     "vvm": "Victoria du Seigneur",
+     "vmv": "Schilling",
+     "vmm": "Quasibelle du Seigneur",
+     "mvv": "Major de la Cour",
+     "mvm": "Candy",
+     "mmv": "Skippy II",
+     "mmm": "Ursula"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Hoki%20Doki%20d'Udine%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "liberte-la-cita-z-2016": {
+    "naam": "Liberte la Cita Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2016,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55736816",
+    "fei_id": "109KM93",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 150,
+    "stamboom": {
+     "v": "Le Blue Diamond van 't Ruytershof",
+     "m": "Cita Z",
+     "vv": "Plot Blue",
+     "vm": "Diamanthina van 't Ruytershof",
+     "mv": "Chippendale Z",
+     "mm": "Chelani Z",
+     "vvv": "Mr. Blue",
+     "vvm": "Ilotte",
+     "vmv": "Diamant de Semilly",
+     "vmm": "Carthina Z",
+     "mvv": "Cento",
+     "mvm": "M.Unellie 15",
+     "mmv": "Chellano Z",
+     "mmm": "Prinses"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Liberte%20la%20Cita%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "jalisca-derick-2019": {
+    "naam": "Jalisca Derick",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "SF",
+    "ueln": "25000119378074A",
+    "fei_id": "108OE66",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Mylord Carthago",
+     "m": "Diva Derick",
+     "vv": "Carthago",
+     "vm": "Fragance de Chalus",
+     "mv": "Taquin de l'Extase",
+     "mm": "Ombrelle du Chanu",
+     "vvv": "Capitol I",
+     "vvm": "Perra",
+     "vmv": "Jalisco B",
+     "vmm": "Nifrane",
+     "mvv": "Heartbreaker",
+     "mvm": "Perle du Gisors",
+     "mmv": "Flipper d'Elle",
+     "mmm": "Danae du Mesnil"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Jalisca%20Derick",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "diva-van-de-langendijk-z-2017": {
+    "naam": "Diva van de Langendijk Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55533517",
+    "fei_id": "108FZ46",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 130,
+    "stamboom": {
+     "v": "Dominator 2000 Z",
+     "m": "Donna Carmella",
+     "vv": "Diamant de Semilly",
+     "vm": "Cephale 2000",
+     "mv": "Quavaroti",
+     "mm": "Surprise van de Meersen",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Cassini I",
+     "vmm": "Nephale",
+     "mvv": "Pavarotti van de Helle",
+     "mvm": "Night Dream",
+     "mmv": "Aldo du Reverdy",
+     "mmm": "Kelly ter Putte"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Diva%20van%20de%20Langendijk%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "tremonia-van-de-vondel-2019": {
+    "naam": "Tremonia van de Vondel",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "ueln": "056002W00324246",
+    "fei_id": "109VV96",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Ducati van Schuttershof",
+     "m": "Calleryama",
+     "vv": "Kashmir van Schuttershof",
+     "vm": "Narcotique Schuttershof",
+     "mv": "Casall",
+     "mm": "Wonne S",
+     "vvv": "Nabab de Reve",
+     "vvm": "Fines van Kameren",
+     "vmv": "Tenor Manciais",
+     "vmm": "Qerly Chin",
+     "mvv": "Caretino",
+     "mvm": "Kira XVII",
+     "mmv": "Contender",
+     "mmm": "Original Cor"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Tremonia%20van%20de%20Vondel",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "nicolina-2018": {
+    "naam": "Nicolina",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "KWPN",
+    "ueln": "528003201810090",
+    "fei_id": "109NG71",
+    "kleur": "vos",
+    "stamboom": {
+     "v": "Aganix du Seigneur",
+     "m": "Je Happylina DE",
+     "vv": "Ogano Sitte",
+     "vm": "Cadix du Seigneur Z",
+     "mv": "Kannan",
+     "mm": "Beauty-Lina",
+     "vvv": "Darco",
+     "vvm": "Ialta Sitte",
+     "vmv": "Chellano Z",
+     "vmm": "Atlanta Sitte Z",
+     "mvv": "Voltaire",
+     "mvm": "Cemeta",
+     "mmv": "Emilion",
+     "mmm": "Happylina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Nicolina",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "casino-royal-van-de-hunters-2009": {
+    "naam": "Casino Royal van de Hunters",
+    "geslacht": "hengst",
+    "geboortejaar": 2009,
+    "stamboek": "HANN",
+    "ueln": "276431316974309",
+    "fei_id": "104NE86",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Carrico",
+     "m": "Chantal S",
+     "vv": "Catoki",
+     "vm": "Kapitale",
+     "mv": "Contender",
+     "mm": "La Belle",
+     "vvv": "Cambridge",
+     "vvm": "Bilda",
+     "vmv": "Capitol II",
+     "vmm": "Fruehlingsfee",
+     "mvv": "Calypso II",
+     "mvm": "Gofine",
+     "mmv": "Landadel",
+     "mmm": "Weltdame"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Casino%20Royal%20van%20de%20Hunters",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "ironie-du-trefle-2018": {
+    "naam": "Ironie du Trefle",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "SF",
+    "ueln": "25000118780559Y",
+    "fei_id": "109LK56",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 135,
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "m": "Kismet 50",
+     "vv": "Diamant de Semilly",
+     "vm": "Carthina Z",
+     "mv": "Kannan",
+     "mm": "Famosa Z",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Carthago",
+     "vmm": "Tanagra 'S' van het Darohof",
+     "mvv": "Voltaire",
+     "mvm": "Cemeta",
+     "mmv": "Furioso II",
+     "mmm": "Raltane Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Ironie%20du%20Trefle",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "cezanna-dh-z-2016": {
+    "naam": "Cezanna DH Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55775416",
+    "fei_id": "107MU94",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 135,
+    "stamboom": {
+     "v": "Carlow van de Helle",
+     "m": "Withney vd Dwerse Hagen",
+     "vv": "Caretino",
+     "vm": "Nora VIII",
+     "mv": "Codex (v. Carthago)",
+     "mm": "Jade du Ri d'Asse",
+     "vvv": "Caletto II",
+     "vvm": "Isidor",
+     "vmv": "Corofino I",
+     "vmm": "Havanna II",
+     "mvv": "Carthago",
+     "mvm": "Imke I",
+     "mmv": "Feo de Lauzelle",
+     "mmm": "Elize de Lauzelle"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Cezanna%20DH%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026. Moedersvader is Codex van Carthago uit Imke I, niet Codex One en niet Codex (1962).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "ultimate-star-vd-schelpenhoeve-2020": {
+    "naam": "Ultimate Star vd Schelpenhoeve",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "ueln": "056002W00328256",
+    "fei_id": "109LF89",
+    "kleur": "bruin",
+    "stokmaat_cm": 173,
+    "hoogste_niveau_cm": 135,
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Kumi Star van de Schelpenhoeve",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Nonstop",
+     "mm": "Butterfly vd Bunte",
+     "vvv": "Grand Veneur",
+     "vvm": "Venue du Tot",
+     "vmv": "Elf III",
+     "vmm": "Miss des Cresles",
+     "mvv": "Darco",
+     "mvm": "Glorca van het Schuttershof",
+     "mmv": "Narcos II",
+     "mmm": "Rapsody van de Bunte"
+    },
+    "ocd": "onbekend",
+    "wffs": "N/N",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Ultimate%20Star%20vd%20Schelpenhoeve",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "kamet-de-talma-2020": {
+    "naam": "Kamet de Talma",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "SF",
+    "ueln": "25000120251688U",
+    "fei_id": "109JT00",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 110,
+    "stamboom": {
+     "v": "Conthargos",
+     "m": "Fame de Talma",
+     "vv": "Converter I",
+     "vm": "Cajandra Z",
+     "mv": "Baloubet du Rouet",
+     "mm": "Reggae de Talma",
+     "vvv": "Contender",
+     "vvm": "Fontirell",
+     "vmv": "Carthago",
+     "vmm": "Jalanda",
+     "mvv": "Galoubet A",
+     "mvm": "Mesange du Rouet",
+     "mmv": "Cento",
+     "mmm": "New Eve du Moulin"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Kamet%20de%20Talma",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "ukraine-111-2020": {
+    "naam": "Ukraine 111",
+    "geslacht": "hengst",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "ueln": "056002W00327030",
+    "fei_id": "109IL69",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 125,
+    "stamboom": {
+     "v": "Qatar van 't Paradijs",
+     "m": "Everything 111 Z",
+     "vv": "Mosito van het Hellehof",
+     "vm": "Cartagena Indias Ecaussinnes",
+     "mv": "Elvis ter Putte",
+     "mm": "M.Unellie 15",
+     "vvv": "Elvis ter Putte",
+     "vvm": "Hadise van het Hellehof",
+     "vmv": "Kashmir van Schuttershof",
+     "vmm": "Mom's Prima Donna van 't Paradijs",
+     "mvv": "Diamant de Semilly",
+     "mvm": "Ukase ter Putte",
+     "mmv": "Cassini I",
+     "mmm": "J.Unellie 14"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Ukraine%20111",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "clinto-van-klapscheut-z-2019": {
+    "naam": "Clinto van Klapscheut Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55556719",
+    "fei_id": "108XR36",
+    "kleur": "bruin",
+    "stokmaat_cm": 167,
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Clinton",
+     "m": "Uriana van Klapscheut",
+     "vv": "Corrado I",
+     "vm": "Urte",
+     "mv": "Heartbreaker",
+     "mm": "Elandra",
+     "vvv": "Cor de la Bryère",
+     "vvm": "Soleil",
+     "vmv": "Masetto",
+     "vmm": "Ohra",
+     "mvv": "Nimmerdor",
+     "mvm": "Bacarole",
+     "mmv": "Joli Coeur",
+     "mmm": "Stella"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Clinto%20van%20Klapscheut%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "candy-prince-de-leonte-2019": {
+    "naam": "Candy Prince de Leonte",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "AES",
+    "ueln": "826002201900038",
+    "fei_id": "108RB55",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Candy de Nantuel",
+     "m": "Quapriciosa",
+     "vv": "Luidam",
+     "vm": "Thara Nantuel",
+     "mv": "Quaprice Bois Margot",
+     "mm": "Calvina",
+     "vvv": "Guidam",
+     "vvm": "Eljenohve",
+     "vmv": "Diamant de Semilly",
+     "vmm": "Karma de Nantuel",
+     "mvv": "Quidam de Revel",
+     "mvm": "Wella I",
+     "mmv": "Calvaro Z",
+     "mmm": "Carina V"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Candy%20Prince%20de%20Leonte",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "tolino-d-holbeek-z-2019": {
+    "naam": "Tolino d'Holbeek Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "ZANG",
+    "ueln": "056015Z55271319",
+    "fei_id": "108YG68",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Tobago Z",
+     "m": "Jolina van 't Hof van Payz",
+     "vv": "Tangelo van de Zuuthoeve",
+     "vm": "Whoopie C",
+     "mv": "Toulon",
+     "mm": "Sandrina 'PZ' Z",
+     "vvv": "Narcos II",
+     "vvm": "Olympia van de Krekebeke",
+     "vmv": "Mr. Blue",
+     "vmm": "Rapsodie C",
+     "mvv": "Heartbreaker",
+     "mvm": "Nikita",
+     "mmv": "Sandro",
+     "mmm": "Iramira vt Hof van Payz"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Tolino%20d'Holbeek%20Z",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "master-of-paradise-3-2019": {
+    "naam": "Master of Paradise 3",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "HOLST",
+    "ueln": "276421000171919",
+    "fei_id": "109KC78",
+    "kleur": "vos",
+    "hoogste_niveau_cm": 140,
+    "stamboom": {
+     "v": "Manchester van 't Paradijs",
+     "m": "Alina X",
+     "vv": "Elvis ter Putte",
+     "vm": "Cartagena Indias Ecaussinnes",
+     "mv": "Catoki",
+     "mm": "Operette I",
+     "vvv": "Diamant de Semilly",
+     "vvm": "Ukase ter Putte",
+     "vmv": "Kashmir van Schuttershof",
+     "vmm": "Mom's Prima Donna van 't Paradijs",
+     "mvv": "Cambridge",
+     "mvm": "Bilda",
+     "mmv": "Chambertin",
+     "mmm": "Eleen"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Master%20of%20Paradise%203",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   },
+   "j-o-2019": {
+    "naam": "J.O",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "SF",
+    "ueln": "25000119343994T",
+    "fei_id": "109FJ38",
+    "kleur": "schimmel",
+    "stokmaat_cm": 173,
+    "hoogste_niveau_cm": 145,
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "m": "Bombe Atomique",
+     "vv": "Clinton",
+     "vm": "Rabanna van Costersveld",
+     "mv": "Baloubet du Rouet",
+     "mm": "Parade a la Cour",
+     "vvv": "Corrado I",
+     "vvm": "Urte",
+     "vmv": "Heartbreaker",
+     "vmm": "Holivea van Costersveld",
+     "mvv": "Galoubet A",
+     "mvm": "Mesange du Rouet",
+     "mmv": "Diamant de Semilly",
+     "mmm": "L'Histoire de la Cour"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=J.O",
+      "datum": "2026-12-26"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-26"
+   }
+  }
+ }
+}
