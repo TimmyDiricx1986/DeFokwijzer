@@ -32,21 +32,41 @@
     vak.insertBefore(s, na ? na.closest(".jm-dag") : null);
     return s;
   }
+  // Blok van een arena binnen de dag: Christmas Arena eerst.
+  function blok(k, naam) {
+    var b = [].filter.call(k.querySelectorAll(".jm-arena"), function (x) { return x.dataset.arena === naam; })[0];
+    if (b) return b;
+    b = el("div", { class: "jm-arena", "data-arena": naam }, [el("h4", { text: naam })]);
+    k.insertBefore(b, naam === "Christmas Arena" ? k.querySelector(".jm-arena") : null);
+    return b;
+  }
+  // Kaart zonder arenablokken (arena enkel onder de datum): omzetten.
+  [].forEach.call(vak.querySelectorAll(".jm-dag"), function (k) {
+    var sm = k.querySelector("h3 small");
+    if (k.querySelector(".jm-arena") || !sm) return;
+    var rijen = [].slice.call(k.querySelectorAll("a")), b = blok(k, sm.textContent.trim());
+    rijen.forEach(function (a) { b.appendChild(a); });
+    sm.remove();
+  });
   Promise.all([26, 27, 28, 29, 30].map(function (d) { return dag(d).then(function (p) { return [d, p]; }); })).then(function (alle) {
     alle.forEach(function (dp) {
       if (!dp[1].length) return;
       var k = kaart(dp[0]);
       dp[1].forEach(function (p) {
-        var er = p.pagina && k.querySelector('a[href="/jm/' + p.pagina + '"]');
-        if (er) { var s = er.querySelector("small"); if (s) s.textContent += " · uitslag bekend"; return; }
+        var naar = "/jm/uitslagen#" + encodeURIComponent(p.code), er = p.pagina && k.querySelector('a[href="/jm/' + p.pagina + '"]');
+        var knop = el("a", { class: "jm-uitslag", href: naar, text: "Uitslag", "aria-label": "Uitslag van " + p.naam });
+        var rij = el("div", { class: "jm-rij" });
+        if (er) { er.parentNode.insertBefore(rij, er); rij.appendChild(er); rij.appendChild(knop); return; }
         var g = p.rijen.map(function (r) { return r.g; }), wat = [g.indexOf("merrie") >= 0 && "merries", g.indexOf("hengst") >= 0 && "hengsten"].filter(Boolean).join(" en ");
-        var a = el("a", { href: "/jm/uitslagen#" + encodeURIComponent(p.code) }, [
+        rij.appendChild(el("a", { href: naar }, [
           el("time", { text: p.uur }),
-          el("span", {}, [el("b", { text: p.naam + (p.hoogte ? " " + p.hoogte : "") }), el("small", { text: [p.arena, wat, "uitslag bekend"].filter(Boolean).join(" · ") })]),
+          el("span", {}, [el("b", { text: p.naam + (p.hoogte ? " " + p.hoogte : "") }), el("small", { text: wat || "enkel ruinen" })]),
           el("i", { "aria-hidden": "true", text: "›" })
-        ]);
-        var later = [].filter.call(k.querySelectorAll("a"), function (b) { var t = b.querySelector("time"); return t && minuten(t.textContent) > minuten(p.uur); })[0];
-        k.insertBefore(a, later || null);
+        ]));
+        rij.appendChild(knop);
+        var b = blok(k, p.arena || "Andere arena");
+        var later = [].filter.call(b.children, function (c) { var t = c.querySelector("time"); return t && minuten(t.textContent) > minuten(p.uur); })[0];
+        b.insertBefore(rij, later || null);
       });
     });
   });
