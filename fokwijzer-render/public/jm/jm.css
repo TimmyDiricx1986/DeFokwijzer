@@ -50,3 +50,43 @@
 .vl-kavel{grid-column:2;grid-row:1 / span 2;font-size:.85rem;color:var(--accent);white-space:nowrap}
 .vl-voet{font-size:.8rem;opacity:.7;border-top:1px solid rgba(176,138,90,.35);padding-top:10px}
 @media (min-width:600px){.vl-nav a{font-size:.95rem;padding:8px 6px}}
+/* Proefpagina's (/jm/<proef>): startlijst met tikbare paarden en een venster met de combinaties */
+.jp-filter{position:sticky;top:0;z-index:5;background:var(--bg,#F3F2EE);display:grid;grid-template-columns:repeat(3,1fr);gap:5px;padding:10px 0;border-bottom:1px solid rgba(176,138,90,.35)}
+.jp-filter button{min-height:44px;padding:6px 2px;border-radius:999px;border:1.5px solid #13302A;background:#fff;color:#13302A;font:inherit;font-weight:600;font-size:.88rem;cursor:pointer}
+.jp-filter button[aria-pressed="true"]{background:#13302A;color:#F6F1E8;border-color:#B08A5A}
+.jp-lijst{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:6px}
+.jp-rij[hidden]{display:none!important}
+.jp-rij button,.jp-rij.dof{width:100%;box-sizing:border-box;display:grid;grid-template-columns:3.6rem minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;min-height:56px;padding:8px 12px;border-radius:10px;border:1px solid rgba(176,138,90,.45);background:#fff;color:#13302A;font:inherit;line-height:1.3}
+.jp-rij button{cursor:pointer}
+.jp-rij button:active{background:#F6F1E8}
+.jp-rij.dof{background:transparent;color:#4d5a55}
+.jp-rij button:focus-visible,.jp-filter button:focus-visible,.jp-dicht:focus-visible,.jp-dlg select:focus-visible{outline:3px solid #B08A5A;outline-offset:2px}
+.jp-nr{font-weight:700;font-size:.85rem;color:#7A5A30;white-space:nowrap;font-variant-numeric:tabular-nums}
+.jp-tekst{min-width:0;overflow-wrap:anywhere}
+.jp-af{display:block;font-size:.85rem;color:#4d5a55}
+.jp-ruiter{font-size:.88rem}
+.jp-pijl{font-size:.82rem;font-weight:600;white-space:nowrap}
+.jp-pt{font-weight:700;font-size:1.15rem;font-variant-numeric:tabular-nums}
+.jp-dlg{border:0;padding:0;margin:auto auto 0;width:100%;max-width:640px;max-height:92vh;max-height:92dvh;overflow:auto;border-radius:16px 16px 0 0;background:#F3F2EE;color:#13302A;line-height:1.45}
+.jp-dlg::backdrop{background:rgba(19,48,42,.55)}
+#jpIn{padding:0 16px 24px}
+.jp-kop{position:sticky;top:0;z-index:2;background:#F3F2EE;display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:14px 0 10px}
+.jp-kop h2{font-family:var(--f-display);font-size:1.35rem;line-height:1.15;margin:0}
+.jp-kop p{margin:2px 0 0;font-size:.92rem}
+.jp-dicht{flex:0 0 44px;height:44px;border-radius:50%;border:1.5px solid #13302A;background:#fff;color:#13302A;font-size:1.5rem;line-height:1;cursor:pointer}
+.jp-lab{display:block;font-weight:700;margin:4px 0}
+.jp-dlg select{width:100%;min-height:48px;font:inherit;font-size:1rem;padding:8px 10px;border-radius:10px;border:1.5px solid #13302A;background:#fff;color:#13302A}
+.jp-res{background:#fff;border-radius:12px;padding:14px;margin:10px 0 4px;scroll-margin-top:90px}
+.jp-score{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center}
+.jp-score span{display:block;font-size:.9rem}
+.jp-cijfer{min-width:64px;text-align:center;color:#13302A}
+.jp-cijfer b{display:block;font-size:2.3rem;line-height:1;font-variant-numeric:tabular-nums}
+.jp-let{background:#FBEFD9;border-radius:8px;padding:8px 10px;margin:10px 0 0;font-size:.9rem}
+.jp-stam{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;margin:12px 0;font-size:.92rem}
+.jp-stam dt{font-weight:700}.jp-stam dd{margin:0}
+.jp-dlg .jm-btn{margin-bottom:0}
+.jp-dlg h3{font-family:var(--f-display);font-size:1.08rem;margin:18px 0 0}
+.jp-dlg .jp-rij button{grid-template-columns:1.4rem minmax(0,1fr) auto}
+.jm-proeven{display:grid;gap:8px;margin:8px 0 14px}
+.jm-proeven a{display:block;background:#fff;border:1.5px solid #13302A;border-radius:10px;padding:12px 14px;color:#13302A;text-decoration:none;font-weight:700}
+.jm-proeven span{display:block;font-weight:400;font-size:.88rem}

@@ -11,7 +11,7 @@ const STATISCH = "fw-statisch-" + VERSIE;
 const PAGINAS = "fw-paginas-" + VERSIE;
 const DATA = "fw-data-" + VERSIE;
 const VOORAF = __VOORAF__;
-const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html", "/jm.html", "/veiling.html"];
+const PAGINA_PADEN = ["/", "/index.html", "/over.html", "/privacy.html", "/jm.html", "/veiling.html"].concat(__PROEVEN__);
 const OPENBARE_LIJSTEN = ["/api/c/paarden", "/api/c/veilingen", "/api/c/council", "/api/c/fokkers"];
 
 self.addEventListener("install", (e) => {

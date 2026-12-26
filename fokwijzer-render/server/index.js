@@ -547,6 +547,13 @@ app.get(["/en", "/en/"], (req, res) => res.redirect(302, "/?lang=en"));
 app.get(["/nl", "/nl/"], (req, res) => res.redirect(302, "/?lang=nl"));
 // Jumping Mechelen: fokwijzer.onrender.com/jm (ook /mechelen werkt)
 app.get(["/jm", "/jm/", "/JM", "/mechelen", "/mechelen/"], (req, res) => res.redirect(302, "/jm.html"));
+// Een pagina per proef: /jm/<naam van de proef> (bestanden in public/jm/<naam>.html)
+app.get("/jm/:proef", (req, res, next) => {
+  const naam = String(req.params.proef).toLowerCase();
+  if (!/^[a-z0-9-]{1,60}$/.test(naam)) return next();
+  res.setHeader("Cache-Control", "no-cache");
+  res.sendFile(path.join(PUB, "jm", naam + ".html"), (err) => { if (err) next(); });
+});
 // Veilingpaarden Auction Mechelen: fokwijzer.onrender.com/Auction-JM (ook /veiling en /auction)
 app.get(["/Auction-JM", "/Auction-JM/", "/auction-jm", "/auction-jm/", "/veiling", "/veiling/", "/auction"], (req, res) => res.redirect(302, "/veiling.html"));
 app.use(express.static(PUB, {

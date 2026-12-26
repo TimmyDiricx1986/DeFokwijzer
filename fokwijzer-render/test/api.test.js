@@ -648,3 +648,17 @@ test("beheer-dashboard (/beheer) enkel voor beheerders", async () => {
   assert.ok(Array.isArray(d.bezoekers.perDag));
   assert.ok(d.github && (d.github.fout || Array.isArray(d.github.livePerWeek)));
 });
+
+test("proefpagina's van Jumping Mechelen staan op /jm/<proef>", async () => {
+  for (const p of ["csij-yr-1m40"]) {
+    const r = await fetch(base + "/jm/" + p);
+    assert.equal(r.status, 200, p);
+    const t = await r.text();
+    const d = JSON.parse(t.match(/id="jpData">(.*?)<\/script>/s)[1]);
+    assert.ok(Object.keys(d.p).length > 5, "paarden met combinaties");
+    for (const x of Object.values(d.p)) assert.equal(x.s.length, (x.g === "merrie" ? d.h : d.m).length, x.n);
+  }
+  assert.equal((await fetch(base + "/jm/bestaat-niet")).status, 404);
+  assert.equal((await fetch(base + "/jm/..%2f..%2fserver%2findex")).status, 404);
+  assert.equal((await fetch(base + "/jm/jm.css")).status, 200);
+});
