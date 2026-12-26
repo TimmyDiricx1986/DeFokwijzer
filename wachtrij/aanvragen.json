@@ -4,9 +4,14 @@
   "link": "https://kwpn.nl/kwpn-media/database/?paard=P-657696",
   "status": "wachtrij",
   "aangevraagd_op": "2026-12-26T11:39:55.376Z",
+  "gekozen_kandidaat": {
+   "naam": "Ryana",
+   "bron": "https://www.horsetelex.nl/horses/pedigree/2383963/ryana"
+  },
   "opnieuw": true,
-  "reden": "De beheerder voegde bewijs toe (zie bewijs): gebruik dat eerst.",
-  "vorige_poging": "2026-12-26T15:45:27.322Z",
+  "reden": "De gebruiker koos deze kandidaat.",
+  "oorspronkelijke_naam": "Ryana",
+  "vorige_poging": "2026-12-26T15:49:48.350Z",
   "kandidaten": [
    {
     "naam": "Ryana",
@@ -38,18 +43,10 @@
     {
      "id": "bw-dfb19f561a8a36c496d6-0",
      "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-dfb19f561a8a36c496d6-0?exp=1798301777&n=WEzKGlZbJYEZ&sig=qLQrg6XtO7tbaynlEv0gMhVBot2npvWtIkzqzA34Kqo"
+     "download": "https://fokwijzer.onrender.com/api/download/bw-dfb19f561a8a36c496d6-0?exp=1798302050&n=ceSSRyaIm5pl&sig=SySvW8qhTOtIKOMc8XZIVf-3CRkSKS6JWL5JnsxaF2A"
     }
    ]
   },
-  "sleutel": "dfb19f561a8a36c496d6|2026-12-26T15:45:27.322Z"
- },
- {
-  "naam": "Inschalina",
-  "status": "wachtrij",
-  "aangevraagd_op": "2026-12-26T15:41:14.614Z",
-  "pakket_grootte": 1,
-  "id": "d2022aafa5a767d23e7e",
-  "sleutel": "d2022aafa5a767d23e7e|2026-12-26T15:41:14.614Z"
+  "sleutel": "dfb19f561a8a36c496d6|2026-12-26T15:49:48.350Z"
  }
 ]
