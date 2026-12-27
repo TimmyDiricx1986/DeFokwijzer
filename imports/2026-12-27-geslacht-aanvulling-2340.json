@@ -1,0 +1,54 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "casual-dv-2015": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "vida-loca-2016": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Zangersheide",
+      "url": "https://www.zangersheide.com/en/news/vida-loca-z-takes-bronze-in-the-csi4-grand-prix-at-deauville",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "ever-de-turan-2014": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, uitslag BMW Masters",
+      "url": "https://results.hippodata.de/2026/2729/docs/r_02.pdf",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "otello-de-guldenboom-2014": {
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, uitslag BMW Masters",
+      "url": "https://results.hippodata.de/2026/2729/docs/r_02.pdf",
+      "datum": "2026-12-27"
+     }
+    ]
+   }
+  }
+ }
+}
