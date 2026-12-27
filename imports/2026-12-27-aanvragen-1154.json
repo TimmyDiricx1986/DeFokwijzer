@@ -1,0 +1,167 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "aanvragen": {
+   "5758b7cae4eda344c181": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-27T10:54:16+00:00",
+    "verwerkt_voor": "5758b7cae4eda344c181|2026-12-27T10:06:35.700Z",
+    "voorstel": {
+     "naam": "New Chidee DN",
+     "naam_varianten": [
+      "New Chidee"
+     ],
+     "geslacht": "merrie",
+     "stamboek": "KWPN",
+     "stamboom": {
+      "v": "Thunder van de Zuuthoeve",
+      "m": "Inchidee",
+      "mv": "Corland",
+      "mm": "Chinchidee"
+     },
+     "bronnen": [
+      {
+       "naam": "Horsetelex (link van gebruiker)",
+       "url": "https://www.horsetelex.nl/horses/pedigree/2261058/new-chidee-dn",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horses.nl: CK Drenthe, Johnnie Walker VDL-zoon kampioen springveulens",
+       "url": "https://www.horses.nl/fokkerij/ck-drenthe-johnnie-walker-vdl-zoon-kampioen-springveulens/",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horses.nl: Veulenkeuring Eext",
+       "url": "https://www.horses.nl/fokkerij/kwpn/veulenkeuring-eext-kampioenen-van-new-pleasure-en-novian/",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horses.nl: CK Drenthe, kampioenen van Eldorado van de Zeshoek",
+       "url": "https://www.horses.nl/fokkerij/kwpn/ck-drenthe-kampioenen-van-eldorado-van-de-zeshoek-a-la-carte-en-harley-vdl/",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horses.nl: Extreme U.S.-dochter scoort 80/85 op SK Bears",
+       "url": "https://www.horses.nl/fokkerij/kwpn/extreme-u-s-dochter-scoort-80-85-op-sk-bears/",
+       "datum": "2026-12-27"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       1,
+       4
+      ],
+      "geslacht": [
+       1,
+       4
+      ],
+      "stamboek": [
+       4
+      ],
+      "stamboom.v": [
+       2,
+       3,
+       4
+      ],
+      "stamboom.m": [
+       1
+      ],
+      "stamboom.mv": [
+       1,
+       4
+      ],
+      "stamboom.mm": [
+       2,
+       3
+      ]
+     },
+     "opmerking": "KWPN-merrie, EPTM-spr en D-OC. Als veulen reservekampioene (beste merrieveulen) op de CK Drenthe; NMK-deelname en IBOP 80+. Als driejarige EPTM met 81,5 punten, later aangeboden voor het sterpredicaat (85 voor springen, 70 voor exterieur). Moeder van onder meer Sunchidee en Thunderstruck DN. Geboortejaar en verdere stamboom niet op een leesbare pagina gevonden.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "De link van de gebruiker (Horsetelex) was niet leesbaar voor de agent; identiteit vastgesteld op naam via nieuwsartikels van Horses.nl.",
+     "Geboortejaar niet gevonden: een artikel noemt haar achtjarig, maar zonder datum.",
+     "Naam moeder wisselend gespeld als Inchideé en Inchidee; stamboek KWPN afgeleid uit KWPN-predicaten (EPTM, D-OC) en bronvermelding KWPN, niet uit het stamboek zelf.",
+     "Eén artikel spelt de vader als 'Thinder van de Zuuthoeve'; overgenomen als Thunder van de Zuuthoeve (staat al op de site).",
+     "Grootmoeder Chinchidee afgeleid uit de moederlijn Sunchidee, New Chidee, Inchidee, Chinchidee in de Horses.nl-artikels.",
+     "Niet op de site gevonden; geen bestaand paard met deze naam."
+    ]
+   },
+   "c39a9ae1e6a171a6ab22": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-27T10:54:16+00:00",
+    "verwerkt_voor": "c39a9ae1e6a171a6ab22|2026-12-27T10:06:35.700Z",
+    "voorstel": {
+     "naam": "Chinchidee",
+     "geslacht": "merrie",
+     "stamboom": {
+      "v": "Chin Chin",
+      "m": "Orchidee",
+      "mv": "Contender"
+     },
+     "bronnen": [
+      {
+       "naam": "Horsetelex (link van gebruiker)",
+       "url": "https://www.horsetelex.nl/horses/pedigree/242404/chinchidee",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "VDL Stud: Chin Chin-mare Chinchidee Champion",
+       "url": "https://vdlstud.com/en/nieuws/17109-Chin-Chin-mare-Chinchidee-Champion",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horses.nl: Marian Noordhuis over President Chidee DN",
+       "url": "https://www.horses.nl/fokkerij/horses-nl-veulenkeuring/marian-noordhuis-president-chidee-dn-is-alles-waar-we-op-hoopten/",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Starsale: Klarenchidé DN",
+       "url": "https://www.starsaleauctions.com/veulens/2015/610-klarenchid-dn",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horses.nl: Veulenkeuring Eext",
+       "url": "https://www.horses.nl/fokkerij/kwpn/veulenkeuring-eext-kampioenen-van-new-pleasure-en-novian/",
+       "datum": "2026-12-27"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       1,
+       2,
+       3
+      ],
+      "geslacht": [
+       1,
+       3
+      ],
+      "stamboom.v": [
+       1,
+       2,
+       3
+      ],
+      "stamboom.m": [
+       2
+      ],
+      "stamboom.mv": [
+       1,
+       3
+      ]
+     },
+     "opmerking": "Merrie van Chin Chin uit Orchidee (pref. prest. prok, v. Contender). Kampioene als veulen, kampioene bij de driejarige merries (VDL: provinciale keuring Drenthe) en in 2010 kampioen van de nationale merriekeuring (Starsale). NMK-deelname en IBOP 80+. Moeder van Inchidee (v. Corland) en Korinchidee DN (v. Etoulon VDL); grootmoeder van New Chidee DN en overgrootmoeder van President Chidee DN.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "De link van de gebruiker (Horsetelex) was niet leesbaar voor de agent; identiteit vastgesteld op naam via VDL Stud, Horses.nl en Starsale.",
+     "Moedersvader Contender afgeleid uit de notatie 'Chin Chin x Contender' (VDL Stud) en de stamboom van halfzus Klarenchidé DN; niet letterlijk als moedersvader vermeld.",
+     "Geboortejaar en stamboek niet op een leesbare pagina gevonden (KWPN-databank niet leesbaar).",
+     "Tegenspraak: Horses.nl noemt haar driejarige kampioene van Nederland, VDL Stud kampioene op de provinciale keuring van Drenthe.",
+     "Moeder Orchidee is niet dezelfde als de Orchidee-paarden op de site (andere vaders); niet op de site gevonden als Chinchidee."
+    ]
+   }
+  }
+ }
+}
