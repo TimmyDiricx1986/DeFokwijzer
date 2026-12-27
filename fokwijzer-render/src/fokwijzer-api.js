@@ -278,6 +278,11 @@
     var btn = el("button", { class: "btn", type: "submit", text: reg ? "Account maken" : "Inloggen" });
     form.appendChild(el("div", { class: "row" }, [btn]));
     form.appendChild(st);
+    if (!reg) {
+      var vg = el("button", { class: "btn ghost fw-link", type: "button", text: "Wachtwoord vergeten?" });
+      vg.addEventListener("click", function () { d.close(); vergetenDialog(fMail.input.value); });
+      form.appendChild(vg);
+    }
     if (m.registratie) {
       var sw = el("button", { class: "btn ghost fw-link", type: "button", text: reg ? "Ik heb al een account" : "Nog geen account? Maak er een" });
       sw.addEventListener("click", function () { d.close(); loginDialog(m, reg ? "inloggen" : "registreren"); });
@@ -291,6 +296,26 @@
     });
     var d = dialog(reg ? "Account maken" : "Inloggen", form);
     (reg ? fName : fMail).input.focus();
+  }
+
+  // Wachtwoord vergeten: de server stuurt een link per mail (het antwoord is altijd hetzelfde, ook zonder account).
+  function vergetenDialog(email) {
+    var form = el("form", { class: "stack", novalidate: "novalidate" });
+    var fMail = field("E-mailadres", "email", "email", { autocomplete: "email", maxlength: "254" });
+    fMail.input.value = email || "";
+    var st = status();
+    var btn = el("button", { class: "btn", type: "submit", text: "Stuur me een link" });
+    [el("p", { class: "small muted", style: "margin:0", text: "Vul het e-mailadres van je account in. Je krijgt een mail met een link om een nieuw wachtwoord te kiezen." }), fMail.wrap, el("div", { class: "row" }, [btn]), st].forEach(function (x) { form.appendChild(x); });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!fMail.input.value.trim() || !fMail.input.checkValidity()) return fail(st, new Error("Vul een geldig e-mailadres in."));
+      btn.disabled = true; st.className = "status"; st.textContent = "Even geduld...";
+      api("POST", "/api/auth/wachtwoord-vergeten", { email: fMail.input.value }).then(function () {
+        st.className = "status ok"; st.textContent = "Als er een account is met dit adres, krijg je zo een mail met een link. Kijk ook in je spam.";
+      }, function (err) { btn.disabled = false; fail(st, err); });
+    });
+    dialog("Wachtwoord vergeten", form);
+    fMail.input.focus();
   }
 
   function passwordDialog() {
@@ -566,6 +591,14 @@
             acard.appendChild(ab);
           }
           acard.appendChild(ast); ax.appendChild(acard);
+          // Voorbeeldmails naar jezelf: zo zie je in je eigen mailbox hoe elke mail eruitziet.
+          var mst = status();
+          var msel = el("select", { "aria-label": "Welke mail" });
+          [["welkom", "Welkomstmail (Fokwijzer-profiel)"], ["welkom_bijdrager", "Welkomstmail (Bijdrager)"], ["wachtwoord", "Wachtwoord vergeten"], ["aanvraag", "Paard toegevoegd"], ["gegevens", "Meer gegevens nodig"]].forEach(function (o) { msel.appendChild(el("option", { value: o[0], text: o[1] })); });
+          var mb = el("button", { class: "btn ghost", type: "button", text: "Stuur testmail" });
+          mb.addEventListener("click", function () { mb.disabled = true; mst.className = "status"; mst.textContent = "Even geduld...";
+            api("POST", "/api/mail/voorbeeld", { soort: msel.value }).then(function (r) { mb.disabled = false; mst.className = "status ok"; mst.textContent = "Testmail verstuurd naar " + r.naar + ". Kijk ook in je spam."; }, function (e) { mb.disabled = false; fail(mst, e); }); });
+          ax.appendChild(el("div", { class: "card", style: "margin-bottom:12px" }, [el("h3", { text: "Mails testen", style: "margin:0" }), el("p", { class: "small muted", style: "margin:6px 0 10px", text: "Stuur een voorbeeld naar je eigen e-mailadres, met verzonnen gegevens. Gebruikers krijgen niets." }), el("div", { class: "row", style: "gap:8px" }, [msel, mb]), mst]));
           var ucard = el("div", { class: "card", style: "margin-bottom:12px" });
           var h = el("h3", { text: "Gebruikers en rollen", style: "margin:0 0 6px" });
           ucard.appendChild(h); ax.appendChild(ucard);

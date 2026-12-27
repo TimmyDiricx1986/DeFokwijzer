@@ -9,28 +9,24 @@ const crypto = require("crypto");
 const store = require("./store");
 const mail = require("./mail");
 const auth = require("./auth");
+const sjabloon = require("./mailsjabloon");
+const { SITE, CONTACT, esc } = sjabloon;
 
-const SITE = () => (process.env.PUBLIC_URL || "https://fokwijzer.onrender.com").replace(/\/$/, "");
 const ACTOR = { label: "mail", userId: null, ip: null };
 const SOORT = "aanvraag";
 const MARKER = "aanvraagmail-vanaf";
 const WACHT_MIN = Math.max(0, parseInt(process.env.AANVRAAG_MAIL_WACHT_MIN || "5", 10) || 0);
 const UIT = /^(0|uit|false|nee)$/i.test(process.env.AANVRAAG_MAIL || "");
 // Verborgen kopie van elke aanvraagmail naar de mailbox van De Fokwijzer. Leeg zetten (AANVRAAG_MAIL_BCC=) schakelt het uit.
-const BCC = process.env.AANVRAAG_MAIL_BCC === undefined ? "defokwijzer@gmail.com" : process.env.AANVRAAG_MAIL_BCC.trim();
+const BCC = process.env.AANVRAAG_MAIL_BCC === undefined ? CONTACT : process.env.AANVRAAG_MAIL_BCC.trim();
+// Antwoorden op deze mails komen in de mailbox van De Fokwijzer.
+const ANTWOORD_AAN = process.env.AANVRAAG_MAIL_ANTWOORD === undefined ? CONTACT : process.env.AANVRAAG_MAIL_ANTWOORD.trim();
 const STATUSSEN = new Set(["goedgekeurd", "afgekeurd"]); // afhandeling vastleggen (index.js)
 const MAIL_STATUSSEN = new Set(["goedgekeurd"]); // enkel hiervoor gaat er een mail weg
-const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const sleutel = (id, status) => `${id}|${status}`;
 
-function omhulsel(titel, inhoud) {
-  return `<!doctype html><html><body style="margin:0;background:#F6F1E8;font-family:Arial,Helvetica,sans-serif;color:#1F2420">
-<div style="max-width:560px;margin:0 auto;padding:24px"><div style="background:#ffffff;border:1px solid #E4DCCB;border-radius:12px;padding:24px">
-<div style="font-family:Georgia,serif;letter-spacing:2px;color:#13302A;font-weight:700">DE FOKWIJZER</div>
-<div style="font-size:11px;letter-spacing:1px;color:#B08A5A;margin-bottom:16px">EEN WIKIGIDS VOOR EN DOOR PAARDENFOKKERS</div>
-<h1 style="font-family:Georgia,serif;font-size:22px;color:#13302A;margin:0 0 12px">${esc(titel)}</h1>${inhoud}</div>
-<p style="font-size:12px;color:#6B6F66;margin:14px 4px">Je krijgt deze mail omdat je op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a> een paard liet opzoeken. Je krijgt enkel een mail als een paard dat je aanvroeg, toegevoegd is, of als we meer gegevens nodig hebben om het te vinden.</p></div></body></html>`;
-}
+const voet = () => `Je krijgt deze mail omdat je op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a> een paard liet opzoeken. Je krijgt enkel een mail als een paard dat je aanvroeg, toegevoegd is, of als we meer gegevens nodig hebben om het te vinden.`;
+const omhulsel = (titel, inhoud) => sjabloon.omhulsel(titel, inhoud, voet());
 
 // Moment vanaf wanneer afgehandelde aanvragen een mail krijgen (bij de eerste ronde vastgelegd).
 function vanaf() {
@@ -87,16 +83,16 @@ function inhoud(items) {
     text += `${nee.length === 1 ? "Dit paard konden we niet toevoegen:" : "Deze paarden konden we niet toevoegen:"}\n${nee.map((x) => `- ${naamTxt(x)}${x.reden ? ` (reden: ${x.reden})` : ""}`).join("\n")}\nEen link naar een stamboompagina of een printscreen van de stamboom helpt ons om het juiste paard te vinden als je het opnieuw aanvraagt.\n\n`;
   }
   html += `<p style="margin:22px 0"><a href="${esc(SITE())}" style="background:#13302A;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600;display:inline-block">Naar De Fokwijzer</a></p>
-<p style="font-size:13px;color:#6B6F66">Zie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.</p>`;
-  text += `Naar De Fokwijzer: ${SITE()}\nZie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via defokwijzer@gmail.com.`;
-  return { titel, html: omhulsel(titel, html), text: `${titel}\n\n${text}` };
+<p style="font-size:13px;color:#6B6F66">Zie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via info@defokwijzer.be.</p>`;
+  text += `Naar De Fokwijzer: ${SITE()}\nZie je iets dat niet klopt? Met je account kun je bij het paard bronnen en opmerkingen aanvullen, of laat het ons weten via info@defokwijzer.be.`;
+  return { titel, html: omhulsel(titel, html), text: sjabloon.tekst(`${titel}\n\n${text}`) };
 }
 
 async function stuur(uid, items) {
   const u = auth.userById(Number(uid));
   if (!u || !u.email) return false;
   const m = inhoud(items);
-  await mail.verstuur({ to: u.email, bcc: BCC || undefined, subject: `De Fokwijzer: ${m.titel}`, html: m.html, text: m.text });
+  await mail.verstuur({ to: u.email, bcc: BCC || undefined, replyTo: ANTWOORD_AAN || undefined, subject: `De Fokwijzer: ${m.titel}`, html: m.html, text: m.text });
   const id = `${uid}-${crypto.randomBytes(6).toString("hex")}`;
   store.writeDoc("maillog", id, { user_id: Number(uid), email: u.email, soort: SOORT, verzonden_op: new Date().toISOString(), items: items.map((x) => ({ sleutel: sleutel(x.id, x.status), t: x.status, merrie: x.naam })) }, ACTOR);
   return true;
@@ -108,7 +104,6 @@ async function stuur(uid, items) {
 // De aanvraag blijft open; de server legt vast wanneer de mail vertrok (gegevens_gevraagd_op), zodat ze niet
 // per ongeluk twee keer vertrekt. Antwoorden op de mail komen in de mailbox van De Fokwijzer.
 const GEGEVENS_SOORT = "gegevens";
-const ANTWOORD_AAN = process.env.AANVRAAG_MAIL_ANTWOORD === undefined ? "defokwijzer@gmail.com" : process.env.AANVRAAG_MAIL_ANTWOORD.trim();
 const MAX_NOTITIE = 1000;
 
 // Wat een aanvrager kan meegeven, met een voorbeeld. Ook gebruikt in de beheerpagina (via /api).
@@ -140,7 +135,7 @@ function gegevensInhoud(naam, notitie) {
   let text = `${titel}\n\n${intro}\n\n`;
   if (n) text += `${n}\n\n`;
   text += `${vraag}\n${VOORBEELDEN.map(([k, v]) => `- ${k} (${v})`).join("\n")}\n\n${hoe}\nOpnieuw aanvragen: ${SITE()}\n\n${privacy}`;
-  return { titel, html: omhulsel(titel, html), text };
+  return { titel, html: omhulsel(titel, html), text: sjabloon.tekst(text) };
 }
 
 // Geeft { ok, verzonden_op } of { fout, code } (code: onbekend, status, geen_account, al_gevraagd, niet_ingesteld).

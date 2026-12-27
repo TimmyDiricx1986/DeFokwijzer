@@ -607,7 +607,7 @@ test("mail naar de aanvrager enkel als een paardaanvraag goedgekeurd is (één m
   assert.equal(mail.verzonden.length, n0 + 1);
   const m = mail.verzonden[mail.verzonden.length - 1];
   assert.equal(m.to, "aanvrager@test.be");
-  assert.equal(m.bcc, "defokwijzer@gmail.com", "verborgen kopie naar de mailbox van De Fokwijzer");
+  assert.equal(m.bcc, "info@defokwijzer.be", "verborgen kopie naar de mailbox van De Fokwijzer");
   assert.match(m.text, /Mailpaard I \(aangevraagd als Mailpaard Een\)/);
   assert.doesNotMatch(m.text, /Mailpaard Twee/, "geen mail over een afgekeurde aanvraag");
   assert.match(m.subject, /Mailpaard I staat op De Fokwijzer/);
@@ -642,7 +642,7 @@ test("beheerder vraagt per mail meer gegevens bij een niet gevonden paard", asyn
   assert.equal(mail.verzonden.length, n0 + 1);
   const m = mail.verzonden[mail.verzonden.length - 1];
   assert.equal(m.to, "gegevens@test.be");
-  assert.equal(m.replyTo, "defokwijzer@gmail.com");
+  assert.equal(m.replyTo, "info@defokwijzer.be");
   assert.match(m.subject, /meer gegevens nodig voor Onvindbaar/);
   assert.match(m.text, /Geboortejaar/);
   assert.match(m.text, /Vader en moedersvader/);
@@ -719,4 +719,99 @@ test("uitslagen van Jumping Mechelen: iedereen leest, enkel de importtaak schrij
   const r = await fetch(base + "/api/bulk", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + "t".repeat(40) }, body: JSON.stringify({ docs: [{ coll: "systeem", id, data }] }) });
   assert.equal((await r.json()).resultaat[0].ok, true);
   assert.deepEqual((await (await fetch(url)).json()).data, data);
+});
+
+// ---------------------------------------------------------------- mails over het account
+const wacht = async (fn) => { for (let i = 0; i < 100; i++) { const r = fn(); if (r) return r; await new Promise((k) => setTimeout(k, 20)); } return null; };
+const post = (url, body, cookie) => fetch(base + url, { method: "POST", headers: Object.assign({}, H, cookie ? { cookie } : {}), body: JSON.stringify(body) });
+
+test("welkomstmail: één keer na registratie, aangepast aan de rol, zonder kopie, en een fout houdt het account niet tegen", async () => {
+  const mail = require("../server/mail");
+  const am = require("../server/accountmail");
+  const voor = (a) => mail.verzonden.filter((m) => m.to === a);
+  assert.equal((await post("/api/auth/register", { email: "welkom1@test.be", name: "An & Co", password: "Lang-genoeg-woord-1", rol: "paardenbeheerder" })).status, 200);
+  const m = await wacht(() => voor("welkom1@test.be")[0]);
+  assert.equal(m.subject, "Welkom bij De Fokwijzer");
+  assert.equal(m.bcc, undefined);
+  assert.equal(m.replyTo, "info@defokwijzer.be");
+  assert.match(m.html, /Dag An &amp; Co,/);
+  assert.match(m.text, /Mijn stal/);
+  assert.equal((await post("/api/auth/register", { email: "welkom2@test.be", name: "Bert", password: "Lang-genoeg-woord-2" })).status, 200);
+  const m2 = await wacht(() => voor("welkom2@test.be")[0]);
+  assert.doesNotMatch(m2.text, /Mijn stal/, "een Bijdrager heeft geen Mijn stal");
+  const store = require("../server/store");
+  const uid = store.db.prepare("SELECT id FROM users WHERE email = ?").get("welkom1@test.be").id;
+  assert.equal(await am.stuurWelkom(uid), false, "nooit twee keer");
+  assert.equal(voor("welkom1@test.be").length, 1);
+  assert.equal(voor("bij@test.be").filter((x) => /Welkom/.test(x.subject)).length, 0, "niet naar bestaande accounts");
+  const echt = mail.verstuur;
+  mail.verstuur = async () => { throw new Error("mailstoring"); };
+  try { assert.equal((await post("/api/auth/register", { email: "welkom3@test.be", name: "Carl", password: "Lang-genoeg-woord-3" })).status, 200); await new Promise((k) => setTimeout(k, 30)); } finally { mail.verstuur = echt; }
+});
+
+test("wachtwoord vergeten: zelfde antwoord, link werkt één keer en één uur, sessies vervallen, geen kopie", async () => {
+  const mail = require("../server/mail");
+  const store = require("../server/store");
+  await auth.createUser("vergeten@test.be", "Vera", "Oud-wachtwoord-12345", "gebruiker");
+  const oud = await loginNieuw("vergeten@test.be", "Oud-wachtwoord-12345");
+  const n0 = mail.verzonden.length;
+  const onbekend = await post("/api/auth/wachtwoord-vergeten", { email: "niemand@test.be" });
+  const bekend = await post("/api/auth/wachtwoord-vergeten", { email: "Vergeten@test.be" });
+  assert.equal(onbekend.status, 200); assert.equal(bekend.status, 200);
+  assert.equal(await onbekend.text(), await bekend.text(), "het antwoord verraadt niets");
+  const m = await wacht(() => mail.verzonden[n0]);
+  assert.equal(mail.verzonden.length, n0 + 1, "geen mail naar een onbekend adres");
+  assert.equal(m.to, "vergeten@test.be"); assert.equal(m.bcc, undefined, "nooit een kopie");
+  const pad = (x) => "/wachtwoord/" + /\/wachtwoord\/([A-Za-z0-9_-]{43})/.exec(x.text)[1];
+  const link1 = pad(m);
+  assert.ok(!JSON.stringify(store.db.prepare("SELECT * FROM pw_reset").all()).includes(link1.split("/")[2]), "enkel de hash bewaard");
+  // een nieuwe aanvraag maakt de oude link ongeldig
+  await post("/api/auth/wachtwoord-vergeten", { email: "vergeten@test.be" });
+  const link2 = pad(await wacht(() => mail.verzonden[n0 + 1]));
+  assert.equal((await fetch(base + link1)).status, 404);
+  const g = await fetch(base + link2);
+  assert.equal(g.status, 200);
+  assert.equal(g.headers.get("referrer-policy"), "no-referrer"); assert.equal(g.headers.get("cache-control"), "no-store");
+  assert.equal((await fetch(base + link2)).status, 200, "openen verbruikt de link niet");
+  const form = (l, nieuw, herhaal) => fetch(base + l, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: new URLSearchParams({ nieuw, herhaal: herhaal === undefined ? nieuw : herhaal }) });
+  assert.equal((await form(link2, "Nieuw-wachtwoord-678", "anders-wachtwoord-1")).status, 400);
+  assert.equal((await form(link2, "kort")).status, 400);
+  const twee = await Promise.all([form(link2, "Nieuw-wachtwoord-678"), form(link2, "Nieuw-wachtwoord-999")]);
+  assert.deepEqual(twee.map((r) => r.status).sort(), [200, 404], "twee tegelijk: maar één lukt");
+  assert.equal((await form(link2, "Nieuw-wachtwoord-000")).status, 404, "maar één keer");
+  assert.equal((await (await fetch(base + "/api/me", { headers: { cookie: oud } })).json()).gebruiker, null, "oude sessies afgemeld");
+  assert.equal((await post("/api/auth/login", { email: "vergeten@test.be", password: "Oud-wachtwoord-12345" })).status, 401);
+  assert.equal((await post("/api/auth/login", { email: "vergeten@test.be", password: twee[0].status === 200 ? "Nieuw-wachtwoord-678" : "Nieuw-wachtwoord-999" })).status, 200);
+  // vervallen na een uur, en hoogstens 3 mails per uur per adres
+  await post("/api/auth/wachtwoord-vergeten", { email: "vergeten@test.be" });
+  const link3 = pad(await wacht(() => mail.verzonden[n0 + 2]));
+  store.db.prepare("UPDATE pw_reset SET expires_at = ?").run(new Date(Date.now() - 1000).toISOString());
+  assert.equal((await fetch(base + link3)).status, 404, "vervallen");
+  assert.equal((await post("/api/auth/wachtwoord-vergeten", { email: "vergeten@test.be" })).status, 200);
+  await new Promise((k) => setTimeout(k, 60));
+  assert.equal(mail.verzonden.length, n0 + 3, "de vierde aanvraag stuurt geen mail");
+});
+
+test("elke mail heeft de handtekening en het antwoordadres, en de beelden zijn van buitenaf te laden", async () => {
+  const mail = require("../server/mail");
+  assert.ok(mail.verzonden.length > 5);
+  for (const m of mail.verzonden) {
+    assert.match(m.html, /Hoofdwijzer/, m.subject); assert.match(m.text, /Hoofdwijzer/, m.subject);
+    assert.equal(m.replyTo, "info@defokwijzer.be", m.subject);
+    assert.doesNotMatch(m.html, /data:image/); assert.doesNotMatch(m.html + m.text, /gmail/);
+  }
+  for (const f of ["logo.png", "instagram.png", "tiktok.png", "banner.jpg"]) {
+    const r = await fetch(base + "/mail/" + f);
+    assert.equal(r.status, 200, f); assert.equal(r.headers.get("cross-origin-resource-policy"), "cross-origin");
+  }
+});
+
+test("voorbeeldmail: enkel voor beheerders, enkel naar het eigen adres", async () => {
+  const mail = require("../server/mail");
+  assert.equal((await post("/api/mail/voorbeeld", { soort: "welkom" }, await login("bij@test.be", "Sterk-wachtwoord-456"))).status, 403);
+  const c = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  assert.equal((await post("/api/mail/voorbeeld", { soort: "toString" }, c)).status, 400);
+  for (const soort of ["welkom", "welkom_bijdrager", "wachtwoord", "aanvraag", "gegevens"]) assert.equal((await post("/api/mail/voorbeeld", { soort }, c)).status, 200, soort);
+  const l = mail.verzonden.slice(-5);
+  assert.ok(l.every((m) => m.to === "beheer@test.be" && m.subject.startsWith("[TEST] ") && !m.bcc));
 });

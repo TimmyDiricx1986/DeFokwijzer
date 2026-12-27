@@ -72,6 +72,11 @@ const q = {
   fail: db.prepare("UPDATE users SET failed = failed + 1 WHERE id = ?"),
   ok: db.prepare("UPDATE users SET failed = 0, locked_until = NULL, last_login = ? WHERE id = ?"),
   setPw: db.prepare("UPDATE users SET pw = ? WHERE id = ?"),
+  unlock: db.prepare("UPDATE users SET failed = 0, locked_until = NULL WHERE id = ?"),
+  newReset: db.prepare("INSERT INTO pw_reset (token_hash, user_id, expires_at) VALUES (?, ?, ?)"),
+  reset: db.prepare("SELECT user_id, expires_at FROM pw_reset WHERE token_hash = ?"),
+  delReset: db.prepare("DELETE FROM pw_reset WHERE token_hash = ?"),
+  delUserResets: db.prepare("DELETE FROM pw_reset WHERE user_id = ? OR expires_at < ?"),
   setRole: db.prepare("UPDATE users SET role = ? WHERE id = ?"),
   delUser: db.prepare("DELETE FROM users WHERE id = ?"),
   users: db.prepare("SELECT id, email, name, role, created_at, last_login, aanvraag, aanvraag_tekst, partner FROM users ORDER BY created_at"),
@@ -232,6 +237,36 @@ async function changePassword(userId, oldPw, newPw) {
   if (p) return { fout: p };
   q.setPw.run(await hashPasswordAsync(newPw), userId);
   q.delUserSessions.run(userId);
+  q.delUserResets.run(userId, now());
+  return { ok: true };
+}
+
+// --- wachtwoord vergeten: een code per mail, waarvan enkel de hash bewaard wordt (zie accountmail.js)
+function maakResetCode(userId, geldigMs) {
+  const code = crypto.randomBytes(32).toString("base64url");
+  q.delUserResets.run(userId, now()); // oudere links van deze gebruiker (en alle verlopen links) vervallen
+  q.newReset.run(sha(code), userId, new Date(Date.now() + geldigMs).toISOString());
+  return code;
+}
+function resetGeldig(code) {
+  if (!/^[A-Za-z0-9_-]{43}$/.test(String(code || ""))) return null;
+  const r = q.reset.get(sha(code));
+  return r && r.expires_at > now() ? r : null;
+}
+async function resetWachtwoord(code, nieuw, ip) {
+  const r = resetGeldig(code);
+  const u = r && q.userById.get(r.user_id);
+  if (!u) return { fout: "Deze link is verlopen of al gebruikt.", code: "ongeldig" };
+  const p = passwordProblem(nieuw, u.email);
+  if (p) return { fout: p };
+  // Eerst de code opgebruiken, dan pas rekenen: twee gelijktijdige verzoeken kunnen ze zo niet allebei gebruiken.
+  if (q.delReset.run(sha(code)).changes !== 1) return { fout: "Deze link is verlopen of al gebruikt.", code: "ongeldig" };
+  q.setPw.run(await hashPasswordAsync(nieuw), u.id);
+  q.unlock.run(u.id);
+  q.delUserSessions.run(u.id);
+  q.delUserResets.run(u.id, now());
+  failures.delete(u.email.toLowerCase());
+  audit({ actor: `${u.name} <${u.email}>`, user_id: u.id, ip, action: "nieuw wachtwoord gekozen via mail" });
   return { ok: true };
 }
 
@@ -316,4 +351,4 @@ function rejectRequest(actor, id) {
   audit({ actor: actor.label, user_id: actor.userId, ip: actor.ip, action: `aanvraag van ${u.email} geweigerd` });
   return { ok: true };
 }
-module.exports = { setPartnerFlag, becomeHorseManager, rejectRequest, bootstrapAdmin, LEVEL, ROLES, identify, need, register, login, logout, startSession, changePassword, createUser, listUsers, setRole, deleteUser, userById: (id) => q.userById.get(id) };
+module.exports = { setPartnerFlag, becomeHorseManager, rejectRequest, bootstrapAdmin, LEVEL, ROLES, identify, need, register, login, logout, startSession, changePassword, createUser, listUsers, setRole, deleteUser, cleanEmail, maakResetCode, resetGeldig, resetWachtwoord, userByEmail: (e) => q.userByEmail.get(e), userById: (id) => q.userById.get(id) };

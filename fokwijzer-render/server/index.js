@@ -12,6 +12,8 @@ const ai = require("./ai");
 const aanvragen = require("./aanvragen");
 const aanvraagmail = require("./aanvraagmail");
 const mail = require("./mail");
+const accountmail = require("./accountmail");
+const { SITE: mailSite, CONTACT } = require("./mailsjabloon");
 
 const PORT = parseInt(process.env.PORT || "8080", 10);
 const PUBLIC_URL = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
@@ -113,6 +115,15 @@ app.post("/api/auth/register", registerLimit, async (req, res) => {
   if (r.fout) return res.status(400).json(r);
   auth.startSession(res, r.id);
   res.json({ ok: true });
+  accountmail.stuurWelkom(r.id).catch((e) => console.error("[welkomstmail]", e.message));
+});
+// Wachtwoord vergeten: altijd hetzelfde antwoord, en pas daarna het werk. Zo verraadt niets of een adres een account heeft.
+const vergetenLimit = rateLimit({ windowMs: 60 * 60e3, limit: 10, standardHeaders: "draft-7", legacyHeaders: false, message: { fout: "Te veel pogingen. Probeer het later opnieuw." } });
+app.post("/api/auth/wachtwoord-vergeten", vergetenLimit, (req, res) => {
+  if (!mail.ingesteld()) return res.status(501).json({ fout: "Een nieuw wachtwoord vragen lukt nu niet. Mail naar " + CONTACT + "." });
+  res.json({ ok: true });
+  const { email } = req.body || {}, ip = req.ip;
+  setImmediate(() => accountmail.vraagWachtwoord(email, ip).catch((e) => console.error("[wachtwoordmail]", e.message)));
 });
 app.post("/api/auth/login", loginLimit, async (req, res) => {
   const b = req.body || {};
@@ -283,9 +294,33 @@ app.post("/api/aanvragen/:id/gegevens-vragen", gegevensLimit, auth.need("beheerd
     res.status(502).json({ fout: "De mail kon niet verstuurd worden. Probeer het later opnieuw." });
   }
 });
+// Voorbeeldmail naar jezelf, met verzonnen gegevens (Beheer-pagina).
+const VOORBEELD = {
+  welkom: (n) => accountmail.welkomInhoud(n, "paardenbeheerder"),
+  welkom_bijdrager: (n) => accountmail.welkomInhoud(n, "gebruiker"),
+  wachtwoord: (n) => accountmail.wachtwoordInhoud(n, `${mailSite()}/wachtwoord/voorbeeld`),
+  aanvraag: () => aanvraagmail.inhoud([{ naam: "Voorbeeldmerrie van de Hoeve", gevraagd: "voorbeeldmerrie", status: "goedgekeurd" }]),
+  gegevens: () => aanvraagmail.gegevensInhoud("Bella", "We vonden drie merries met de naam Bella. Weet je wie de vader is?"),
+};
+app.post("/api/mail/voorbeeld", mailLimit, auth.need("beheerder"), async (req, res) => {
+  if (!eigenAccount(req, res)) return;
+  const soort = String((req.body || {}).soort || "");
+  if (!Object.hasOwn(VOORBEELD, soort)) return res.status(400).json({ fout: "Onbekende mail." });
+  const m = VOORBEELD[soort](req.actor.name);
+  try {
+    await mail.verstuur({ to: req.actor.email, replyTo: CONTACT, subject: `[TEST] ${m.titel}`, html: m.html, text: m.text });
+    res.json({ ok: true, naar: req.actor.email });
+  } catch (e) { res.status(e.code === "niet_ingesteld" ? 501 : 502).json({ fout: e.message }); }
+});
 const linkLimit = rateLimit({ windowMs: 10 * 60e3, limit: 60, standardHeaders: "draft-7", legacyHeaders: false });
 app.get("/mail/ontvangen/:token", linkLimit, (req, res) => { const r = herinneringen.linkPagina(req.params.token); res.status(r.status).type("html").send(r.html); });
 app.post("/mail/ontvangen/:token", linkLimit, (req, res) => { const r = herinneringen.bevestig(req.params.token); res.status(r.status).type("html").send(r.html); });
+
+// Nieuw wachtwoord kiezen via de link uit de mail. De code staat in het adres: niet bewaren en niet doorgeven aan andere sites.
+const wachtwoordLimit = rateLimit({ windowMs: 15 * 60e3, limit: 30, standardHeaders: "draft-7", legacyHeaders: false });
+app.use("/wachtwoord", wachtwoordLimit, (req, res, next) => { res.setHeader("Cache-Control", "no-store"); res.setHeader("Referrer-Policy", "no-referrer"); next(); });
+app.get("/wachtwoord/:code", (req, res) => { const r = accountmail.wachtwoordPagina(req.params.code); res.status(r.status).type("html").send(r.html); });
+app.post("/wachtwoord/:code", express.urlencoded({ extended: false, limit: "10kb" }), async (req, res) => { const r = await accountmail.wachtwoordBewaren(req.params.code, req.body, req.ip); res.status(r.status).type("html").send(r.html); });
 
 // ---------------------------------------------------------------- documenten
 function guard(req, res, op) {
@@ -571,6 +606,8 @@ app.get("/jm/:proef", (req, res, next) => {
 });
 // Veilingpaarden Auction Mechelen: fokwijzer.onrender.com/Auction-JM (ook /veiling en /auction)
 app.get(["/Auction-JM", "/Auction-JM/", "/auction-jm", "/auction-jm/", "/veiling", "/veiling/", "/auction"], (req, res) => res.redirect(302, "/veiling.html"));
+// Beelden in de mails: webmail moet ze vanaf een ander adres mogen tonen.
+app.use("/mail", express.static(path.join(PUB, "mail"), { index: false, maxAge: "7d", setHeaders: (res) => res.setHeader("Cross-Origin-Resource-Policy", "cross-origin") }));
 app.use(express.static(PUB, {
   index: "index.html",
   dotfiles: "deny",

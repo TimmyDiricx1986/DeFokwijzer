@@ -9,6 +9,7 @@ Dit document beschrijft wat er beveiligd is, hoe het getest werd en wat je zelf 
 - Sessiecookie `__Host-fw_sess`: HttpOnly, Secure, SameSite=Strict, 14 dagen geldig. In de database staat alleen een hash van het token.
 - Inloggen: per IP-adres maximaal 20 pogingen per kwartier. Per e-mailadres worden pogingen één voor één afgehandeld, met een oplopende vertraging en maximaal 10 mislukte pogingen per kwartier. Er is geen harde blokkering, zodat niemand een ander buiten kan sluiten.
 - Foutmeldingen verraden niet of een e-mailadres een account heeft.
+- Wachtwoord vergeten: link per mail, één uur geldig en één keer bruikbaar. Enkel de hash van de code wordt bewaard, het antwoord is altijd hetzelfde, en na het wijzigen worden alle sessies afgemeld.
 - Een wachtwoordwijziging of rolwijziging meldt alle andere sessies af. De laatste beheerder kan niet verwijderd of gedegradeerd worden.
 
 **Rechten**
@@ -54,6 +55,5 @@ Dit document beschrijft wat er beveiligd is, hoe het getest werd en wat je zelf 
 ## Mogelijke volgende stappen
 
 - Tweestapsverificatie (TOTP) voor beheerders.
-- Wachtwoord vergeten via e-mail (vraagt een maildienst).
 - Moderatie: wijzigingen van nieuwe bijdragers eerst laten goedkeuren.
 - Paginering van de paardenlijst als de database veel groter wordt.

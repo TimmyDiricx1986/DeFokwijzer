@@ -133,6 +133,7 @@ def main():
         shutil.copy(SRC / f, PUB / f)
     shutil.copytree(SRC / "icons", PUB / "icons")
     shutil.copytree(SRC / "jm", PUB / "jm")
+    shutil.copytree(SRC / "mail", PUB / "mail")  # beelden van de handtekening onder de mails
     for f in ["privacy.html", "over.html", "404.html", "offline.html", "jm.html", "veiling.html"]:
         page = (SRC / f).read_text(encoding="utf-8")
         page = rep(page, "</head>", PWA_HEAD + I18N + "</head>")
