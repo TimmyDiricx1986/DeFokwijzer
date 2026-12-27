@@ -1,0 +1,30 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-27",
+ "samenvoegen": [],
+ "zetten": {
+  "ilypsho-2013": {
+   "stamboom": {
+    "v": "Zirocco Blue VDL",
+    "vv": "Mr. Blue",
+    "vm": "Licorne des Forets",
+    "m": "Oncolanda",
+    "mv": "Ircolando",
+    "mm": "Lirmene"
+   },
+   "bronnen": [
+    {
+     "naam": "VDL Stud",
+     "url": "https://vdlstud.com/en/nieuws/Ilypsho-VDL-Zirocco-Blue-x-Ircolando-wins-CSIJ-A-Grand-Prix-over-140m-in-Lier",
+     "datum": "2026-12-27"
+    },
+    {
+     "naam": "Hippomundo (commerciële bron)",
+     "url": "https://www.hippomundo.com/en/pedigree/genealogy/1114853-ilypsho/4",
+     "datum": "2026-12-27"
+    }
+   ],
+   "opmerking_toevoeging": "Vader op 27 december 2026 rechtgezet: Zirocco Blue VDL in plaats van Eldorado vd Zeshoek, volgens VDL Stud en de startlijst van Jumping Mechelen (akkoord Timmy)."
+  }
+ }
+}
