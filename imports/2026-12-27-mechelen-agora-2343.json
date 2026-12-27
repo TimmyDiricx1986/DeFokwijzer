@@ -1,0 +1,32 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "icenta-del-maset-2014": {
+    "naam": "Icenta del Maset",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "CDE",
+    "fei_id": "106US37",
+    "stamboom": {
+     "v": "Indret del Maset",
+     "mv": "Dobel's Cento"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Agora, CSI5*, 28 december). Moeder nog niet gekend. Niet hetzelfde paard als Increta Del Maset: die is de moeder van Quimi Del Maset (2014).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
