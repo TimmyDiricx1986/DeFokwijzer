@@ -1,0 +1,109 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "ilypsho-2013": {
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Grote Prijs Azelhof",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_F.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "plato-de-muze-2011": {
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Grote Prijs Azelhof",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_F.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "akito-von-rocherath-2015": {
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "devidanga-sw-2016": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "sea-coast-chica-v-v-2015": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "karonia-l-2015": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "make-my-day-z-du-gevres-2015": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "ocean-quality-2014": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "hylanderhof-s-saruschka-2016": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "kaline-de-fremis-2016": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   }
+  }
+ }
+}

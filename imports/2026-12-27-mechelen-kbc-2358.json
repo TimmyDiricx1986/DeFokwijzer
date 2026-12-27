@@ -1,0 +1,114 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "katrien-2015": {
+    "naam": "Katrien",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "KWPN",
+    "fei_id": "107DC99",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Verdi TN",
+     "mv": "Heartbreaker"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (KBC Bank & Verzekering, 28 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "panamarenka-van-den-blauwaert-2014": {
+    "naam": "Panamarenka van den Blauwaert",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "BWP",
+    "fei_id": "107YF49",
+    "kleur": "vos",
+    "stamboom": {
+     "v": "For Passion d'Ive Z",
+     "mv": "I'am Moerhoeve's Star"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (KBC Bank & Verzekering, 28 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "vdl-groep-kiara-2015": {
+    "naam": "VDL Groep Kiara",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "KWPN",
+    "fei_id": "107KC38",
+    "kleur": "vos",
+    "stamboom": {
+     "v": "Clearway",
+     "mv": "Papillon Rouge",
+     "m": "VDL Groep Issis du Marais"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "World of Showjumping",
+      "url": "https://www.worldofshowjumping.com/Scripts/Index.aspx?id=60794",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (KBC Bank & Verzekering, 28 december).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "roxanne-de-regor-2017": {
+    "naam": "Roxanne de Regor",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "fei_id": "108VH14",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Kannan",
+     "mv": "Cento"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst KBC Bank & Verzekering",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_04.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (KBC Bank & Verzekering, 28 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
