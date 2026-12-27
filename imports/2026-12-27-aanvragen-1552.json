@@ -1,0 +1,82 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "aanvragen": {
+   "0c6d6ef1554b9c8dcb5e": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2026-12-27T14:52:37+00:00",
+    "verwerkt_voor": "0c6d6ef1554b9c8dcb5e|2026-12-27T14:00:56.920Z",
+    "agent_notitie": "Bewijs van beheer gebruikt, maar het bevat enkel de naam Inschalina, zonder toelichting of links. Het bewijsbestand van de beheerder kon niet worden opgehaald: de website fokwijzer.onrender.com is vanuit deze sessie geblokkeerd door de netwerkinstellingen (HTTP 403 van de proxy). Bewijsbestand niet beschikbaar; ook de afbeelding van de gebruiker was niet beschikbaar (zelfde blokkade). Zoeken op Inschalina en varianten leverde geen paard met exact die naam. Enige nauwe naamvariant die gelezen kon worden: Inschalla op Hippomundo (merrie, 1985, BWP, v. Alcanar xx, m. Blauwbloeme, mv. Flügel van la Roche); niet zeker hetzelfde paard. Horsetelex-pagina's van INSCHALA (id 1849576) en INSCHALLA (id 2056931) waren niet leesbaar. Advies: zet geboortejaar, vader of stamboek in bewijs.gegevens, of laat fokwijzer.onrender.com toe in de netwerkinstellingen zodat het bewijsbestand gelezen kan worden.",
+    "kandidaten": [
+     {
+      "naam": "Inschalla",
+      "jaar": 1985,
+      "vader": "Alcanar xx",
+      "moedersvader": "Flügel van la Roche",
+      "stamboek": "BWP",
+      "bron": "https://www.hippomundo.com/de/pedigree/performance/186883-inschalla"
+     }
+    ]
+   },
+   "504a5790983478c4f901": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2026-12-27T14:52:37+00:00",
+    "verwerkt_voor": "504a5790983478c4f901|2026-12-27T14:15:32.367Z",
+    "agent_notitie": "Bewijs van beheer gebruikt, maar het is in deze run onleesbaar: bewijs.gegevens bevat enkel de naam, de bewijslink https://www.horsetelex.nl/horses/pedigree/2707822/c-zanne-du-romarin kon niet gelezen worden (de leestool weigerde de URL) en het bewijsbestand van de beheerder kon niet worden opgehaald: de website fokwijzer.onrender.com is vanuit deze sessie geblokkeerd door de netwerkinstellingen (HTTP 403 van de proxy). Bewijsbestand niet beschikbaar. Zoeken op Cézanne du Romarin en varianten gaf geen pagina met dit paard. Het paard bestaat wel op Horsetelex onder id 2707822. Advies: zet geboortejaar, geslacht, vader, moeder en moedersvader in bewijs.gegevens, dan kan het paard op basis daarvan worden voorgesteld.",
+    "kandidaten": []
+   },
+   "fa7fc36a83ad19af211a": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-27T14:52:37+00:00",
+    "verwerkt_voor": "fa7fc36a83ad19af211a|2026-12-27T14:00:25.705Z",
+    "voorstel": {
+     "naam": "Klazine A",
+     "naam_varianten": [
+      "KLAZINE A"
+     ],
+     "geslacht": "merrie",
+     "stamboom": {
+      "v": "Johnson"
+     },
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Bewijs van beheer",
+       "url": "",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "KWPN-database Klazine A (bewijs van beheer)",
+       "url": "https://kwpn.nl/kwpn-media/database/?paard=P-576061",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horsetelex stamboom Klazine A (link van gebruiker)",
+       "url": "https://www.horsetelex.nl/horses/pedigree/2161927/klazine-a",
+       "datum": "2026-12-27"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       0,
+       2
+      ],
+      "geslacht": 0,
+      "stamboom.v": 0
+     },
+     "opmerking": "Naam, geslacht en vader overgenomen uit bewijs.gegevens van de beheerder. De KWPN-link uit het bewijs en de Horsetelex-link van de gebruiker konden niet gelezen worden (leestool weigerde de URL's) en het bewijsbestand was niet bereikbaar, dus geboortejaar, moeder en verdere stamboom ontbreken. Klazine A staat al op de site met id 528003201504393 (2015, v. Johnson, m. Godine, mv. Apache).",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "Paard staat al op de site met id 528003201504393; nieuw is enkel de bevestiging van naam, geslacht en vader via het bewijs van beheer.",
+     "Enkel in het bewijs van beheer: geslacht merrie, vader Johnson.",
+     "Bewijsbestand niet beschikbaar (fokwijzer.onrender.com geblokkeerd in deze sessie).",
+     "Link van de gebruiker (Horsetelex) en KWPN-link uit het bewijs waren niet leesbaar."
+    ]
+   }
+  }
+ }
+}
