@@ -5,11 +5,13 @@ Gebruik: python3 -I jm-uitslagen.py <map> <JJJJ-MM-DD>
 In <map>:
   paarden.json   uit origin/wachtrij (wachtrij/paarden.json)
   imports/       kopie van de *.json uit imports/ op origin/imports (paarden die pas zijn toegevoegd)
-  proeven.json   {"proeven":[{"code","naam","hoogte","uur","arena","stand","tweede":""|"barrage"|"fase2",
+  proeven.json   {"proeven":[{"code","naam","hoogte","uur","arena","stand","tweede":""|"barrage"|"fase2"|"ronde2",
                   "jeugd":true|false,"pagina":"<naam van de startlijstpagina /jm/<pagina>, of leeg>","aantal":<starts op de pagina>}],
                   "pony":[{"naam","url"}],"geen":["proef zonder uitslag"],"hand":{"<paard in uitslag>":"<id op de site>"}}
   <CODE>.txt     een regel per start, 16 velden met puntkomma:
                  plaats(of EL/RT/WD);hnr;paard;ruiter;land;straf;tijd;straf2;tijd2;leeftijd;S|M|G|leeg;stamboek;vader;moedervader;fei;prijs
+  Ploegenproef: tweede "ronde2", plaats = plaats van de ploeg (dus 4 keer dezelfde), "ploeg uitgesloten" als de ploeg
+  geen eindplaats heeft, en in de naam van de proef "(plaats van de ploeg)".
 Uit: uitslagen-jumping-mechelen-<datum>.md en .csv (voor Timmy) en jm-uitslagen.json (voor imports/, openbaar op /jm/uitslagen).
 """
 import csv, glob, json, os, re, sys, unicodedata
@@ -100,7 +102,7 @@ for p in P:
     o += [f"## {c}: {p['naam']}", "", f"{p['uur']} uur, {p['arena']}, hoogte {p['hoogte'] or 'niet vermeld'}. {len(R)} starts. [Uitslag op Longines Timing]({url(c)}) (stand van {p['stand']} uur).", ""]
     if tw == "fase2": o += ["De pagina geeft één tijd per combinatie, zonder aparte tijd voor fase 1.", ""]
     K = [("pl", "Plaats"), ("hnr", "Nr."), ("paard", "Paard"), ("ruiter", "Ruiter"), ("land", "Land")]
-    K += {"barrage": [("s1", "Straf"), ("t1", "Tijd"), ("s2", "Straf barrage"), ("t2", "Tijd barrage")], "fase2": [("s1", "Straf fase 1"), ("s2", "Straf fase 2"), ("t2", "Tijd")]}.get(tw, [("s1", "Straf"), ("t1", "Tijd")])
+    K += {"barrage": [("s1", "Straf"), ("t1", "Tijd"), ("s2", "Straf barrage"), ("t2", "Tijd barrage")], "fase2": [("s1", "Straf fase 1"), ("s2", "Straf fase 2"), ("t2", "Tijd")], "ronde2": [("s1", "Straf ronde 1"), ("t1", "Tijd ronde 1"), ("s2", "Straf ronde 2"), ("t2", "Tijd ronde 2")]}.get(tw, [("s1", "Straf"), ("t1", "Tijd")])
     K += [("ges", "Geslacht"), ("jaar", "Geb."), ("sb", "Stamboek"), ("v", "Vader"), ("mv", "Moedervader")] + [k for k in (("fei", "FEI-nr."), ("prijs", "Prijs (EUR)")) if any(x[k[0]] for x in R)] + [("dfw", "De Fokwijzer")]
     o += ["| " + " | ".join(k[1] for k in K) + " |", "|" + "---|" * len(K)]
     o += ["| " + " | ".join(link(x[k]) if k == "dfw" else x[k].replace("|", "/") for k, _ in K) + " |" for x in R] + [""]
