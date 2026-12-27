@@ -594,11 +594,11 @@
           // Voorbeeldmails naar jezelf: zo zie je in je eigen mailbox hoe elke mail eruitziet.
           var mst = status();
           var msel = el("select", { "aria-label": "Welke mail" });
-          [["welkom", "Welkomstmail (Fokwijzer-profiel)"], ["welkom_bijdrager", "Welkomstmail (Bijdrager)"], ["wachtwoord", "Wachtwoord vergeten"], ["aanvraag", "Paard toegevoegd"], ["gegevens", "Meer gegevens nodig"]].forEach(function (o) { msel.appendChild(el("option", { value: o[0], text: o[1] })); });
+          [["welkom", "Welkomstmail (Fokwijzer-profiel)"], ["welkom_bijdrager", "Welkomstmail (Bijdrager)"], ["wachtwoord", "Wachtwoord vergeten"], ["aanvraag", "Paard toegevoegd"], ["gegevens", "Meer gegevens nodig"], ["bevestiging", "E-mailadres bevestigen"], ["herinnering", "Herinnering uit het merriedossier"]].forEach(function (o) { msel.appendChild(el("option", { value: o[0], text: o[1] })); });
           var mb = el("button", { class: "btn ghost", type: "button", text: "Stuur testmail" });
           mb.addEventListener("click", function () { mb.disabled = true; mst.className = "status"; mst.textContent = "Even geduld...";
             api("POST", "/api/mail/voorbeeld", { soort: msel.value }).then(function (r) { mb.disabled = false; mst.className = "status ok"; mst.textContent = "Testmail verstuurd naar " + r.naar + ". Kijk ook in je spam."; }, function (e) { mb.disabled = false; fail(mst, e); }); });
-          ax.appendChild(el("div", { class: "card", style: "margin-bottom:12px" }, [el("h3", { text: "Mails testen", style: "margin:0" }), el("p", { class: "small muted", style: "margin:6px 0 10px", text: "Stuur een voorbeeld naar je eigen e-mailadres, met verzonnen gegevens. Gebruikers krijgen niets." }), el("div", { class: "row", style: "gap:8px" }, [msel, mb]), mst]));
+          ax.appendChild(el("div", { class: "card", style: "margin-bottom:12px" }, [el("h3", { text: "Mails testen", style: "margin:0" }), el("p", { class: "small muted", style: "margin:6px 0 10px", text: "Stuur een voorbeeld naar je eigen e-mailadres, met verzonnen gegevens. Gebruikers krijgen niets." }), el("div", { class: "row", style: "gap:8px" }, [msel, mb, el("a", { class: "btn ghost", href: "/beheer/mails", style: "text-decoration:none", text: "Bekijk alle mails" })]), mst]));
           var ucard = el("div", { class: "card", style: "margin-bottom:12px" });
           var h = el("h3", { text: "Gebruikers en rollen", style: "margin:0 0 6px" });
           ucard.appendChild(h); ax.appendChild(ucard);

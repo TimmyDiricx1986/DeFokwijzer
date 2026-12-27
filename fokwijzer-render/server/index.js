@@ -13,7 +13,8 @@ const aanvragen = require("./aanvragen");
 const aanvraagmail = require("./aanvraagmail");
 const mail = require("./mail");
 const accountmail = require("./accountmail");
-const { SITE: mailSite, CONTACT } = require("./mailsjabloon");
+const mailoverzicht = require("./mailoverzicht");
+const { CONTACT } = require("./mailsjabloon");
 
 const PORT = parseInt(process.env.PORT || "8080", 10);
 const PUBLIC_URL = (process.env.PUBLIC_URL || "").replace(/\/$/, "");
@@ -294,19 +295,13 @@ app.post("/api/aanvragen/:id/gegevens-vragen", gegevensLimit, auth.need("beheerd
     res.status(502).json({ fout: "De mail kon niet verstuurd worden. Probeer het later opnieuw." });
   }
 });
-// Voorbeeldmail naar jezelf, met verzonnen gegevens (Beheer-pagina).
-const VOORBEELD = {
-  welkom: (n) => accountmail.welkomInhoud(n, "paardenbeheerder"),
-  welkom_bijdrager: (n) => accountmail.welkomInhoud(n, "gebruiker"),
-  wachtwoord: (n) => accountmail.wachtwoordInhoud(n, `${mailSite()}/wachtwoord/voorbeeld`),
-  aanvraag: () => aanvraagmail.inhoud([{ naam: "Voorbeeldmerrie van de Hoeve", gevraagd: "voorbeeldmerrie", status: "goedgekeurd" }]),
-  gegevens: () => aanvraagmail.gegevensInhoud("Bella", "We vonden drie merries met de naam Bella. Weet je wie de vader is?"),
-};
+// Voorbeeldmail naar jezelf, met verzonnen gegevens (Beheer-pagina en /beheer/mails).
 app.post("/api/mail/voorbeeld", mailLimit, auth.need("beheerder"), async (req, res) => {
   if (!eigenAccount(req, res)) return;
   const soort = String((req.body || {}).soort || "");
-  if (!Object.hasOwn(VOORBEELD, soort)) return res.status(400).json({ fout: "Onbekende mail." });
-  const m = VOORBEELD[soort](req.actor.name);
+  const v = mailoverzicht.zoek(soort);
+  if (!v) return res.status(400).json({ fout: "Onbekende mail." });
+  const m = v.maak(req.actor.name);
   try {
     await mail.verstuur({ to: req.actor.email, replyTo: CONTACT, subject: `[TEST] ${m.titel}`, html: m.html, text: m.text });
     res.json({ ok: true, naar: req.actor.email });

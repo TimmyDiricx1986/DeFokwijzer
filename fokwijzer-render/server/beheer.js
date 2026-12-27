@@ -7,6 +7,7 @@ const crypto = require("crypto");
 const store = require("./store");
 const auth = require("./auth");
 const stats = require("./stats");
+const mailoverzicht = require("./mailoverzicht");
 
 const { db } = store;
 const DIR = path.join(__dirname, "beheer");
@@ -17,7 +18,7 @@ const METRICOOL_URL = process.env.METRICOOL_URL || "https://app.metricool.com/";
 // ---------------------------------------------------------------- bestanden (één keer inlezen, met versie tegen oude caches)
 const bestand = (n) => fs.readFileSync(path.join(DIR, n), "utf8");
 const versie = (s) => crypto.createHash("sha1").update(s).digest("hex").slice(0, 10);
-const JS = bestand("beheer.js"), CSS = bestand("beheer.css");
+const JS = bestand("beheer.js"), CSS = bestand("beheer.css"), MAILS_JS = bestand("mails.js");
 const HTML = bestand("beheer.html").replace("{{js}}", versie(JS)).replace("{{css}}", versie(CSS)).replace("{{metricool}}", METRICOOL_URL.replace(/[^\w:/.?=&-]/g, ""));
 
 const melding = (titel, tekst) => `<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>${titel} · De Fokwijzer</title><link rel="stylesheet" href="/fonts/fonts.css"><link rel="stylesheet" href="/app.css"></head><body><main style="max-width:560px;margin:15vh auto;padding:0 20px"><h1>${titel}</h1><p>${tekst}</p><p><a href="/">Naar De Fokwijzer</a></p></main></body></html>`;
@@ -161,6 +162,18 @@ function routes(app) {
     if (isBeheerder(req)) return res.type("html").send(HTML);
     if (!req.actor || !req.actor.level) return res.status(401).type("html").send(melding("Beheer", "Log eerst in op De Fokwijzer met een beheerdersaccount en open deze pagina dan opnieuw."));
     return res.status(403).type("html").send(melding("Beheer", "Deze pagina is enkel voor beheerders."));
+  });
+  // Overzicht van alle mails, opgebouwd uit de echte sjablonen (altijd actueel).
+  app.get(["/beheer/mails", "/beheer/mails/"], auth.identify, (req, res) => {
+    priveHeaders(res);
+    if (isBeheerder(req)) return res.type("html").send(mailoverzicht.pagina(req.actor.name, { js: versie(MAILS_JS), css: versie(CSS) }));
+    if (!req.actor || !req.actor.level) return res.status(401).type("html").send(melding("Mails", "Log eerst in op De Fokwijzer met een beheerdersaccount en open deze pagina dan opnieuw."));
+    return res.status(403).type("html").send(melding("Mails", "Deze pagina is enkel voor beheerders."));
+  });
+  app.get("/beheer/mails.js", auth.identify, (req, res) => {
+    priveHeaders(res);
+    if (!isBeheerder(req)) return res.status(404).end();
+    res.type("application/javascript").send(MAILS_JS);
   });
   app.get("/beheer/beheer.js", auth.identify, (req, res) => {
     priveHeaders(res);

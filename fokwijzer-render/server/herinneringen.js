@@ -41,16 +41,20 @@ function status(uid) {
 const voet = () => `Je krijgt deze mail omdat je herinneringen per mail aanzette in je merriedossier op <a href="${esc(SITE())}" style="color:#13302A">De Fokwijzer</a>. Uitzetten kan in Mijn Fokwijzer, bij Merriedossier.`;
 const omhulsel = (titel, inhoud) => sjabloon.omhulsel(titel, inhoud, voet());
 
+function bevestigingInhoud(email, url) {
+  const html = omhulsel("Bevestig je e-mailadres", `<p>Je vroeg om herinneringen uit je merriedossier per mail te krijgen op <b>${esc(email)}</b>.</p>
+<p>Klik op de knop om te bevestigen dat je deze mail goed ontvangen hebt. Pas daarna sturen we je herinneringen.</p>${knop(url, "Ik heb deze mail goed ontvangen")}
+<p style="font-size:13px;color:#6B6F66">Vroeg je dit niet aan? Dan mag je deze mail negeren.</p>`);
+  const text = `Je vroeg om herinneringen uit je merriedossier per mail te krijgen op ${email}.\nBevestig dat je deze mail goed ontvangen hebt: ${url}\nVroeg je dit niet aan? Dan mag je deze mail negeren.`;
+  return { titel: "Bevestig je e-mailadres", html, text: sjabloon.tekst(text) };
+}
 async function stuurBevestiging(uid, i) {
   const t = code();
   const nu = new Date().toISOString();
   const id = `${uid}-${crypto.randomBytes(6).toString("hex")}`;
   const url = `${SITE()}/mail/ontvangen/${t}`;
-  const html = omhulsel("Bevestig je e-mailadres", `<p>Je vroeg om herinneringen uit je merriedossier per mail te krijgen op <b>${esc(i.email)}</b>.</p>
-<p>Klik op de knop om te bevestigen dat je deze mail goed ontvangen hebt. Pas daarna sturen we je herinneringen.</p>${knop(url, "Ik heb deze mail goed ontvangen")}
-<p style="font-size:13px;color:#6B6F66">Vroeg je dit niet aan? Dan mag je deze mail negeren.</p>`);
-  const text = `Je vroeg om herinneringen uit je merriedossier per mail te krijgen op ${i.email}.\nBevestig dat je deze mail goed ontvangen hebt: ${url}\nVroeg je dit niet aan? Dan mag je deze mail negeren.`;
-  await mail.verstuur({ to: i.email, replyTo: CONTACT, subject: "De Fokwijzer: bevestig je e-mailadres", html, text: sjabloon.tekst(text) });
+  const m = bevestigingInhoud(i.email, url);
+  await mail.verstuur({ to: i.email, replyTo: CONTACT, subject: "De Fokwijzer: bevestig je e-mailadres", html: m.html, text: m.text });
   store.writeDoc("maillog", id, { user_id: uid, email: i.email, soort: "bevestiging", verzonden_op: nu, items: [], token_hash: hash(t) }, ACTOR);
 }
 
@@ -97,11 +101,7 @@ function teSturen(uid, i, vandaag) {
   return out.filter((x) => !al.has(x.sleutel)).sort((a, b) => (a.datum < b.datum ? -1 : 1)).slice(0, 40);
 }
 
-async function stuurHerinneringen(uid, i, items, soort) {
-  const t = code();
-  const nu = new Date().toISOString();
-  const id = `${uid}-${crypto.randomBytes(6).toString("hex")}`;
-  const url = `${SITE()}/mail/ontvangen/${t}`;
+function herinneringInhoud(items, soort, url) {
   const perDag = new Map();
   for (const x of items) { if (!perDag.has(x.datum)) perDag.set(x.datum, []); perDag.get(x.datum).push(x); }
   const lijst = [...perDag.entries()].map(([d, xs]) => `<p style="margin:14px 0 4px;font-weight:700;color:#13302A">${esc(fmtDag(d))}</p><ul style="margin:0;padding-left:20px">${xs.map((x) => `<li style="margin:3px 0"><b>${esc(x.merrie)}</b>: ${esc(x.t)}${x.extra ? `<br><span style="color:#6B6F66;font-size:13px">${esc(x.extra)}</span>` : ""}</li>`).join("")}</ul>`).join("");
@@ -110,7 +110,15 @@ async function stuurHerinneringen(uid, i, items, soort) {
 <p style="margin-top:18px">Laat even weten dat deze mail goed aankwam:</p>${knop(url, "Ik heb deze mail goed ontvangen")}
 <p style="font-size:13px;color:#6B6F66">Richtdagen zijn een hulpmiddel: je dierenarts beslist.</p>`);
   const text = `${titel}\n\n${items.map((x) => `${x.datum}  ${x.merrie}: ${x.t}${x.extra ? " (" + x.extra + ")" : ""}`).join("\n")}\n\nBevestig dat je deze mail goed ontvangen hebt: ${url}`;
-  await mail.verstuur({ to: i.email, replyTo: CONTACT, subject: `De Fokwijzer: ${titel.charAt(0).toLowerCase() + titel.slice(1)}`, html, text: sjabloon.tekst(text) });
+  return { titel, html, text: sjabloon.tekst(text) };
+}
+async function stuurHerinneringen(uid, i, items, soort) {
+  const t = code();
+  const nu = new Date().toISOString();
+  const id = `${uid}-${crypto.randomBytes(6).toString("hex")}`;
+  const url = `${SITE()}/mail/ontvangen/${t}`;
+  const m = herinneringInhoud(items, soort, url);
+  await mail.verstuur({ to: i.email, replyTo: CONTACT, subject: `De Fokwijzer: ${m.titel.charAt(0).toLowerCase() + m.titel.slice(1)}`, html: m.html, text: m.text });
   store.writeDoc("maillog", id, { user_id: uid, email: i.email, soort, verzonden_op: nu, items: items.map((x) => ({ sleutel: x.sleutel || "", datum: x.datum, t: x.t, merrie: x.merrie })), token_hash: hash(t) }, ACTOR);
 }
 
@@ -186,4 +194,4 @@ function bevestig(t) {
   return { status: 200, html: pagina("Goed ontvangen", extra) };
 }
 
-module.exports = { status, instellen, opnieuw, stop, testmail, ronde, startPlanner, linkPagina, bevestig, teSturen, belgisch };
+module.exports = { status, instellen, opnieuw, stop, testmail, ronde, startPlanner, linkPagina, bevestig, teSturen, belgisch, bevestigingInhoud, herinneringInhoud };

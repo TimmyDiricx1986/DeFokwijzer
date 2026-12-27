@@ -815,3 +815,16 @@ test("voorbeeldmail: enkel voor beheerders, enkel naar het eigen adres", async (
   const l = mail.verzonden.slice(-5);
   assert.ok(l.every((m) => m.to === "beheer@test.be" && m.subject.startsWith("[TEST] ") && !m.bcc));
 });
+
+test("overzicht van de mails (/beheer/mails) enkel voor beheerders, met elke mail", async () => {
+  assert.equal((await fetch(base + "/beheer/mails")).status, 401);
+  assert.equal((await fetch(base + "/beheer/mails.js")).status, 404);
+  assert.equal((await fetch(base + "/beheer/mails", { headers: { cookie: await login("bij@test.be", "Sterk-wachtwoord-456") } })).status, 403);
+  const r = await fetch(base + "/beheer/mails", { headers: { cookie: await login("beheer@test.be", "Sterk-wachtwoord-123") } });
+  assert.equal(r.status, 200); assert.equal(r.headers.get("cache-control"), "no-store");
+  const html = await r.text();
+  const { LIJST } = require("../server/mailoverzicht");
+  assert.equal((html.match(/<iframe /g) || []).length, LIJST.length);
+  assert.doesNotMatch(html, /undefined|\[object/);
+  for (const x of LIJST) { const m = x.maak("An <b>"); assert.ok(m.titel && /Hoofdwijzer/.test(m.html) && /Hoofdwijzer/.test(m.text), x.id); assert.doesNotMatch(m.html, /An <b>/); }
+});
