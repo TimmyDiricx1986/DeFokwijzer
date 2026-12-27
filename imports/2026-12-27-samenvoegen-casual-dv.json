@@ -1,0 +1,31 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-27",
+ "samenvoegen": [],
+ "zetten": {
+  "casual-dv-2015": {
+   "geslacht": "merrie",
+   "stamboom": {
+    "v": "Cornet Obolensky",
+    "vv": "Clinton",
+    "vm": "Rabanna van Costersveld",
+    "vvv": "Corrado I",
+    "vvm": "Urte I",
+    "vmv": "Heartbreaker",
+    "vmm": "Holivea van Costersveld",
+    "m": "Just Me D",
+    "mv": "Cicero Z van Paemel",
+    "mvv": "Carthago Z",
+    "mvm": "Rendez-Vous van Paemel"
+   },
+   "bronnen": [
+    {
+     "naam": "Stal Devos (fokker)",
+     "url": "https://www.devos-stables.com/en/horses/details/casual-dv",
+     "datum": "2026-12-27"
+    }
+   ],
+   "opmerking_toevoeging": "Vader op 27 december 2026 rechtgezet: Cornet Obolensky in plaats van Kannan, volgens de fokker (stal Devos), Zangersheide en de startlijst van Jumping Mechelen."
+  }
+ }
+}

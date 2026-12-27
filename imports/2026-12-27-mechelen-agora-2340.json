@@ -1,0 +1,165 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "eleven-2015": {
+    "naam": "Eleven",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "PSH",
+    "fei_id": "106UK13",
+    "stamboom": {
+     "v": "Coltaire Z",
+     "mv": "Divin du Murier"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Agora, CSI5*, 28 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "oaky-flandria-2014": {
+    "naam": "Oaky Flandria",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "BWP",
+    "fei_id": "107AS10",
+    "stamboom": {
+     "v": "Cabrio van de Heffinck",
+     "vv": "Cassini I",
+     "vm": "Kira VII",
+     "m": "Chablis Flandria Horse",
+     "mv": "Cumano",
+     "mm": "Ufonda van de Geilroede"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Hippomundo (commerciële bron)",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/861722-oaky-flandria/5",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Agora, CSI5*, 28 december).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "kleur": "schimmel"
+   },
+   "g-top-2017": {
+    "naam": "G-Top",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "Hannover",
+    "fei_id": "107NU09",
+    "stamboom": {
+     "v": "Grey Top",
+     "m": "Coco M",
+     "mv": "Comte",
+     "mm": "Etienne"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "BWP, hengstenlijst",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/g-top-314601317",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Agora, CSI5*, 28 december).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "kleur": "bruin",
+    "stokmaat_cm": 165
+   },
+   "tailormade-choupette-2018": {
+    "naam": "Tailormade Choupette",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "Oldenburg International (OS)",
+    "fei_id": "109AE07",
+    "stamboom": {
+     "v": "Chacoon Blue",
+     "mv": "London"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Agora, CSI5*, 28 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "hines-de-perhet-2017": {
+    "naam": "Hines de Perhet",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "Selle Français",
+    "fei_id": "108TD94",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "vv": "Clinton",
+     "vm": "Rabanna van Costersveld",
+     "vvv": "Corrado I",
+     "vvm": "Urte I",
+     "vmv": "Heartbreaker",
+     "vmm": "Holivea van Costersveld",
+     "m": "Louve d'Hesperid",
+     "mv": "First de Launay",
+     "mm": "Havane du Chateau",
+     "mvv": "Laudanum xx",
+     "mvm": "Jolie de Thurin",
+     "mmv": "Rivage du Poncel",
+     "mmm": "Sophie du Chateau"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Hippomundo (commerciële bron)",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/1695384-hines-de-perhet_",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Agora, CSI5*, 28 december).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "kleur": "bruin"
+   }
+  }
+ }
+}
