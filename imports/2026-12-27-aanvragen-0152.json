@@ -1,0 +1,54 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "aanvragen": {
+   "fa7fc36a83ad19af211a": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-27T00:52:37+00:00",
+    "verwerkt_voor": "fa7fc36a83ad19af211a|2026-12-27T00:37:24.596Z",
+    "voorstel": {
+     "naam": "Klazine A",
+     "naam_varianten": [
+      "KLAZINE A"
+     ],
+     "geslacht": "merrie",
+     "stamboom": {
+      "v": "Johnson"
+     },
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Horsetelex stamboom Klazine A (link van gebruiker)",
+       "url": "https://www.horsetelex.nl/horses/pedigree/2161927/klazine-a",
+       "datum": "2026-12-27"
+      },
+      {
+       "naam": "Horsetelex, De familie van MADE OF DREAMS AVO",
+       "url": "https://www.horsetelex.nl/horses/family/2313028",
+       "datum": "2026-12-27"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       0,
+       1
+      ],
+      "naam_varianten": 1,
+      "geslacht": 1,
+      "stamboom.v": 1
+     },
+     "opmerking": "Opnieuw aangevraagd zonder reden. Op de Horsetelex-familiepagina van MADE OF DREAMS AVO staat KLAZINE A v. JOHNSON (link naar id 2161927) met predicaten prok en VB en sport B-drs; geslacht merrie afgeleid uit de merriepredicaten. De stamboompagina zelf kon ook deze keer niet gelezen worden, waardoor geboortejaar, moeder en verdere stamboom ontbreken. Op de eerste pagina van de nakomelingenlijst van Johnson (2110 resultaten, alfabetisch) staat ze niet; latere pagina's waren niet bereikbaar. Geen vermelding gevonden op KWPN, Hippomundo of via zoekmachines. Klazine A en Johnson staan niet in paarden.json. Tip: een printscreen van de Horsetelex-stamboom als bijlage of bewijs zou de stamboom kunnen aanvullen.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "De link van de gebruiker kon niet rechtstreeks gelezen worden (de ophaaltool weigerde de URL); identiteit bevestigd via de Horsetelex-familiepagina, die naar hetzelfde id 2161927 linkt.",
+     "Geslacht merrie afgeleid uit de merriepredicaten prok en VB; enkel de vader is bekend.",
+     "Geen nieuwe gegevens gevonden ten opzichte van de vorige poging."
+    ]
+   }
+  }
+ }
+}
