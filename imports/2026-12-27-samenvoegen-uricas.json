@@ -1,0 +1,60 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-27",
+ "samenvoegen": [
+  {
+   "houden": "uricas-van-de-kattevennen-2012",
+   "weg": "uricas-v-d-kattevennen-2012",
+   "oude_namen": [
+    "Uricas vd Kattevennen"
+   ],
+   "reden": "Dubbel record (zelfde hengst, 2012, Uriko x T-Cassina). Akkoord van Timmy op 27 december 2026."
+  }
+ ],
+ "zetten": {
+  "uricas-van-de-kattevennen-2012": {
+   "stamboom": {
+    "v": "Uriko",
+    "m": "T-Cassina",
+    "vv": "Untouchable",
+    "vm": "Wizzard",
+    "mv": "Cassini I",
+    "mm": "Chika's Way",
+    "vvv": "Hors la Loi II",
+    "vvm": "Promesse",
+    "vmv": "Lavito",
+    "vmm": "L.Coradin",
+    "mvv": "Capitol I",
+    "mvm": "Wisma",
+    "mmv": "Caretino",
+    "mmm": "Wodka II"
+   },
+   "bronnen": [
+    {
+     "naam": "BWP, stamboom Uricas vd Kattevennen (pdf)",
+     "url": "https://belgian-warmblood.com/sites/default/files/2022-04/131%20Uricas%20vd%20Kattevennen.pdf",
+     "datum": "2026-12-27"
+    }
+   ],
+   "opmerking_toevoeging": "Stamboom op 27 december 2026 verbeterd volgens BWP: moedersvader is Cassini I (stond op Untouchable) en vaders vader is Untouchable (Clooney is een andere naam van Uriko)."
+  },
+  "t-cassina-2003": {
+   "stamboom": {
+    "v": "Cassini I",
+    "m": "Chika's Way",
+    "vv": "Capitol I",
+    "vm": "Wisma",
+    "mv": "Caretino",
+    "mm": "Wodka II"
+   },
+   "bronnen": [
+    {
+     "naam": "BWP, stamboom Uricas vd Kattevennen (pdf)",
+     "url": "https://belgian-warmblood.com/sites/default/files/2022-04/131%20Uricas%20vd%20Kattevennen.pdf",
+     "datum": "2026-12-27"
+    }
+   ],
+   "opmerking_toevoeging": "Vader op 27 december 2026 verbeterd volgens BWP: Cassini I (stond op Untouchable)."
+  }
+ }
+}
