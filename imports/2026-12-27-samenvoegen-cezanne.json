@@ -1,0 +1,25 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-27",
+ "samenvoegen": [],
+ "zetten": {
+  "056002w00344570": {
+   "stamboom": {
+    "mv": "Canadian River",
+    "mm": "Paloma",
+    "mvv": "Capitol I",
+    "mvm": "Ebelin",
+    "mmv": "Pablo",
+    "mmm": "Baby Blue"
+   },
+   "bronnen": [
+    {
+     "naam": "BWP, catalogus fokkerijdag Pittem 2025",
+     "url": "https://www.belgian-warmblood.com/sites/default/files/2025-08/Cataloog%20BWP%20Fokkerijdag%20Pittem%202025_0.pdf",
+     "datum": "2026-12-27"
+    }
+   ],
+   "opmerking_toevoeging": "Moederlijn op 27 december 2026 rechtgezet: Pablo en Baby Blue zijn de ouders van Paloma, Capitol I en Ebelin die van Canadian River."
+  }
+ }
+}
