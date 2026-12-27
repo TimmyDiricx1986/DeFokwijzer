@@ -1,0 +1,33 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "cassina-95-2017": {
+    "naam": "Cassina 95",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "Westfalen",
+    "fei_id": "108OJ97",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Cassus",
+     "mv": "Comme Il Faut"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst BMW Masters",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_02.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (BMW Masters, CSI5*). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
