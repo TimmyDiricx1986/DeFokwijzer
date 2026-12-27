@@ -699,6 +699,11 @@ test("proefpagina's van Jumping Mechelen staan op /jm/<proef>", async () => {
   }
   assert.match(await (await fetch(base + "/jm/uitslagen")).text(), /\/jm\/uitslagen\.js/);
   assert.match(await (await fetch(base + "/jm.html")).text(), /\/jm\/dagen\.js/);
+  const overzicht = await (await fetch(base + "/jm.html")).text();
+  const lijsten = [...overzicht.matchAll(/<a href="(\/jm\/[a-z0-9-]+)"><time>/g)].map((m) => m[1]);
+  assert.ok(lijsten.length >= 19, "alle proeven met een startlijst hebben een eigen pagina");
+  for (const l of lijsten) assert.equal((await fetch(base + l)).status, 200, l);
+  assert.doesNotMatch(overzicht, /hippodata|\.pdf/, "geen startlijsten buiten De Fokwijzer");
   const cc = JSON.parse((await (await fetch(base + "/jm/cavalor-cup")).text()).match(/id="jpData">(.*?)<\/script>/s)[1]);
   for (const x of Object.values(cc.p)) assert.equal(x.s.length, (x.g === "hengst" ? cc.m : cc.h).length, x.n);
   assert.equal((await fetch(base + "/jm/bestaat-niet")).status, 404);
