@@ -1,0 +1,616 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "jema-du-mayeur-el-2015": {
+    "naam": "Jema du Mayeur EL",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "sBs",
+    "stamboom": {
+     "v": "Fidelgo du Houssoit",
+     "vv": "Button Sitte",
+     "vvv": "Ogano Sitte",
+     "vvm": "Riviera Sitte",
+     "vm": "Quristel du Houssoit",
+     "vmv": "Ksar-Sitte",
+     "vmm": "Abbey-Road",
+     "m": "Folle de Toi",
+     "mv": "Corland",
+     "mvv": "Cor de la Bryère",
+     "mvm": "Thyra",
+     "mm": "Quintia",
+     "mmv": "Wellington",
+     "mmm": "Moonlight"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Jema%20du%20Mayeur%20EL",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056007000J56116",
+    "kleur": null
+   },
+   "i-am-star-du-long-chene-z-2014": {
+    "naam": "I'am Star du Long Chene Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "I am Moerhoeve's Star",
+     "vv": "Kashmir van Schuttershof",
+     "vvv": "Nabab de Rêve",
+     "vvm": "Fines van Kameren",
+     "vm": "Diablesse de Muze",
+     "vmv": "Baloubet du Rouet",
+     "vmm": "Mom's Werly Chin de Muze",
+     "m": "Thalid FDP",
+     "mv": "Ohio van de Padenborre",
+     "mvv": "Quidam de Revel",
+     "mvm": "Himalaya vd Padenborre",
+     "mm": "Bolanda",
+     "mmv": "Notaris",
+     "mmm": "Tanja"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=I%27am%20Star%20du%20Long%20Chene%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55762514",
+    "kleur": "vos",
+    "fei_id": "106JT74",
+    "hoogste_niveau_cm": 150
+   },
+   "jalway-de-l-escofiette-2015": {
+    "naam": "Jalway de l'Escofiette",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "sBs",
+    "stamboom": {
+     "v": "Tresor de Virton",
+     "vv": "Kashmir van Schuttershof",
+     "vvv": "Nabab de Rêve",
+     "vvm": "Fines van Kameren",
+     "vm": "Lys de l'Othain",
+     "vmv": "Landor S",
+     "vmm": "Fleur de Chez Nous",
+     "m": "Midway du Chabus",
+     "mv": "Arpad des Six Censes",
+     "mvv": "Major de la Cour",
+     "mvm": "Lacoda",
+     "mm": "Solitude",
+     "mmv": "Gobe Mouches",
+     "mmm": "Merida II"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Jalway%20de%20l%27Escofiette",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056007000J56269",
+    "kleur": "bruin",
+    "fei_id": "107JR62",
+    "hoogste_niveau_cm": 135
+   },
+   "ilona-hof-ter-bruggen-z-2017": {
+    "naam": "Ilona Hof ter Bruggen Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Ilias van 't Vlasmeer",
+     "vv": "Emerald van 't Ruytershof",
+     "vvv": "Diamant de Semilly",
+     "vvm": "Carthina Z",
+     "vm": "Eclips",
+     "vmv": "Ludwig von Bayern",
+     "vmm": "Leandra",
+     "m": "Naturel Hof ter Bruggen",
+     "mv": "Untouched",
+     "mvv": "Untouchable",
+     "mvm": "Cantate Touch",
+     "mm": "Gladdys van den Ossenzak",
+     "mmv": "Calvaro van het Schoonhoudthof",
+     "mmm": "Nancy"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Ilona%20Hof%20ter%20Bruggen%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55523817",
+    "kleur": "donkerbruin",
+    "hoogste_niveau_cm": 130
+   },
+   "chiquita-2012": {
+    "naam": "Chiquita",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "Holsteiner",
+    "stamboom": {
+     "v": "Clarimo",
+     "vv": "Clearway",
+     "vvv": "Capitol I",
+     "vvm": "Wodka II",
+     "vm": "Wisma",
+     "vmv": "Caletto II",
+     "vmm": "Prisma",
+     "m": "Victoria VA",
+     "mv": "Ephebe for Ever",
+     "mvv": "Galoubet A",
+     "mvm": "Geisha N",
+     "mm": "R-Quadriga",
+     "mmv": "Quinar",
+     "mmm": "Kalifornia II"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Chiquita",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "276421000059412",
+    "kleur": "bruin",
+    "fei_id": "109AL61",
+    "hoogste_niveau_cm": 145
+   },
+   "dior-z-2015": {
+    "naam": "Dior Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "vv": "Le Tot de Semilly",
+     "vvv": "Grand Veneur",
+     "vvm": "Venue du Tot",
+     "vm": "Venise des Cresles",
+     "vmv": "Elf III",
+     "vmm": "Miss des Cresles",
+     "m": "Hakuna of Roses",
+     "mv": "Darco",
+     "mvv": "Lugano van la Roche",
+     "mvm": "Ocoucha",
+     "mm": "Allure van de Mullegracht",
+     "mmv": "Major de la Cour",
+     "mmm": "Ninja"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Dior%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55645115",
+    "kleur": "vos",
+    "fei_id": "108PH22",
+    "hoogste_niveau_cm": 135
+   },
+   "manon-van-duitschoolhof-2012": {
+    "naam": "Manon van Duitschoolhof",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Epleaser van 't Heike",
+     "vv": "For Pleasure",
+     "vvv": "Furioso II",
+     "vvm": "Gigantin",
+     "vm": "Valentina van 't Heike",
+     "vmv": "Nabab de Rêve",
+     "vmm": "Quanina van 't Heike",
+     "m": "Lavita",
+     "mv": "Hemmingway",
+     "mvv": "Leandro",
+     "mvm": "Marle",
+     "mm": "Vulita",
+     "mmv": "Exkurs xx",
+     "mmm": "Nulita"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Manon%20van%20Duitschoolhof",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00301497",
+    "kleur": "bruin"
+   },
+   "tamina-van-de-faunushoeve-2019": {
+    "naam": "Tamina van de Faunushoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Pegase van 't Ruytershof",
+     "vv": "Comme il Faut",
+     "vvv": "Cornet Obolensky",
+     "vvm": "Ratina Z",
+     "vm": "Gianthina van 't Ruytershof",
+     "vmv": "Cartani",
+     "vmm": "Diamanthina van 't Ruytershof",
+     "m": "Undine",
+     "mv": "Gratianus",
+     "mvv": "Grannus",
+     "mvm": "Piroschka",
+     "mm": "Musharat",
+     "mmv": "Skippy II",
+     "mmm": "Iranda van de Waaiberg"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Tamina%20van%20de%20Faunushoeve",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00322735",
+    "kleur": "vos"
+   },
+   "quinn-pirate-2016": {
+    "naam": "Quinn Pirate",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Karmel van de Watering",
+     "vv": "Diamant de Semilly",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vm": "Samba des Etisses",
+     "vmv": "Quick Star",
+     "vmm": "Pampa des Etisses",
+     "m": "Casjmir Z",
+     "mv": "Cantus",
+     "mvv": "Caletto I",
+     "mvm": "Monoline",
+     "mm": "Jokaste",
+     "mmv": "Fleuri du Manoir",
+     "mmm": "Durbanne"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Quinn%20Pirate",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00314278",
+    "kleur": "bruin",
+    "fei_id": "109NL48",
+    "hoogste_niveau_cm": 135
+   },
+   "milou-2017": {
+    "naam": "Milou",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "KWPN",
+    "stamboom": {
+     "v": "Chapeau TN",
+     "vv": "Clearway",
+     "vvv": "Capitol I",
+     "vvm": "Wodka II",
+     "vm": "Vuttion VA",
+     "vmv": "Quintero",
+     "vmm": "Malva II",
+     "m": "Elvira",
+     "mv": "Verdi TN",
+     "mvv": "Quidam de Revel",
+     "mvm": "Clarissa",
+     "mm": "Mariska",
+     "mmv": "Indorado",
+     "mmm": "Valentina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Milou",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "528003201709634",
+    "kleur": "bruin",
+    "fei_id": "109YO55",
+    "hoogste_niveau_cm": 135
+   },
+   "electra-cs-z-2019": {
+    "naam": "Electra CS Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "vv": "Diamant de Semilly",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vm": "Carthina Z",
+     "vmv": "Carthago",
+     "vmm": "Tanagra 'S' van het Darohof",
+     "m": "Victory DA",
+     "mv": "Clinton",
+     "mvv": "Corrado I",
+     "mvm": "Urte",
+     "mm": "It's Me",
+     "mmv": "Attack Z",
+     "mmm": "Ca-Va-Seul"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Electra%20CS%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55186419",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 120
+   },
+   "gstar-des-trois-croix-2016": {
+    "naam": "Gstar des Trois Croix",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "Selle Français",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "vv": "Clinton",
+     "vvv": "Corrado I",
+     "vvm": "Urte",
+     "vm": "Rabanna van Costersveld",
+     "vmv": "Heartbreaker",
+     "vmm": "Holivea van Costersveld",
+     "m": "Naomi d'Arvali",
+     "mv": "Quidam de Revel",
+     "mvv": "Jalisco B",
+     "mvm": "Dirka",
+     "mm": "Bratislava",
+     "mmv": "Muguet du Manoir",
+     "mmm": "Revangika"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Gstar%20des%20Trois%20Croix",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "25000116341620T",
+    "kleur": "zwart",
+    "fei_id": "107GC63",
+    "hoogste_niveau_cm": 130
+   },
+   "helena-d-hyrencourt-2013": {
+    "naam": "Helena d'Hyrencourt",
+    "geslacht": "merrie",
+    "geboortejaar": 2013,
+    "stamboek": "sBs",
+    "stamboom": {
+     "v": "Udancer Hero",
+     "vv": "Dancer Prince xx",
+     "vvv": "Bellypha xx",
+     "vvm": "Kahena xx",
+     "vm": "Femke P",
+     "vmv": "Voltaire",
+     "vmm": "Serma",
+     "m": "Okarla",
+     "mv": "Caritas",
+     "mvv": "Vanitas",
+     "mvm": "Resula",
+     "mm": "Ekarla",
+     "mmv": "Zuidhorn",
+     "mmm": "Taylor"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Helena%20d%27Hyrencourt",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056007000H54445",
+    "kleur": "bruin",
+    "fei_id": "106LB36",
+    "hoogste_niveau_cm": 135
+   },
+   "ogina-vd-bisschop-2014": {
+    "naam": "Ogina vd Bisschop",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Vigo d'Arsouilles",
+     "vv": "Nabab de Rêve",
+     "vvv": "Quidam de Revel",
+     "vvm": "Melodie en Fa",
+     "vm": "Illico d'Arsouilles",
+     "vmv": "Fleuri du Manoir",
+     "vmm": "Venzin d'Arsouilles",
+     "m": "Wegina-S",
+     "mv": "Lys de Darmen",
+     "mvv": "Et Hop X",
+     "mvm": "Darmen",
+     "mm": "Regina-S",
+     "mmv": "Feinschnitt I van de Richter",
+     "mmm": "Heidi vh Appelsvoordehof"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Ogina%20vd%20Bisschop",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00308048",
+    "kleur": "donkerbruin",
+    "fei_id": "107KQ30",
+    "hoogste_niveau_cm": 145
+   }
+  }
+ }
+}
