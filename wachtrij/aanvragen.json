@@ -3,10 +3,27 @@
   "naam": "Inschalina",
   "status": "wachtrij",
   "aangevraagd_op": "2026-12-26T23:05:54.824Z",
+  "gekozen_kandidaat": {
+   "naam": "Inschalina",
+   "jaar": 2008,
+   "vader": "Canadian River",
+   "moedersvader": "Pablo",
+   "stamboek": "",
+   "bron": "De Fokwijzer (bestaand record 056002w00270879)"
+  },
   "opnieuw": true,
-  "reden": "",
-  "vorige_poging": "2026-12-27T15:04:50.814Z",
+  "reden": "De gebruiker koos deze kandidaat.",
+  "oorspronkelijke_naam": "Inschalina",
+  "vorige_poging": "2026-12-27T15:13:13.060Z",
   "kandidaten": [
+   {
+    "naam": "Inschalina",
+    "jaar": 2008,
+    "vader": "Canadian River",
+    "moedersvader": "Pablo",
+    "stamboek": "",
+    "bron": "De Fokwijzer (bestaand record 056002w00270879)"
+   },
    {
     "naam": "Inschalla",
     "jaar": 1985,
@@ -29,41 +46,12 @@
     {
      "id": "bw-0c6d6ef1554b9c8dcb5e-0",
      "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-0c6d6ef1554b9c8dcb5e-0?exp=1798385726&n=CIQC_hcCdrJk&sig=7u85-U4Oc6ZDLT5wzXwytJL8zRTcJgsTEeZYSKSyMXM"
+     "download": "https://fokwijzer.onrender.com/api/download/bw-0c6d6ef1554b9c8dcb5e-0?exp=1798386498&n=4xLLjgqpWoeK&sig=KNmkp_32bmGR4mna5GKRZECRmQSPOwdjfNS2GNCf57Q"
     }
    ]
   },
-  "sleutel": "0c6d6ef1554b9c8dcb5e|2026-12-27T15:04:50.814Z",
+  "sleutel": "0c6d6ef1554b9c8dcb5e|2026-12-27T15:13:13.060Z",
   "bijlage": "link",
-  "download": "https://fokwijzer.onrender.com/api/download/0c6d6ef1554b9c8dcb5e?exp=1798385726&n=QGLWe1eDcbRp&sig=dPikDm7asJ86kGi4Tm6nEre_l7nOWij8FTqw-wMXP6Y"
- },
- {
-  "naam": "Cézanne du romarin",
-  "status": "wachtrij",
-  "aangevraagd_op": "2026-12-26T23:06:28.180Z",
-  "opnieuw": true,
-  "reden": "",
-  "vorige_poging": "2026-12-27T15:04:45.478Z",
-  "kandidaten": [],
-  "pakket_grootte": 1,
-  "id": "504a5790983478c4f901",
-  "bewijs": {
-   "op": "2026-12-27T14:15:32.367Z",
-   "toelichting": "",
-   "links": [
-    "https://www.horsetelex.nl/horses/pedigree/2707822/c-zanne-du-romarin"
-   ],
-   "gegevens": {
-    "naam": "Cézanne du romarin"
-   },
-   "bestanden": [
-    {
-     "id": "bw-504a5790983478c4f901-0",
-     "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-504a5790983478c4f901-0?exp=1798385726&n=0WNmlgCdqwKr&sig=8KEDA3OSu6YOdTAZ7Ag82j0u905Ix0h20epcWSRjDNY"
-    }
-   ]
-  },
-  "sleutel": "504a5790983478c4f901|2026-12-27T15:04:45.478Z"
+  "download": "https://fokwijzer.onrender.com/api/download/0c6d6ef1554b9c8dcb5e?exp=1798386497&n=Ydl3Rwttpshy&sig=f6f3bt3Sq0dOxPJkOWOco2NLyK_Qy7bAz6d_dzaiV0k"
  }
 ]
