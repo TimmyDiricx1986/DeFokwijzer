@@ -107,6 +107,9 @@
         // Merries en hengsten die wel startten maar niet op de startlijst stonden: onderaan erbij.
         var staat = {}, lijst = document.querySelector(".jp-lijst");
         Object.keys(D.p).forEach(function (k) { staat[D.p[k].i] = 1; staat[plat(D.p[k].n)] = 1; });
+        // Paarden zonder combinaties die al op de startlijst stonden: de regel met hun uitslag komt in de plaats.
+        var gestart = {}; p.rijen.forEach(function (r) { gestart[plat(r.n)] = 1; });
+        [].forEach.call(lijst.querySelectorAll("li[data-n]"), function (li) { if (!li.querySelector("button") && gestart[plat(li.dataset.n)]) li.remove(); });
         p.rijen.forEach(function (r) {
           if ((r.g !== "merrie" && r.g !== "hengst") || (r.id && staat[r.id]) || staat[plat(r.n)]) return;
           var link = r.id && (r.sg === "merrie" || r.sg === "hengst"), num = /^\d+$/.test(r.pl);
