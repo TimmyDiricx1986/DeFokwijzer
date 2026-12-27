@@ -700,7 +700,7 @@ test("proefpagina's van Jumping Mechelen staan op /jm/<proef>", async () => {
   assert.match(await (await fetch(base + "/jm/uitslagen")).text(), /\/jm\/uitslagen\.js/);
   assert.match(await (await fetch(base + "/jm.html")).text(), /\/jm\/dagen\.js/);
   const cc = JSON.parse((await (await fetch(base + "/jm/cavalor-cup")).text()).match(/id="jpData">(.*?)<\/script>/s)[1]);
-  for (const x of Object.values(cc.p)) assert.equal(x.s.length, cc.h.length, x.n);
+  for (const x of Object.values(cc.p)) assert.equal(x.s.length, (x.g === "hengst" ? cc.m : cc.h).length, x.n);
   assert.equal((await fetch(base + "/jm/bestaat-niet")).status, 404);
   assert.equal((await fetch(base + "/jm/..%2f..%2fserver%2findex")).status, 404);
   assert.equal((await fetch(base + "/jm/jm.css")).status, 200);
