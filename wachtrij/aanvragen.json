@@ -4,9 +4,18 @@
   "status": "wachtrij",
   "aangevraagd_op": "2026-12-26T23:05:54.824Z",
   "opnieuw": true,
-  "reden": "De beheerder voegde bewijs toe (zie bewijs): gebruik dat eerst.",
-  "vorige_poging": "2026-12-27T14:00:56.920Z",
-  "kandidaten": [],
+  "reden": "",
+  "vorige_poging": "2026-12-27T15:04:50.814Z",
+  "kandidaten": [
+   {
+    "naam": "Inschalla",
+    "jaar": 1985,
+    "vader": "Alcanar xx",
+    "moedersvader": "Flügel van la Roche",
+    "stamboek": "BWP",
+    "bron": "https://www.hippomundo.com/de/pedigree/performance/186883-inschalla"
+   }
+  ],
   "pakket_grootte": 1,
   "id": "0c6d6ef1554b9c8dcb5e",
   "bewijs": {
@@ -20,21 +29,21 @@
     {
      "id": "bw-0c6d6ef1554b9c8dcb5e-0",
      "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-0c6d6ef1554b9c8dcb5e-0?exp=1798384853&n=yOcMduhNR76R&sig=q4GvyGztwteaQ6YgVQuNyOnfZlCFxDszACrypd5C74Y"
+     "download": "https://fokwijzer.onrender.com/api/download/bw-0c6d6ef1554b9c8dcb5e-0?exp=1798385726&n=CIQC_hcCdrJk&sig=7u85-U4Oc6ZDLT5wzXwytJL8zRTcJgsTEeZYSKSyMXM"
     }
    ]
   },
-  "sleutel": "0c6d6ef1554b9c8dcb5e|2026-12-27T14:00:56.920Z",
+  "sleutel": "0c6d6ef1554b9c8dcb5e|2026-12-27T15:04:50.814Z",
   "bijlage": "link",
-  "download": "https://fokwijzer.onrender.com/api/download/0c6d6ef1554b9c8dcb5e?exp=1798384852&n=cV9AFaqTAKGr&sig=EqVAyHemd4yx8lAQjhwIw5e-CVLaCKUfUtW1ktMCc0o"
+  "download": "https://fokwijzer.onrender.com/api/download/0c6d6ef1554b9c8dcb5e?exp=1798385726&n=QGLWe1eDcbRp&sig=dPikDm7asJ86kGi4Tm6nEre_l7nOWij8FTqw-wMXP6Y"
  },
  {
   "naam": "Cézanne du romarin",
   "status": "wachtrij",
   "aangevraagd_op": "2026-12-26T23:06:28.180Z",
   "opnieuw": true,
-  "reden": "De beheerder voegde bewijs toe (zie bewijs): gebruik dat eerst.",
-  "vorige_poging": "2026-12-27T14:15:32.367Z",
+  "reden": "",
+  "vorige_poging": "2026-12-27T15:04:45.478Z",
   "kandidaten": [],
   "pakket_grootte": 1,
   "id": "504a5790983478c4f901",
@@ -51,51 +60,10 @@
     {
      "id": "bw-504a5790983478c4f901-0",
      "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-504a5790983478c4f901-0?exp=1798384853&n=foY1_LMwTRxV&sig=-85DSrH652ouJcxlA_EsEvFJfdiuF-FwuoKbWEn5NOA"
+     "download": "https://fokwijzer.onrender.com/api/download/bw-504a5790983478c4f901-0?exp=1798385726&n=0WNmlgCdqwKr&sig=8KEDA3OSu6YOdTAZ7Ag82j0u905Ix0h20epcWSRjDNY"
     }
    ]
   },
-  "sleutel": "504a5790983478c4f901|2026-12-27T14:15:32.367Z"
- },
- {
-  "naam": "Klazine A",
-  "link": "https://www.horsetelex.nl/horses/pedigree/2161927/klazine-a",
-  "status": "wachtrij",
-  "aangevraagd_op": "2026-12-26T23:19:11.287Z",
-  "opnieuw": true,
-  "reden": "De beheerder voegde bewijs toe (zie bewijs): gebruik dat eerst.",
-  "vorige_poging": "2026-12-27T14:00:25.705Z",
-  "kandidaten": [
-   {
-    "naam": "Klazine A",
-    "jaar": 2015,
-    "vader": "Johnson",
-    "moedersvader": "Apache",
-    "stamboek": "",
-    "bron": "Al op De Fokwijzer (id 528003201504393)"
-   }
-  ],
-  "pakket_grootte": 1,
-  "id": "fa7fc36a83ad19af211a",
-  "bewijs": {
-   "op": "2026-12-27T14:00:25.705Z",
-   "toelichting": "",
-   "links": [
-    "https://kwpn.nl/kwpn-media/database/?paard=P-576061"
-   ],
-   "gegevens": {
-    "naam": "Klazine A",
-    "geslacht": "merrie",
-    "v": "Johnson"
-   },
-   "bestanden": [
-    {
-     "id": "bw-fa7fc36a83ad19af211a-0",
-     "bijlage": "link",
-     "download": "https://fokwijzer.onrender.com/api/download/bw-fa7fc36a83ad19af211a-0?exp=1798384853&n=vBu41hc_gXwh&sig=xEm-H4llQsJvW5Rb3Vd9woi_tmCSn_PUBwfUNKByD1w"
-    }
-   ]
-  },
-  "sleutel": "fa7fc36a83ad19af211a|2026-12-27T14:00:25.705Z"
+  "sleutel": "504a5790983478c4f901|2026-12-27T15:04:45.478Z"
  }
 ]
