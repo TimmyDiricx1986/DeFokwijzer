@@ -1,0 +1,51 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "for-passion-d-ive-2007": {
+    "dek": {
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2024",
+     "station": "Familie Dekens",
+     "toelichting": "Info van 2024. Volgens Equnews (advertorial) keerde de hengst terug naar de familie Dekens en richt hij zich volledig op de fokkerij. Dekgeld en spermasoort niet vermeld.",
+     "url": "https://equnews.com/article/advertorial/for-passion-dive-z-returns-to-the-dekens-family",
+     "bron": {
+      "naam": "Equnews",
+      "url": "https://equnews.com/article/advertorial/for-passion-dive-z-returns-to-the-dekens-family"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-27"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "for-passion-d-ive-2007": "gevonden",
+  "mithras-de-regor-2012": "niet_gevonden",
+  "056015z55758021": "niet_gevonden",
+  "056002w00325380": "niet_gevonden",
+  "056015z55290620": "niet_gevonden",
+  "056015z55294320": "niet_gevonden",
+  "056015z55370220": "niet_gevonden",
+  "056015z55566420": "niet_gevonden",
+  "diamant-touched-lb-2020": "niet_gevonden",
+  "energy-guy-z-2020": "niet_gevonden",
+  "kamet-de-talma-2020": "niet_gevonden",
+  "ukraine-111-2020": "niet_gevonden",
+  "ultimate-star-vd-schelpenhoeve-2020": "niet_gevonden",
+  "urocco-red-wine-2020": "niet_gevonden",
+  "056015z55404819": "niet_gevonden",
+  "candy-prince-de-leonte-2019": "niet_gevonden",
+  "cardhu-thor-2019": "niet_gevonden",
+  "clinto-van-klapscheut-z-2019": "niet_gevonden",
+  "den-joss-d-z-2019": "niet_gevonden",
+  "dominguez-van-sappenleen-z-2019": "niet_gevonden",
+  "echo-d-fee-sauveniere-z-2019": "niet_gevonden",
+  "hamilton-van-sappenleen-z-2019": "niet_gevonden",
+  "j-o-2019": "niet_gevonden",
+  "master-of-paradise-3-2019": "niet_gevonden",
+  "pay-back-dw-z-2019": "niet_gevonden"
+ }
+}
