@@ -1,0 +1,656 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "naomi-vh-kapelhof-z-2012": {
+    "naam": "Naomi vh Kapelhof Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Numero Uno",
+     "vv": "Libero H",
+     "vvv": "Landgraf I",
+     "vvm": "Oktave",
+     "vm": "Jolanda",
+     "vmv": "Lord Calando",
+     "vmm": "B-Feinschnitt",
+     "m": "Quasimodelle Kapelhof Z",
+     "mv": "Quasimodo Z",
+     "mvv": "Quidam de Revel",
+     "mvm": "Caloma Z",
+     "mm": "Kesstelle",
+     "mmv": "Ramiro Z",
+     "mmm": "Estelle"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Naomi%20vh%20Kapelhof%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55604912",
+    "kleur": "donkerbruin"
+   },
+   "mindra-de-la-cigale-2019": {
+    "naam": "Mindra de la Cigale",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "Holsteiner",
+    "stamboom": {
+     "v": "Glasgow van 't Merelsnest",
+     "vv": "Nabab de Rêve",
+     "vvv": "Quidam de Revel",
+     "vvm": "Melodie en Fa",
+     "vm": "Wendelina van 't Merelsnest",
+     "vmv": "Darco",
+     "vmm": "Idjaz-C",
+     "m": "Kissa ter Putte",
+     "mv": "Cartani",
+     "mvv": "Carthago",
+     "mvm": "Taggi",
+     "mm": "Pamina II",
+     "mmv": "Limbus",
+     "mmm": "Finja V"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Mindra%20de%20la%20Cigale",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "276421000377319",
+    "kleur": "donkere vos",
+    "hoogste_niveau_cm": 110
+   },
+   "babelutte-van-t-beaukeshof-z-2018": {
+    "naam": "Babelutte van 't Beaukeshof Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Bamako de Muze",
+     "vv": "Darco",
+     "vvv": "Lugano van la Roche",
+     "vvm": "Ocoucha",
+     "vm": "Fragance de Chalus",
+     "vmv": "Jalisco B",
+     "vmm": "Nifrane",
+     "m": "Vintina Deux",
+     "mv": "Limbo",
+     "mvv": "Concorde",
+     "mvm": "Hira",
+     "mm": "Prinses Papillon Deux",
+     "mmv": "Fantastique",
+     "mmm": "Quintina van het Juxschot"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Babelutte%20van%20%27t%20Beaukeshof%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55565118",
+    "kleur": "donkere vos",
+    "fei_id": "108MC61",
+    "hoogste_niveau_cm": 125
+   },
+   "paris-2015": {
+    "naam": "Paris",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Cardento",
+     "vv": "Capitol I",
+     "vvv": "Capitano",
+     "vvm": "Folia",
+     "vm": "B-Estelle",
+     "vmv": "Lord",
+     "vmm": "Restelle",
+     "m": "Gazelle v/d Velle",
+     "mv": "Quidam de Revel",
+     "mvv": "Jalisco B",
+     "mvm": "Dirka",
+     "mm": "D-Day",
+     "mmv": "Kannan",
+     "mmm": "Renta van de Zwaluwhoeve"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Paris",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00311133",
+    "kleur": "schimmel",
+    "hoogste_niveau_cm": 135
+   },
+   "oki-doki-van-het-beetjen-2014": {
+    "naam": "Oki-Doki van het Beetjen",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Gin Duidam",
+     "vv": "Quidam de Revel",
+     "vvv": "Jalisco B",
+     "vvm": "Dirka",
+     "vm": "Tsarina",
+     "vmv": "Corofino I",
+     "vmm": "Germanie",
+     "m": "Lelie van het Beetjen",
+     "mv": "Houston",
+     "mvv": "Heartbreaker",
+     "mvm": "Tsarina",
+     "mm": "Akina van 't Roth",
+     "mmv": "Cheenook",
+     "mmm": "Jakina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Oki-Doki%20van%20het%20Beetjen",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00306819",
+    "kleur": "bruin"
+   },
+   "gazelle-van-de-vaelenberg-2006": {
+    "naam": "Gazelle van de Vaelenberg",
+    "geslacht": "merrie",
+    "geboortejaar": 2006,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Toulon",
+     "vv": "Heartbreaker",
+     "vvv": "Nimmerdor",
+     "vvm": "Bacarole",
+     "vm": "Nikita",
+     "vmv": "Jokinal de Bornival",
+     "vmm": "Hayland-L",
+     "m": "Olysca",
+     "mv": "Lys de Darmen",
+     "mvv": "Et Hop X",
+     "mvm": "Darmen",
+     "mm": "Cindicsud",
+     "mmv": "Sudan",
+     "mmm": "Tatalia"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Gazelle%20van%20de%20Vaelenberg",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00250162",
+    "kleur": "bruin",
+    "fei_id": "105PJ64"
+   },
+   "cenales-van-de-flierenhoek-z-2018": {
+    "naam": "Cenales van de Flierenhoek Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Chilli Willi",
+     "vv": "Casall",
+     "vvv": "Caretino",
+     "vvm": "Kira XVII",
+     "vm": "Caletta VIII",
+     "vmv": "Lord",
+     "vmm": "Rasar",
+     "m": "Madonna van Klapscheut",
+     "mv": "Nabab de Rêve",
+     "mvv": "Quidam de Revel",
+     "mvm": "Melodie en Fa",
+     "mm": "Uriana van Klapscheut",
+     "mmv": "Heartbreaker",
+     "mmm": "Elandra"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Cenales%20van%20de%20Flierenhoek%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55137718",
+    "kleur": "zwart"
+   },
+   "romantico-van-het-hellehof-2017": {
+    "naam": "Romantico van het Hellehof",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Bamako de Muze",
+     "vv": "Darco",
+     "vvv": "Lugano van la Roche",
+     "vvm": "Ocoucha",
+     "vm": "Fragance de Chalus",
+     "vmv": "Jalisco B",
+     "vmm": "Nifrane",
+     "m": "Ussie van het Kouterhof",
+     "mv": "Landetto",
+     "mvv": "Landgraf I",
+     "mvm": "Odetta",
+     "mm": "Jessie",
+     "mmv": "Fantastique",
+     "mmm": "Chitah"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Romantico%20van%20het%20Hellehof",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Goedgekeurd bij AES volgens HorseTelex.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00316903",
+    "kleur": "donkerbruin",
+    "hoogste_niveau_cm": 130,
+    "stokmaat_cm": 166
+   },
+   "evita-de-la-pomme-z-2014": {
+    "naam": "Evita de la Pomme Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "vv": "Diamant de Semilly",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vm": "Ukase ter Putte",
+     "vmv": "Darco",
+     "vmm": "Quinette ter Putte",
+     "m": "Fly Away de la Pomme",
+     "mv": "Carmena Z",
+     "mvv": "Carthago",
+     "mvm": "Irma",
+     "mm": "Cigale de Muze",
+     "mmv": "Taran de la Pomme",
+     "mmm": "Mom's Funky Music"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Evita%20de%20la%20Pomme%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "25000114750940T",
+    "kleur": "bruin",
+    "hoogste_niveau_cm": 125
+   },
+   "star-girl-k-van-kattenheye-2018": {
+    "naam": "Star Girl-K van Kattenheye",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Bamako de Muze",
+     "vv": "Darco",
+     "vvv": "Lugano van la Roche",
+     "vvm": "Ocoucha",
+     "vm": "Fragance de Chalus",
+     "vmv": "Jalisco B",
+     "vmm": "Nifrane",
+     "m": "Notre Dame de Muze",
+     "mv": "Vigo d'Arsouilles",
+     "mvv": "Nabab de Rêve",
+     "mvm": "Illico d'Arsouilles",
+     "mm": "Telysette K",
+     "mmv": "Quick Star",
+     "mmm": "Jolanda"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Star%20Girl-K%20van%20Kattenheye",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056002W00321070",
+    "kleur": "donkerbruin",
+    "fei_id": "109IT07",
+    "hoogste_niveau_cm": 130
+   },
+   "ever-so-clever-merelsnest-z-2012": {
+    "naam": "Ever So Clever Merelsnest Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "vv": "Diamant de Semilly",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vm": "Ukase ter Putte",
+     "vmv": "Darco",
+     "vmm": "Quinette ter Putte",
+     "m": "Sara van het Parelshof",
+     "mv": "Voltaire",
+     "mvv": "Furioso II",
+     "mvm": "Gogo Moeve",
+     "mm": "Etsina",
+     "mmv": "Ramiro Z",
+     "mmm": "Tsarina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Ever%20So%20Clever%20Merelsnest%20Z",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Op de startlijst geschreven als Ever So Clever Merelnest Z.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27",
+    "ueln": "056015Z55750312",
+    "kleur": "donkerbruin",
+    "fei_id": "105UC32",
+    "hoogste_niveau_cm": 135
+   },
+   "rafina-van-de-kleite-2017": {
+    "naam": "Rafina van de Kleite",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Kannan",
+     "m": "Bide van de Kleitte",
+     "mv": "Sir Angel Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Equipe, inschrijvingen Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Niet gevonden op HorseTelex; afstamming volgens de inschrijving.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "ulina-van-de-weibeemd-2020": {
+    "naam": "Ulina van de Weibeemd",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Pegase van 't Ruytershof",
+     "m": "Catch It Z",
+     "mv": "Clearway"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Equipe, inschrijvingen Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Niet gevonden op HorseTelex; afstamming volgens de inschrijving.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "sublesse-van-het-mikke-hof-2018": {
+    "naam": "Sublesse van het Mikke Hof",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Elvis ter Putte",
+     "m": "Ubless",
+     "mv": "Furioso II"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Equipe, inschrijvingen Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Niet gevonden op HorseTelex; afstamming volgens de inschrijving.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "pattina-van-het-beetjen-2015": {
+    "naam": "Pattina van het Beetjen",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Dieu Merci van T&L",
+     "m": "Optimalugana II",
+     "mv": "Feinschnitt I van de Richter"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Equipe, inschrijvingen Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Niet gevonden op HorseTelex; afstamming volgens de inschrijving. Longines vermeldt vader en moedersvader omgekeerd.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "qvinny-lc-2016": {
+    "naam": "Qvinny LC",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Iron Man van de Padenborre",
+     "m": "Ultimate vd Padenborre",
+     "mv": "Nabab de Rêve"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Equipe, inschrijvingen Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Finale Cavalor Cup",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_N09.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Finale Cavalor Cup). Niet gevonden op HorseTelex; afstamming volgens de inschrijving.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "petite-fille-2015": {
+    "naam": "Petite Fille",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Kafka vd Heffinck",
+     "m": "White Soks Rdps",
+     "mv": "Avontuur"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Equipe, inschrijvingen Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Longines Timing, startlijst Interprovinciaal Belgisch Kampioenschap",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_n10_team_merged.pdf",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Interprovinciaal Belgisch Kampioenschap). Niet gevonden op HorseTelex; afstamming volgens de inschrijving.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
