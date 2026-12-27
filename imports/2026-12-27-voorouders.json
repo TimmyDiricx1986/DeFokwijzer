@@ -1,0 +1,392 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "as-di-villagan": {
+    "naam": "As di Villagan",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Accord II",
+     "m": "Folklore",
+     "vv": "Ahorn Z",
+     "vm": "SP Ribecka",
+     "mv": "Ferrari II",
+     "mm": "Gote-Grafin"
+    },
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "camilla": {
+    "naam": "Camilla",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Calypso II",
+     "m": "Erbin",
+     "vv": "Cor de la Bryère",
+     "vm": "Tabelle",
+     "mv": "Ecuador xx",
+     "mm": "Oberhalle"
+    },
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "erbin": {
+    "naam": "Erbin",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Ecuador xx",
+     "m": "Oberhalle"
+    },
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "folklore": {
+    "naam": "Folklore",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Ferrari II",
+     "m": "Gote-Grafin"
+    },
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "ecuador-xx": {
+    "naam": "Ecuador xx",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "ferrari-ii": {
+    "naam": "Ferrari II",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "gote-grafin": {
+    "naam": "Gote-Grafin",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "oberhalle": {
+    "naam": "Oberhalle",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "sp-ribecka": {
+    "naam": "SP Ribecka",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Asti's Amsterdam (dekstation)",
+      "url": "https://superiorequinesires.com/astis-amesterdam/",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Naam en afstamming sluiten aan bij de stamboomlijst op de dekstationpagina van Asti's Amsterdam (namen zonder positielabels, volgorde komt overeen met de kaart). Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "virginia-xix": {
+    "naam": "Virginia XIX",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Carpaccio"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cornet's Carpaccio, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "butts-laetizia": {
+    "naam": "Butts Laetizia",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Sunset Boulevard xx",
+     "m": "Lillian",
+     "vv": "Red Sunset xx",
+     "vm": "Carcajou xx",
+     "mv": "Star Regent xx",
+     "mm": "Liberte"
+    },
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Grey Butt (aka Grey Boulevard)",
+      "url": "https://superiorequinesires.com/grey-butt-aka-grey-boulevard",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "De dekhengstenpagina van Grey Butt noemt haar als moeder, met vader Sunset Boulevard xx. De opmaak van de moederlijn op die pagina is onduidelijk; die posities komen van de stamboomkaart.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "lillian": {
+    "naam": "Lillian",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Star Regent xx",
+     "m": "Liberte"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "silver-dram": {
+    "naam": "Silver Dram",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Singular Joter",
+     "m": "Campanile"
+    },
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Grey Butt (aka Grey Boulevard)",
+      "url": "https://superiorequinesires.com/grey-butt-aka-grey-boulevard",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "De dekhengstenpagina van Grey Butt bevestigt haar als moeder van Grey Top, uit Singular Joter x Campanile. Geen geboortejaar of stamboek gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27"
+   },
+   "sunset-boulevard-xx": {
+    "naam": "Sunset Boulevard xx",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Red Sunset xx",
+     "m": "Carcajou xx"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "campanile": {
+    "naam": "Campanile",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "capries": {
+    "naam": "Capries",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "carcajou-xx": {
+    "naam": "Carcajou xx",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "liberte": {
+    "naam": "Liberte",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "red-sunset-xx": {
+    "naam": "Red Sunset xx",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "singular-joter": {
+    "naam": "Singular Joter",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   },
+   "star-regent-xx": {
+    "naam": "Star Regent xx",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Grey Butt, De Fokwijzer",
+      "url": "https://claude.ai/artifact/CVqG2d9fxwj3NkcQJQGx8b",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stamboomkaarten in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2026-12-27",
+    "verrijken": true
+   }
+  },
+  "systeem": {
+   "voorouders": {
+    "laatste_run": "2026-12-27T07:10:00Z",
+    "kandidaten_totaal": 21,
+    "toegevoegd": 21,
+    "met_online_bron": 11,
+    "enkel_uit_kaarten": 10,
+    "alias": 0,
+    "nog_te_doen": 0,
+    "samenvatting": "21 nieuwe voorouders uit de kaarten van Asti's Amsterdam, Grey Butt en Cornet's Carpaccio toegevoegd (11 met online bron, 10 enkel uit kaarten), allemaal te controleren. Geen aliassen en niets meer te doen."
+   }
+  }
+ }
+}
