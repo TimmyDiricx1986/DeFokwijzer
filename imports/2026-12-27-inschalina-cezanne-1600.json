@@ -1,0 +1,93 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "056002w00270879": {
+    "naam": "Inschalina",
+    "geslacht": "merrie",
+    "geboortejaar": 2008,
+    "stamboek": "BWP",
+    "ueln": "056002W00270879",
+    "kleur": "schimmel",
+    "stokmaat_cm": 168,
+    "hoogste_niveau_cm": 125,
+    "stamboom": {
+     "v": "Canadian River",
+     "vv": "Capitol I",
+     "vmv": "Lord",
+     "m": "Paloma",
+     "mv": "Pablo",
+     "mmv": "Bogenschütze"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, catalogus fokkerijdag Pittem 2025",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2025-08/Cataloog%20BWP%20Fokkerijdag%20Pittem%202025_0.pdf",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "BWP, Canadian River",
+      "url": "https://www.belgian-warmblood.com/en/stallion/canadian-river-210014994-d13",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=Inschalina",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Geboren op 10 april 2008 volgens BWP. Moeder van Cézanne du Romarin.",
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "record_status": "te_controleren",
+    "herkomst": "Aanvraag via de website",
+    "bijgewerkt": "2026-12-27"
+   },
+   "056002w00344570": {
+    "naam": "Cézanne du Romarin",
+    "geslacht": "merrie",
+    "geboortejaar": 2025,
+    "stamboek": "BWP",
+    "ueln": "056002W00344570",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Uricas van de Kattevennen",
+     "m": "Inschalina",
+     "vv": "Uriko",
+     "vm": "T-Cassina",
+     "vmv": "Cassini I",
+     "mv": "Canadian River",
+     "mm": "Paloma",
+     "vvv": "Untouchable",
+     "vvm": "Wizzard",
+     "mvv": "Capitol I",
+     "mmv": "Pablo"
+    },
+    "bronnen": [
+     {
+      "naam": "BWP, catalogus fokkerijdag Pittem 2025",
+      "url": "https://www.belgian-warmblood.com/sites/default/files/2025-08/Cataloog%20BWP%20Fokkerijdag%20Pittem%202025_0.pdf",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "BWP, Uricas vd Kattevennen",
+      "url": "https://www.belgian-warmblood.com/en/node/8113",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "HorseTelex",
+      "url": "https://www.horsetelex.com/horses/search?name=C%C3%A9zanne%20du%20Romarin",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Geboren op 2 juni 2025 volgens BWP. De ouders van Uriko komen uit zijn eigen fiche in De Fokwijzer.",
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "record_status": "te_controleren",
+    "herkomst": "Aanvraag via de website",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
