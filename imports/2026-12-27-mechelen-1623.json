@@ -1,0 +1,41 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "crazy-ste-hermelle-2012": {
+    "naam": "Crazy Ste Hermelle",
+    "geslacht": "merrie",
+    "geboortejaar": 2012,
+    "stamboek": "SF",
+    "fei_id": "106XU08",
+    "stamboom": {
+     "v": "Nabab de Reve",
+     "m": "Rheza Ste Hermelle",
+     "mv": "Surcouf de Revel"
+    },
+    "bronnen": [
+     {
+      "naam": "FEI paardenpagina",
+      "url": "https://www.fei.org/horse/106XU08/Crazy-Ste-Hermelle",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "FEI ruiterpagina",
+      "url": "https://www.fei.org/athlete/10069824/DAVOINE-Clara",
+      "datum": "2026-12-27"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://online.equipe.com/startlists/1336505",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met Clara Davoine (Teamklasse (equipe) (27-12, 21:50))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
