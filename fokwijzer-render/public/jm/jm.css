@@ -133,3 +133,8 @@
 .jm-dag a:focus-visible{outline:3px solid #9B2C2C;outline-offset:-3px}
 @media (min-width:800px){.jm:not(.vl)::before{margin:-20px -16px 0}}
 @media (min-width:700px){.jm-dagen{grid-template-columns:1fr 1fr;align-items:start}}
+/* Taalknop NL / EN in de bovenbalk van de JM-pagina's */
+.jm-top{flex-wrap:wrap}
+.jm-top .fw-lang-jm{margin-left:auto;align-self:center}
+.jm-top .fw-lang-jm a{color:var(--muted)}
+.jm-top .fw-lang-jm a[aria-current]{color:var(--surface)}
