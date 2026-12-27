@@ -30,9 +30,10 @@
   function score(p, r) {
     if (!/^\d+$/.test(r.pl)) return r.pl === "EL" ? "uitgesloten" : r.pl === "RT" ? "opgegeven" : r.pl;
     var t = [];
-    function deel(s, tijd, lab) { if (s || tijd) t.push((lab ? lab + " " : "") + [s && String(parseFloat(s)).replace(".", ",") + " str.", tijd && tijd.replace(".", ",") + " s"].filter(Boolean).join(" · ")); }
-    deel(r.s1, r.t1, p.tweede === "fase2" ? "fase 1:" : "");
-    deel(r.s2, r.t2, p.tweede === "fase2" ? "fase 2:" : "barrage:");
+    // Uitgesloten of opgegeven in de barrage of tweede ronde: geen strafpunten.
+    function deel(s, tijd, lab) { if (s && isNaN(parseFloat(s))) { t.push((lab ? lab + " " : "") + (s === "EL" ? "uitgesloten" : s === "RT" ? "opgegeven" : s)); return; } if (s || tijd) t.push((lab ? lab + " " : "") + [s && String(parseFloat(s)).replace(".", ",") + " str.", tijd && tijd.replace(".", ",") + " s"].filter(Boolean).join(" · ")); }
+    deel(r.s1, r.t1, p.tweede === "fase2" ? "fase 1:" : p.tweede === "ronde2" ? "ronde 1:" : "");
+    deel(r.s2, r.t2, p.tweede === "fase2" ? "fase 2:" : p.tweede === "ronde2" ? "ronde 2:" : "barrage:");
     return t.join(", ");
   }
   function rij(p, r) {
