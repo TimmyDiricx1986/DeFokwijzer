@@ -53,6 +53,8 @@
       if (!dp[1].length) return;
       var k = kaart(dp[0]);
       dp[1].forEach(function (p) {
+        // Proef die al als "startlijst volgt" op de pagina stond: de uitslag neemt haar plaats in.
+        [].forEach.call(k.querySelectorAll("[data-code]"), function (r) { if (r.dataset.code === String(p.code)) r.remove(); });
         var naar = "/jm/uitslagen#" + encodeURIComponent(p.code), er = p.pagina && k.querySelector('a[href="/jm/' + p.pagina + '"]');
         var knop = el("a", { class: "jm-uitslag", href: naar, text: "Uitslag", "aria-label": "Uitslag van " + p.naam });
         var rij = el("div", { class: "jm-rij" });

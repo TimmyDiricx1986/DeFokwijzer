@@ -689,7 +689,7 @@ test("beheer-dashboard (/beheer) enkel voor beheerders", async () => {
 });
 
 test("proefpagina's van Jumping Mechelen staan op /jm/<proef>", async () => {
-  for (const p of ["csij-yr-1m40", "belgisch-kampioenschap", "csij-yr-proef-c", "csij-yr-proef-d", "jonge-hengsten-6-jaar", "jonge-hengsten-7-jaar"]) {
+  for (const p of ["csij-yr-1m40", "belgisch-kampioenschap", "csij-yr-proef-c", "csij-yr-proef-d", "jonge-hengsten-6-jaar", "jonge-hengsten-7-jaar", "open-sires-of-the-world"]) {
     const r = await fetch(base + "/jm/" + p);
     assert.equal(r.status, 200, p);
     const t = await r.text();
