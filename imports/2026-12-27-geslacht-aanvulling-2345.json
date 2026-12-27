@@ -1,0 +1,29 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "le-coultre-de-muze-2011": {
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "vdl-groep-kwienbellie-2015": {
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Agora",
+      "url": "https://results.hippodata.de/2026/2729/docs/s_03.pdf",
+      "datum": "2026-12-27"
+     }
+    ]
+   }
+  }
+ }
+}
