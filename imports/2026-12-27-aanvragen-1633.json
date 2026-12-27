@@ -1,0 +1,175 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-27",
+  "collecties": {
+    "aanvragen": {
+      "0c6d6ef1554b9c8dcb5e": {
+        "status": "klaar",
+        "verwerkt_op": "2026-12-27T15:33:36+00:00",
+        "verwerkt_voor": "0c6d6ef1554b9c8dcb5e|2026-12-27T15:13:13.060Z",
+        "voorstel": {
+          "naam": "Inschalina",
+          "naam_varianten": [],
+          "geslacht": "merrie",
+          "geboortejaar": 2008,
+          "stamboek": "BWP",
+          "ueln": "056002W00270879",
+          "stokmaat_cm": 168,
+          "stamboom": {
+            "v": "Canadian River",
+            "m": "Paloma",
+            "vv": "Capitol I",
+            "vm": "Ebelin",
+            "mv": "Pablo",
+            "mm": "Baby Blue",
+            "vvv": "Capitano",
+            "vvm": "Folia",
+            "vmv": "Lord",
+            "vmm": "Ziance",
+            "mvv": "Pilot",
+            "mvm": "Monic",
+            "mmv": "Bogenschuetze",
+            "mmm": "Goldfee"
+          },
+          "hoogste_niveau_cm": 125,
+          "niveau_label": "1,25 m springen",
+          "wffs": "onbekend",
+          "ocd": "onbekend",
+          "bronnen": [
+            {
+              "naam": "Equnews Belgium, Cyclus special 5-jarigen (23-05-2013)",
+              "url": "https://equnews.be/showjumping/nationaal/benny-naessens-ook-bij-de-5-jarigen-succesvol",
+              "datum": "2026-12-27"
+            },
+            {
+              "naam": "BWP hengstenpagina Canadian River",
+              "url": "https://www.belgian-warmblood.com/en/stallion/canadian-river-210014994-d13",
+              "datum": "2026-12-27"
+            },
+            {
+              "naam": "Bewijs van beheer",
+              "url": "",
+              "datum": "2026-12-27"
+            },
+            {
+              "naam": "Afbeelding van gebruiker",
+              "url": "",
+              "datum": "2026-12-27"
+            }
+          ],
+          "herkomst": {
+            "naam": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "geslacht": [
+              0,
+              2,
+              3
+            ],
+            "geboortejaar": [
+              1,
+              2,
+              3
+            ],
+            "stamboek": [
+              0,
+              2,
+              3
+            ],
+            "ueln": [
+              2,
+              3
+            ],
+            "stokmaat_cm": [
+              2,
+              3
+            ],
+            "hoogste_niveau_cm": [
+              2,
+              3
+            ],
+            "niveau_label": [
+              2,
+              3
+            ],
+            "stamboom.v": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "stamboom.m": [
+              2,
+              3
+            ],
+            "stamboom.vv": [
+              1,
+              2,
+              3
+            ],
+            "stamboom.vm": [
+              1,
+              2,
+              3
+            ],
+            "stamboom.mv": [
+              0,
+              2,
+              3
+            ],
+            "stamboom.mm": [
+              2,
+              3
+            ],
+            "stamboom.vvv": [
+              2,
+              3
+            ],
+            "stamboom.vvm": [
+              2,
+              3
+            ],
+            "stamboom.vmv": [
+              1,
+              2,
+              3
+            ],
+            "stamboom.vmm": [
+              2,
+              3
+            ],
+            "stamboom.mvv": [
+              2,
+              3
+            ],
+            "stamboom.mvm": [
+              2,
+              3
+            ],
+            "stamboom.mmv": [
+              2,
+              3
+            ],
+            "stamboom.mmm": [
+              2,
+              3
+            ]
+          },
+          "opmerking": "BWP-merrie Inschalina (Canadian River x Pablo), geboren 10-04-2008, schimmel. Volledige stamboom uit het bewijs van beheer (stamboom-printscreen), identiek aan de afbeelding van de gebruiker.",
+          "record_status": "te_controleren"
+        },
+        "conflicten": [
+          "Paard staat al op de site: id 056002w00270879. Nieuw: stamboek, volledige stamboom van 14 posities, stokmaat en niveau.",
+          "Enkel in het bewijs van beheer (en op de afbeelding van de gebruiker): UELN 056002W00270879, moeder Paloma, moedersmoeder Baby Blue, overgrootouders aan moederszijde, stokmaat 168 cm, hoogste niveau 1,25 m.",
+          "Online bevestigd: BWP-merrie, vader Canadian River, moedersvader Pablo, geboren 10-04-2008; Canadian River stamt uit Capitol I x Lord (BWP-pagina, met Ebelin).",
+          "Hippomundo- en Horsetelex-pagina's konden niet gelezen worden.",
+          "Niet te verwarren met Inschalina (Hannoveraner, 2009, v. Iberio x Westminster) op rimondo.com."
+        ]
+      }
+    }
+  }
+}
