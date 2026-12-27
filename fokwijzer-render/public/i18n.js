@@ -274,6 +274,8 @@
       });
       box.appendChild(a);
     });
+    var jm = document.querySelector(".jm-top");
+    if (jm) { box.classList.add("fw-lang-jm"); jm.appendChild(box); return; }
     var side = document.querySelector("header.top .hdr-side");
     if (side) { side.insertBefore(box, side.firstChild); return; }
     var page = document.querySelector(".page");
