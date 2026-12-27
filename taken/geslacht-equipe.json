@@ -1,0 +1,7481 @@
+{
+"uitleg": "Geslacht per paard volgens Equipe (inschrijvingen Jumping Mechelen, 26 december 2026). Gaat in jm-uitslagen.py voor op de letter van Longines Timing, die bij nationale proeven vaak fout is. Handmatig nagekeken bij de FEI: Basic Instinct Z en Calgary van 't Hageland T&L Z zijn ruinen; Another Dream vh Wimpelhof Z is ruin volgens HorseTelex.",
+"paarden": [
+{
+"naam": "A - Xpert Van Sporkingshove",
+"jaar": 2002,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "A -Shaniks Troublemaker Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "A Magic Star van het Klavertje",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "A'Propos Van het Klavertje",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "109SN29"
+},
+{
+"naam": "Aagje Ter Bink",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Accor de Roulard",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Addict Boy Fun",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": "109DG58"
+},
+{
+"naam": "Adorable Van het Leeuwerikenhof Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "109IX18"
+},
+{
+"naam": "Alegria van de Bartvelden",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Alice de Poteau Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "108ZS60"
+},
+{
+"naam": "Alita R&r Z",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Alita Van 'T Hof Ter Meeren",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Allure Prinseveld DSC",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Altrido Olet'S Lachman",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Amai van de achterhoek z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Amaretto V/D Schoutenhoef",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Amazing lilly z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ambassador Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109JR40"
+},
+{
+"naam": "Amedijck S Idool",
+"jaar": 2001,
+"geslacht": "hengst",
+"fei": "BEL40638"
+},
+{
+"naam": "AMEDIJK'S IRINA",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Amidor de Civry",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": "105CY77"
+},
+{
+"naam": "Amigo Du St Georges",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Amigo Van Het Eikehof",
+"jaar": 2000,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Amika",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "amke van de vraagheide",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Amore Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Amour Emilie Vd Bartvelden",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Amour Van 'T Neerhof",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Amuse Van Nachteneel",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Amy vd Sint Bavohoeve",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ana-Belle Van De Groenweg",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Andora Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Angel of Love AE",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Angel Z",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "107JI41"
+},
+{
+"naam": "Another Dream VH Wimpelhof Z",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "108TI30"
+},
+{
+"naam": "Appach Z",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Apple",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Apple Juice V/H Rozendaelhof",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Apple T",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Appollonia Six DM Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Apérol Spritz DC",
+"jaar": 2021,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Aqua du Chateau Hollogne Z",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Armanda Royale\"S\"Van Prinsenhof'S",
+"jaar": 2024,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Arrow Emelwerth",
+"jaar": 2005,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "ARSINA B",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Artur Des Ajoncs",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Aruba Dwerse Hagen",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Asanto vh Trichelhof",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ascona Ii Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Atchoum's Dream",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": "106SK41"
+},
+{
+"naam": "Athena Castri",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Atilo Van Het Weidse Hof",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Atlas Heldenlaan Z",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "B - UNDERCOVER DWERSE HAGEN",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Babelutte Van T'Beaukeshof Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "108MC61"
+},
+{
+"naam": "Babouch Van De Katten Eeck Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Babouchka Van 'T Daelderhof",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bacardi z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bacardi-Drum Van Het Juxschot",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bacchus van ‘t Daelderhof",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ballade De La Vie VDS Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ballyveane Lily",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Balou Van de Noordheuvel",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "BAMAKO'S CHAMPION",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bandit Van 'T Daelderhof",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Banjo Des Maronniers",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Baron Van Het Heidehof Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Basic Instinct Z",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": "106SX88"
+},
+{
+"naam": "BAYESA VAN HET GLAAIERHOF",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Baylis",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Be Cool Tivor",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Be gancia van t smisveld z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109JV93"
+},
+{
+"naam": "BE SPLASHED V/D SPELONCK",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bea",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Beauty Van de Vraagheide",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Belle Rose van ‘t Hernebos",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Belle-Fleur",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bellini",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bellini van de zevenster",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bellini Van Het Koetshuis",
+"jaar": 1996,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bellini Vdf",
+"jaar": 2024,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bench du St Georges",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bengd's Honey",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Benny",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Berkzicht Jekilja",
+"jaar": 2005,
+"geslacht": "hengst",
+"fei": "109FX77"
+},
+{
+"naam": "Best - Mix It s Me",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bianca Vd Pullewouwe Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Big Ben-drum van het juxschot",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109NH41"
+},
+{
+"naam": "Big Indian VR",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109FA05"
+},
+{
+"naam": "Bijou van 't Elshout",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bijou Van De Blokvijver",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Binero Prinseveld Dsc",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bits",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": "104LT75"
+},
+{
+"naam": "Bizou",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Black Magic",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Black Mary Rose",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Blackjack",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bleeker Gemelli",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bliep V'T Oud Molenhuis",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Blingbling van de Barthoeve",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Blitz",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Bloomer",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bob van’t Wezehof",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bobine",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "BOCÓ AN MHUILEANN",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Boef Van De Nieuwe Heide",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bogoca-Erf's Pretty Lady",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Boliath The Best",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "BON DIA PRINSEVELD DSC",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bora Bora Van 'T Dommelhof",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Boret van de Kempenhoeve",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bougran Z",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": "104XE79"
+},
+{
+"naam": "Bowie van het Kuilenhof",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Boy",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Britt",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Brouwershaven's Maarten",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": "104GU81"
+},
+{
+"naam": "Brummerhoeve's Darwin H",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Bubbles Van Het Vlierhof",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Bugatti",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": "106VQ78"
+},
+{
+"naam": "Bunbury Catalina",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Burgthoeve'S Red Bull",
+"jaar": 2023,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "butterfly",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "C'est Belle",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "C(s)urprise Seventy Two Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "C-Qtee T Amo Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Caesar",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": "104HP57"
+},
+{
+"naam": "Calexico z",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": "105FV59"
+},
+{
+"naam": "Calgary van'T Hageland T&L Z",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "109BJ73"
+},
+{
+"naam": "Calvaro",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "108RH30"
+},
+{
+"naam": "Cameli",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": "109IG70"
+},
+{
+"naam": "Camello van Orchid's",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Camille Van Het Schaarbroek Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Camillo",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Campanero",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cancellara v Sappenleen Z",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Candy Prince De Leonte",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108RB55"
+},
+{
+"naam": "Cap D'Or D'Hof Ten Bos",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Caramel",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Caramel V.d. Dresseling",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Carasco Drum van het Juxschot",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": "109NS63"
+},
+{
+"naam": "Cardhu Thor",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108SR93"
+},
+{
+"naam": "Carenta vd Molenberg Z",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": "109EX38"
+},
+{
+"naam": "Caresse Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Caricento CC Z",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Carisma z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Caron",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Carrasco Prinseveld DSC",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Carrera Van Het Gehucht Z",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cartron Blue Sky",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Casanova van schore",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cascada",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109HN16"
+},
+{
+"naam": "Cash D.J.",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Castaar van de Cobbaertshoeve Z",
+"jaar": 2021,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "catch me vdb z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ceasar",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Celangelo Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109PL49"
+},
+{
+"naam": "Celestine",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cenales van de Flierenhoek Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Centolou PS",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": "105WW50"
+},
+{
+"naam": "Chabéli Di Magico",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chacor Z",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Chance H&VDA Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Charlie",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Charmeur De Fiola",
+"jaar": 1997,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Chase van 't Laar",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cheldinie Z",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "109RV68"
+},
+{
+"naam": "Chelissimo Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cheyenne de Fize",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chica",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chica Royal Z",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chica Van De Eekhoek",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109QC09"
+},
+{
+"naam": "Chicago van schore",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Chickaletta Van 'T Puyenbroeck",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chico",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Chief Charlie",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "chin cham cham",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "105UG73"
+},
+{
+"naam": "Chique Zoetendaele Z",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chlolia’s Ruby Chocolate",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chocolate Marshmellow",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chouchou",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chouke",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Chris Chico",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Chupa Chup",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Chupito",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Churro",
+"jaar": 1999,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cilimba Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ciline vh Kapelhof Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cillaarshoek'S Marit",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cita De La Vie Z",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ciwanis Z",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "108SD30"
+},
+{
+"naam": "Cleo",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cleo Van De Molen Z",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Clinto Van Klapscheut Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108XR36"
+},
+{
+"naam": "Clontra Black Beauty",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Clooney Van De Platanenhoeve",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Co-Diamond VHS",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cochabamba v't oud molenhuis",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Coco",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Coco Watte Stables",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cody Van De Groenheuvel",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Coldplay",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Colette",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Colette Van De Goorhoeve",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Colinda",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Comme Dolly Fernantes Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Con-Amora Z",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "condor",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Contiki AH Z",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": "105RF01"
+},
+{
+"naam": "Cooper Van De Nieuwe Heide",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Corleone tour vidal",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "106CX63"
+},
+{
+"naam": "Cornetta De Bauw Z",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cosima",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "COSMO'S SOUL",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Coup de foudre v/h gouden bit Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Crazy Love",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": "109QW04"
+},
+{
+"naam": "Croquette V'T Oud Molenhuis",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Crowning",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": "104MI27"
+},
+{
+"naam": "Cruz Vd Molendreef Z",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "CS Régals Mojito",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cuffesgrange Enterprise",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cupido van het Greevenhof Z",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cupid’s Dream",
+"jaar": 2021,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Cutie Vxv",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cybelle",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Cymru",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cyriel Deauville DCVM",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Cyward Serenade",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "CÉSAR VAN DEN HAM",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "D avion v/d blokvenhoeve Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109VF69"
+},
+{
+"naam": "Daikin L",
+"jaar": 2005,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Daisy van de kersenheuvel",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dakar van den Hoendrik",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Dakota Van De Kristinahoeve",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dancing Queen",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Danira WS",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dapper",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": "107FE14"
+},
+{
+"naam": "Daquinta",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "107BN22"
+},
+{
+"naam": "Darion",
+"jaar": 2013,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Darwin Van de Drieshoeve",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Dassenrijks Foxy Lady",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Davenport Blue",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": "106JO63"
+},
+{
+"naam": "Davina Van Het Koetshuis",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "De Hofstede's Maartje",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "De Mensinghe's Lente",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "De Silly Tycoon",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Delfyw Brenhines",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Delilah 4fs Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Den Joss D Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108UP20"
+},
+{
+"naam": "Devil",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Di-Tesla Van 'T Zonneveld",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Diabolo du Cernaut",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "105PZ80"
+},
+{
+"naam": "Diamant Touched LB",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109KY05"
+},
+{
+"naam": "Diamant vd Barthoeve",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Diamond",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109QF74"
+},
+{
+"naam": "Diatano",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Diba vd Karmenhoek Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dijkhof's Elfigo",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dior De La Haze",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": "106YE52"
+},
+{
+"naam": "Diva",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Django Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109JR41"
+},
+{
+"naam": "Djembee V'T Oud Molenhuis",
+"jaar": 2000,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Djingles of Devem Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "108ZL34"
+},
+{
+"naam": "DM Jan Zonder Vrees",
+"jaar": 2009,
+"geslacht": "hengst",
+"fei": "105DK37"
+},
+{
+"naam": "Dominca",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dominguez van Sappenleen Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108XY41"
+},
+{
+"naam": "DOMINO VAN DE VEERHOEVE",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Donna Alve Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Donquistador VD Segaerthoeve",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Dorekenshof Olivia",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Doritos'Ter Elzen'",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": "109SC43"
+},
+{
+"naam": "Dragster du Menhir",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": "109BR73"
+},
+{
+"naam": "Dream Boy",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Dream Spirit",
+"jaar": 2025,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Dreamboy Vhs",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "dreamer",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dreamer",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "DROOPY VAN T' AMELDONK",
+"jaar": 2022,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Dropshot Ns Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Drumcong Stunner",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Drumcrave Lorenzo",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Dré",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "DUCHESSE VAN DE STEE",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dukke",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Dumpie",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Duo Penotti Van 'THernebos",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": "109VV05"
+},
+{
+"naam": "Dézire Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "D’amour Van Den Oosterbosch Z",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Early Summer Z",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "EASY UP DE GRANDRY",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "107HB16"
+},
+{
+"naam": "Ebrill",
+"jaar": 1999,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Echo D Fee Sauveniere Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109HZ38"
+},
+{
+"naam": "ecko",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Eclips",
+"jaar": 2000,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ecuador Dw Z",
+"jaar": 2015,
+"geslacht": "hengst",
+"fei": "107BC15"
+},
+{
+"naam": "Eikenhorst Dylan",
+"jaar": 1996,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Eikenhorst's Manfred",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "107MU44"
+},
+{
+"naam": "Eikenhorst's Silvia",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "El chapo DW Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109EJ98"
+},
+{
+"naam": "El pachat 111 Z",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "108DX53"
+},
+{
+"naam": "ELA ELA Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": "108XS44"
+},
+{
+"naam": "Elaris",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Elcarona",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Elin Z",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ella",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ellen Elisabeth",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Elmira Van De Neerheide Z",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Elonka van de Gorten",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Elshofs Emma",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Elshofs Martijn",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Elvira",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Eléonore",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Emanuele",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Emir Z",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "108XY94"
+},
+{
+"naam": "EMOTICLOWN CHOISI",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "109DQ58"
+},
+{
+"naam": "Energy Guy Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109QM39"
+},
+{
+"naam": "Ensemble Vd Molenberg Z",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Erika van Generhese",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": "105LZ01"
+},
+{
+"naam": "Esenza Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Esker Tallyho Oliver",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "109DG68"
+},
+{
+"naam": "Esperanza VH Zarrenhof Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Essenar Donnie Darco",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "107BF28"
+},
+{
+"naam": "Esterella De Mundo",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Et Hop H",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Evelien Vh Paardeveld",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ever So Clever Merelnest Z",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "105UC32"
+},
+{
+"naam": "Evita - R",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Evita De La Pomme Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Evita Z",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": "107QT62"
+},
+{
+"naam": "Evita-M.J.",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "EVL Kalypso 2",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Excelsior Optimus Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109CS67"
+},
+{
+"naam": "Extra Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Extraction VD Kattevennen Z",
+"jaar": 2017,
+"geslacht": "hengst",
+"fei": "107YZ63"
+},
+{
+"naam": "Extreme d emma Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109CW73"
+},
+{
+"naam": "F.D.104 A Ter Linden",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "107BO29"
+},
+{
+"naam": "Fabelous Van De Kruishoeve",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Faranka",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Feltins WS",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "FELTINSWS"
+},
+{
+"naam": "Fenna",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Fermoyle Ella",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Fernando",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ferrero",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "FIDJI VAN DE KEMPENHOEVE",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Filadelphia",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Filini",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Fina",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Finia van 't Daelderhof",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Firestorm",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "First Lady Htw",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Flame",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Fleur Van Het Overlege Goed",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Flicka",
+"jaar": 1998,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Flor",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Florine TN",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": "106FM87"
+},
+{
+"naam": "Folds Spode",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Frivole",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Frolic",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Funny",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Funny Du Culot",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Fuégho",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Gala Des 4 Fermes Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Galba De L'aube",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Galice Ssb",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Galisty blue",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Garryduff Kamilla",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Gasione",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Gazelle van de Vaelenberg",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": "105PJ64"
+},
+{
+"naam": "Geralja's Amir",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109KO40"
+},
+{
+"naam": "Gerard",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Getswerder's Rosalie",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ghost",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Giglo van het Laageind Z",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": "106FW73"
+},
+{
+"naam": "Gin-Ginny Van 'T Groenhof",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ginger van t Hemeldonk",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Giovanni",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Gitana Van Difra",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": "103TM34"
+},
+{
+"naam": "Givana Van De Kornelishoeve",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": "106CL84"
+},
+{
+"naam": "Glamour De Villée Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Glamour du Bellay",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Glennis van de Burgthoeve",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Glinster",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Gold Rose V/h Kapelhof",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "105NW67"
+},
+{
+"naam": "Golden Angel",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Golden Lady Van De Moskifarm",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "109QC06"
+},
+{
+"naam": "Golden Star",
+"jaar": 2005,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Goldflake",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Goliath",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Grande-J",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Gremashof Jamilah",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Gremashof Niel",
+"jaar": 2016,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Grey",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Grey Moonlight 2",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Grietje vd Mispelare",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Guantanamo van de Steenbeek",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": "105AZ04"
+},
+{
+"naam": "Gubora van Goudveerdegem",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Gueplou des serres",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "109QG39"
+},
+{
+"naam": "Guess De Melville",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Guidam's Willow the Second",
+"jaar": 2010,
+"geslacht": "hengst",
+"fei": "105IF57"
+},
+{
+"naam": "Gypsy Chip",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Géronimo De Léau",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "H-red Valentina P & A",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": "106MQ57"
+},
+{
+"naam": "Haltane De La Ferme Blanche",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Hamilton van Sappenleen Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108XY40"
+},
+{
+"naam": "Hampton Bay",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Happy",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Harry",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Hassing s Dublin",
+"jaar": 2006,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Heart Of Gold",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Heaven \"C\"",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "HEAVY METAL RR Z",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Hedjas Van De Delthoeve",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": "107ER15"
+},
+{
+"naam": "HEIDE'S BERG SKYFALL",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Heide'S Berg Treasure",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Heidepeel Chianti",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Heides Heycracker",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Helena",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Helios",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Helios v/d Spelonckhoeve",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": "105PJ66"
+},
+{
+"naam": "Helios van de Helle",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Hengelhoef Katja",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Hidden Spot Ds Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Hidden Treasure",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "HIGH SPEED D'ANCHAT",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108HG56"
+},
+{
+"naam": "Hijker Forest Cash",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Hilandro",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": "106GL30"
+},
+{
+"naam": "Hill Billy Oak",
+"jaar": 2006,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Hillgarth Black Hazel",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Hip Hop Hooligan",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Hitalic du Quesnoy",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108RO81"
+},
+{
+"naam": "Hoeve de Lind's Thunderchild",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Holliday Van De Keihoeve",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Holly Ballylee",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Holstud's Juulje Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "109DQ64"
+},
+{
+"naam": "Hope's Justice",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Hurricane",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "106HA08"
+},
+{
+"naam": "Hustien",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": "109FX89"
+},
+{
+"naam": "Huubke'S Sara Sirai",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "I'm joe du vert",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "I-Spirit",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Icarus Van Het Pallieterhof",
+"jaar": 2001,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ice Dance De Bornival",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "IDYLLIQUE DE TASSINE",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109KA78"
+},
+{
+"naam": "Igor De La Loena",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Iguins du Haras des Barrages",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "106XI13"
+},
+{
+"naam": "Ike Van Equi Center",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ilana",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Imagine",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": "106VF92"
+},
+{
+"naam": "Imara van de Steegeind",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "IMIKO KICK",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109BQ23"
+},
+{
+"naam": "Improve Your Move",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Indi e van de martinhoeve",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Indiana Des Jonquieres",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Indigo Van De Gasthoeve",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Indra's Sedna",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ines",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Infiniti",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Infinity de villiers",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Injas",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Inneke van het Voorbos",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": "103PU17"
+},
+{
+"naam": "Interno Grande",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Iris",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Irma",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Irona's Twinkeling",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": "105NX93"
+},
+{
+"naam": "Ivy dromalga",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Iza Du Grand Coeurcq",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "J.O",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109FJ38"
+},
+{
+"naam": "Jack",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "108TC31"
+},
+{
+"naam": "Jackie Begijnhoeve",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jackpot D'othon",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jailik Des Oreades",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jakedoe Van Het Eikenhof",
+"jaar": 2009,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Jalenco WH",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jana V",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jasmin du Patis",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "109QK93"
+},
+{
+"naam": "Jefke",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jemaica Van De Bruulhoeve",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jenny",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jerco Di Jonella",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jerry",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jessy",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jessy Belle De Muze",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107RV85"
+},
+{
+"naam": "Jetje",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jetstream",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jetta Vb Z",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jewel Of Queen Ddamy",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jinne",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Jo-Jo",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joanca",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joberlina vd la Rosteehoeve",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": "105VC82"
+},
+{
+"naam": "Jochen",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Joey",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Johana v/h Smishof",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joke Van 'T Hollandhof",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joker Van De La Rosteehoeve",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "105VC84"
+},
+{
+"naam": "Joliemome D' Hurl' Vent",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joly s Etoile",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": "103YJ63"
+},
+{
+"naam": "Joly's Chelsea",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joly'S Eagle",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Joly'S Go Go Girl",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joly's Holiday",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joly's Idalgo",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Joly's Leandra",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Joly'S Neymar",
+"jaar": 2006,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Joly's Obadja",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108RL66"
+},
+{
+"naam": "Jonker van sombeke",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "104FL50"
+},
+{
+"naam": "Jonkheer Van't Veldhoven",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "108YH33"
+},
+{
+"naam": "Joske van het Binnenhof",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Judyan-T Van Het Herdershof",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Julea",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "109NI57"
+},
+{
+"naam": "Julieta",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Juliette",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Juncus van de Zandzee",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Junkie de longchamps",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "106ZJ69"
+},
+{
+"naam": "Juno Star Folaine",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Jus De Pomme \"E\" V/H Juxschot",
+"jaar": 2005,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Just A Lonely Boy Stuyvenberghof",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "106IK80"
+},
+{
+"naam": "Juwel 'E' van het Juxschot",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": "104TA05"
+},
+{
+"naam": "Kadar Van Orchid's",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "109QB96"
+},
+{
+"naam": "Kado",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kaffeeaulait Leeuwerikenhof Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "106ZC00"
+},
+{
+"naam": "Kairo",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kaliber",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107RM17"
+},
+{
+"naam": "Kalief",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kalusha",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107VE79"
+},
+{
+"naam": "Kalvados Keros",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "107JO76"
+},
+{
+"naam": "Kamaki de Blonde",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Kamet de talma",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109JT00"
+},
+{
+"naam": "Kantje'S Boro",
+"jaar": 1998,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kantje'S Dino",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kantje'S Ember",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "kantje's gerdien",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kantje'S Girly",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kantje's Nirriena",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kantje's Reagan",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kantje'S Why Not",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kantje’s fabienne",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "KANTJE’S RUSTY ROSE",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kaproen Van De Rechri",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": "105ZW43"
+},
+{
+"naam": "Karamba Z de Poteau Z",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "107TJ19"
+},
+{
+"naam": "Karmel  Hof Ter Zeedycke",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Karon Van Equi Center",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kastaar van de Vijfheide Z",
+"jaar": 2018,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Katanga Dwerse Hagen",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kavanna Eh Z",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": "107CI43"
+},
+{
+"naam": "Kay - H",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "KC Kastell an Taro DK",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109NU70"
+},
+{
+"naam": "Kensington",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kenwood Royal Edition",
+"jaar": 2024,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kenza Asborne Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Key Biscane Tb",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": "105UQ10"
+},
+{
+"naam": "Khennedy",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kicki Van 't Broekend",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kika C",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kiltiernan Black Boy",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kimberley",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kinamara Texas",
+"jaar": 2024,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "King Bunowen Castle Cullane",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "King Creole Van Het Harteveld",
+"jaar": 2010,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Kingsland Z",
+"jaar": 2021,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Kiss Me Van Het Rozendaelhof",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kit Nran",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "105CQ69"
+},
+{
+"naam": "Kitana Van De Waaienburg",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": "108JY91"
+},
+{
+"naam": "Kivala d’Abzer",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Knightrider E",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": "104QE44"
+},
+{
+"naam": "Koedijk's Starlight",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Koetsiershoeve Big Joy",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Koh - I - Noor  Sitte",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": "108GC52"
+},
+{
+"naam": "Kojack",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Korina van Het Puttenhof",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": "104SS27"
+},
+{
+"naam": "Krack lobel",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Kyara",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kymara",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Kyra",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "L' Orose Van 'T Flieren",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "L-Techno van den dries",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "La Bella Z",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "108SZ80"
+},
+{
+"naam": "La Toucha van Dorperheide",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "105UZ49"
+},
+{
+"naam": "Ladana Green Horse z",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lady",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lady Amor Sandro vd Waterhoeve",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "105ZL42"
+},
+{
+"naam": "Lady Du Saint George Z",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lambick van de Vlindervallei",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": "105OG42"
+},
+{
+"naam": "Langevoren Lynette",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lansamur K",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Le belle homme Z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109RA28"
+},
+{
+"naam": "Leandra",
+"jaar": 1997,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lente",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Leonard",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Leonie De Vinck",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lesotho z",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109NK08"
+},
+{
+"naam": "Leuns Veld'S Equita",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Libertina",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Libre",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "109HO25"
+},
+{
+"naam": "Lids Armani",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Lieke V. Baarle",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lientje",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lieza",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Liezelshof Mystic",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Lightning S",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Lili grande",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lily",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Limoges Ter Dolen",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": "109KO92"
+},
+{
+"naam": "Limosa Van Het Kritrahof",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lincy",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Liselotje",
+"jaar": 1998,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Little King",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "LITTLE WONDER",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lizzy",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lola",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lomitas D",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "109FY85"
+},
+{
+"naam": "LONELYMOUNTAIN ENDHIL",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Looishoeve Samantha",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lord D'hoge Rielen",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "lorenzo",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Loriot Centaur",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": "105SY33"
+},
+{
+"naam": "Lorka D'Hurl'Vent",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lorre Van 'T Laurenshof",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Louis",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Love Picobello Z",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "107EJ48"
+},
+{
+"naam": "Loverboy vd Lindehoeve Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109OR99"
+},
+{
+"naam": "Lowerborder's Libero",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Lucifer v/d Poppelaere",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Lucy Kera Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Luminahof'S Katja",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Luminahof's Lauren",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Luminahof's Navarro",
+"jaar": 2016,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Luminahofs Maura",
+"jaar": 2024,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Luna",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Lys Du Mury Marais Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109XO47"
+},
+{
+"naam": "M&m van het Drijneerveld Z",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "109QG33"
+},
+{
+"naam": "M'Gulliver",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mabeline's Elana",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "106PT29"
+},
+{
+"naam": "Mabeline'S Joey Junior",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mabelle Van Tormetal",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mademoiselle De Painblanc",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Madison Van De Hemelseschoot",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Madonna",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Maestro van de Laak",
+"jaar": 2008,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Mageno",
+"jaar": 2005,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Magic",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Magic Du Divi",
+"jaar": 2000,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Magic van't Hulgenrode Z",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107AQ29"
+},
+{
+"naam": "Maia",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Malinka",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Malinwa Van Kapellen Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Maltashof Palinka",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Manor'S Top Jet",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Maradonna Van Het Strateneinde",
+"jaar": 2012,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Marjani",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Martina",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Massimo Z",
+"jaar": 2017,
+"geslacht": "hengst",
+"fei": "108QL27"
+},
+{
+"naam": "MASTER OF PARADISE 3",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109KC78"
+},
+{
+"naam": "MATRIX VAN HET KLAVERTJE",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mauro van het Hofeinde",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mayday van de Goorhoeve",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mayden Van Het Avenhof",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mayte Van De Ijsseldijk 150041415",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mecy-tetti fve",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Medina Van De Bochten",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Medusa van de Kooldries",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "105LX91"
+},
+{
+"naam": "Mekainsi R",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mellaer's Louisiana Red Star",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Melodie van de Vondelhoeve",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": "107PG41"
+},
+{
+"naam": "Meluhofs Harley",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Melvin van de Cruyenvelden",
+"jaar": 2012,
+"geslacht": "hengst",
+"fei": "109OU32"
+},
+{
+"naam": "Menta",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mentink'S Rosella",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mercedes Van't Hof Ter Doorn",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mercury",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mila",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Millan Van Het Dennenhof",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Milord",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "MINDRA DE LA CIGALE",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mindy Van Het Klavertje",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mississippi",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mister Zinius Z",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mistral oh",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Misty Dee",
+"jaar": 2000,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mobolensky Time",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "109OX35"
+},
+{
+"naam": "Mojito",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Mojito Les Hauts",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "mokka",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Molenberg's Milan",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "109YS23"
+},
+{
+"naam": "Momo",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mon Amie Van De Pronkenberg",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Monaco du Chablis",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "106RD85"
+},
+{
+"naam": "Moonfighter Machiavelli",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": "105DH73"
+},
+{
+"naam": "Moonlight's Amor",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "109WD85"
+},
+{
+"naam": "Moorfarm Blue Moon",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mount everest du sud z",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "107EK61"
+},
+{
+"naam": "Mulvin Easy Dun",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": "107PS78"
+},
+{
+"naam": "Mundi Van De Kempenhoeve",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "My Jewel's Magic Touch",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "106EH06"
+},
+{
+"naam": "Mylocia-S",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mystery O",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Mystère Friss",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nabri De L'isle",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nadar Van de Misepelaere",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Naila Donderbos",
+"jaar": 1998,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Naila Van Het Poeleind",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "NANADU IL MONDO",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nander de la Cana",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Naomi vh Kapelhof Z",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Napoli Ter Wijnen",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": "107AN52"
+},
+{
+"naam": "Narcotik VD Ketelheide Z",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108SZ29"
+},
+{
+"naam": "National N Z",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Naturel Van Het Rozendalhof",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nazranovski van de Gravenhoeve",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nechama Van De Pertjeshoeve",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nelson",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nelson silver van't Hageland",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nestor Van De Bergdalhoeve",
+"jaar": 2013,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Nette van Kattebeek",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": "109OZ98"
+},
+{
+"naam": "Nevada",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Newton Van Het Strateneinde",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nick",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nico",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Niemo P",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nieuwstads Mcleod",
+"jaar": 2007,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Nijoux van T achterhof",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": "107HV14"
+},
+{
+"naam": "Niki Van Het Wingerdhof Z",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nina",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nina Van de Steenakker",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": "108AC52"
+},
+{
+"naam": "Nina Van Lietbeka",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nindra Van de Groenheuvel",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ninja Van De Achterhoek Z",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Nixon Lafelderberg Z",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": "103FU51"
+},
+{
+"naam": "No Limit",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "No Limit SW",
+"jaar": 2014,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "No Stress MB D'eel",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "109VV02"
+},
+{
+"naam": "Noa",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nordic Walker Dmc",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Now or Never van 't Boudewijnhof",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nuepi Van T Ark Van Noach",
+"jaar": 2018,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Numbel-V",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Nymphéa 2",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "O'cool van het Hofeinde",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "O'Nahib Ter Saleghem",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "O-De Vie V'T Oud Molenhuis",
+"jaar": 1999,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Obama VD Molendreef",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Oberon vdh",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "107KY45"
+},
+{
+"naam": "Oblesse",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": "107DH10"
+},
+{
+"naam": "Oblix van 't Hollandhof",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Oddetje van de Callo Meerschen",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Odeni van de Smoutmolen",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Odessa",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Off Limits",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ofilia",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ohlala Keros",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oilily",
+"jaar": 2005,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "oilily van 't vennehof",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oilily Van Het Rozendaelhof",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oki Doki van de Kat",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oki-Doki van het Beetjen",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oklahoma RP",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oksana van Ten Torre",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": "108QT84"
+},
+{
+"naam": "Olala de Fize",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Oliver S",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Olliver Van Duyversputten",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "108SZ82"
+},
+{
+"naam": "Olympic Diamond Lux",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "109UO78"
+},
+{
+"naam": "Omega Darco",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "On Top",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "On Y Va Van De Meidoorn",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ona Van D'abdijhoeve",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "One and Only W",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Onegra V/H Trichelhof",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Opiu",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "108XP84"
+},
+{
+"naam": "ORAYA-K VAN KATTENHEYE",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchid's Auriske",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "107EP02"
+},
+{
+"naam": "Orchid'S Bart",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Orchid'S Celeste",
+"jaar": 1997,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "ORCHID'S DIABLO",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Orchid'S Kampala",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchid'S Kumara",
+"jaar": 2024,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchid's leco",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Orchid's Mr. Right",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "109CQ30"
+},
+{
+"naam": "Orchid's paraqui",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Orchid'S Pueblo",
+"jaar": 1998,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Orchid's Rowdy",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "109QC10"
+},
+{
+"naam": "Orchid's Sanny",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchid's Serica",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchid's Shiya",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchids Liberty",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchids Marbella",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orchid’s Fortuna",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Origine Van 'T Lindehof",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Orlando",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Orphee",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Othella",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Otje Hof Ter Zeedycke",
+"jaar": 2010,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "OUR UNIVERSE YATZI Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ozon v/h Claeyssenhof",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pacha van 't riethof",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pacific Ice Van Het Meerdaalhof",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Painted Twice",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Paljas Van Het Eelshof",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "PALLIETER",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": "109KM68"
+},
+{
+"naam": "PALOMA VAN DE FLIERENHOEK",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Papacool Du Bavrou",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Papillon",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107WV90"
+},
+{
+"naam": "Parci-Parla des Pouplis",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107QS24"
+},
+{
+"naam": "Parco D'impde",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "107PH31"
+},
+{
+"naam": "Parfait Reve V.H. Appelsvoordehof",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Paris",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Parmante",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pattina Van Het Beetjen",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pavlov",
+"jaar": 2017,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Pay Back DW Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109EJ96"
+},
+{
+"naam": "Pebbels",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pecket D'Aubrux",
+"jaar": 2001,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pegaso di lachrifreso Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Penelope van de Kruishoeve",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pepita",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pepsi 2",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Perfect Dream H vd Doshoeve Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Perfecto Mundo",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "105OR30"
+},
+{
+"naam": "Pesoa Van Blommerschot",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "petacchi ter elzen",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Petite Fille",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Petra van het Poesthemhof",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107OA44"
+},
+{
+"naam": "Phantom van het Dorpelhof",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Phassia Vd Bisschop",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "108LD17"
+},
+{
+"naam": "Phoenix B",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109QK00"
+},
+{
+"naam": "Phoenix Van De Beekerheide",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pi ' Casco Van Het Vlierhof",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pia",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "PICASSO VAN DE VELDSTRAAT",
+"jaar": 2015,
+"geslacht": "hengst",
+"fei": "106UI27"
+},
+{
+"naam": "Picobelle van de Barthoeve",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "105RS51"
+},
+{
+"naam": "Picolit",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pimmeke",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pimpernel van den Kievit",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pino Van De Sneppe",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pippa",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "108AX36"
+},
+{
+"naam": "Pippa Van De Zandhoeve",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "107XZ22"
+},
+{
+"naam": "Pixie",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pixie B",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": "106PX27"
+},
+{
+"naam": "Pleasure Ter Hunnen",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pocolobo",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Poet Black",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pollabrandy",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Pompidou van de Maltahoeve",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "109VK61"
+},
+{
+"naam": "Portmans Princess May",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Portolino Van De Notelaar",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Poseidon van het Nederveld",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "President Ter Biezen",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Presley Van 't Winnenhof",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Pretty Lady",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Prime Suspect Vlv Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Princess Dark Lady",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Princesse Optima",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Prodise'S Alec",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Promise I Am FDV",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Promissa Van ‘t Laar",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Purple F Van De Vihta",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Q Bee vh Dielshof Z",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": "104SL65"
+},
+{
+"naam": "Qaliska Van De Peereboom",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Qatar De Niel",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "107JI43"
+},
+{
+"naam": "QC Confidence",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Qiqi van het koekoekshof",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "109SF19"
+},
+{
+"naam": "Qlassic Boy P Z",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Qualinka F Van Het Juxschot",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": "108FA38"
+},
+{
+"naam": "Quantum Van De Dompelhoeve",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quaritas van't Graantje",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Quasimodolo Ee Z",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quastaar van de Blokvenhoeve",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quatro Van De Vondelhoeve",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "106KC36"
+},
+{
+"naam": "Queen Bee",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Queen Oisin",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Queeny Van Het Rozendaelhof",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Quelle Surprise D'amour Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "QUEPASSA van de Risten",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Querida",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Querida vh Hof ter Heide",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Qui-Vive van de Nachtegale",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Quick Star Vd Geeneinde Z",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quick Step VV Champblanc",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "108MD52"
+},
+{
+"naam": "Quick van de Achterhoek",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quinlan",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quinn de L’ eguille",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quintano Ter Rozendale",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quintine Van't Ruyvershof",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "107UQ88"
+},
+{
+"naam": "Quinto Star S.P.",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quinto van het Swennenhof",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quinturo 2",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "104NG31"
+},
+{
+"naam": "Quiona v/h Lemmenshof",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": "107FT72"
+},
+{
+"naam": "Quirinus V/d Poenjaard",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quirizon",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quivadis WH",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Quota Van 't Sparrenhuis",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Qupido Van 'T Wezehof",
+"jaar": 2001,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "quzco st winoc",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Qvinny LC",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "R - Nambo",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rafaello Ter Rozendaele",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rafina van de Kleite",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Rakker SJ",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rakker van St Anneke",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108HN01"
+},
+{
+"naam": "Rama Mia",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ramino",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ramona",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ramses",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rani Van Het Elshout",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Rastaman V't Oud Molenhuis",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "rayman du pré lilas",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Realy Billy",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "109OV78"
+},
+{
+"naam": "Rebel Van De Eekhoek",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rebelle G",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Red cloud vdp21",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Red-Star KSL",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "107NP39"
+},
+{
+"naam": "Regi",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Reine Jacqo Van de Safraanberg",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Rella",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Remco Van Den Uilenbos",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108JN23"
+},
+{
+"naam": "Renz",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Reve de la Lande",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108WV55"
+},
+{
+"naam": "Ricardo V/h Cicindriahof",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rimrock",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109QM56"
+},
+{
+"naam": "Risque Toute Cavaro",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "River Dance DP",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Robber Van De Groenheuvel",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Robbie F.",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Robbies spotty",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Robin",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rocky",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Rodrigues Dw",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "roetsenest hibiscus",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Roman T",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": "108WW13"
+},
+{
+"naam": "Romantico van het Hellehof",
+"jaar": 2017,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Rome Van Heiste",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Romeo Van Begeveld",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": "108RZ17"
+},
+{
+"naam": "Romeo Van De Groenweg",
+"jaar": 2013,
+"geslacht": "hengst",
+"fei": "106KW30"
+},
+{
+"naam": "ROMY BLUE VAN DE HOEF HS",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ronaldo Van De Nieuwe Heide",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Roos",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Rosa KC",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "108QC95"
+},
+{
+"naam": "Roxy  Van 't Hof Ter Dale",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Rubel Vh Ijzerenlindenhof",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "108GL27"
+},
+{
+"naam": "Rubert Redford",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ruby Rose Van De Vlaamse Staak",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ruth Hywi",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Rêve d'or MLH",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "S - Calysse v/d Bolkerhoeve",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "109OV83"
+},
+{
+"naam": "Saartje",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sabucci van 't Koningshof",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Safira vd Vierels",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Saga Van Prinseveld",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Saladin 'S'",
+"jaar": 2018,
+"geslacht": "hengst",
+"fei": "108UD15"
+},
+{
+"naam": "Salinero Van Den Dickel",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Salomon Vd Hunters Z",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": "106NX16"
+},
+{
+"naam": "Salvation vd Dries",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Sam",
+"jaar": 2023,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Sambuca van't Damhof",
+"jaar": 2018,
+"geslacht": "hengst",
+"fei": "109NI59"
+},
+{
+"naam": "Sammy",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Samuel van ‘t Merelsnest",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "109CW22"
+},
+{
+"naam": "Sancordia",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": "107WH81"
+},
+{
+"naam": "Sandro van de Heide",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Sansa Van De Blokhoeve",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sansa-V",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sansdoute van het Krekelhof",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Santorini Van De Dorpshoeve",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Sapphire LV",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sasko",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Savannah VD Donkhoeve",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Say My Name HOP",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Schwepsy ( Carrowmore Patrick )",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Scolban Collan",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "SD Harriet",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Seattle Van Groenhove Z",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": "106OJ98"
+},
+{
+"naam": "See You van het Meerdaalhof",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sella",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sevilla Dw",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Shaniks Harry Potter",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Shannon’s Joy",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": "106GF44"
+},
+{
+"naam": "Shilavsca Drum Van Het Juxschot",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Shining diamond GJ",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109NY02"
+},
+{
+"naam": "Sidan van Prinseveld",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Siempre Mari",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sienna Van de Noordheuvel",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Silence Van 'T Calfoort",
+"jaar": 2006,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Silke van de Noordheuvel",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Silver",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "SIROCCO'S CASITA",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sisco White Socks",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Siska van het Tilburghof Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "106HS31"
+},
+{
+"naam": "Sissi Sandro Van De Waeterhoeve",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109OY34"
+},
+{
+"naam": "Skyline des Arsys",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Skylla de Regor",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109IX82"
+},
+{
+"naam": "Smith's Girl",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Snoopy",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Somersby Blue Dp",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "108MD40"
+},
+{
+"naam": "Sophie",
+"jaar": 2003,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sparkle Du Sotra",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sparkling Sunny Holiday",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": "109VV03"
+},
+{
+"naam": "Spike D",
+"jaar": 1997,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Spirit",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Spooky  Van De Broeckse Beemden",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "spoorzicht's Jilzz",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "SPRINGERS NASHVILLE",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": "108BV17"
+},
+{
+"naam": "Sprinter'S Elli May",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Star",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Star Girl-K van Kattenheye",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109IT07"
+},
+{
+"naam": "Starlina de Tiji",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Statou van het booienhof",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "STB Silvio Van De Koekelberg",
+"jaar": 2018,
+"geslacht": "hengst",
+"fei": "108HM07"
+},
+{
+"naam": "Steel Hearts",
+"jaar": 2016,
+"geslacht": "hengst",
+"fei": "107XV17"
+},
+{
+"naam": "Stefshaw Valentina",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Stella Htw",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Stitch",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sublesse van het Mikke Hof",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sueno Mio",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Sulaatik'S Capricio",
+"jaar": 1999,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Sumathy",
+"jaar": 2004,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Super Emjay C Z",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Super Mario C Z",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Suprise Maria Del Hacienda",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Surprise L",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": "105SF57"
+},
+{
+"naam": "Surprise Van De Malle Ranch",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Sussy",
+"jaar": 1999,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Swa De Giselle Z",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "symfonie van de ronevallei",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Symphonie d'Amour Z",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": "108KT93"
+},
+{
+"naam": "T - Sybelle",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "T Veloce",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "TA JEUNESSE-K VAN KATTENHEYE",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "TABASCO",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Tabasco 111 ST",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108XY42"
+},
+{
+"naam": "Take Off MD",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Takyta",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Talca Mount",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Talente van de Groenheuvel",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "108XP82"
+},
+{
+"naam": "Talente Van Prinseveld",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": "108EK79"
+},
+{
+"naam": "Taline Van Prinseveld",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tallyho Adam",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Tangela d'Affligem Z",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": "109IO33"
+},
+{
+"naam": "Tangeline JH Z",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tango ter Rozendale",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "TANT MIEUX S",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108YF01"
+},
+{
+"naam": "Taranis Van Oxelaer",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Taskia Van Den Eik",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tattoo H&DB - TN",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109TF94"
+},
+{
+"naam": "Tayou Van Den Haagakkers  D'21",
+"jaar": 2024,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Tcicero Van Scherpendonder",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108YE69"
+},
+{
+"naam": "Techon Sara",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Teddy van 't landouwehof",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Tendresse Van De Pietakker",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tequila van de Bleukhoeve Z",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "TERUKI DU ZAIRE MGSK",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Teunishoeve Jo",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Thalia de M’Elodie",
+"jaar": 2007,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "The Lewis van het Heidehof",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108YF04"
+},
+{
+"naam": "Thea Van't Huka",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Thelma DM",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Thor L",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108XW54"
+},
+{
+"naam": "Thor Van De Stee",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "THUNBERGIA'S GALANTHUS",
+"jaar": 2016,
+"geslacht": "hengst",
+"fei": "109MQ38"
+},
+{
+"naam": "Thunder van Tinjerhof",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Thunder Vh Paardeveld",
+"jaar": 2002,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Thunder-Verdi",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ti Amo Van Prinseveld",
+"jaar": 2015,
+"geslacht": "hengst",
+"fei": "107DZ77"
+},
+{
+"naam": "Tibi Castri",
+"jaar": 2015,
+"geslacht": "hengst",
+"fei": "109DG59"
+},
+{
+"naam": "Tiger van 't Ruytershof",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109KY06"
+},
+{
+"naam": "Tikkelotje Van'T Rebelshof",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Timon Tar",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Timon Van De Groenheuvel",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "107GF19"
+},
+{
+"naam": "TIMON VD BEGIJNAKKER",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108XW46"
+},
+{
+"naam": "Tinkerbell Htw",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tiponi Van'T Arck Van Noach",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tipsy",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tixona Van Het Meerdaalhof",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Tolino D'holbeek Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108YG68"
+},
+{
+"naam": "Topgun NS",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109KO44"
+},
+{
+"naam": "Tornado Van De Meyhoeve",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": "108YK47"
+},
+{
+"naam": "Tout Beau de la Cure",
+"jaar": 2015,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Toèmme de Regor  Z",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108YC36"
+},
+{
+"naam": "Trema des Brimbelles",
+"jaar": 2007,
+"geslacht": "hengst",
+"fei": "104NI29"
+},
+{
+"naam": "Trikke Van t Hambos",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Trikki Van De Kapel",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Triomf van 't Roth D'22",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109TC76"
+},
+{
+"naam": "Tripoli Cava Z",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Trixie",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Troubadour Van Plockroy Z",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Trouble Balou FDV",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "108PY00"
+},
+{
+"naam": "Tucker",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Turbo",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Tuur M",
+"jaar": 2019,
+"geslacht": "hengst",
+"fei": "109IX32"
+},
+{
+"naam": "Twannyka Van Sint Anneke",
+"jaar": 2019,
+"geslacht": "merrie",
+"fei": "108YH10"
+},
+{
+"naam": "Twenty One - Lj",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Twix van hd",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Tynwydd Harvey",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "U2 van het Nieuwenhof",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109NE95"
+},
+{
+"naam": "Ube vd Bisschop",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109OO99"
+},
+{
+"naam": "Ubelle P",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ucardo",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Uchine Dwerse Hagen",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Udarcis",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ukraine 111",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109IL69"
+},
+{
+"naam": "Ulina Van De Weibeemd",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ullan VAN OLV HOVE",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ulodansky Van Het Weidse Hof",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ulrich van Egenhoven",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ulrik Van De Nieuwe Heide",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ulrike de l'escaut",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ulrike Van De Heffinck",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ulrike Van de Noordheuvel",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "ulrike van het klavertje",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "ULTIMA VAN 'T AKKERHOF",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ultimate Star V/d Schelpenhoeve",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109LF89"
+},
+{
+"naam": "Ultra Star JM",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109MO59"
+},
+{
+"naam": "Ultra VD Bisschop",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109OX69"
+},
+{
+"naam": "Ulysa Van de Noordheuvel",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Umbrella vd Donkhoeve",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Una Van De Leco Stables",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Uncle Ben's van de Wildakker",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Under Pressure van Loheky",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109KV97"
+},
+{
+"naam": "Undercover van de Kwadeweg",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Une Etoile",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": "104PA87"
+},
+{
+"naam": "Unica Banna van het Harteveld",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Unico van de Helle",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Union Jack v/d Bunte Z",
+"jaar": 2012,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Unique Lady",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Unique Normand",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "UNIQUE SCENDIX",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Unite van de Torredreef",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": "109KV39"
+},
+{
+"naam": "United Van de Kesterheide",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Upendo Prinseveld DSC",
+"jaar": 2016,
+"geslacht": "hengst",
+"fei": "107QJ90"
+},
+{
+"naam": "Uphill VD Bisschop",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": "109OX67"
+},
+{
+"naam": "Uphoria Di Jonella",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Uppercut By Equibeach Z",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Upwind van Tenhaegendoorn",
+"jaar": 2020,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Uranis VD Brouwershoeve",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Urocco Red Wine",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109PD97"
+},
+{
+"naam": "Urquijo",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Usher",
+"jaar": 2004,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Ushi du St Georges",
+"jaar": 2016,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ustino vd Bisschop",
+"jaar": 2020,
+"geslacht": "hengst",
+"fei": "109KM82"
+},
+{
+"naam": "Utah Van De Pitsemburg",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Uzelle Van D'Elzendreef",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "V.i.p. HF Z",
+"jaar": 2010,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vaiana",
+"jaar": 1999,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Valdez van ‘t Neerhof",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Valentina Dh Z",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Valentina Van Het Koetshuis",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "108LG46"
+},
+{
+"naam": "Valerio",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vamp Van De Nieuwe Heide",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vanilla ice van de eekhoek",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vannes Van de Nieuwe Heide",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vaya Con Dios Van De Ravershoek",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "VAYA CON DIOZ F",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vedette d'Or",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "vedette van de barthoeve",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vedette van Egenhoven",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vegas van het Jachthof",
+"jaar": 2017,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Venus H",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Venus Spirit",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Veronika 2409",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Versace V/H Hertog Janshof",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Versaille V/D Vely",
+"jaar": 2001,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Very Nice Ilske",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Very Nice Van De Bartvelden",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vesper",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vias",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vic",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "VIC VAN DE NIEUWE HEIDE",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vica Van De Barlebuis",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Victoria d’Ekwi",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Victoria van Egenhoven",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Victorious",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "VIGO VAN'T DAELDERHOF",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vigoreux NC Z",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "107CI39"
+},
+{
+"naam": "Villeuem",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vince",
+"jaar": 2013,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vinny van 't Kinroyderveld",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Viny van Texelhof",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "109DG46"
+},
+{
+"naam": "Viorika Van De Mispelaere",
+"jaar": 1998,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Viper d'Hathor",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Viper Van't Daelderhof",
+"jaar": 2017,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Viregina ter elzen",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vita Van Het Weidse Hof",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vitesse van't Daelderhof",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vitras WH",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Viv Van’t Heihoefke",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Viventy Van Den Haagakkers",
+"jaar": 2001,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vivi Carpe Diem",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vixey Van De Bucxtale",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": "109DH64"
+},
+{
+"naam": "Viënna Van Den Ham/ Deconinck",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vladimir van Egenhoven",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vliedberg's Emrys",
+"jaar": 2008,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Vodka Orange Van Duyversputten",
+"jaar": 2017,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "VOILA DK Z",
+"jaar": 2014,
+"geslacht": "ruin",
+"fei": "106VT08"
+},
+{
+"naam": "Volare van het swaenenhof",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Volnay De Mars",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Voodoo Spirit",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "vosje",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Vrenske v't Oud Molenhuis",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "W-Koekie V’t Plutonia hof",
+"jaar": 2019,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "W-prima Donna wh",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "WaddenhoekS Sanne",
+"jaar": 2020,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Waddenhoek’S Sanne",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Wait and see",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Waldini Van Het Hazenpad",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Walhalla De Res Nova",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Walli Van De Nieuweheide",
+"jaar": 2006,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Waquita ID",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Watou van de Vely",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "WAZELLE VAN D’ELZENDREEF",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "We Can Dance Prinseveld DSC",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Welco Van Farasohof",
+"jaar": 1995,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Well Done Van De Bartvelden",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Wengelo'S Sikko",
+"jaar": 2003,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Westerveld's Beaudine",
+"jaar": 2017,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Westerveld’s Sylvester",
+"jaar": 2021,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Whiskey",
+"jaar": 2007,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "White Blaze van de Claevervallei",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Whitney Van De Goorhoeve",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Whole Lotta Love Of Hazelfield",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "wiebela",
+"jaar": 2012,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Wifi",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Wild Dream",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "108YC51"
+},
+{
+"naam": "Wildfire de l'Escaut",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Will I Aime Hofvanstallen",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Willy Wonka d'Affligem Z",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Wilson van Egenhoven",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Windmill Summer",
+"jaar": 2013,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Winnetou Mlh",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": "108EK77"
+},
+{
+"naam": "Winny Van 't Daelderhof",
+"jaar": 2018,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Winoonah De Weikes",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Winston V de Loensdelle",
+"jaar": 2018,
+"geslacht": "hengst",
+"fei": ""
+},
+{
+"naam": "Wira",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Wisky JB",
+"jaar": 2022,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Wonder v de Loensdelle",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": "109DG41"
+},
+{
+"naam": "Wonder Van Het Rozendaelhof",
+"jaar": 1996,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Woody Woodpaker",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "108MO76"
+},
+{
+"naam": "Woody's Jaxx",
+"jaar": 2016,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "wopke van blauwschuur",
+"jaar": 2009,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Ysselvliedts Pale Fellow",
+"jaar": 2009,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "YUNA",
+"jaar": 2015,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Zafiro",
+"jaar": 2015,
+"geslacht": "ruin",
+"fei": "107VZ70"
+},
+{
+"naam": "Zalero",
+"jaar": 2011,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Zephyr",
+"jaar": 2022,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "Zetta Bontehof Z",
+"jaar": 2011,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Zilton C",
+"jaar": 2025,
+"geslacht": "ruin",
+"fei": ""
+},
+{
+"naam": "ZOE",
+"jaar": 2021,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Zoeba Van De Hermelishoeve",
+"jaar": 2008,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Zsalya",
+"jaar": 2025,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "Édition spéciale",
+"jaar": 2014,
+"geslacht": "merrie",
+"fei": ""
+},
+{
+"naam": "étoile",
+"jaar": 2018,
+"geslacht": "merrie",
+"fei": ""
+}
+]
+}

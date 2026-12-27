@@ -37,6 +37,15 @@ for h in H.values():
     for a in {n(h.get("naam"))} | {n(a) for a in h.get("naam_varianten") or []}:
         if a: idx.setdefault(a, []).append(h)
 
+# Geslacht volgens Equipe gaat voor op de letter van Longines Timing (die is bij nationale proeven vaak fout).
+# Bestand: taken/geslacht-equipe.json naast dit script (of in <map>). Zoeken op FEI-nummer, anders naam plus geboortejaar.
+GF, GN = {}, {}
+for f in (os.path.join(os.path.dirname(os.path.abspath(__file__)), "geslacht-equipe.json"), f"{M}/geslacht-equipe.json"):
+    if os.path.exists(f):
+        for x in json.load(open(f, encoding="utf-8"))["paarden"]:
+            if x.get("fei"): GF[x["fei"]] = x["geslacht"]
+            if x.get("jaar"): GN[(n(x["naam"]), x["jaar"])] = x["geslacht"]
+if not GF: print("LET OP: taken/geslacht-equipe.json niet gevonden, geslacht komt enkel van Longines. Zet het bestand naast dit script.")
 J = json.load(open(f"{M}/proeven.json")); P = J["proeven"]; hand = J.get("hand", {})
 rows, ruinop, sexv, leeg, afst = {}, [], [], [], []
 for p in P:
@@ -46,6 +55,8 @@ for p in P:
         w = l.rstrip("\n").split(";"); assert len(w) == 16, (c, l)
         r = dict(zip(VELD, (x.strip() for x in w))); yr = int(D[:4]) - int(r["leeftijd"]) if r["leeftijd"] else None
         g = GES[r["sex"]]
+        eq = GF.get(r["fei"]) or GN.get((n(r["paard"]), yr))
+        if eq and eq != g: print(f"Geslacht volgens Equipe: {c} {r['paard']}: {g or 'leeg'} -> {eq}"); g = eq
         def vader(h):
             a, b = n(h.get("v")), n(r["v"]); return bool(a and b and (a in b or b in a))
         kand = [H[hand[r["paard"]]]] if r["paard"] in hand else idx.get(n(r["paard"]), [])
