@@ -1,0 +1,73 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-27",
+  "collecties": {
+    "aanvragen": {
+      "0c6d6ef1554b9c8dcb5e": {
+        "status": "klaar",
+        "verwerkt_op": "2026-12-27T15:26:57+00:00",
+        "verwerkt_voor": "0c6d6ef1554b9c8dcb5e|2026-12-27T15:13:13.060Z",
+        "voorstel": {
+          "naam": "Inschalina",
+          "naam_varianten": [],
+          "geslacht": "merrie",
+          "geboortejaar": 2008,
+          "stamboek": "BWP",
+          "stamboom": {
+            "v": "Canadian River",
+            "mv": "Pablo"
+          },
+          "wffs": "onbekend",
+          "ocd": "onbekend",
+          "bronnen": [
+            {
+              "naam": "Equnews Belgium, Cyclus special 5-jarigen (23-05-2013)",
+              "url": "https://equnews.be/showjumping/nationaal/benny-naessens-ook-bij-de-5-jarigen-succesvol",
+              "datum": "2026-12-27"
+            },
+            {
+              "naam": "BWP hengstenpagina Canadian River",
+              "url": "https://www.belgian-warmblood.com/en/stallion/canadian-river-210014994-d13",
+              "datum": "2026-12-27"
+            },
+            {
+              "naam": "Bewijs van beheer",
+              "url": "",
+              "datum": "2026-12-27"
+            }
+          ],
+          "herkomst": {
+            "naam": [
+              0,
+              1,
+              2
+            ],
+            "geslacht": 0,
+            "stamboek": 0,
+            "geboortejaar": [
+              0,
+              1
+            ],
+            "stamboom.v": [
+              0,
+              1
+            ],
+            "stamboom.mv": 0
+          },
+          "opmerking": "Gekozen kandidaat: BWP-merrie Inschalina (Canadian River x Pablo), geboren 10-04-2008. Stamboom slechts deels bevestigd online.",
+          "record_status": "te_controleren"
+        },
+        "conflicten": [
+          "Paard staat al op de site: id 056002w00270879 (Inschalina, 2008, Canadian River x Paloma/Pablo). Nieuw: enkel stamboek BWP en bronnen.",
+          "Moeder Paloma en de UELN uit het bestaande record konden op geen bezochte pagina bevestigd worden; daarom weggelaten.",
+          "Geboortejaar afgeleid uit 'INSCHALINA 10-04-2008' op de BWP-pagina van Canadian River en uit haar deelname aan de cyclus voor 5-jarigen in 2013.",
+          "De afbeelding van de gebruiker was niet beschikbaar (website niet bereikbaar vanuit de agent).",
+          "Bewijsbestand niet beschikbaar (website niet bereikbaar vanuit de agent). Bewijs van beheer bevat enkel de naam Inschalina.",
+          "Hippomundo- en Horsetelex-pagina's konden niet gelezen worden; voorouders verder dan v en mv ontbreken.",
+          "Niet te verwarren met Inschalina (Hannoveraner, 2009, v. Iberio x Westminster) op rimondo.com."
+        ]
+      }
+    }
+  }
+}
