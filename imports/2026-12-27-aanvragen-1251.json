@@ -1,0 +1,32 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-27",
+  "collecties": {
+    "aanvragen": {
+      "fa7fc36a83ad19af211a": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-27T11:51:46+00:00",
+        "verwerkt_voor": "fa7fc36a83ad19af211a|2026-12-27T11:08:13.676Z",
+        "agent_notitie": "Opnieuw aangevraagd zonder reden. De Horsetelex-link van de gebruiker kon ook deze keer niet gelezen worden: de leestool weigerde de pagina en de netwerkinstellingen van deze sessie laten horsetelex.nl niet toe. Zoeken op naam (Klazine A, Johnson) leverde geen bruikbare pagina op. Klazine A staat al op de site met id 528003201504393 (merrie, 2015, v. Johnson, m. Godine, mv. Apache); dat lijkt hetzelfde paard, maar ik kon het deze run niet online bevestigen. Advies: keur het bestaande paard op de site goed of stuur een printscreen van de Horsetelex-stamboom mee als bewijs van beheer; anders blijft elke nieuwe poging op hetzelfde vastlopen.",
+        "kandidaten": [
+          {
+            "naam": "Klazine A",
+            "jaar": 2015,
+            "vader": "Johnson",
+            "moedersvader": "Apache",
+            "stamboek": "",
+            "bron": "Al op De Fokwijzer (id 528003201504393)"
+          }
+        ]
+      },
+      "becc27f33332ad41816a": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-27T11:51:46+00:00",
+        "verwerkt_voor": "becc27f33332ad41816a|2026-12-27T11:26:27.730Z",
+        "agent_notitie": "De aangevraagde naam 'Database' is geen paardnaam maar de titel van de KWPN-databankpagina; het paard zit enkel in de link (KWPN-databank, paard P-576061). Die pagina kon niet gelezen worden: de leestool weigerde ze en de netwerkinstellingen van deze sessie laten kwpn.nl niet toe. Zoeken op P-576061 gaf geen resultaat. Er staat geen paard met dit nummer op de site. Graag opnieuw aanvragen met de naam van het paard, of met een printscreen van de KWPN-pagina als bijlage of bewijs.",
+        "kandidaten": []
+      }
+    }
+  }
+}
