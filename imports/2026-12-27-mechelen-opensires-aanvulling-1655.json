@@ -1,0 +1,239 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "solidat-2012": {
+    "geslacht": "hengst",
+    "fei_id": "105UA70",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "minute-man-2014": {
+    "geslacht": "hengst",
+    "fei_id": "107AW16",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "stargazing-2017": {
+    "geslacht": "hengst",
+    "fei_id": "108EO26",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "chacco-me-biolley-2009": {
+    "geslacht": "hengst",
+    "fei_id": "104NF21",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "poker-de-mariposa-tn-2015": {
+    "geslacht": "hengst",
+    "fei_id": "106ZL81",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "herald-d-emeraude-2017": {
+    "geslacht": "hengst",
+    "fei_id": "108NH33",
+    "stamboom": {
+     "mv": "L'Arc de Triomphe"
+    },
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "baloe-hp-2014": {
+    "geslacht": "hengst",
+    "fei_id": "106PT60",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "joker-ask-2015": {
+    "geslacht": "hengst",
+    "fei_id": "107GJ77",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "quito-de-mariposa-2016": {
+    "geslacht": "hengst",
+    "fei_id": "107ND77",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "quatre-mai-l-2016": {
+    "geslacht": "hengst",
+    "fei_id": "107ZN94",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "riesling-van-t-roosakker-2017": {
+    "geslacht": "hengst",
+    "fei_id": "108AZ85",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "gin-flip-de-muze-2017": {
+    "geslacht": "hengst",
+    "fei_id": "108KX19",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "chacco-s-lando-ol-2013": {
+    "geslacht": "hengst",
+    "fei_id": "106OI41",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "king-cjs-2015": {
+    "geslacht": "hengst",
+    "fei_id": "107WD77",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "rainbow-van-t-zorgvliet-2017": {
+    "geslacht": "hengst",
+    "fei_id": "108CX07",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "guidam-s-willow-the-second-2010": {
+    "geslacht": "hengst",
+    "fei_id": "105IF57",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "cero-blue-tn-2017": {
+    "geslacht": "hengst",
+    "fei_id": "107YI75",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "leonardo-van-de-kapel-2017": {
+    "geslacht": "hengst",
+    "fei_id": "107UT98",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   },
+   "comme-le-coeur-2016": {
+    "geslacht": "hengst",
+    "fei_id": "107DF31",
+    "stamboom": {},
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ]
+   }
+  }
+ }
+}

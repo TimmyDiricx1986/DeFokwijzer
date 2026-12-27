@@ -1,0 +1,128 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-27",
+ "collecties": {
+  "paarden": {
+   "q-jewel-s-touch-of-quality-2016": {
+    "naam": "Q-Jewel's Touch of Quality",
+    "geslacht": "hengst",
+    "geboortejaar": 2016,
+    "stamboek": "BWP",
+    "fei_id": "107CK86",
+    "stamboom": {
+     "v": "Kannan",
+     "mv": "Querlybet Hero"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Open Sires of the World, CSI5*). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "charming-boy-sdw-z-2017": {
+    "naam": "Charming Boy SDW Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "Zangersheide",
+    "fei_id": "107VR71",
+    "stamboom": {
+     "v": "Comme Il Faut",
+     "mv": "Presley Boy"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Open Sires of the World, CSI5*). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "fast-de-denat-2015": {
+    "naam": "Fast de Denat",
+    "geslacht": "hengst",
+    "geboortejaar": 2015,
+    "stamboek": "Selle Français",
+    "fei_id": "108FQ74",
+    "stamboom": {
+     "v": "Contendro I",
+     "mv": "Kannan"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Open Sires of the World, CSI5*). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "cortez-fz-2018": {
+    "naam": "Cortez FZ",
+    "geslacht": "hengst",
+    "geboortejaar": 2018,
+    "stamboek": "MASAF",
+    "fei_id": "108LP22",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "mv": "Canturano"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Open Sires of the World, CSI5*). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   },
+   "rendez-vous-du-risoir-2017": {
+    "naam": "Rendez-Vous du Risoir",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "fei_id": "108KE55",
+    "stamboom": {
+     "v": "Lamm de Fetan",
+     "mv": "Ohio van de Padenborre"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Open Sires of the World",
+      "url": "https://results.hippodata.de/2026/2729/html/en/longinestiming/startlist_01.html",
+      "datum": "2026-12-27"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Open Sires of the World, CSI5*). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-27"
+   }
+  }
+ }
+}
