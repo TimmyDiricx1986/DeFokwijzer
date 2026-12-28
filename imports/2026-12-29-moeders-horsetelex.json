@@ -1,0 +1,1266 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-29",
+ "collecties": {
+  "paarden": {
+   "querida-vh-hof-ter-heide-2016": {
+    "stamboom": {
+     "m": "Hip Hop van de Plataanhoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Querida%20van%20het%20Hof%20ter%20Heide&year=2016",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Hip Hop van de Plataanhoeve.",
+    "ueln": "056002W00313895"
+   },
+   "angel-z-2011": {
+    "stamboom": {
+     "m": "Babouche Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Angel%20Z&year=2011",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Babouche Z.",
+    "ueln": "056015Z55647311"
+   },
+   "teruki-du-zaire-mgsk-2019": {
+    "stamboom": {
+     "m": "Norki Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Teruki%20du%20Zaire%20MGSK&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Norki Z.",
+    "ueln": "056002W00323225"
+   },
+   "thelma-dm-2019": {
+    "stamboom": {
+     "m": "Juice van Schuttershof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Thelma%20DM&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Juice van Schuttershof.",
+    "ueln": "056002W00321903"
+   },
+   "johana-vh-smishof-2009": {
+    "stamboom": {
+     "m": "Fatmy 2"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Johana%20van%20het%20Smishof&year=2009",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Fatmy 2.",
+    "ueln": "056002W00291077"
+   },
+   "carrera-van-het-gehucht-z-2011": {
+    "stamboom": {
+     "m": "Fadina van het Poezelhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Carrera%20van%20het%20Gehucht%20Z&year=2011",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Fadina van het Poezelhof.",
+    "ueln": "056015Z55674711"
+   },
+   "gypsy-chip-2007": {
+    "stamboom": {
+     "m": "Gypsy Cruis"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Gypsy%20Chip&year=2007",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Gypsy Cruis.",
+    "ueln": "372414004737624"
+   },
+   "appollonia-six-dm-z-2020": {
+    "stamboom": {
+     "m": "Edita"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Appollonia%20Six%20DM%20Z&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Edita.",
+    "ueln": "056015Z55263320"
+   },
+   "zetta-bontehof-z-2011": {
+    "stamboom": {
+     "m": "Viale-V"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Zetta%20Bontehof%20Z&year=2011",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Viale-V.",
+    "ueln": "056015Z55631411"
+   },
+   "frivole-2010": {
+    "stamboom": {
+     "m": "Symphorienne"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Frivole&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Symphorienne.",
+    "ueln": "528003201011118"
+   },
+   "mystery-o-2017": {
+    "stamboom": {
+     "m": "Valle Blanche"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Mystery%20O&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Valle Blanche.",
+    "ueln": "528003201703205"
+   },
+   "twannyka-van-sint-anneke-2019": {
+    "stamboom": {
+     "m": "Wonka A"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Twannyka%20van%20Sint%20Anneke&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Wonka A.",
+    "ueln": "056002W00323142"
+   },
+   "gala-des-4-fermes-z-2019": {
+    "stamboom": {
+     "m": "Quastana Relais Pachis"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Gala%20des%204%20Fermes%20Z&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Quastana Relais Pachis.",
+    "ueln": "056015Z55135219"
+   },
+   "chique-zoetendaele-z-2021": {
+    "stamboom": {
+     "m": "Uleika IV"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Chique%20Zoetendaele%20Z&year=2021",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Uleika IV.",
+    "ueln": "056015Z55189521"
+   },
+   "rebelle-g-2017": {
+    "stamboom": {
+     "m": "Siluana"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Rebelle%20G&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Siluana.",
+    "ueln": "056002W00316032"
+   },
+   "oilily-van-t-vennehof-2014": {
+    "stamboom": {
+     "m": "Espritt"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Oilily%20van%20%27t%20Vennehof&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Espritt.",
+    "ueln": "056002W00306548"
+   },
+   "queen-bee-2016": {
+    "stamboom": {
+     "m": "Finesse van 't Boschveld"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Queen%20Bee&year=2016",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Finesse van 't Boschveld.",
+    "ueln": "056002W00312511"
+   },
+   "joberlina-vd-la-rosteehoeve-2009": {
+    "stamboom": {
+     "m": "S-Woberlina van de la Rosteehoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Joberlina%20van%20de%20la%20Rosteehoeve&year=2009",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: S-Woberlina van de la Rosteehoeve.",
+    "ueln": "056002W00293112"
+   },
+   "ginger-van-t-hemeldonk-2006": {
+    "stamboom": {
+     "m": "Dolores van het Hemeldonk"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ginger%20van%20%27t%20Hemeldonk&year=2006",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Dolores van het Hemeldonk.",
+    "ueln": "056002W00253126"
+   },
+   "sancordia-2009": {
+    "stamboom": {
+     "m": "Chandra B"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Sancordia&year=2009",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Chandra B. Stamboeknummer DE441411285009."
+   },
+   "oddetje-van-de-callo-meerschen-2014": {
+    "stamboom": {
+     "m": "D'Jasmine vd Callo Meerschen"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Oddetje%20van%20de%20Callo%20Meerschen&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: D'Jasmine vd Callo Meerschen.",
+    "ueln": "056002W00309171"
+   },
+   "gitana-van-difra-2006": {
+    "stamboom": {
+     "m": "Caline de la Haye"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Gitana%20van%20Difra&year=2006",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Caline de la Haye.",
+    "ueln": "056002W00251974"
+   },
+   "la-bella-z-2018": {
+    "stamboom": {
+     "m": "Fabella"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=La%20Bella%20Z&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Fabella.",
+    "ueln": "056015Z55526418"
+   },
+   "nabri-de-l-isle-2018": {
+    "stamboom": {
+     "m": "Easy Going"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Nabri%20de%20L%27isle&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Easy Going.",
+    "ueln": "528003201804916"
+   },
+   "united-van-de-kesterheide-2020": {
+    "stamboom": {
+     "m": "Ester van den Dael"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=United%20van%20de%20Kesterheide&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Ester van den Dael.",
+    "ueln": "056002W00327017"
+   },
+   "amore-z-2017": {
+    "stamboom": {
+     "m": "Ursula"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Amore%20Z&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Ursula.",
+    "ueln": "056015Z55746917"
+   },
+   "faranka-2010": {
+    "stamboom": {
+     "m": "Zaranka"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Faranka&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Zaranka."
+   },
+   "q-bee-vh-dielshof-z-2009": {
+    "stamboom": {
+     "m": "Call Picobello Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Q%20Bee%20van%20het%20Dielshof%20Z&year=2009",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Call Picobello Z.",
+    "ueln": "056015Z55674609"
+   },
+   "purple-f-van-de-vihta-2020": {
+    "stamboom": {
+     "m": "Eris van de Vihta"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Purple%20F%20van%20de%20Vihta&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Eris van de Vihta.",
+    "ueln": "528003202006360"
+   },
+   "kalusha-2015": {
+    "stamboom": {
+     "m": "Oquista"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Kalusha&year=2015",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Oquista.",
+    "ueln": "528003201508462"
+   },
+   "tangela-d-affligem-z-2020": {
+    "stamboom": {
+     "m": "Hitoya LCS"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Tangela%20d%27Affligem%20Z&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Hitoya LCS.",
+    "ueln": "056015Z55536220"
+   },
+   "siska-van-het-tilburghof-z-2014": {
+    "stamboom": {
+     "m": "Quilordi"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Siska%20van%20het%20Tilburghof%20Z&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Quilordi.",
+    "ueln": "056015Z55614014"
+   },
+   "mylocia-s-2017": {
+    "stamboom": {
+     "m": "Dalocia S"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Mylocia-S&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Dalocia S.",
+    "ueln": "528003201708186"
+   },
+   "babouch-van-de-katten-eeck-z-2020": {
+    "stamboom": {
+     "m": "Touche Pas P"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Babouch%20van%20de%20Katten%20Eeck%20Z&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Touche Pas P.",
+    "ueln": "056015Z55275220"
+   },
+   "la-toucha-van-dorperheide-2011": {
+    "stamboom": {
+     "m": "Igoline de Calips"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=La%20Toucha%20van%20Dorperheide&year=2011",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Igoline de Calips.",
+    "ueln": "056002W00300068"
+   },
+   "ballade-de-la-vie-vds-z-2019": {
+    "stamboom": {
+     "m": "C'est la Vie"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ballade%20de%20La%20Vie%20VDS%20Z&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: C'est la Vie.",
+    "ueln": "056015Z55736119"
+   },
+   "one-and-only-w-2019": {
+    "stamboom": {
+     "m": "Delandra"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=One%20and%20Only%20W&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Delandra.",
+    "ueln": "528003201900811"
+   },
+   "be-gancia-van-t-smisveld-z-2018": {
+    "stamboom": {
+     "m": "Louise van het Dalemhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Be%20Gancia%20van%20%27t%20Smisveld%20Z&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Louise van het Dalemhof.",
+    "ueln": "056015Z55387918"
+   },
+   "qui-vive-van-de-nachtegale-2016": {
+    "stamboom": {
+     "m": "Jeanne d'Arc van de Nachtegale"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Qui-Vive%20van%20de%20Nachtegale&year=2016",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Jeanne d'Arc van de Nachtegale.",
+    "ueln": "056002W00312641"
+   },
+   "caramel-v-d-dresseling-2010": {
+    "stamboom": {
+     "m": "Christa"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Caramel%20van%20de%20Dresseling&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Christa.",
+    "ueln": "826002100022970"
+   },
+   "nina-van-de-steenakker-2013": {
+    "stamboom": {
+     "m": "Oasis van de Wydendrift"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Nina%20van%20de%20Steenakker&year=2013",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Oasis van de Wydendrift.",
+    "ueln": "056002W00303652"
+   },
+   "odessa-2019": {
+    "stamboom": {
+     "m": "Uljana"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Odessa&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Uljana.",
+    "ueln": "826002190886787"
+   },
+   "ella-2004": {
+    "stamboom": {
+     "m": "Obelia"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ella&year=2004",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Obelia.",
+    "ueln": "056002W00231425"
+   },
+   "ta-jeunesse-k-van-kattenheye-2019": {
+    "stamboom": {
+     "m": "Clair de Lune"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ta%20Jeunesse-K%20van%20Kattenheye&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Clair de Lune.",
+    "ueln": "056002W00323810"
+   },
+   "nina-van-lietbeka-2013": {
+    "stamboom": {
+     "m": "Odessa de Tournai"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Nina%20van%20Lietbeka&year=2013",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Odessa de Tournai.",
+    "ueln": "056002W00303791"
+   },
+   "infinity-de-villiers-2014": {
+    "stamboom": {
+     "m": "Mahtob"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Infinity%20de%20Villiers&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Mahtob.",
+    "ueln": "056007000I55879"
+   },
+   "dapper-2008": {
+    "stamboom": {
+     "m": "Pomme de Fleur"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Dapper&year=2008",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Pomme de Fleur.",
+    "ueln": "528003200805778"
+   },
+   "ultima-van-t-akkerhof-2020": {
+    "stamboom": {
+     "m": "Quinta van 't Akkerhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ultima%20van%20%27t%20Akkerhof&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Quinta van 't Akkerhof.",
+    "ueln": "056002W00325828"
+   },
+   "bougran-z-2008": {
+    "stamboom": {
+     "m": "Ramona"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Bougran%20Z&year=2008",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Ramona.",
+    "ueln": "056015Z55621808"
+   },
+   "waquita-id-2022": {
+    "stamboom": {
+     "m": "Hedburn du Haras de Barrages"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Waquita%20ID&year=2022",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Hedburn du Haras de Barrages.",
+    "ueln": "056002W00335590"
+   },
+   "kenza-asborne-z-2018": {
+    "stamboom": {
+     "m": "Nele van Asborne Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Kenza%20Asborne%20Z&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Nele van Asborne Z.",
+    "ueln": "056015Z55374218"
+   },
+   "jessy-belle-de-muze-2015": {
+    "stamboom": {
+     "m": "Dabelle"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Jessy%20Belle%20de%20Muze&year=2015",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Dabelle.",
+    "ueln": "056007000J56502"
+   },
+   "ohlala-keros-2020": {
+    "stamboom": {
+     "m": "Kayop van het Gravenhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ohlala%20Keros&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Kayop van het Gravenhof.",
+    "ueln": "056007000O61291"
+   },
+   "irona-s-twinkeling-2008": {
+    "stamboom": {
+     "m": "Urona van 't Hollaken"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Irona%27s%20Twinkeling&year=2008",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Urona van 't Hollaken.",
+    "ueln": "056002W00272298"
+   },
+   "i-spirit-2013": {
+    "stamboom": {
+     "m": "Virgin van de Moortelshoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=I-Spirit&year=2013",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Virgin van de Moortelshoeve.",
+    "ueln": "528003201309707"
+   },
+   "ciline-vh-kapelhof-z-2014": {
+    "stamboom": {
+     "m": "Ciline de Darco"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ciline%20van%20het%20Kapelhof%20Z&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Ciline de Darco.",
+    "ueln": "056015Z55578314"
+   },
+   "kantella-van-t-merelsnest-2017": {
+    "stamboom": {
+     "m": "Penelope van 't Merelsnest Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Kantella%20van%20%27t%20Merelsnest&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Penelope van 't Merelsnest Z.",
+    "ueln": "056015Z55878017"
+   },
+   "jacarta-equigenne-2014": {
+    "stamboom": {
+     "m": "Marjane"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Jacarta%20Equigenne&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Marjane.",
+    "ueln": "528003201409250"
+   },
+   "maestro-2017": {
+    "stamboom": {
+     "m": "Hulanda"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Maestro&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Hulanda.",
+    "ueln": "528003201702119"
+   },
+   "half-penny-corubert-2017": {
+    "stamboom": {
+     "m": "Elle Driver Corubert"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Half%20Penny%20Corubert&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Elle Driver Corubert.",
+    "ueln": "25000117763242C"
+   },
+   "be-alcantara-2016": {
+    "stamboom": {
+     "m": "Toskana"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Be%20Alcantara&year=2016",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Toskana.",
+    "ueln": "804001320002324"
+   },
+   "odiamant-van-t-laar-2014": {
+    "stamboom": {
+     "m": "Vienna van 't Laar"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Odiamant%20van%20%27t%20Laar&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Vienna van 't Laar.",
+    "ueln": "056002W00308897"
+   },
+   "ensemble-vd-molenberg-z-2012": {
+    "stamboom": {
+     "m": "Femmenor V"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ensemble%20van%20de%20Molenberg%20Z&year=2012",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Femmenor V.",
+    "ueln": "056015Z55827912"
+   },
+   "unite-van-de-torredreef-2020": {
+    "stamboom": {
+     "m": "Virgule de Fancy"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Unite%20van%20de%20Torredreef&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Virgule de Fancy.",
+    "ueln": "056002W00327194"
+   },
+   "contiki-ah-z-2010": {
+    "stamboom": {
+     "m": "Candy Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Contiki%20AH%20Z&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Candy Z.",
+    "ueln": "056015Z55769110"
+   },
+   "thea-van-t-huka-2019": {
+    "stamboom": {
+     "m": "Birmingham From Zellik"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Thea%20van%20%27t%20Huka&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Birmingham From Zellik.",
+    "ueln": "056002W00322847"
+   },
+   "cheldinie-z-2015": {
+    "stamboom": {
+     "m": "Tanja"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Cheldinie%20Z&year=2015",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Tanja.",
+    "ueln": "056015Z55549415"
+   },
+   "cita-de-la-vie-z-2010": {
+    "stamboom": {
+     "m": "Pretty de Riverland"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Cita%20de%20la%20Vie%20Z&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Pretty de Riverland.",
+    "ueln": "056015Z55724110"
+   },
+   "medusa-van-de-kooldries-2012": {
+    "stamboom": {
+     "m": "Lorana"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Medusa%20van%20de%20Kooldries&year=2012",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Lorana.",
+    "ueln": "056002W00303453"
+   },
+   "carenta-vd-molenberg-z-2016": {
+    "stamboom": {
+     "m": "Ensemble vd Molenberg Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Carenta%20van%20de%20Molenberg%20Z&year=2016",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Ensemble vd Molenberg Z.",
+    "ueln": "056015Z55785416"
+   },
+   "lady-amor-sandro-vd-waterhoeve-2011": {
+    "stamboom": {
+     "m": "Bidona"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Lady%20Amor%20Sandro%20van%20de%20Waterhoeve&year=2011",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Bidona.",
+    "ueln": "056002W00303500"
+   },
+   "trixie-2019": {
+    "stamboom": {
+     "m": "Jolitha van 't Vlierhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Trixie&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Jolitha van 't Vlierhof.",
+    "ueln": "056002W00324758"
+   },
+   "ona-van-d-abdijhoeve-2014": {
+    "stamboom": {
+     "m": "Jana van d'Abdijhoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ona%20van%20d%27Abdijhoeve&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Jana van d'Abdijhoeve.",
+    "ueln": "056002W00308353"
+   },
+   "hidden-spot-ds-z-2017": {
+    "stamboom": {
+     "m": "Caramouche Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Hidden%20Spot%20Ds%20Z&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Caramouche Z.",
+    "ueln": "056015Z55733217"
+   },
+   "rama-mia-2017": {
+    "stamboom": {
+     "m": "Mama Mia Picobello Z"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Rama%20Mia&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Mama Mia Picobello Z.",
+    "ueln": "056002W00317081"
+   },
+   "jakedoe-van-het-eikenhof-2009": {
+    "stamboom": {
+     "m": "Priska van het Lindenhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Jakedoe%20van%20het%20Eikenhof&year=2009",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Priska van het Lindenhof.",
+    "ueln": "056002W00291477"
+   },
+   "rome-van-heiste-2017": {
+    "stamboom": {
+     "m": "Hadise van Heiste"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Rome%20van%20Heiste&year=2017",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Hadise van Heiste.",
+    "ueln": "056002W00315766"
+   },
+   "kitana-van-de-waaienburg-2010": {
+    "stamboom": {
+     "m": "Geena van de Waaienburg"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Kitana%20van%20de%20Waaienburg&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Geena van de Waaienburg.",
+    "ueln": "056002W00294938"
+   },
+   "dm-jan-zonder-vrees-2009": {
+    "stamboom": {
+     "m": "Wilkena van 't Achterhof"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=DM%20Jan%20Zonder%20Vrees&year=2009",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Wilkena van 't Achterhof.",
+    "ueln": "056007000D46190"
+   },
+   "florine-tn-2010": {
+    "stamboom": {
+     "m": "Sadine"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Florine%20TN&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Sadine.",
+    "ueln": "528003201005183"
+   },
+   "sienna-van-de-noordheuvel-2018": {
+    "stamboom": {
+     "m": "Shangri-La"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Sienna%20van%20de%20Noordheuvel&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Shangri-La.",
+    "ueln": "056002W00319562"
+   },
+   "silke-van-de-noordheuvel-2018": {
+    "stamboom": {
+     "m": "Pebbels van de Noordheuvel"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Silke%20van%20de%20Noordheuvel&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Pebbels van de Noordheuvel.",
+    "ueln": "056002W00319563"
+   },
+   "ulrike-van-de-noordheuvel-2020": {
+    "stamboom": {
+     "m": "Jirka van de Noordheuvel"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ulrike%20van%20de%20Noordheuvel&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Jirka van de Noordheuvel.",
+    "ueln": "056002W00326486"
+   },
+   "ulysa-van-de-noordheuvel-2020": {
+    "stamboom": {
+     "m": "Hazel van het Hof ten Aart"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ulysa%20van%20de%20Noordheuvel&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Hazel van het Hof ten Aart.",
+    "ueln": "056002W00325092"
+   },
+   "somersby-blue-dp-2018": {
+    "stamboom": {
+     "m": "Eleonore Blue"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Somersby%20Blue%20Dp&year=2018",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Eleonore Blue.",
+    "ueln": "056002W00321378"
+   },
+   "ela-ela-z-2019": {
+    "stamboom": {
+     "m": "Belycette K"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ela%20Ela%20Z&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Belycette K.",
+    "ueln": "056015Z55258119"
+   },
+   "quelle-surprise-d-amour-z-2014": {
+    "stamboom": {
+     "m": "Cameron"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Quelle%20Surprise%20d%27Amour%20Z&year=2014",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Cameron.",
+    "ueln": "056015Z55535614"
+   },
+   "cameli-2019": {
+    "stamboom": {
+     "m": "V-Kiss and Fly"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Cameli&year=2019",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: V-Kiss and Fly. Stamboeknummer DE421000101819."
+   },
+   "uzelle-van-d-elzendreef-2020": {
+    "stamboom": {
+     "m": "Gazelle van de Vaelenberg"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Uzelle%20van%20d%27Elzendreef&year=2020",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Gazelle van de Vaelenberg.",
+    "ueln": "056002W00326975"
+   },
+   "mayden-van-het-avenhof-2012": {
+    "stamboom": {
+     "m": "Disaura"
+    },
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Mayden%20van%20het%20Avenhof&year=2012",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Moeder op 29 december 2026 gevonden op HorseTelex: Disaura.",
+    "ueln": "056002W00301121"
+   }
+  }
+ }
+}
