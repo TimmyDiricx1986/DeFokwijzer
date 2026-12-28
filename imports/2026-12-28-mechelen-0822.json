@@ -1,0 +1,383 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-28",
+ "collecties": {
+  "paarden": {
+   "uganda-de-liebri-z-2018": {
+    "naam": "Uganda de Liebri Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "Z",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1083635-uganda-de-liebri-z_/7",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Posities in de stamboom afgeleid uit de opmaak van de Hippomundo-pagina. Start op Jumping Mechelen 2026 met de Boitselier, Victor (BEL) (CSI2* (rugnummer 209))",
+    "stamboom": {
+     "v": "Untouchable",
+     "m": "Bijou van de Vijfheide",
+     "vv": "Hors la Loi II",
+     "vm": "Promesse",
+     "mv": "Darco",
+     "mm": "Frivole d'Elle",
+     "vvv": "Papillon Rouge",
+     "vvm": "Ariane du Plessis II",
+     "vmv": "Heartbreaker",
+     "vmm": "Chablis",
+     "mvv": "Lugano van la Roche",
+     "mvm": "Ocoucha",
+     "mmv": "Laudanum xx",
+     "mmm": "Source d'Elle"
+    },
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "hailey-dc-stables-z-2016": {
+    "naam": "Hailey DC Stables Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "Z",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/pedigree/performance/730498-hailey-dc-stables-z",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Posities in de stamboom afgeleid uit de volgorde op de Hippomundo-pagina. Moeder daar vermeld als Caretina (Kantinka v.d. Helle). Start op Jumping Mechelen 2026 met Den Doelder, Marinus (BEL) (CSI2* (rugnummer 228))",
+    "stamboom": {
+     "v": "Hooligan de Laubry",
+     "m": "Caretina",
+     "vv": "Clinton",
+     "vm": "Venus de Laubry",
+     "mv": "Caretino",
+     "mm": "Kiki"
+    },
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "lola-vhs-2016": {
+    "naam": "Lola VHS",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "KWPN",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1069911-lola-vhs_/7",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "stamboom": {
+     "v": "Glenfiddich VDL",
+     "m": "D-Madelon VHS",
+     "vv": "Bacardi VDL",
+     "vm": "Tolivia VDL",
+     "mv": "Zirocco Blue VDL",
+     "mm": "Malta I",
+     "vvv": "Broere VDL Corland",
+     "vvm": "Supardi",
+     "vmv": "Corrado I",
+     "vmm": "Nolivia",
+     "mvv": "Mr. Blue",
+     "mvm": "Licorne des Forets",
+     "mmv": "Acobat II",
+     "mmm": "Elba I"
+    },
+    "opmerking": "Start op Jumping Mechelen 2026 met Gachechiladze, Shalva (GEO) (CSI2* (rugnummer 206))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "stella-vde-2018": {
+    "naam": "Stella VDE",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "BWP",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/905824-stella-vde_/5",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "stamboom": {
+     "v": "Nixon van 't Meulenhof",
+     "m": "Fine Fleur Hero",
+     "vv": "Denzel van 't Meulenhof",
+     "vm": "Carthina Z",
+     "mv": "Querlybet Hero",
+     "mm": "Chanel van het Edehof",
+     "vvv": "Marius Claudius",
+     "vvm": "Narcotique de Muze IV",
+     "vmv": "Carthago Z",
+     "vmm": "Tanagra S van het Darohof",
+     "mvv": "Baloubet du Rouet",
+     "mvm": "Narcotique de Muze II",
+     "mmv": "Kashmir van Schuttershof",
+     "mmm": "Fanny du Mesnil"
+    },
+    "opmerking": "Start op Jumping Mechelen 2026 met Kenis, Pieter (BEL) (CSI2* (rugnummer 204))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "seniorita-van-het-roelhof-z-2017": {
+    "naam": "Seniorita van het Roelhof Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "Z",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/853714-seniorita-van-het-roelhof-z",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "stamboom": {
+     "v": "Solid Gold Z",
+     "m": "Inouschka van het Roelhof",
+     "vv": "Stakkato Gold",
+     "vm": "Callinda Z",
+     "mv": "Quadrillo",
+     "mm": "Anouschka van het Roelhof",
+     "vvv": "Stakkato",
+     "vvm": "Wertherröschen",
+     "vmv": "Calvin Z",
+     "vmm": "Lucinda Z",
+     "mvv": "Quidam de Revel",
+     "mvm": "K-Tiziana",
+     "mmv": "Karioka del Follee",
+     "mmm": "Heidi"
+    },
+    "opmerking": "Start op Jumping Mechelen 2026 met Lopes, Eline (BEL) (CSI2* (rugnummer 239))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "tell-to-tree-r-2018": {
+    "naam": "Tell to Tree R",
+    "naam_varianten": [
+     "Tell To Tree \"R\""
+    ],
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "AES",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1743566-tell-to-tree-r_/5",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Posities in de stamboom afgeleid uit de volgorde op de Hippomundo-pagina. Start op Jumping Mechelen 2026 met Prouvé, Tim (BEL) (CSI2* (rugnummer 258))",
+    "stamboom": {
+     "v": "TNT Andiamo Z",
+     "m": "Tamerella B",
+     "vv": "Animo",
+     "vm": "Taj Mahal",
+     "mv": "Narcos II",
+     "mm": "Pamela des Pins",
+     "vvv": "Almé Z",
+     "vvm": "Irene",
+     "vmv": "Garitchou x",
+     "vmm": "Joyeuse x",
+     "mvv": "Fair Play III",
+     "mvm": "Gemini",
+     "mmv": "Laudanum xx",
+     "mmm": "Jasmina"
+    },
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "elmo-de-bo-z-2019": {
+    "naam": "Elmo de Bo Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2019,
+    "stamboek": "Z",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1069369-elmo-de-bo-z_/7",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "stamboom": {
+     "v": "Eldorado van de Zeshoek",
+     "m": "Critoka",
+     "vv": "Clinton",
+     "vm": "Bijou Orai",
+     "mv": "Catoki",
+     "mm": "Crimana Z",
+     "vvv": "Corrado I",
+     "vvm": "Urte I",
+     "vmv": "Toulon",
+     "vmm": "Ramourai",
+     "mvv": "Cambridge",
+     "mvm": "Bilda",
+     "mmv": "Coriano Z",
+     "mmm": "Primera"
+    },
+    "opmerking": "Start op Jumping Mechelen 2026 met Tat, Alexia Georgiana (ROU) (CSI2* (rugnummer 251))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "looks-good-de-liebri-z-2015": {
+    "naam": "Looks Good de Liebri Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Lector vd Bisschop",
+     "m": "Born To Be Z",
+     "vv": "Bamako de Muze",
+     "vm": "Cordula de Laubry",
+     "mv": "Bentley vd Heffinck",
+     "mm": "Spider Woman",
+     "vvv": "Darco",
+     "vvm": "Fragance de Chalus",
+     "vmv": "For Pleasure",
+     "vmm": "Uganda de Laubry",
+     "mvv": "Upsilon van de Heffinck",
+     "mvm": "Souvenir vd Heffinck",
+     "mmv": "Cavalier Royale",
+     "mmm": "Knoppogue Lady"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/735034-looks-good-de-liebri-z/5",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 met de Boitselier, Victor (BEL) (CSI2* (rugnummer 210))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "riviera-van-het-dennehof-2017": {
+    "naam": "Riviera van het Dennehof",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Chatman",
+     "m": "Luna van het Dennehof",
+     "vv": "Corofino I",
+     "vm": "Goldkueste",
+     "mv": "Prince van de Wolfsakker",
+     "mm": "Valencia",
+     "vvv": "Corrado I",
+     "vvm": "Valeska IV",
+     "vmv": "Lord Calando",
+     "vmm": "Westküste",
+     "mvv": "Nabab de Reve",
+     "mvm": "Renis",
+     "mmv": "Quidam de Revel",
+     "mmm": "Rumba"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/877509",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Ruiter niet vermeld op de bronpagina; koppeling op basis van de naam. Start op Jumping Mechelen 2026 met Heudens, Marthe (BEL) (CSI2* (rugnummer 242))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "tindra-wp-z-2016": {
+    "naam": "Tindra WP Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "Z",
+    "stamboom": {
+     "v": "Tangelo van de Zuuthoeve",
+     "m": "Ilustra Royal Z",
+     "vv": "Narcos II",
+     "vm": "Olympia van de Krekebeke",
+     "mv": "Indorado",
+     "mm": "Charisma VI",
+     "vvv": "Fair Play III",
+     "vvm": "Gemini",
+     "vmv": "Laudanum xx",
+     "vmm": "Racyona Z",
+     "mvv": "Corrado I",
+     "mvm": "Aida 64",
+     "mmv": "Caletto I",
+     "mmm": "Lugana 6"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/725618-tindra-wp-z_/7",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de opmaak van de stamboompagina. Ruiter niet vermeld; koppeling op basis van de naam. Start op Jumping Mechelen 2026 met Lopes, Eline (BEL) (CSI2* (rugnummer 238))",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   }
+  }
+ }
+}
