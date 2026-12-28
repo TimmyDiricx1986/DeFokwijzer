@@ -1,0 +1,157 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-28",
+ "collecties": {
+  "paarden": {
+   "kantella-van-t-merelsnest-2017": {
+    "naam": "Kantella van 't Merelsnest",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "ZANG",
+    "fei_id": "108LX69",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Kannan",
+     "mv": "Plot Blue"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Bosmans Slaapcomfort",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_05.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Bosmans Slaapcomfort, 29 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "jacarta-equigenne-2014": {
+    "naam": "Jacarta Equigenne",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "KWPN",
+    "fei_id": "106WK27",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Lord Z",
+     "mv": "E-Pilot"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Bosmans Slaapcomfort",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_05.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Bosmans Slaapcomfort, 29 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "maestro-2017": {
+    "naam": "Maestro",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "stamboek": "KWPN",
+    "fei_id": "109HM05",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Insider",
+     "mv": "Cardento"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Bosmans Slaapcomfort",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_05.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Bosmans Slaapcomfort, 29 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "half-penny-corubert-2017": {
+    "naam": "Half Penny Corubert",
+    "geslacht": "hengst",
+    "geboortejaar": 2017,
+    "fei_id": "108BW84",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "El Gato Corubert",
+     "mv": "Viens Danser Corubert"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Bosmans Slaapcomfort",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_05.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Bosmans Slaapcomfort, 29 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "be-alcantara-2016": {
+    "naam": "Be Alcantara",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "AES",
+    "fei_id": "108KN03",
+    "kleur": "bruin",
+    "stamboom": {
+     "v": "Colmar",
+     "mv": "Contact Me"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Bosmans Slaapcomfort",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_05.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Bosmans Slaapcomfort, 29 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "odiamant-van-t-laar-2014": {
+    "naam": "Odiamant van 't Laar",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "BWP",
+    "fei_id": "107JK77",
+    "kleur": "schimmel",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "mv": "Clearway"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Longines Timing, startlijst Bosmans Slaapcomfort",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_05.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Start op Jumping Mechelen 2026 (Bosmans Slaapcomfort, 29 december). Moeder nog niet gekend.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   }
+  }
+ }
+}
