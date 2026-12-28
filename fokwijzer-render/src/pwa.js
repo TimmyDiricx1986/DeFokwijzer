@@ -45,41 +45,86 @@
   }
 
   // ---------------------------------------------------------------- knop "Installeer de app" (Android, Chrome, Edge)
-  var uitgesteld = null;
+  // Eén vaste knop. De accountknoppen in de kop worden pas later opgebouwd (en #artWho wordt dan weggehaald),
+  // dus de knop wordt telkens opnieuw op zijn plaats gezet in plaats van opnieuw gemaakt.
+  var uitgesteld = null, knop = null;
   function installKnop() {
-    var b = document.getElementById("fwInstall");
-    if (!b) {
-      b = el("button", { type: "button", id: "fwInstall", class: "fw-lnk fw-install", hidden: "", text: "Installeer de app" });
-      b.addEventListener("click", function () {
+    if (!knop) {
+      knop = el("button", { type: "button", id: "fwInstall", class: "fw-lnk fw-install", hidden: "", text: "Installeer de app" });
+      knop.addEventListener("click", function () {
         if (!uitgesteld) return;
         uitgesteld.prompt();
-        uitgesteld.userChoice.then(function () { uitgesteld = null; b.hidden = true; }, function () {});
+        uitgesteld.userChoice.then(function () { uitgesteld = null; knop.hidden = true; }, function () {});
       });
     }
-    // In het menu bovenaan, bij de accountknoppen (die later geladen worden).
-    var plek = document.querySelector("header.top .fw-acct") || document.querySelector("header.top .hdr-side");
-    if (plek && b.parentNode !== plek) plek.appendChild(b);
-    return b;
+    knop.hidden = !uitgesteld || standalone();
+    var plek = document.querySelector("header.top .fw-acct:not(#artWho)") || document.querySelector("header.top .hdr-side");
+    if (plek && knop.parentNode !== plek) plek.appendChild(knop);
+    return knop;
+  }
+  var waker = null;
+  function bewaak() {
+    if (waker || !("MutationObserver" in window)) return;
+    var kop = document.querySelector("header.top");
+    if (!kop) return;
+    waker = new MutationObserver(function () { if (uitgesteld && (!knop || !document.contains(knop) || !knop.closest(".fw-acct:not(#artWho)"))) installKnop(); });
+    waker.observe(kop, { childList: true, subtree: true });
   }
   window.addEventListener("beforeinstallprompt", function (e) {
     e.preventDefault();
     if (standalone()) return;
     uitgesteld = e;
-    installKnop().hidden = false;
-    // De accountknoppen komen pas na het laden: zet de knop dan opnieuw op zijn plaats.
-    var tries = 0, t = setInterval(function () { installKnop(); if (++tries > 20 || document.querySelector("header.top .fw-acct #fwInstall")) clearInterval(t); }, 500);
+    installKnop();
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { installKnop(); bewaak(); });
+    else bewaak();
   });
   window.addEventListener("appinstalled", function () {
     uitgesteld = null;
-    var b = document.getElementById("fwInstall");
-    if (b) b.hidden = true;
+    if (knop) knop.hidden = true;
   });
+
+  // ---------------------------------------------------------------- ingebouwde browser van Instagram, Facebook, TikTok, ...
+  // Daar kan je geen app installeren. We tonen een balk met een knop om De Fokwijzer in de gewone browser te openen.
+  var UA = navigator.userAgent || "";
+  function inApp() {
+    if (/Instagram/i.test(UA)) return "Instagram";
+    if (/FBAN|FBAV|FB_IAB|FBIOS|Messenger/i.test(UA)) return "Facebook";
+    if (/musical_ly|BytedanceWebview|TikTok/i.test(UA)) return "TikTok";
+    if (/LinkedInApp/i.test(UA)) return "LinkedIn";
+    if (/Snapchat/i.test(UA)) return "Snapchat";
+    if (/Pinterest/i.test(UA)) return "Pinterest";
+    return "";
+  }
+  var ios = /iPhone|iPad|iPod/.test(UA) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(UA);
+  function inAppBalk() {
+    var app = inApp();
+    if (!app || standalone() || lees("fw-inapp") === "weg" || document.getElementById("fwInApp")) return;
+    var url = location.href.replace(/#.*$/, "");
+    var open = null;
+    if (android) {
+      var zonder = url.replace(/^https?:\/\//, "");
+      open = "intent://" + zonder + "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(url) + ";end";
+    } else if (ios) {
+      open = "x-safari-" + url;
+    }
+    var uitleg = ios
+      ? "Je bekijkt De Fokwijzer in " + app + ". Wil je de app op je beginscherm? Open de site in Safari (via ··· en 'Openen in externe browser') en kies Deel, 'Zet op beginscherm'."
+      : "Je bekijkt De Fokwijzer in " + app + ". Wil je de app installeren? Open de site in Chrome (via ⋮ en 'Openen in Chrome' of 'Openen in browser').";
+    var sluit = el("button", { type: "button", class: "fw-ios-x", "aria-label": "Sluiten", title: "Sluiten", text: "×" });
+    var kids = [el("img", { src: "/icons/icon-192.png", alt: "", width: "36", height: "36" }), el("span", { text: uitleg })];
+    if (open) kids.push(el("a", { class: "fw-inapp-open", href: open, text: ios ? "Open in Safari" : "Open in Chrome" }));
+    kids.push(sluit);
+    var balk = el("div", { id: "fwInApp", class: "fw-ios-tip fw-inapp", role: "note" }, kids);
+    sluit.addEventListener("click", function () { schrijf("fw-inapp", "weg"); balk.parentNode && balk.parentNode.removeChild(balk); });
+    document.body.appendChild(balk);
+  }
 
   // ---------------------------------------------------------------- tip voor iPhone en iPad (Safari)
   function iosSafari() {
     var ua = navigator.userAgent || "";
     var ios = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    return ios && /Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|OPiOS/.test(ua);
+    return ios && /Safari/.test(ua) && !/FxiOS|OPiOS/.test(ua) && !inApp();
   }
   function iosTip() {
     if (!iosSafari() || standalone() || lees("fw-ios-tip") === "weg" || document.getElementById("fwIosTip")) return;
@@ -92,6 +137,7 @@
     sluit.addEventListener("click", function () { schrijf("fw-ios-tip", "weg"); tip.parentNode && tip.parentNode.removeChild(tip); });
     document.body.appendChild(tip);
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(iosTip, 1500); });
-  else setTimeout(iosTip, 1500);
+  function tips() { if (inApp()) inAppBalk(); else iosTip(); }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(tips, 1500); });
+  else setTimeout(tips, 1500);
 })();
