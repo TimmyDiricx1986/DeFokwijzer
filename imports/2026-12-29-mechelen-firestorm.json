@@ -1,0 +1,41 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-29",
+ "collecties": {
+  "paarden": {
+   "firestorm-2010": {
+    "naam": "Firestorm",
+    "geslacht": "merrie",
+    "geboortejaar": 2010,
+    "stamboek": "KWPN",
+    "stamboom": {
+     "v": "Diarado",
+     "m": "Argentina LCH",
+     "mv": "Argentinus"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Firestorm&year=2010",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking": "Vermoedelijk Firestorm LCH op HorseTelex: geboortejaar en stamboek kloppen, de startlijst geeft geen vader om het te bevestigen (inschatting Timmy, 29 december 2026). Start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-29",
+    "naam_varianten": [
+     "Firestorm LCH"
+    ],
+    "ueln": "528003201000541"
+   }
+  }
+ }
+}
