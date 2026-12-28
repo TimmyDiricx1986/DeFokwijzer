@@ -1,0 +1,194 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-28",
+ "collecties": {
+  "paarden": {
+   "iglesias-d-v": {
+    "naam": "Iglesias D.V.",
+    "stamboom": {
+     "v": "Quasimodo van de Molendreef"
+    },
+    "bronnen": [
+     {
+      "naam": "VDL Stud",
+      "url": "https://vdlstud.com/en/nieuws/Iglesias-DV-by-Quasimodo-vd-Molendreef-wins-the-3-150m-Grand-Prix-of-Oliva",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Geslacht en geboortejaar niet vermeld. Het bericht noemt Olivier Robert als ruiter (nu Ciaran Nallon op de startlijst). Onvolledig: enkel vader bekend; geslacht onbekend. Start op Jumping Mechelen 2026 met Nallon, Ciaran (IRL) (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "kolman-vdp-2015": {
+    "naam": "Kolman VDP",
+    "geslacht": "hengst",
+    "geboortejaar": 2015,
+    "stamboek": "KWPN",
+    "stamboom": {
+     "v": "Harley VDL",
+     "m": "Darina",
+     "vv": "Heartbreaker",
+     "vm": "Larthago",
+     "mv": "Vegas VDL",
+     "mm": "Narina",
+     "vvv": "Nimmerdor",
+     "vvm": "Bacarole",
+     "vmv": "Carthago Z",
+     "vmm": "Daisy IV",
+     "mvv": "Broere VDL Atlantic",
+     "mvm": "Nellandra",
+     "mmv": "Indoctro"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1197235-kolman-vdp_/6",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Kleur volgens Hippomundo: bruin (bay). Posities in de stamboom afgeleid uit de volgorde op de Hippomundo-pagina (geen labels). Ruiter niet op die pagina bevestigd; enige gevonden paard met deze naam. Start op Jumping Mechelen 2026 met Breen, Shane (IRL) (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "toulouse-van-t-prinsenveld-z-2015": {
+    "naam": "Toulouse van't Prinsenveld Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Tangelo van de Zuuthoeve",
+     "m": "Havana van de Vinusakker",
+     "vv": "Narcos II",
+     "vm": "Olympia van de Krekebeke",
+     "mv": "Carabas v/d Wateringhoeve",
+     "mm": "Winky",
+     "vvv": "Fair Play III",
+     "vvm": "Gemini",
+     "vmv": "Laudanum xx",
+     "vmm": "Racyona Z",
+     "mvv": "Toulon",
+     "mvm": "Witske van de Wateringhoeve",
+     "mmv": "Leader M",
+     "mmm": "Ranja"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/858495-toulouse-vant-prinsenveld-z/5",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Kleur volgens Hippomundo: bruin (bay). Alleen de vader is als zodanig aangeduid; overige posities afgeleid uit de volgorde op de Hippomundo-pagina, te controleren. Ruiter niet op die pagina bevestigd. ClipMyHorse 'Toulouse VG' (ruin) is een ander paard. Start op Jumping Mechelen 2026 met Macieira, Stephanie (BRA) (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "amanda-blue-2018": {
+    "naam": "Amanda Blue",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "OS",
+    "stamboom": {
+     "v": "Action Blue",
+     "m": "Laurentia",
+     "mv": "Last Man Standing"
+    },
+    "bronnen": [
+     {
+      "naam": "Oldenburger Verband",
+      "url": "https://oldenburger-pferde.com/en/news-en/6369-amanda-blue-wins-final-in-leipzig",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Won de Youngster Tour-finale op de CSI5*-W Leipzig. Geslacht afgeleid uit 'she won' op de Oldenburger-pagina; ruiter Tom Schewe komt overeen. Start op Jumping Mechelen 2026 met Schewe, Tom (GER) (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "castanha-van-het-beeckhof-z-2017": {
+    "naam": "Castanha van het Beeckhof Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "Zangersheide",
+    "stamboom": {
+     "v": "Comilfo Plus Z",
+     "m": "Tsarina Z",
+     "vv": "Comme il faut",
+     "vm": "Baronesse",
+     "mv": "Tsar Hero",
+     "mm": "For Fun",
+     "vvv": "Cornet Obolensky",
+     "vvm": "Ratina Z",
+     "vmv": "Balou du Rouet",
+     "vmm": "Weinranke",
+     "mvv": "Ogano Sitte",
+     "mvm": "Da Silva Hero",
+     "mmv": "For Pleasure",
+     "mmm": "Tsarina"
+    },
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/853908-castanha-van-het-beeckhof-z/6",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Kleur volgens Hippomundo: vos. Ruiter niet op de pagina bevestigd; unieke naam. Start op Jumping Mechelen 2026 met Schmitz, Edouard (SUI) (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "vdl-groep-nino-du-roton-2013": {
+    "naam": "VDL Groep Nino du Roton",
+    "naam_varianten": [
+     "Nino du Roton"
+    ],
+    "geboortejaar": 2013,
+    "stamboek": "BWP",
+    "bronnen": [
+     {
+      "naam": "SalarySport",
+      "url": "https://salarysport.com/equestrian/show-jumping/horses/vdl-groep-nino-du-roton/",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "Startlijst Jumping Mechelen 2026",
+      "url": "https://www.fei.org/events/2026_CI_0088/Mechelen",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Geslacht en afstamming onbekend: de bron vermeldt enkel stamboek, geboortejaar en ruiter. Start op Jumping Mechelen 2026 met van Asten, Leopold (NED) (CSI5*-W)",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   }
+  }
+ }
+}
