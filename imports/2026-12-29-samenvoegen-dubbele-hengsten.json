@@ -1,0 +1,67 @@
+{
+ "formaat": "fokwijzer-samenvoegen",
+ "datum": "2026-12-29",
+ "samenvoegen": [
+  {
+   "houden": "bel002w00184083",
+   "weg": "windows-vh-costersv-cornet-obolensky-d-12",
+   "reden": "Zelfde hengst. Akkoord Timmy.",
+   "naam_varianten_erbij": [
+    "Windows vh Costersveld"
+   ]
+  },
+  {
+   "houden": "bel002w00184083",
+   "weg": "windows-vh-costersveld",
+   "reden": "Zelfde hengst. Akkoord Timmy."
+  },
+  {
+   "houden": "by-cera-d-ick",
+   "weg": "ceira-d-ick",
+   "reden": "Zelfde hengst. Akkoord Timmy.",
+   "naam_varianten_erbij": [
+    "By Ceira d'Ick"
+   ]
+  },
+  {
+   "houden": "by-cera-d-ick",
+   "weg": "cera-d-ick",
+   "reden": "Zelfde hengst. Akkoord Timmy."
+  },
+  {
+   "houden": "c-est-belle-2008",
+   "weg": "conpucca-bestaat-niet",
+   "naam_varianten_erbij": [
+    "Conpucca"
+   ],
+   "reden": "Zelfde merrie onder een andere naam. Akkoord Timmy."
+  }
+ ],
+ "zetten": {
+  "cornet-s-prinz-2005": {
+   "stamboom": {
+    "vv": "Clinton"
+   },
+   "opmerking_toevoeging": "Vader van de vader rechtgezet op 29 december 2026 (akkoord Timmy): Clinton in plaats van Windows vh Costersveld."
+  },
+  "c-est-belle-2008": {
+   "stamboom": {
+    "m": "Pucca"
+   },
+   "bronnen": [
+    {
+     "naam": "HorseTelex (commerciële bron), als Conpucca",
+     "url": "https://www.horsetelex.com/horses/search?name=Conpucca&year=2008",
+     "datum": "2026-12-29"
+    }
+   ],
+   "opmerking_toevoeging": "Op HorseTelex als Conpucca (Holsteiner, DE421000377208): zelfde geboortejaar, vader en moedervader (akkoord Timmy, 29 december 2026)."
+  }
+ },
+ "verwijderen": [
+  {
+   "id": "pavlov-2017",
+   "reden": "Rijpony volgens HorseTelex (Deutsches Reitpony). Akkoord Timmy."
+  }
+ ]
+}

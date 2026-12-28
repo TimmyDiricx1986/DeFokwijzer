@@ -4,7 +4,8 @@
 Bestand (imports/<datum>-samenvoegen-<naam>.json):
 {"formaat": "fokwijzer-samenvoegen", "datum": "YYYY-MM-DD",
  "zetten": {"<id>": {"stamboom": {"mv": "..."}, "bronnen": [...], "opmerking_toevoeging": "..."}},   (optioneel, overschrijft)
- "samenvoegen": [{"houden": "<id>", "weg": "<id>", "naam_varianten_erbij": ["..."], "reden": "..."}]}
+ "samenvoegen": [{"houden": "<id>", "weg": "<id>", "naam_varianten_erbij": ["..."], "reden": "..."}],
+ "verwijderen": [{"id": "<id>", "reden": "..."}]}   (optioneel, enkel na akkoord van de beheerder)
 
 Per paar:
 - het record "houden" blijft; lege velden en lege stamboomvakken worden aangevuld uit "weg";
@@ -109,6 +110,11 @@ def main():
         if t and t not in str(d.get("opmerking", "")): d["opmerking"] = (str(d.get("opmerking") or "") + " " + t).strip()
         if datum: d["bijgewerkt"] = datum
         gewijzigd[id_] = d
+    # "verwijderen": paarden die niet op de site horen (bv. een pony), enkel na akkoord van de beheerder
+    for x in spec.get("verwijderen") or []:
+        if x["id"] in paarden:
+            te_verwijderen.append(x["id"]); gewijzigd.pop(x["id"], None)
+        else: print(f"OVERGESLAGEN: {x['id']} bestaat niet.")
     docs = [{"coll": "paarden", "id": i, "data": neutralize(d)} for i, d in gewijzigd.items()]
     fout = 0
     for i in range(0, len(docs), 150):

@@ -5248,16 +5248,17 @@
   },
   {
    "naam": "Be Alcantara",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Breen, Shane (IRL)",
    "klassen": [
     "CSI5*-W (rugnummer 547)"
    ],
    "startdagen": [],
    "bron": "https://www.fei.org/events/2026_CI_0088/Mechelen",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 07:22",
-   "opmerking_zoeken": "Irish Field (https://www.theirishfield.ie/international-breen-unbeatable-on-be-alcantara-914230) vermeldt enkel dat Breen het paard naar winst in een 1.45m reed; geen geslacht, geboortejaar of afstamming."
+   "opmerking_zoeken": "Irish Field (https://www.theirishfield.ie/international-breen-unbeatable-on-be-alcantara-914230) vermeldt enkel dat Breen het paard naar winst in een 1.45m reed; geen geslacht, geboortejaar of afstamming.",
+   "id": "be-alcantara-2016"
   },
   {
    "naam": "Domingo van Klapscheut Z",
@@ -6795,17 +6796,18 @@
   },
   {
    "naam": "Midnight Solstice",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "McLean, Alexander (GBR)",
    "klassen": [
     "CSI2* (rugnummer 219)"
    ],
    "startdagen": [],
    "bron": "https://www.fei.org/events/2026_CI_0088/Mechelen",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 08:22",
    "opmerking_zoeken": "Geen paardenpagina in de zoekresultaten.",
-   "opmerking": "Zoekopdracht gaf enkel nieuws over de ruiter, geen gegevens over dit paard."
+   "opmerking": "Zoekopdracht gaf enkel nieuws over de ruiter, geen gegevens over dit paard.",
+   "id": "midnight-solstice-2017"
   },
   {
    "naam": "Eleven",
@@ -7140,16 +7142,17 @@
   },
   {
    "naam": "Concordia Pkz",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Prodan, Oleksandr (UKR)",
    "klassen": [
     "CSI5*-W (rugnummer 510)"
    ],
    "startdagen": [],
    "bron": "https://www.fei.org/events/2026_CI_0088/Mechelen",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 07:22",
-   "opmerking_zoeken": "Geen relevante zoekresultaten."
+   "opmerking_zoeken": "Geen relevante zoekresultaten.",
+   "id": "concordia-pkz-2017"
   },
   {
    "naam": "Diamond Quality Z",
@@ -7251,16 +7254,17 @@
   },
   {
    "naam": "Odiamant van 't Laar",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Reilly, Deirdre (IRL)",
    "klassen": [
     "CSI5*-W (rugnummer 548)"
    ],
    "startdagen": [],
    "bron": "https://www.fei.org/events/2026_CI_0088/Mechelen",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 07:22",
-   "opmerking_zoeken": "Geen pagina over dit paard. Het gecontroleerde ClipMyHorse-resultaat is een ander paard (Orange Lady van de Hagenhorst)."
+   "opmerking_zoeken": "Geen pagina over dit paard. Het gecontroleerde ClipMyHorse-resultaat is een ander paard (Orange Lady van de Hagenhorst).",
+   "id": "odiamant-van-t-laar-2014"
   },
   {
    "naam": "Quainton X-Rated",
@@ -8683,7 +8687,7 @@
   },
   {
    "naam": "Sevilla Dw",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8693,12 +8697,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over een springpaard Sevilla DW gevonden."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over een springpaard Sevilla DW gevonden.",
+   "id": "sevilla-dw-2018"
   },
   {
    "naam": "Red-Star KSL",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8708,12 +8713,12 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; treffers als Red Star van de Eedthoek of Red Star M dragen niet de toevoeging KSL."
   },
   {
    "naam": "Ensemble Vd Molenberg Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8723,12 +8728,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden, enkel andere paarden met een gelijkaardig achtervoegsel."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden, enkel andere paarden met een gelijkaardig achtervoegsel.",
+   "id": "ensemble-vd-molenberg-z-2012"
   },
   {
    "naam": "Ultra VD Bisschop",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8738,12 +8744,12 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; wel andere paarden met achtervoegsel vd Bisschop (o.a. Ube vd Bisschop), geen Ultra."
   },
   {
    "naam": "Unite van de Torredreef",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8753,12 +8759,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden.",
+   "id": "unite-van-de-torredreef-2020"
   },
   {
    "naam": "Centolou PS",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8768,12 +8775,12 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; treffers (o.a. Centlou, Cest Filou PS, Contilouthago PS) zijn andere namen."
   },
   {
    "naam": "Contiki AH Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8783,12 +8790,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over Contiki AH Z gevonden; Contiki van de Ark Z is een ander paard."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over Contiki AH Z gevonden; Contiki van de Ark Z is een ander paard.",
+   "id": "contiki-ah-z-2010"
   },
   {
    "naam": "Qaliska Van De Peereboom",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8798,12 +8806,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; wel Nauwsika van de Pereboom (andere naam en spelling), geen Qaliska."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; wel Nauwsika van de Pereboom (andere naam en spelling), geen Qaliska.",
+   "id": "qaliska-van-de-peereboom-2016"
   },
   {
    "naam": "Thea Van't Huka",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8813,12 +8822,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden.",
+   "id": "thea-van-t-huka-2019"
   },
   {
    "naam": "HEAVY METAL RR Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8828,12 +8838,12 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht."
   },
   {
    "naam": "U2 van het Nieuwenhof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8843,12 +8853,12 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Hippomundo kent een hengst U2 (2014, OS, fokker in Duitsland), maar zonder achtervoegsel; niet te bevestigen als hetzelfde paard."
   },
   {
    "naam": "Cheldinie Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8858,12 +8868,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; alleen gelijkende namen (o.a. Chellina Z, Chellsini Z)."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; alleen gelijkende namen (o.a. Chellina Z, Chellsini Z).",
+   "id": "cheldinie-z-2015"
   },
   {
    "naam": "Cita De La Vie Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8873,8 +8884,9 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden in toegestane bronnen."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden in toegestane bronnen.",
+   "id": "cita-de-la-vie-z-2010"
   },
   {
    "naam": "Géronimo De Léau",
@@ -8923,7 +8935,7 @@
   },
   {
    "naam": "Quinturo 2",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8933,7 +8945,7 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; alleen gelijkende namen (o.a. Quintero, Quintus, Quintair)."
   },
   {
@@ -8953,7 +8965,7 @@
   },
   {
    "naam": "Mekainsi R",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8963,12 +8975,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden.",
+   "id": "mekainsi-r-2012"
   },
   {
    "naam": "Rodrigues Dw",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8978,12 +8991,12 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht; wel andere paarden met achtervoegsel DW, geen Rodrigues."
   },
   {
    "naam": "Medusa van de Kooldries",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -8993,12 +9006,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden; Medusa DV Z is een ander paard."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden; Medusa DV Z is een ander paard.",
+   "id": "medusa-van-de-kooldries-2012"
   },
   {
    "naam": "Carenta vd Molenberg Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -9008,12 +9022,13 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
-   "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht."
+   "status": "al_aanwezig",
+   "opmerking": "Geen pagina over dit paard gevonden met 1 zoekopdracht.",
+   "id": "carenta-vd-molenberg-z-2016"
   },
   {
    "naam": "Tornado Van De Meyhoeve",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336515 (equipe) (26-12, 17:01)"
@@ -9023,7 +9038,7 @@
    ],
    "bron": "https://online.equipe.com/startlists/1336515",
    "laatst_gecontroleerd": "2026-12-28 10:22",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "opmerking": "Geen pagina over dit paard gevonden. Een BWP-hengstenfiche van Tornado (2019, v. Bamako de Muze) vermeldt geen achtervoegsel en is niet te koppelen."
   },
   {
@@ -9044,7 +9059,7 @@
   },
   {
    "naam": "Orchid's Rowdy",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9053,14 +9068,14 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "Geen treffer op deze naam in de zoekopdracht; enkel andere Orchid-paarden."
   },
   {
    "naam": "Atilo Van Het Weidse Hof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9069,14 +9084,14 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht: geen pagina over een paard met deze naam; enkel andere paarden (o.a. O'Vigolon van het Weidse Hof)."
   },
   {
    "naam": "Gueplou des serres",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9085,14 +9100,14 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "Geen treffer met deze naam in de zoekresultaten."
   },
   {
    "naam": "M'Gulliver",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9101,7 +9116,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht: geen resultaat met deze naam; enkel andere Gulliver-paarden (volbloeden e.a.)."
@@ -9124,7 +9139,7 @@
   },
   {
    "naam": "Chupito",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9133,7 +9148,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht: geen paard met de naam Chupito in de resultaten; korte algemene naam."
@@ -9156,7 +9171,7 @@
   },
   {
    "naam": "rayman du pré lilas",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9165,7 +9180,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht: geen resultaat over een paard met deze naam."
@@ -9204,7 +9219,7 @@
   },
   {
    "naam": "Mabeline'S Joey Junior",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9213,7 +9228,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "Geen treffer op deze naam in de zoekresultaten."
@@ -9236,7 +9251,7 @@
   },
   {
    "naam": "Campanero",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9245,14 +9260,14 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "Algemene naam; geen treffer die deze naam eenduidig aanwijst."
   },
   {
    "naam": "Watou van de Vely",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9261,7 +9276,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht en 1 geopende pagina (bleek een ander paard): geen gegevens over Watou van de Vely."
@@ -9394,7 +9409,7 @@
   },
   {
    "naam": "CÉSAR VAN DEN HAM",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9403,7 +9418,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht: geen paard César van den Ham; wel andere César/Caesar-paarden (o.a. César van het Cauterhof Z)."
@@ -9426,7 +9441,7 @@
   },
   {
    "naam": "Addict Boy Fun",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": null,
    "klassen": [
     "Klasse 1336506 (equipe) (28-12, 09:45)"
@@ -9435,7 +9450,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336506",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 12:21",
    "opmerking_zoeken": "Vermoedelijk pony- of jeugdproef (te bevestigen): niet verder opgezocht, ruiter niet bewaard.",
    "opmerking": "1 zoekopdracht: geen paard Addict Boy Fun in de resultaten."
@@ -9473,7 +9488,7 @@
   },
   {
    "naam": "Frivole",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Sacha Doms",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
@@ -9484,13 +9499,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 09:21",
-   "opmerking_zoeken": "Zoekterm met ruiter en \"jument saut d obstacles\" gaf geen passende paardenpagina; geslacht en afstamming niet vast te stellen."
+   "opmerking_zoeken": "Zoekterm met ruiter en \"jument saut d obstacles\" gaf geen passende paardenpagina; geslacht en afstamming niet vast te stellen.",
+   "id": "frivole-2010"
   },
   {
    "naam": "Off Limits",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": "Louise-Marie Colman",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)"
@@ -9499,7 +9515,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 11:21",
    "opmerking": "Gezocht op naam met ruiter en BWP; geen resultaat dat dit paard aanwijst. Veelvoorkomende naam, geslacht niet bevestigd."
   },
@@ -9520,7 +9536,7 @@
   },
   {
    "naam": "Upwind van Tenhaegendoorn",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": "Gerrit Baeten",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)"
@@ -9529,13 +9545,13 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 11:21",
    "opmerking": "Gezocht op volledige naam met BWP; geen resultaat over dit paard."
   },
   {
    "naam": "Picolit",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Vic Windey",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)"
@@ -9544,9 +9560,10 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 11:21",
-   "opmerking": "Gezocht op naam met ruiter en BWP; geen resultaat dat dit paard aanwijst. Geslacht niet bevestigd."
+   "opmerking": "Gezocht op naam met ruiter en BWP; geen resultaat dat dit paard aanwijst. Geslacht niet bevestigd.",
+   "id": "picolit-2015"
   },
   {
    "naam": "Maia",
@@ -9565,7 +9582,7 @@
   },
   {
    "naam": "Mystery O",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "juna de bontridder",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
@@ -9576,13 +9593,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 11:21",
-   "opmerking": "Gezocht op naam met BWP en Zangersheide; geen resultaat dat Mystery O vermeldt. Geslacht niet bevestigd."
+   "opmerking": "Gezocht op naam met BWP en Zangersheide; geen resultaat dat Mystery O vermeldt. Geslacht niet bevestigd.",
+   "id": "mystery-o-2017"
   },
   {
    "naam": "Rama Mia",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Eline Vrancken",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)"
@@ -9591,13 +9609,14 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 11:21",
-   "opmerking": "Gezocht op naam met BWP en stamboom; geen resultaat dat dit paard aanwijst. Geslacht niet bevestigd."
+   "opmerking": "Gezocht op naam met BWP en stamboom; geen resultaat dat dit paard aanwijst. Geslacht niet bevestigd.",
+   "id": "rama-mia-2017"
   },
   {
    "naam": "Joanca",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Dorien Vandecruys",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
@@ -9608,13 +9627,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 09:21",
-   "opmerking_zoeken": "Eén zoekopdracht (naam, ruiter, springpaard); geen treffer over dit paard. Geslacht niet vast te stellen."
+   "opmerking_zoeken": "Eén zoekopdracht (naam, ruiter, springpaard); geen treffer over dit paard. Geslacht niet vast te stellen.",
+   "id": "joanca-2009"
   },
   {
    "naam": "Libre",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": "Sofie Timmermans",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)"
@@ -9623,7 +9643,7 @@
     "2026-12-28"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 11:21",
    "opmerking": "Gezocht op naam met ruiter en stamboom; geen resultaat dat dit paard aanwijst. Zeer algemene naam, geslacht niet bevestigd."
   },
@@ -9644,7 +9664,7 @@
   },
   {
    "naam": "Q Bee vh Dielshof Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Anouk De Proft",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
@@ -9655,9 +9675,10 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 11:21",
-   "opmerking": "Gezocht op uitgeschreven naam met Zangersheide; geen resultaat over dit paard. Geslacht niet bevestigd."
+   "opmerking": "Gezocht op uitgeschreven naam met Zangersheide; geen resultaat over dit paard. Geslacht niet bevestigd.",
+   "id": "q-bee-vh-dielshof-z-2009"
   },
   {
    "naam": "Savannah VD Donkhoeve",
@@ -9676,7 +9697,7 @@
   },
   {
    "naam": "Quirinus V/d Poenjaard",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
@@ -9686,7 +9707,7 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 11:21",
    "opmerking": "Een zoekopdracht gaf geen resultaat met dit paard; enkel andere paarden met de naam Quirinus."
   },
@@ -9752,7 +9773,7 @@
   },
   {
    "naam": "Kavanna Eh Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
@@ -9762,9 +9783,10 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 11:21",
-   "opmerking": "Zoeken en twee paginabezoeken (ClipMyHorse) leidden enkel naar andere paarden (Euphoria Z, En Vogue Z)."
+   "opmerking": "Zoeken en twee paginabezoeken (ClipMyHorse) leidden enkel naar andere paarden (Euphoria Z, En Vogue Z).",
+   "id": "kavanna-eh-z-2005"
   },
   {
    "naam": "Evita Z",
@@ -9827,7 +9849,7 @@
   },
   {
    "naam": "Troubadour Van Plockroy Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "ruiter": "Bianca Vander Meeren",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
@@ -9838,7 +9860,7 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 11:21",
    "opmerking": "Een zoekopdracht (naam met Zangersheide) gaf geen resultaat over dit paard."
   },
@@ -9874,7 +9896,7 @@
   },
   {
    "naam": "Joly s Etoile",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "ruiter": "Megan Bouckaert",
    "klassen": [
     "Klasse 1336507 (equipe) (28-12, 22:22)",
@@ -9885,9 +9907,10 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336507",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 11:21",
-   "opmerking": "Een zoekopdracht gaf geen resultaat met dit paard; enkel gelijkende namen."
+   "opmerking": "Een zoekopdracht gaf geen resultaat met dit paard; enkel gelijkende namen.",
+   "id": "joly-s-etoile-2007"
   },
   {
    "naam": "Glaness",
@@ -9938,7 +9961,7 @@
   },
   {
    "naam": "Unica Banna van het Harteveld",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -9946,13 +9969,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron met deze volledige naam. Zoekresultaten gaven enkel andere paarden (o.a. Unica, Westfaalse merrie 1998, niet hetzelfde paard)."
+   "opmerking": "Geen bron met deze volledige naam. Zoekresultaten gaven enkel andere paarden (o.a. Unica, Westfaalse merrie 1998, niet hetzelfde paard).",
+   "id": "unica-banna-van-het-harteveld-2020"
   },
   {
    "naam": "Querida vh Hof ter Heide",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -9960,13 +9984,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron met de suffix 'van het Hof ter Heide'. Gelijknamige treffers (o.a. Querida, Hannoveraanse merrie 2012) zijn niet hetzelfde paard."
+   "opmerking": "Geen bron met de suffix 'van het Hof ter Heide'. Gelijknamige treffers (o.a. Querida, Hannoveraanse merrie 2012) zijn niet hetzelfde paard.",
+   "id": "querida-vh-hof-ter-heide-2016"
   },
   {
    "naam": "Angel Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -9974,13 +9999,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Naam te algemeen; meerdere mogelijke paarden, geslacht en afstamming niet vast te stellen."
+   "opmerking": "Naam te algemeen; meerdere mogelijke paarden, geslacht en afstamming niet vast te stellen.",
+   "id": "angel-z-2011"
   },
   {
    "naam": "Viregina ter elzen",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -9988,13 +10014,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron over dit paard gevonden; enkel andere paarden 'ter Elzen'."
+   "opmerking": "Geen bron over dit paard gevonden; enkel andere paarden 'ter Elzen'.",
+   "id": "viregina-ter-elzen-2021"
   },
   {
    "naam": "Phoenix B",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10002,13 +10029,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Naam te algemeen; geen eenduidige treffer."
   },
   {
    "naam": "Vica Van De Barlebuis",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10016,13 +10043,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron over dit paard; enkel andere paarden van de Barlebuis (o.a. Stavros)."
+   "opmerking": "Geen bron over dit paard; enkel andere paarden van de Barlebuis (o.a. Stavros).",
+   "id": "vica-van-de-barlebuis-2021"
   },
   {
    "naam": "TERUKI DU ZAIRE MGSK",
-   "geslacht": "onbekend",
+   "geslacht": "hengst",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10030,13 +10058,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron met deze naam gevonden."
+   "opmerking": "Geen bron met deze naam gevonden.",
+   "id": "teruki-du-zaire-mgsk-2019"
   },
   {
    "naam": "Lady Du Saint George Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10044,13 +10073,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron met deze naam gevonden."
+   "opmerking": "Geen bron met deze naam gevonden.",
+   "id": "lady-du-saint-george-z-2021"
   },
   {
    "naam": "Diabolo du Cernaut",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10058,13 +10088,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Geen bron met deze volledige naam; andere paarden 'Diabolo' zijn niet hetzelfde paard."
   },
   {
    "naam": "Red cloud vdp21",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10072,13 +10102,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Geen bron met deze naam gevonden (enkel o.a. een volbloed Red Cloud uit Nieuw-Zeeland)."
   },
   {
    "naam": "Early Summer Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10086,13 +10116,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron met deze naam gevonden."
+   "opmerking": "Geen bron met deze naam gevonden.",
+   "id": "early-summer-z-2022"
   },
   {
    "naam": "Lightning S",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10100,13 +10131,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Naam te algemeen; geen eenduidige treffer."
   },
   {
    "naam": "Nelson",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10114,13 +10145,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Naam te algemeen. Kandidaten o.a. Nelson du Petit Vivier, Nelson van de Kapel, Nelson NS; geen is te bevestigen als dit paard."
   },
   {
    "naam": "Santorini Van De Dorpshoeve",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10128,13 +10159,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Geen bron met deze naam. Santorini v/d Spelonck (BWP, merrie 2018) is een ander paard."
   },
   {
    "naam": "Esenza Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10142,13 +10173,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen bron met deze naam gevonden."
+   "opmerking": "Geen bron met deze naam gevonden.",
+   "id": "esenza-z-2018"
   },
   {
    "naam": "Sansa-V",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10156,13 +10188,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Zoekopdracht gaf geen paard met de naam Sansa-V."
+   "opmerking": "Zoekopdracht gaf geen paard met de naam Sansa-V.",
+   "id": "sansa-v-2018"
   },
   {
    "naam": "Evita-M.J.",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10170,13 +10203,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen paard met suffix M.J. gevonden; enkel andere Evita's (o.a. Evita Z, Evita van 't Roosakker), niet hetzelfde paard."
+   "opmerking": "Geen paard met suffix M.J. gevonden; enkel andere Evita's (o.a. Evita Z, Evita van 't Roosakker), niet hetzelfde paard.",
+   "id": "evita-m-j-2010"
   },
   {
    "naam": "Penelope van de Kruishoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10184,13 +10218,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen resultaat voor deze naam; enkel andere paarden (bv. Olga van de Kruishoeve, Penelope van het Schaeck)."
+   "opmerking": "Geen resultaat voor deze naam; enkel andere paarden (bv. Olga van de Kruishoeve, Penelope van het Schaeck).",
+   "id": "penelope-van-de-kruishoeve-2015"
   },
   {
    "naam": "Siempre Mari",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10198,13 +10233,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Zoekresultaten bevatten geen paard met deze naam."
+   "opmerking": "Zoekresultaten bevatten geen paard met deze naam.",
+   "id": "siempre-mari-2018"
   },
   {
    "naam": "Rakker SJ",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10212,13 +10248,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Zoekresultaten bevatten geen paard met deze naam."
   },
   {
    "naam": "Cap D'Or D'Hof Ten Bos",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10226,13 +10262,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Geen paard met deze naam in de zoekresultaten; enkel gelijkende namen (bv. Cote d'Or Z), niet hetzelfde paard."
   },
   {
    "naam": "Esperanza VH Zarrenhof Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10240,13 +10276,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen paard met deze naam en suffix in de zoekresultaten."
+   "opmerking": "Geen paard met deze naam en suffix in de zoekresultaten.",
+   "id": "esperanza-vh-zarrenhof-z-2018"
   },
   {
    "naam": "Caesar",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10254,13 +10291,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Naam te algemeen. Kandidaten met een andere suffix: Caesar Z, Caesar WP Z, Caesar van Tallaert Z, Caesar v/t Winkenshof Z. Geen bevestiging welk paard dit is."
   },
   {
    "naam": "Mercedes Van't Hof Ter Doorn",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10268,13 +10305,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Zoekresultaten bevatten geen paard met deze naam (enkel o.a. Ellechin ter Doorn, een ander paard)."
+   "opmerking": "Zoekresultaten bevatten geen paard met deze naam (enkel o.a. Ellechin ter Doorn, een ander paard).",
+   "id": "mercedes-van-t-hof-ter-doorn-2012"
   },
   {
    "naam": "Nevada",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10282,13 +10320,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Naam te algemeen. Gelijkende namen met suffix (bv. Easy Nevada vd Bernsehoeve Z) zijn andere paarden; geen bevestiging welk paard dit is."
+   "opmerking": "Naam te algemeen. Gelijkende namen met suffix (bv. Easy Nevada vd Bernsehoeve Z) zijn andere paarden; geen bevestiging welk paard dit is.",
+   "id": "nevada-2018"
   },
   {
    "naam": "Thelma DM",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10296,13 +10335,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen paard Thelma DM in de zoekresultaten; Thelma Ter Doorn Z is een ander paard."
+   "opmerking": "Geen paard Thelma DM in de zoekresultaten; Thelma Ter Doorn Z is een ander paard.",
+   "id": "thelma-dm-2019"
   },
   {
    "naam": "Oklahoma RP",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10310,13 +10350,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen paard Oklahoma RP in de zoekresultaten."
+   "opmerking": "Geen paard Oklahoma RP in de zoekresultaten.",
+   "id": "oklahoma-rp-2014"
   },
   {
    "naam": "Johana v/h Smishof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10324,13 +10365,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:05",
-   "opmerking": "Geen paard met deze naam in de zoekresultaten."
+   "opmerking": "Geen paard met deze naam in de zoekresultaten.",
+   "id": "johana-vh-smishof-2009"
   },
   {
    "naam": "Caricento CC Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10338,13 +10380,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Geen paard met deze naam in de zoekresultaten."
   },
   {
    "naam": "M&m van het Drijneerveld Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10352,13 +10394,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "niet_gevonden",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:05",
    "opmerking": "Geen paard M&M in de zoekresultaten; Charmeur vh Drijneerveld Z is een ander paard van hetzelfde fokkerijachtervoegsel."
   },
   {
    "naam": "Djingles of Devem Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10366,12 +10408,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "djingles-of-devem-z-2017"
   },
   {
    "naam": "Twix van hd",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10379,12 +10422,12 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "H-red Valentina P & A",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10392,12 +10435,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "h-red-valentina-p-a-2013"
   },
   {
    "naam": "Atlas Heldenlaan Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10405,12 +10449,12 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Angel of Love AE",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10418,12 +10462,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "angel-of-love-ae-2018"
   },
   {
    "naam": "QC Confidence",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10431,12 +10476,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "qc-confidence-2018"
   },
   {
    "naam": "Carrera Van Het Gehucht Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10444,12 +10490,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "carrera-van-het-gehucht-z-2011"
   },
   {
    "naam": "Cleo Van De Molen Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10457,12 +10504,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "cleo-van-de-molen-z-2021"
   },
   {
    "naam": "Gypsy Chip",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10470,12 +10518,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "gypsy-chip-2007"
   },
   {
    "naam": "Appollonia Six DM Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10483,12 +10532,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "appollonia-six-dm-z-2020"
   },
   {
    "naam": "Viënna Van Den Ham/ Deconinck",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10496,12 +10546,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "vienna-van-den-ham-2021"
   },
   {
    "naam": "Et Hop H",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10509,12 +10560,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "et-hop-h-2010"
   },
   {
    "naam": "Lady",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10522,12 +10574,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "lady-2011"
   },
   {
    "naam": "Key Biscane Tb",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10535,12 +10588,12 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Qualinka F Van Het Juxschot",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10548,12 +10601,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "qualinka-f-van-het-juxschot-2012"
   },
   {
    "naam": "Mercury",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10561,12 +10615,12 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Hilandro",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10574,12 +10628,12 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Grande-J",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10587,12 +10641,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "grande-j-2006"
   },
   {
    "naam": "Limosa Van Het Kritrahof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10600,12 +10655,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "limosa-van-het-kritrahof-2011"
   },
   {
    "naam": "Zetta Bontehof Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N18 JM-IM Children & Juniors Horses 1m00 (29-12, 13.45)"
    ],
@@ -10613,8 +10669,9 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336508",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "zetta-bontehof-z-2011"
   },
   {
    "naam": "Amour Emilie Vd Bartvelden",
@@ -10670,7 +10727,7 @@
   },
   {
    "naam": "Vedette van Egenhoven",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10678,13 +10735,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Katrien Huybrecht"
+   "ruiter": "Katrien Huybrecht",
+   "id": "vedette-van-egenhoven-2021"
   },
   {
    "naam": "Twannyka Van Sint Anneke",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10692,13 +10750,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Amber Theunis"
+   "ruiter": "Amber Theunis",
+   "id": "twannyka-van-sint-anneke-2019"
   },
   {
    "naam": "Salinero Van Den Dickel",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10706,13 +10765,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Isa Van Rompaey"
   },
   {
    "naam": "Reine Jacqo Van de Safraanberg",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10720,13 +10779,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lobke Fillé"
+   "ruiter": "Lobke Fillé",
+   "id": "reine-jacqo-van-de-safraanberg-2017"
   },
   {
    "naam": "Gala Des 4 Fermes Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10734,13 +10794,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lara Herent"
+   "ruiter": "Lara Herent",
+   "id": "gala-des-4-fermes-z-2019"
   },
   {
    "naam": "Vias",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10748,13 +10809,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Maïthé Loones"
   },
   {
    "naam": "Chique Zoetendaele Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10762,13 +10823,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Alies Vandendriessche"
+   "ruiter": "Alies Vandendriessche",
+   "id": "chique-zoetendaele-z-2021"
   },
   {
    "naam": "WAZELLE VAN D’ELZENDREEF",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10776,13 +10838,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Niki Geenens"
+   "ruiter": "Niki Geenens",
+   "id": "wazelle-van-d-elzendreef-2022"
   },
   {
    "naam": "Rebelle G",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10790,13 +10853,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Vlada Boyen"
+   "ruiter": "Vlada Boyen",
+   "id": "rebelle-g-2017"
   },
   {
    "naam": "oilily van 't vennehof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10804,13 +10868,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Michael David"
+   "ruiter": "Michael David",
+   "id": "oilily-van-t-vennehof-2014"
   },
   {
    "naam": "Queen Bee",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10818,13 +10883,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Amber Verbessem"
+   "ruiter": "Amber Verbessem",
+   "id": "queen-bee-2016"
   },
   {
    "naam": "Ricardo V/h Cicindriahof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10832,13 +10898,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lyze Goormans"
   },
   {
    "naam": "Joberlina vd la Rosteehoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10846,13 +10912,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Fleur De Graaf"
+   "ruiter": "Fleur De Graaf",
+   "id": "joberlina-vd-la-rosteehoeve-2009"
   },
   {
    "naam": "Stella Htw",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10860,13 +10927,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Elien Minnoye"
+   "ruiter": "Elien Minnoye",
+   "id": "stella-htw-2021"
   },
   {
    "naam": "Ginger van t Hemeldonk",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10874,9 +10942,10 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "juna de bontridder"
+   "ruiter": "juna de bontridder",
+   "id": "ginger-van-t-hemeldonk-2006"
   },
   {
    "naam": "Pavlov",
@@ -10888,13 +10957,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "pony",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Megan Bouckaert"
+   "ruiter": "Megan Bouckaert",
+   "opmerking": "Rijpony volgens HorseTelex: niet toevoegen (beslist door Timmy, 29 december 2026)."
   },
   {
    "naam": "Pebbels",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10902,13 +10972,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Dorien Vandecruys"
   },
   {
    "naam": "Sancordia",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10916,13 +10986,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Sacha Doms"
+   "ruiter": "Sacha Doms",
+   "id": "sancordia-2009"
   },
   {
    "naam": "Onegra V/H Trichelhof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10930,13 +11001,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Febe Vanderreydt"
+   "ruiter": "Febe Vanderreydt",
+   "id": "onegra-vh-trichelhof-2019"
   },
   {
    "naam": "Tinkerbell Htw",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10944,13 +11016,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lara Boghe"
+   "ruiter": "Lara Boghe",
+   "id": "tinkerbell-htw-2019"
   },
   {
    "naam": "Quivadis WH",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10958,13 +11031,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Maya Delaet"
   },
   {
    "naam": "Sparkle Du Sotra",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10972,13 +11045,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Alexandra Devogeleer"
+   "ruiter": "Alexandra Devogeleer",
+   "id": "sparkle-du-sotra-2018"
   },
   {
    "naam": "Millan Van Het Dennenhof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -10986,13 +11060,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Doro De Vroey"
   },
   {
    "naam": "Indigo Van De Gasthoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11000,13 +11074,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Axelle Scheurwegs"
+   "ruiter": "Axelle Scheurwegs",
+   "id": "indigo-van-de-gasthoeve-2008"
   },
   {
    "naam": "Niki Van Het Wingerdhof Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11014,13 +11089,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Dorothy Paque"
+   "ruiter": "Dorothy Paque",
+   "id": "niki-van-het-wingerdhof-z-2019"
   },
   {
    "naam": "Quirizon",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11028,13 +11104,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Delphine Beaumont"
   },
   {
    "naam": "Ubelle P",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11042,13 +11118,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lien Lemmens"
+   "ruiter": "Lien Lemmens",
+   "id": "ubelle-p-2020"
   },
   {
    "naam": "Volnay De Mars",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11056,13 +11133,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lotte Verbist"
   },
   {
    "naam": "Oddetje van de Callo Meerschen",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11070,13 +11147,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Tine Vanderaerden"
+   "ruiter": "Tine Vanderaerden",
+   "id": "oddetje-van-de-callo-meerschen-2014"
   },
   {
    "naam": "Gitana Van Difra",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11084,13 +11162,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Inka Collas"
+   "ruiter": "Inka Collas",
+   "id": "gitana-van-difra-2006"
   },
   {
    "naam": "Ozon v/h Claeyssenhof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11098,13 +11177,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Laura de Fonvent"
   },
   {
    "naam": "Willy Wonka d'Affligem Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11112,13 +11191,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Anne De Doncker"
   },
   {
    "naam": "Joey",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11126,13 +11205,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Ianka Van De Woestyne"
   },
   {
    "naam": "Quick van de Achterhoek",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11140,13 +11219,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Gilles Van Daele"
   },
   {
    "naam": "Woody's Jaxx",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11154,13 +11233,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lio Maes"
   },
   {
    "naam": "Portolino Van De Notelaar",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11168,13 +11247,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Daisy Polspoel"
   },
   {
    "naam": "Wilson van Egenhoven",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11182,13 +11261,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Katrien Huybrecht"
   },
   {
    "naam": "La Bella Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11196,13 +11275,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Tifany De Caluwé"
+   "ruiter": "Tifany De Caluwé",
+   "id": "la-bella-z-2018"
   },
   {
    "naam": "Sansa Van De Blokhoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11210,13 +11290,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Tom Heurckmans"
+   "ruiter": "Tom Heurckmans",
+   "id": "sansa-van-de-blokhoeve-2018"
   },
   {
    "naam": "Camille Van Het Schaarbroek Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11224,13 +11305,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Jade Vanstallen"
+   "ruiter": "Jade Vanstallen",
+   "id": "camille-van-het-schaarbroek-z-2020"
   },
   {
    "naam": "Obama VD Molendreef",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11238,13 +11320,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Louise Vande Moortel"
   },
   {
    "naam": "Unique Lady",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11252,13 +11334,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Joni Mondelaers"
+   "ruiter": "Joni Mondelaers",
+   "id": "unique-lady-2020"
   },
   {
    "naam": "Utah Van De Pitsemburg",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11266,13 +11349,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Linde Verbist"
+   "ruiter": "Linde Verbist",
+   "id": "utah-van-de-pitsemburg-2020"
   },
   {
    "naam": "Nabri De L'isle",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11280,13 +11364,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Eline Timmerman"
+   "ruiter": "Eline Timmerman",
+   "id": "nabri-de-l-isle-2018"
   },
   {
    "naam": "Loriot Centaur",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11294,13 +11379,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Elisha De Vos"
   },
   {
    "naam": "Elmira Van De Neerheide Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11308,13 +11393,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Axel De Bolle"
+   "ruiter": "Axel De Bolle",
+   "id": "elmira-van-de-neerheide-z-2015"
   },
   {
    "naam": "United Van de Kesterheide",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11322,13 +11408,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Emily Pollet"
+   "ruiter": "Emily Pollet",
+   "id": "united-van-de-kesterheide-2020"
   },
   {
    "naam": "C'est Belle",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11336,13 +11423,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lisa De Belser"
+   "ruiter": "Lisa De Belser",
+   "id": "c-est-belle-2008"
   },
   {
    "naam": "Joker Van De La Rosteehoeve",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11350,13 +11438,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Fleur De Graaf"
   },
   {
    "naam": "Firestorm",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11364,13 +11452,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Anouck Van den Bossche"
+   "ruiter": "Anouck Van den Bossche",
+   "id": "firestorm-2010"
   },
   {
    "naam": "First Lady Htw",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11378,13 +11467,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Elien Minnoye"
+   "ruiter": "Elien Minnoye",
+   "id": "first-lady-htw-2019"
   },
   {
    "naam": "Amore Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11392,13 +11482,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Leen Snoeckx"
+   "ruiter": "Leen Snoeckx",
+   "id": "amore-z-2017"
   },
   {
    "naam": "Faranka",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11406,13 +11497,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Kyra Baeten"
+   "ruiter": "Kyra Baeten",
+   "id": "faranka-2010"
   },
   {
    "naam": "Dior De La Haze",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11420,13 +11512,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Charlotte Deronne"
+   "ruiter": "Charlotte Deronne",
+   "id": "dior-de-la-haze-2013"
   },
   {
    "naam": "Kay - H",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N21 JM-IM Senior Final 1m00 (29-12, 18.20)"
    ],
@@ -11434,13 +11527,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336511",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Aurélie Hoskens"
   },
   {
    "naam": "Cornetta De Bauw Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11448,13 +11541,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lente Dierickx"
+   "ruiter": "Lente Dierickx",
+   "id": "cornetta-de-bauw-z-2021"
   },
   {
    "naam": "Hampton Bay",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11462,13 +11556,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Liese Labelle"
   },
   {
    "naam": "Karmel Hof Ter Zeedycke",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11476,13 +11570,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Chiana Miller"
+   "ruiter": "Chiana Miller",
+   "id": "karmel-hof-ter-zeedycke-2010"
   },
   {
    "naam": "Milord",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11490,13 +11585,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Michael Vanneste"
   },
   {
    "naam": "Purple F Van De Vihta",
-   "geslacht": "onbekend",
+   "geslacht": "hengst",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11504,13 +11599,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Laura De Waen"
+   "ruiter": "Laura De Waen",
+   "id": "purple-f-van-de-vihta-2020"
   },
   {
    "naam": "Pi ' Casco Van Het Vlierhof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11518,13 +11614,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lotte Van Den Putte"
   },
   {
    "naam": "Qlassic Boy P Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11532,13 +11628,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Zita De Plu"
   },
   {
    "naam": "Quasimodolo Ee Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11546,13 +11642,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Sean Willemsen"
   },
   {
    "naam": "Calexico z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11560,13 +11656,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Brecht Gordier"
   },
   {
    "naam": "Quinto van het Swennenhof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11574,13 +11670,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Karen Josse"
   },
   {
    "naam": "Amy vd Sint Bavohoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11588,13 +11684,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Bo Vanspringel"
+   "ruiter": "Bo Vanspringel",
+   "id": "amy-vd-sint-bavohoeve-2021"
   },
   {
    "naam": "Interno Grande",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11602,13 +11699,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Louise Vande Moortel"
   },
   {
    "naam": "Kalusha",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11616,13 +11713,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Jade Loos"
+   "ruiter": "Jade Loos",
+   "id": "kalusha-2015"
   },
   {
    "naam": "Thunder-Verdi",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11630,13 +11728,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Tess Buts"
   },
   {
    "naam": "Delilah 4fs Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11644,13 +11742,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Tifany De Caluwé"
+   "ruiter": "Tifany De Caluwé",
+   "id": "delilah-4fs-z-2017"
   },
   {
    "naam": "Parci-Parla des Pouplis",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11658,13 +11757,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Thomas Heremans"
+   "ruiter": "Thomas Heremans",
+   "id": "parci-parla-des-pouplis-2015"
   },
   {
    "naam": "Galisty blue",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11672,13 +11772,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Delphine Leys"
+   "ruiter": "Delphine Leys",
+   "id": "galisty-blue-2017"
   },
   {
    "naam": "Mojito Les Hauts",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11686,13 +11787,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Jana Deschepper"
   },
   {
    "naam": "Mister Zinius Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11700,13 +11801,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Anneleen Dekoninck"
   },
   {
    "naam": "Alita R&r Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11714,13 +11815,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Rebecca D'Hont"
+   "ruiter": "Rebecca D'Hont",
+   "id": "alita-r-r-z-2016"
   },
   {
    "naam": "Tangela d'Affligem Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11728,13 +11830,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Anne De Doncker"
+   "ruiter": "Anne De Doncker",
+   "id": "tangela-d-affligem-z-2020"
   },
   {
    "naam": "Helios v/d Spelonckhoeve",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11742,13 +11845,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Niki Geenens"
   },
   {
    "naam": "Siska van het Tilburghof Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11756,13 +11859,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Veronique Charlé"
+   "ruiter": "Veronique Charlé",
+   "id": "siska-van-het-tilburghof-z-2014"
   },
   {
    "naam": "Cutie Vxv",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11770,13 +11874,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Levi Van Den Bempt"
+   "ruiter": "Levi Van Den Bempt",
+   "id": "cutie-vxv-2021"
   },
   {
    "naam": "Mylocia-S",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11784,13 +11889,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Louise Van der Spiegel"
+   "ruiter": "Louise Van der Spiegel",
+   "id": "mylocia-s-2017"
   },
   {
    "naam": "Promise I Am FDV",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11798,13 +11904,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Varuna Dissenbergen"
   },
   {
    "naam": "Sabucci van 't Koningshof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11812,13 +11918,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lennert Smets"
   },
   {
    "naam": "Babouch Van De Katten Eeck Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11826,13 +11932,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Laura Marchand"
+   "ruiter": "Laura Marchand",
+   "id": "babouch-van-de-katten-eeck-z-2020"
   },
   {
    "naam": "Teddy van 't landouwehof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11840,13 +11947,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lotte Vermaete"
   },
   {
    "naam": "La Toucha van Dorperheide",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11854,13 +11961,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Glenn Blonde"
+   "ruiter": "Glenn Blonde",
+   "id": "la-toucha-van-dorperheide-2011"
   },
   {
    "naam": "Kingsland Z",
-   "geslacht": "onbekend",
+   "geslacht": "hengst",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11868,13 +11976,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Tim Geraerts"
+   "ruiter": "Tim Geraerts",
+   "id": "kingsland-z-2021"
   },
   {
    "naam": "Mistral oh",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11882,13 +11991,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Femke Verschueren"
   },
   {
    "naam": "Vladimir van Egenhoven",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11896,13 +12005,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Katrien Huybrecht"
   },
   {
    "naam": "Libertina",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11910,13 +12019,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Alizé Van Cappellen"
+   "ruiter": "Alizé Van Cappellen",
+   "id": "libertina-2011"
   },
   {
    "naam": "Appach Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11924,13 +12034,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Sander Logghe"
   },
   {
    "naam": "Whitney Van De Goorhoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11938,13 +12048,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Emma Van Kerckhoven"
+   "ruiter": "Emma Van Kerckhoven",
+   "id": "whitney-van-de-goorhoeve-2018"
   },
   {
    "naam": "Qatar De Niel",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11952,13 +12063,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lauren Jaubin"
   },
   {
    "naam": "Ballade De La Vie VDS Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11966,13 +12077,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Sydney Vanoppen"
+   "ruiter": "Sydney Vanoppen",
+   "id": "ballade-de-la-vie-vds-z-2019"
   },
   {
    "naam": "L-Techno van den dries",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11980,13 +12092,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Tom Mortelmans"
   },
   {
    "naam": "One and Only W",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -11994,13 +12106,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Kyra Baeten"
+   "ruiter": "Kyra Baeten",
+   "id": "one-and-only-w-2019"
   },
   {
    "naam": "Accor de Roulard",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12008,13 +12121,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Lore Verdickt"
   },
   {
    "naam": "Uphoria Di Jonella",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12022,13 +12135,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Lander Drieghe"
+   "ruiter": "Lander Drieghe",
+   "id": "uphoria-di-jonella-2020"
   },
   {
    "naam": "A -Shaniks Troublemaker Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12036,13 +12150,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Julie De Meulemeester"
+   "ruiter": "Julie De Meulemeester",
+   "id": "a-shaniks-troublemaker-z-2019"
   },
   {
    "naam": "Be gancia van t smisveld z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12050,13 +12165,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Karen Josse"
+   "ruiter": "Karen Josse",
+   "id": "be-gancia-van-t-smisveld-z-2018"
   },
   {
    "naam": "Swa De Giselle Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12064,13 +12180,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Marlies Hendrickx"
   },
   {
    "naam": "Vaya Con Dios Van De Ravershoek",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12078,13 +12194,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Elien Minnoye"
+   "ruiter": "Elien Minnoye",
+   "id": "vaya-con-dios-van-de-ravershoek-2021"
   },
   {
    "naam": "Lorre Van 'T Laurenshof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12092,7 +12209,7 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Koenraad Laurens"
   },
@@ -12112,7 +12229,7 @@
   },
   {
    "naam": "Malinwa Van Kapellen Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12120,13 +12237,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Dina Van Eenooge"
+   "ruiter": "Dina Van Eenooge",
+   "id": "malinwa-van-kapellen-z-2020"
   },
   {
    "naam": "Jonker van sombeke",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12134,13 +12252,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Elisha De Vos"
   },
   {
    "naam": "Ruby Rose Van De Vlaamse Staak",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12148,13 +12266,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "An Machtelinckx"
+   "ruiter": "An Machtelinckx",
+   "id": "ruby-rose-van-de-vlaamse-staak-2017"
   },
   {
    "naam": "Qui-Vive van de Nachtegale",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12162,13 +12281,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Margaux Bert"
+   "ruiter": "Margaux Bert",
+   "id": "qui-vive-van-de-nachtegale-2016"
   },
   {
    "naam": "Gold Rose V/h Kapelhof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12176,13 +12296,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Jill Goyvaerts"
+   "ruiter": "Jill Goyvaerts",
+   "id": "gold-rose-vh-kapelhof-2011"
   },
   {
    "naam": "Mystère Friss",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12190,13 +12311,13 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03",
    "ruiter": "Charlotte Deronne"
   },
   {
    "naam": "Caramel V.d. Dresseling",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12204,13 +12325,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Mirthe Raymaekers"
+   "ruiter": "Mirthe Raymaekers",
+   "id": "caramel-v-d-dresseling-2010"
   },
   {
    "naam": "Papillon",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N22 JM-IM Senior Final 1m10 (29-12, 21.00)"
    ],
@@ -12218,13 +12340,14 @@
     "2026-12-29"
    ],
    "bron": "https://online.equipe.com/startlists/1336512",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "ruiter": "Anne De Doncker"
+   "ruiter": "Anne De Doncker",
+   "id": "papillon-2015"
   },
   {
    "naam": "Vitras WH",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12232,12 +12355,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Nina Van de Steenakker",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12245,12 +12368,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "nina-van-de-steenakker-2013"
   },
   {
    "naam": "Comme Dolly Fernantes Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12258,12 +12382,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "comme-dolly-fernantes-z-2020"
   },
   {
    "naam": "Sapphire LV",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12271,12 +12396,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "sapphire-lv-2018"
   },
   {
    "naam": "Infiniti",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12284,12 +12410,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Odessa",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12297,13 +12423,14 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "opmerking": "Op de site staat een gelijknamig paard (odessa-1967); niet bevestigd dat dit hetzelfde paard is."
+   "opmerking": "Op de site staat een gelijknamig paard (odessa-1967); niet bevestigd dat dit hetzelfde paard is.",
+   "id": "odessa-2019"
   },
   {
    "naam": "King Creole Van Het Harteveld",
-   "geslacht": "onbekend",
+   "geslacht": "hengst",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12311,12 +12438,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "king-creole-van-het-harteveld-2010"
   },
   {
    "naam": "Parco D'impde",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12324,12 +12452,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Ella",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12337,13 +12465,14 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "opmerking": "Op de site staat een gelijknamig paard (ella-1968); niet bevestigd dat dit hetzelfde paard is."
+   "opmerking": "Op de site staat een gelijknamig paard (ella-1968); niet bevestigd dat dit hetzelfde paard is.",
+   "id": "ella-2004"
   },
   {
    "naam": "Paljas Van Het Eelshof",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12351,12 +12480,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Say My Name HOP",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12364,12 +12493,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "TA JEUNESSE-K VAN KATTENHEYE",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12377,12 +12506,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "ta-jeunesse-k-van-kattenheye-2019"
   },
   {
    "naam": "Holliday Van De Keihoeve",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12390,12 +12520,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "holliday-van-de-keihoeve-2007"
   },
   {
    "naam": "Nina Van Lietbeka",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12403,12 +12534,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "nina-van-lietbeka-2013"
   },
   {
    "naam": "symfonie van de ronevallei",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12416,12 +12548,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "symfonie-van-de-ronevallei-2018"
   },
   {
    "naam": "Infinity de villiers",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12429,12 +12562,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "infinity-de-villiers-2014"
   },
   {
    "naam": "Una Van De Leco Stables",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12442,12 +12576,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "una-van-de-leco-stables-2020"
   },
   {
    "naam": "Dapper",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12455,12 +12590,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "dapper-2008"
   },
   {
    "naam": "National N Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12468,12 +12604,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Vigoreux NC Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12481,12 +12617,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "ULTIMA VAN 'T AKKERHOF",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12494,12 +12630,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "ultima-van-t-akkerhof-2020"
   },
   {
    "naam": "Taskia Van Den Eik",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12507,12 +12644,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "taskia-van-den-eik-2019"
   },
   {
    "naam": "Guantanamo van de Steenbeek",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12520,12 +12658,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Davenport Blue",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12533,12 +12671,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Naila Van Het Poeleind",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12546,12 +12684,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "naila-van-het-poeleind-2013"
   },
   {
    "naam": "Tikkelotje Van'T Rebelshof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12559,12 +12698,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "tikkelotje-van-t-rebelshof-2019"
   },
   {
    "naam": "Julea",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12572,12 +12712,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "julea-2014"
   },
   {
    "naam": "Bougran Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12585,12 +12726,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "bougran-z-2008"
   },
   {
    "naam": "Iguins du Haras des Barrages",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12598,12 +12740,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Kicki Van 't Broekend",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12611,12 +12753,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Waquita ID",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12624,12 +12766,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "waquita-id-2022"
   },
   {
    "naam": "Caresse Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12637,12 +12780,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "caresse-z-2019"
   },
   {
    "naam": "Loverboy vd Lindehoeve Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12650,12 +12794,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Cosima",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12663,13 +12807,14 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "al_aanwezig",
    "laatst_gecontroleerd": "2026-12-28 23:03",
-   "opmerking": "Op de site staat een gelijknamig paard (cosima); niet bevestigd dat dit hetzelfde paard is."
+   "opmerking": "Op de site staat een gelijknamig paard (cosima); niet bevestigd dat dit hetzelfde paard is.",
+   "id": "cosima-2011"
   },
   {
    "naam": "Elonka van de Gorten",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12677,12 +12822,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "elonka-van-de-gorten-2017"
   },
   {
    "naam": "catch me vdb z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12690,12 +12836,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "catch-me-vdb-z-2017"
   },
   {
    "naam": "Risque Toute Cavaro",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12703,12 +12850,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "risque-toute-cavaro-2017"
   },
   {
    "naam": "Kenza Asborne Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12716,12 +12864,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "kenza-asborne-z-2018"
   },
   {
    "naam": "Perfect Dream H vd Doshoeve Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12729,12 +12878,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Jackpot D'othon",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12742,12 +12891,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Jessy Belle De Muze",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12755,12 +12904,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "jessy-belle-de-muze-2015"
   },
   {
    "naam": "Petra van het Poesthemhof",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12768,12 +12918,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "petra-van-het-poesthemhof-2015"
   },
   {
    "naam": "Ohlala Keros",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12781,12 +12932,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "ohlala-keros-2020"
   },
   {
    "naam": "Mount everest du sud z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12794,12 +12946,12 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   },
   {
    "naam": "Glamour du Bellay",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12807,12 +12959,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "glamour-du-bellay-2012"
   },
   {
    "naam": "Irona's Twinkeling",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12820,8 +12973,9 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "irona-s-twinkeling-2008"
   },
   {
    "naam": "Suprise Maria Del Hacienda",
@@ -12838,7 +12992,7 @@
   },
   {
    "naam": "I-Spirit",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12846,12 +13000,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "i-spirit-2013"
   },
   {
    "naam": "Ciline vh Kapelhof Z",
-   "geslacht": "onbekend",
+   "geslacht": "merrie",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12859,12 +13014,13 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
-   "laatst_gecontroleerd": "2026-12-28 23:03"
+   "status": "al_aanwezig",
+   "laatst_gecontroleerd": "2026-12-28 23:03",
+   "id": "ciline-vh-kapelhof-z-2014"
   },
   {
    "naam": "Chacor Z",
-   "geslacht": "onbekend",
+   "geslacht": "ruin",
    "klassen": [
     "N24 JM-IM (equipe 1336514) (30-12, 12.15)"
    ],
@@ -12872,7 +13028,7 @@
     "2026-12-30"
    ],
    "bron": "https://online.equipe.com/startlists/1336514",
-   "status": "te_zoeken",
+   "status": "ruin",
    "laatst_gecontroleerd": "2026-12-28 23:03"
   }
  ],
