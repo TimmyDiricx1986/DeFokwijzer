@@ -1,0 +1,26 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvullen",
+ "datum": "2026-12-29",
+ "collecties": {
+  "paarden": {
+   "by-cera-d-ick": {
+    "stamboom": {
+     "v": "Stakkato",
+     "m": "Fein Cera",
+     "mv": "Landadel"
+    },
+    "stamboek": "SF",
+    "geboortejaar": 2011,
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=By%20Cera%20d%27Ick",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking_toevoeging": "Afstamming aangevuld via HorseTelex op 29 december 2026 (Selle Français, stamboeknummer 25000111751813P)."
+   }
+  }
+ }
+}
