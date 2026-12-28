@@ -13,6 +13,8 @@
   function many(n, one, more) { return (String(n) === "1" ? one : more); }
 
   var text = {
+    "Open in Safari": "Open in Safari",
+    "Open in Chrome": "Open in Chrome",
     // ---- Jumping Mechelen (/jm)
     "26 tot 30 december 2026": "26 to 30 December 2026",
     "Alles over JM": "All about JM",
@@ -1578,6 +1580,8 @@
     return null;
   }
   var patterns = [
+    [/^Je bekijkt De Fokwijzer in (.+)\. Wil je de app op je beginscherm\? Open de site in Safari \(via ··· en 'Openen in externe browser'\) en kies Deel, 'Zet op beginscherm'\.$/, "You're viewing De Fokwijzer in $1. Want the app on your home screen? Open the site in Safari (via ··· and 'Open in external browser'), then tap Share, 'Add to Home Screen'."],
+    [/^Je bekijkt De Fokwijzer in (.+)\. Wil je de app installeren\? Open de site in Chrome \(via ⋮ en 'Openen in Chrome' of 'Openen in browser'\)\.$/, "You're viewing De Fokwijzer in $1. Want to install the app? Open the site in Chrome (via ⋮ and 'Open in Chrome' or 'Open in browser')."],
     // Jumping Mechelen (/jm)
     [/^(Zaterdag|Zondag|Maandag|Dinsdag|Woensdag) (\d{1,2}) december$/, function (a, d, n) { return { Zaterdag: "Saturday", Zondag: "Sunday", Maandag: "Monday", Dinsdag: "Tuesday", Woensdag: "Wednesday" }[d] + " " + n + " December"; }],
     [/^(za|zo|ma|di|wo) (\d{1,2})$/, function (a, d, n) { return { za: "Sat", zo: "Sun", ma: "Mon", di: "Tue", wo: "Wed" }[d] + " " + n; }],
