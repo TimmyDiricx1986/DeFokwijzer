@@ -1,0 +1,55 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-28",
+ "collecties": {
+  "paarden": {
+   "saladin-s-2018": {
+    "dek": {
+     "dekgeld": "€ 300 excl. btw bij bestelling + € 700 excl. btw op 1 oktober",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "seizoen": "2026",
+     "toelichting": "Diepvries aangeboden voor dekseizoen 2026 via France Etalons. Eigenaar volgens de pagina: Stal Nieuwenhof.",
+     "station": "Stal Nieuwenhof",
+     "url": "https://www.france-etalons.com/en/stallions/SALADIN%20S-groomy-38476/",
+     "bron": {
+      "naam": "France Etalons",
+      "url": "https://www.france-etalons.com/en/stallions/SALADIN%20S-groomy-38476/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-28"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "plato-de-muze-2011": "niet_gevonden",
+  "tant-mieux-s-2019": "niet_gevonden",
+  "the-lewis-van-het-heidehof-2019": "niet_gevonden",
+  "thor-l-2019": "niet_gevonden",
+  "tolino-d-holbeek-z-2019": "niet_gevonden",
+  "top-gun-van-het-bisthof-2019": "niet_gevonden",
+  "cortez-fz-2018": "niet_gevonden",
+  "hoki-doki-d-udine-z-2018": "niet_gevonden",
+  "saladin-s-2018": "gevonden",
+  "stb-silvio-van-de-koekelberg-2018": "niet_gevonden",
+  "276421000116717": "niet_gevonden",
+  "charming-boy-sdw-z-2017": "niet_gevonden",
+  "extraction-van-de-kattevennen-z-2017": "niet_gevonden",
+  "g-top-2017": "niet_gevonden",
+  "herald-d-emeraude-2017": "niet_gevonden",
+  "high-speed-d-anchat-2017": "niet_gevonden",
+  "leonardo-van-de-kapel-2017": "niet_gevonden",
+  "massimo-z-2017": "niet_gevonden",
+  "pikachu-30-2017": "niet_gevonden",
+  "rainbow-van-t-zorgvliet-2017": "niet_gevonden",
+  "rendez-vous-du-risoir-2017": "niet_gevonden",
+  "romantico-van-het-hellehof-2017": "niet_gevonden",
+  "stargazing-2017": "niet_gevonden",
+  "comme-le-coeur-2016": "niet_gevonden",
+  "lakoniek-2016": "niet_gevonden"
+ }
+}
