@@ -1,0 +1,987 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-28",
+ "collecties": {
+  "paarden": {
+   "esenza-z-2018": {
+    "naam": "Esenza Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboek": "ZANG",
+    "stamboom": {
+     "v": "Elias van de Vinkhoeve Z",
+     "vv": "Echo van 't Spieveld",
+     "vm": "Zhiona",
+     "vvv": "Heartbreaker",
+     "vvm": "Tequila van Spieveld",
+     "vmv": "Clarimo",
+     "vmm": "Lanka I",
+     "m": "Chanel Z",
+     "mv": "Cassini II",
+     "mm": "Senna",
+     "mvv": "Capitol I",
+     "mvm": "Wisma",
+     "mmv": "Monaco",
+     "mmm": "Nina"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, jeugd paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N18.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/pedigree/2498839/esenza-z",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, jeugd paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "kleur": "vos",
+    "ueln": "056015Z55290818"
+   },
+   "h-red-valentina-p-a-2013": {
+    "naam": "H-red Valentina P & A",
+    "geslacht": "merrie",
+    "geboortejaar": 2013,
+    "stamboek": "SBS",
+    "fei_id": "106MQ57",
+    "stamboom": {
+     "v": "Red Star M",
+     "vv": "Kannan",
+     "vm": "Maranda M",
+     "vvv": "Voltaire",
+     "vvm": "Cemeta",
+     "vmv": "Cantus",
+     "vmm": "Landfrau",
+     "m": "Aisha van Schuttershof",
+     "mv": "Kashmir van Schuttershof",
+     "mm": "Racorrada van 't Schuttershof",
+     "mvv": "Nabab de Rêve",
+     "mvm": "Fines van Kameren",
+     "mmv": "Corrado I",
+     "mmm": "Nistria vh Schuttershof"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, jeugd paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N18.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/pedigree/1888340/h-red-valentina-p-a",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, jeugd paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "kleur": "bruin",
+    "ueln": "056007000H54598"
+   },
+   "vienna-van-den-ham-2021": {
+    "naam": "Viënna van den Ham",
+    "geslacht": "merrie",
+    "geboortejaar": 2021,
+    "naam_varianten": [
+     "Viënna Van Den Ham/ Deconinck"
+    ],
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Comme d'Api vd Hacienda Z",
+     "vv": "Cumano",
+     "vm": "Pomme d'Api van 't Polderland",
+     "vvv": "Cassini I",
+     "vvm": "Chanell II",
+     "vmv": "Darco",
+     "vmm": "Isoptine van 't IJzergalm",
+     "m": "Carina van de Helle",
+     "mv": "Carentan",
+     "mm": "Pamina IV",
+     "mvv": "Caretino",
+     "mvm": "Ondine I",
+     "mmv": "Carthago",
+     "mmm": "Eika I"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, jeugd paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N18.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/pedigree/2296216/vi-nna-van-den-ham",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, jeugd paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "kleur": "donkerbruin",
+    "ueln": "056002W00330654"
+   },
+   "grande-j-2006": {
+    "naam": "Grande-J",
+    "geslacht": "merrie",
+    "geboortejaar": 2006,
+    "stamboek": "BWP",
+    "fei_id": "103UU15",
+    "stamboom": {
+     "v": "Clinton",
+     "vv": "Corrado I",
+     "vm": "Urte",
+     "vvv": "Cor de la Bryère",
+     "vvm": "Soleil",
+     "vmv": "Masetto",
+     "vmm": "Ohra",
+     "m": "Venise-J",
+     "mv": "Skippy II",
+     "mm": "Red Blossom van de Bleuken",
+     "mvv": "Galoubet A",
+     "mvm": "Gascogne",
+     "mmv": "Saygon",
+     "mmm": "Blomme"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, jeugd paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N18.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/pedigree/1566580/grande-j",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, jeugd paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "kleur": "bruin",
+    "ueln": "056002W00251253"
+   },
+   "limosa-van-het-kritrahof-2011": {
+    "naam": "Limosa van het Kritrahof",
+    "geslacht": "merrie",
+    "geboortejaar": 2011,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "For Passion d'Ive Z",
+     "m": "Mimosa van de Geynsberg",
+     "mv": "Eros Platiere"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, jeugd paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N18.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Limosa%20van%20het%20Kritrahof",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, jeugd paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00298080"
+   },
+   "stella-htw-2021": {
+    "naam": "Stella Htw",
+    "geslacht": "merrie",
+    "geboortejaar": 2021,
+    "stamboek": "AES",
+    "stamboom": {
+     "v": "Quitano 4",
+     "m": "Viva La Diva vh Brouwershof",
+     "mv": "Viper van Huize Ruisdael"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Stella%20Htw",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "528036202100902"
+   },
+   "onegra-vh-trichelhof-2019": {
+    "naam": "Onegra vh Trichelhof",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "naam_varianten": [
+     "Onegra V/H Trichelhof"
+    ],
+    "stamboek": "KWPN",
+    "stamboom": {
+     "v": "Negro",
+     "m": "Axis of Trichelhof",
+     "mv": "Akribori"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Onegra%20van%20het%20Trichelhof",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "528003201908045"
+   },
+   "tinkerbell-htw-2019": {
+    "naam": "Tinkerbell Htw",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "AES",
+    "stamboom": {
+     "v": "Morris van het Brouwershof",
+     "m": "Up To Date",
+     "mv": "Heartbreaker"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Tinkerbell%20Htw",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "826002190885606"
+   },
+   "ubelle-p-2020": {
+    "naam": "Ubelle P",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Nector vd Bisschop",
+     "m": "Nena vd Donkhoeve",
+     "mv": "Hunter's Scendro"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Ubelle%20P",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00327493"
+   },
+   "unique-lady-2020": {
+    "naam": "Unique Lady",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Pegase van 't Ruytershof",
+     "m": "Querida van de Barthoeve",
+     "mv": "Udarco van Overis"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Unique%20Lady",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00325827"
+   },
+   "utah-van-de-pitsemburg-2020": {
+    "naam": "Utah van de Pitsemburg",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Ermitage Kalone",
+     "m": "Losandra van de Pitsemburg",
+     "mv": "Nonstop"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Utah%20van%20de%20Pitsemburg",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00326836"
+   },
+   "elmira-van-de-neerheide-z-2015": {
+    "naam": "Elmira van de Neerheide Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "ZANG",
+    "stamboom": {
+     "v": "Emerald van 't Ruytershof",
+     "m": "Amosa van de Wolfsakker",
+     "mv": "Triomphe"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Elmira%20van%20de%20Neerheide%20Z",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056015Z55785815"
+   },
+   "first-lady-htw-2019": {
+    "naam": "First Lady Htw",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "stamboek": "AES",
+    "stamboom": {
+     "v": "Morris van het Brouwershof",
+     "m": "Chellana vh Roelhof Z",
+     "mv": "Chellano Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=First%20Lady%20Htw",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "826002190885608"
+   },
+   "galisty-blue-2017": {
+    "naam": "Galisty Blue",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "AES",
+    "stamboom": {
+     "v": "Galerius",
+     "m": "Misty Blue",
+     "mv": "Quicksilber"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Galisty%20Blue",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "826002170879050"
+   },
+   "alita-r-r-z-2016": {
+    "naam": "Alita R&R Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2016,
+    "stamboek": "ZANG",
+    "stamboom": {
+     "v": "Atomic Z",
+     "m": "Lolita 117",
+     "mv": "Lordship"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Alita%20R%26R%20Z",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056015Z55804416"
+   },
+   "cutie-vxv-2021": {
+    "naam": "Cutie Vxv",
+    "geslacht": "merrie",
+    "geboortejaar": 2021,
+    "stamboek": "AES",
+    "stamboom": {
+     "v": "Can Can della Caccia",
+     "m": "Exotix des Beguennes",
+     "mv": "Born To Win"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Cutie%20VXV",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "528036202101645"
+   },
+   "kingsland-z-2021": {
+    "naam": "Kingsland Z",
+    "geslacht": "hengst",
+    "geboortejaar": 2021,
+    "stamboek": "ZANG",
+    "stamboom": {
+     "v": "King van de Padenborre Z",
+     "m": "Elouise Z",
+     "mv": "Emerald van 't Ruytershof"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Kingsland%20Z",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056015Z55632921"
+   },
+   "uphoria-di-jonella-2020": {
+    "naam": "Uphoria Di Jonella",
+    "geslacht": "merrie",
+    "geboortejaar": 2020,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Qartoon de Muze",
+     "m": "Illia de Mariposa",
+     "mv": "Crown Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Uphoria%20di%20Jonella",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00325056"
+   },
+   "gold-rose-vh-kapelhof-2011": {
+    "naam": "Gold Rose vh Kapelhof",
+    "geslacht": "merrie",
+    "geboortejaar": 2011,
+    "naam_varianten": [
+     "Gold Rose V/h Kapelhof"
+    ],
+    "stamboek": "NRPS",
+    "fei_id": "105NW67",
+    "stamboom": {
+     "v": "Andiamo vh Kapelhof Z",
+     "m": "Icarla van het Kapelhof",
+     "mv": "Burggraaf"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Gold%20Rose%20van%20het%20Kapelhof",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "528008120004811"
+   },
+   "papillon-2015": {
+    "naam": "Papillon",
+    "geslacht": "merrie",
+    "geboortejaar": 2015,
+    "stamboek": "BWP",
+    "fei_id": "107WV90",
+    "stamboom": {
+     "v": "Dieu Merci van T & L",
+     "m": "Gipsy du Joret",
+     "mv": "Aiglon de la Lande"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Papillon",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00310954"
+   },
+   "holliday-van-de-keihoeve-2007": {
+    "naam": "Holliday van de Keihoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2007,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Winningmood",
+     "m": "Melanca",
+     "mv": "Pachat II"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale jeugd paarden 0m90 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N24.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Holliday%20van%20de%20Keihoeve",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale jeugd paarden 0m90).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00262710"
+   },
+   "naila-van-het-poeleind-2013": {
+    "naam": "Naila van het Poeleind",
+    "geslacht": "merrie",
+    "geboortejaar": 2013,
+    "stamboek": "BWP",
+    "stamboom": {
+     "v": "Edjaz van 't Merelsnest",
+     "m": "Vroni van Orti",
+     "mv": "Cash"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale jeugd paarden 0m90 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N24.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Naila%20van%20het%20Poeleind",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale jeugd paarden 0m90).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056002W00304544"
+   },
+   "julea-2014": {
+    "naam": "Julea",
+    "geslacht": "merrie",
+    "geboortejaar": 2014,
+    "stamboek": "KWPN",
+    "fei_id": "109NI57",
+    "stamboom": {
+     "v": "Harley VDL",
+     "m": "Lea",
+     "mv": "Larome"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale jeugd paarden 0m90 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N24.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Julea",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale jeugd paarden 0m90).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "528003201401235"
+   },
+   "cosima-2011": {
+    "naam": "Cosima",
+    "geslacht": "merrie",
+    "geboortejaar": 2011,
+    "stamboek": "HOLST",
+    "stamboom": {
+     "v": "Corrado II",
+     "m": "Embrica",
+     "mv": "Ramiro Z"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale jeugd paarden 0m90 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N24.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Cosima",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale jeugd paarden 0m90). Stamboeknummer DE421000555611.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "catch-me-vdb-z-2017": {
+    "naam": "Catch Me VDB Z",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "ZANG",
+    "stamboom": {
+     "v": "Catchar Mail",
+     "m": "Roxane Saint Loise",
+     "mv": "Quidam de Revel"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale jeugd paarden 0m90 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N24.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Catch%20Me%20VDB%20Z",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (JM-IM, finale jeugd paarden 0m90).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "056015Z55874217"
+   },
+   "midnight-solstice-2017": {
+    "naam": "Midnight Solstice",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "stamboek": "AES",
+    "fei_id": "109YG71",
+    "stamboom": {
+     "v": "Fantaland",
+     "m": "Hi Midnight Millie",
+     "mv": "Contendro Ii"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, Carlsberg 1m45 (CSI2*) (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_IV.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Midnight%20Solstice",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (Carlsberg 1m45 (CSI2*)).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28",
+    "ueln": "826002170879387"
+   },
+   "concordia-pkz-2017": {
+    "naam": "Concordia Pkz",
+    "geslacht": "merrie",
+    "geboortejaar": 2017,
+    "fei_id": "109IR78",
+    "stamboom": {
+     "v": "Cornet Obolensky",
+     "m": "Californya PKZ Z",
+     "mv": "Cabrio van de Heffinck"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, Grote Prijs Sport Vlaanderen (CSI5*) (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_06.html",
+      "datum": "2026-12-28"
+     },
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Concordia%20PKZ",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, start op Jumping Mechelen 2026 (Grote Prijs Sport Vlaanderen (CSI5*)). Stamboeknummer 704885.",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "indigo-van-de-gasthoeve-2008": {
+    "naam": "Indigo van de Gasthoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2008,
+    "stamboom": {
+     "v": "Diktator van de Boslandhoeve"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Vader en geboortejaar volgens de startlijst van Longines Timing, geslacht volgens Equipe; moeder niet gevonden (ook niet op HorseTelex). Start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "sansa-van-de-blokhoeve-2018": {
+    "naam": "Sansa van de Blokhoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboom": {
+     "v": "Jenson van 't Meulenhof"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m00 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N21.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Vader en geboortejaar volgens de startlijst van Longines Timing, geslacht volgens Equipe; moeder niet gevonden (ook niet op HorseTelex). Start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m00).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "whitney-van-de-goorhoeve-2018": {
+    "naam": "Whitney van de Goorhoeve",
+    "geslacht": "merrie",
+    "geboortejaar": 2018,
+    "stamboom": {
+     "v": "Daho du Paradis"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Vader en geboortejaar volgens de startlijst van Longines Timing, geslacht volgens Equipe; moeder niet gevonden (ook niet op HorseTelex). Start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "vaya-con-dios-van-de-ravershoek-2021": {
+    "naam": "Vaya Con Dios van de Ravershoek",
+    "geslacht": "merrie",
+    "geboortejaar": 2021,
+    "stamboom": {
+     "v": "Bamako de Muze"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale senioren paarden 1m10 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N22.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Vader en geboortejaar volgens de startlijst van Longines Timing, geslacht volgens Equipe; moeder niet gevonden (ook niet op HorseTelex). Start op Jumping Mechelen 2026 (JM-IM, finale senioren paarden 1m10).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   },
+   "tikkelotje-van-t-rebelshof-2019": {
+    "naam": "Tikkelotje van 't Rebelshof",
+    "geslacht": "merrie",
+    "geboortejaar": 2019,
+    "naam_varianten": [
+     "Tikkelotje Van'T Rebelshof"
+    ],
+    "stamboom": {
+     "v": "Diamant de Semilly"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "Startlijst Jumping Mechelen 2026, JM-IM, finale jeugd paarden 0m90 (Longines Timing)",
+      "url": "https://www.longinestiming.com/equestrian/2026/jumping-mechelen-mechelen/startlist_N24.html",
+      "datum": "2026-12-28"
+     }
+    ],
+    "opmerking": "Vader en geboortejaar volgens de startlijst van Longines Timing, geslacht volgens Equipe; moeder niet gevonden (ook niet op HorseTelex). Start op Jumping Mechelen 2026 (JM-IM, finale jeugd paarden 0m90).",
+    "record_status": "te_controleren",
+    "herkomst": "Startlijst Jumping Mechelen 2026",
+    "bijgewerkt": "2026-12-28"
+   }
+  }
+ }
+}
