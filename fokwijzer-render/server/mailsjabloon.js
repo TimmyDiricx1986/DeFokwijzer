@@ -21,14 +21,14 @@ function handtekening() {
 </div><!--[if mso]></td><td valign="top"><![endif]--><div style="display:inline-block;vertical-align:top;width:100%;max-width:290px;box-sizing:border-box;border-left:1px solid #B08A5A;padding-left:20px;margin-bottom:16px">
 <div style="font-size:15px;line-height:25px;font-weight:bold">De Fokwijzer</div>
 <div style="font-size:14px;line-height:20px;color:#5D645C">De wikigids voor en door paardenfokkers</div>
-<div style="font-size:14px;line-height:20px;padding-top:12px">DiLie BV<br>BE 1046.514.885</div>
-<div style="font-size:14px;line-height:20px;padding:12px 0"><a href="mailto:${CONTACT}" style="color:#1E4639;text-decoration:none">${CONTACT}</a></div>
+<div style="font-size:14px;line-height:20px;padding-top:12px"><a href="mailto:${CONTACT}" style="color:#1E4639;text-decoration:none">${CONTACT}</a></div>
+<div style="font-size:11px;line-height:16px;color:#6B6F66;padding:3px 0 12px">DiLie BV &middot; BE 1046.514.885</div>
 <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right:8px"><a href="https://www.instagram.com/fokwijzer/"><img src="${s}/mail/instagram.png" width="34" height="34" alt="Instagram" style="display:block;border:0"></a></td><td><a href="https://www.tiktok.com/@defokwijzer"><img src="${s}/mail/tiktok.png" width="34" height="34" alt="TikTok" style="display:block;border:0"></a></td></tr></table>
 </div><!--[if mso]></td></tr></table><![endif]--></div>
 <a href="${s}"><img src="${s}/mail/banner.jpg" width="550" alt="Maak je eigen Fokwijzer" style="display:block;border:0;width:100%;max-width:600px;height:auto"></a>
 </div>`;
 }
-const tekst = (t) => `${t}\n\nMet vriendelijke groeten,\nTimmy Diricx, Hoofdwijzer\n\nDe Fokwijzer, de wikigids voor en door paardenfokkers\nDiLie BV, BE 1046.514.885\n${CONTACT}\n${SITE()}`;
+const tekst = (t) => `${t}\n\nMet vriendelijke groeten,\nTimmy Diricx, Hoofdwijzer\n\nDe Fokwijzer, de wikigids voor en door paardenfokkers\n${CONTACT}\n${SITE()}\n\nDiLie BV, BE 1046.514.885`;
 
 // titel wordt ge-escaped; inhoud en voet zijn HTML (escape gegevens van gebruikers zelf).
 function omhulsel(titel, inhoud, voet) {
