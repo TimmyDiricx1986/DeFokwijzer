@@ -1,0 +1,12 @@
+{
+  "frames": "/home/claude/frames-2026-12-28",
+  "scenes": [
+    {"id": "s1", "tekst": "Nooit meer een echo of vaccin vergeten."},
+    {"id": "s2", "tekst": "1. Registreer de dekking"},
+    {"id": "s3", "tekst": "2. Herinneringen per mail aan"}
+  ],
+  "eindbeeld": "marketing/2026-12-28/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2026-12-28/fokwijzer-reel-2026-12-28.mp4",
+  "deuntje": true
+}
