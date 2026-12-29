@@ -3,7 +3,8 @@
 
 Bestand (imports/<datum>-samenvoegen-<naam>.json):
 {"formaat": "fokwijzer-samenvoegen", "datum": "YYYY-MM-DD",
- "zetten": {"<id>": {"stamboom": {"mv": "..."}, "bronnen": [...], "opmerking_toevoeging": "..."}},   (optioneel, overschrijft)
+ "zetten": {"<id>": {"stamboom": {"mv": "..."}, "bronnen": [...], "opmerking_toevoeging": "..."}},   (optioneel, overschrijft;
+   ook "naam", "geslacht", "ruin", "geboortejaar", "naam_varianten", "opmerking_weg"; een stamboomvak op null wordt leeggemaakt)
  "samenvoegen": [{"houden": "<id>", "weg": "<id>", "naam_varianten_erbij": ["..."], "reden": "..."}],
  "verwijderen": [{"id": "<id>", "reden": "..."}]}   (optioneel, enkel na akkoord van de beheerder)
 
@@ -84,6 +85,8 @@ def main():
         # verwijzingen in andere stambomen omzetten
         n_vak = 0
         for id_, d in paarden.items():
+            # "stamboom_niet_omzetten": true -> verwijzingen in andere stambomen ongemoeid laten (bv. bij een bekende naamgenoot)
+            if p.get("stamboom_niet_omzetten"): break
             if id_ in (hid, wid): continue
             cur = gewijzigd.get(id_) or d
             sb = cur.get("stamboom")
@@ -102,8 +105,16 @@ def main():
         sb = d.get("stamboom") if isinstance(d.get("stamboom"), dict) else {}
         for k, v in (z.get("stamboom") or {}).items():
             if sb.get(k) != v: print(f"{id_} {k}: {sb.get(k)!r} -> {v!r}")
-            sb[k] = v
+            if v is None: sb.pop(k, None)   # null = vak leegmaken
+            else: sb[k] = v
         d["stamboom"] = sb
+        for k in ("naam", "geslacht", "ruin", "geboortejaar"):
+            if k in z and d.get(k) != z[k]:
+                print(f"{id_} {k}: {d.get(k)!r} -> {z[k]!r}"); d[k] = z[k]
+        if "naam_varianten" in z:
+            d["naam_varianten"] = [n for n in z["naam_varianten"] if n.lower() != str(d.get("naam", "")).lower()]
+        for t in z.get("opmerking_weg", []):
+            d["opmerking"] = " ".join(str(d.get("opmerking") or "").replace(t, "").split())
         urls = {b.get("url") for b in d.get("bronnen") or [] if isinstance(b, dict)}
         d["bronnen"] = list(d.get("bronnen") or []) + [b for b in z.get("bronnen", []) if b.get("url") not in urls]
         t = z.get("opmerking_toevoeging")
