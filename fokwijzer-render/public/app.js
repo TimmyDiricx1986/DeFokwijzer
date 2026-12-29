@@ -765,8 +765,9 @@ function renderAds(){
   if(state.tab==="partners")renderAdAdmin();if(state.tab==="admin")renderPartnerOverview()}
 
 
-function renderBanner(){const n=state.horses.length;const h=state.horses.filter(x=>x.geslacht==="hengst").length;
-  if(!state.loaded&&state.dbState!=="none"){$("count").innerHTML="";$("banner").innerHTML="";return}$("count").innerHTML=`<span class="num">${n}</span> paarden, <span class="num">${h}</span> hengsten, <span class="num">${n-h}</span> merries`;
+const kentGeslacht=(h)=>h.geslacht==="hengst"||h.geslacht==="merrie";
+function renderBanner(){const n=state.horses.length;const h=state.horses.filter(x=>x.geslacht==="hengst").length,mr=state.horses.filter(x=>x.geslacht==="merrie").length;
+  if(!state.loaded&&state.dbState!=="none"){$("count").innerHTML="";$("banner").innerHTML="";return}$("count").innerHTML=`<span class="num">${n}</span> paarden, <span class="num">${h}</span> hengsten, <span class="num">${mr}</span> merries${n>h+mr?`, <span class="num">${n-h-mr}</span> geslacht onbekend`:""}`;
   let msg="";
   if(state.demo){msg=`<div class="banner"><strong>Voorbeeldmodus.</strong> Je ziet fictieve paarden (gemarkeerd met "demo") zodat je kunt uittesten hoe zoeken, het virtuele veulen en matchen werken. Zodra je zelf een paard toevoegt of importeert, verdwijnen de voorbeelden.${state.dbState==="none"?" De gedeelde opslag is in deze weergave niet beschikbaar, dus toevoegen kan hier niet.":""}</div>`}
   $("banner").innerHTML=msg}
@@ -819,7 +820,7 @@ function fillSelects(){const fs=$("fStb"),cur=fs.value;fs.innerHTML='<option val
   {const st=sorted.filter(h=>h.geslacht==="hengst"&&!h.ruin),hv=[0,1,2,3].map(i=>$("hc"+i).value),hm=$("hcM").value;
    [0,1,2,3].forEach(i=>{$("hc"+i).innerHTML=opt(st,hv[i],i<2?"Kies een hengst":"Kies een hengst (optioneel)")});
    $("hcM").innerHTML=opt(sorted.filter(h=>h.geslacht==="merrie"),hm,"Geen merrie")}
-  $("mFor").innerHTML=opt(sorted,mf,"Kies een hengst of merrie");
+  $("mFor").innerHTML=opt(sorted.filter(kentGeslacht),mf,"Kies een hengst of merrie");
   if(state.demo){if(!$("cS").value&&byId("demo-astor"))$("cS").value="demo-astor";if(!$("cM").value&&byId("demo-aria"))$("cM").value="demo-aria";if(!$("mFor").value&&byId("demo-aria"))$("mFor").value="demo-aria"}
   if(state.tab==="vergelijken"){pkSync("cS");pkSync("cM")}else if(state.tab==="matches")pkSync("mFor");else if(state.tab==="hengsten")HC_PK.forEach(pkSync)}
 
@@ -858,7 +859,7 @@ const PK_STAP=60;
 const PK={
   cS:{titel:"Hengst",kies:"Kies een hengst",bron:()=>state.horses.filter(h=>h.geslacht==="hengst"&&!h.ruin),verder:()=>$("cM").value?"cmpOut":"pk-cM"},
   cM:{titel:"Merrie",kies:"Kies een merrie",bron:()=>state.horses.filter(h=>h.geslacht==="merrie"),verder:()=>$("cS").value?"cmpOut":"pk-cS"},
-  mFor:{titel:"Zoek de beste partner voor",kies:"Kies een hengst of merrie",sex:true,bron:()=>state.horses,verder:()=>"matchOut"}};
+  mFor:{titel:"Zoek de beste partner voor",kies:"Kies een hengst of merrie",sex:true,bron:()=>state.horses.filter(kentGeslacht),verder:()=>"matchOut"}};
 // Hengsten vergelijken: zelfde zoekvak, maar ingeklapt (los) en de keuze kan ook weer weg.
 const HC_PK=["hc0","hc1","hc2","hc3","hcM"];
 [0,1,2,3].forEach(i=>{PK["hc"+i]={titel:"Hengst "+(i+1),kies:i<2?"Kies een hengst":"Kies een hengst (optioneel)",los:true,verder:()=>i===0&&!$("hc1").value?"pk-hc1":"hcOut",
@@ -1318,7 +1319,7 @@ function renderDetail(){const h=byId(state.sel);if(!h){$("detail").innerHTML='<d
    <div class="dtabs" role="tablist">${tabs.map(([k,l])=>`<button type="button" role="tab" data-dtab="${k}" aria-selected="${k===t}">${esc(l)}</button>`).join("")}</div>
    <div class="det-body${t==="overzicht"?" ov":""}">${body}</div><button type="button" class="btn ghost det-more" id="detMore" hidden>Toon alles</button>${sp&&sp.dekinfo?adDekHtml(sp):""}
    <div class="det-foot">
-    <button class="btn" type="button" data-act="matches" data-id="${esc(h.id)}">Beste matches</button>
+    ${kentGeslacht(h)?`<button class="btn" type="button" data-act="matches" data-id="${esc(h.id)}">Beste matches</button>`:""}
     <button class="btn ghost" type="button" data-act="compare" data-id="${esc(h.id)}">Virtueel veulen</button>
     <button class="btn ghost" type="button" data-act="stam" data-id="${esc(h.id)}">Stamlijn</button>
     ${h.geslacht==="hengst"&&!h.ruin?`<button class="btn ghost" type="button" data-act="hcmp" data-id="${esc(h.id)}">Hengsten vergelijken</button>`:""}
@@ -2017,7 +2018,7 @@ function renderHengsten(){const out=$("hcOut");if(!out)return;HC_PK.forEach(pkSy
   <p class="small muted" style="margin-top:10px">Groen gemarkeerd: de beste waarde in die rij. ${m?"":"Kies een merrie om de combinaties te scoren. "}Dekinfo kan veranderen: controleer ze altijd bij het station.</p>`}
 function renderMatches(){pkSync("mFor");["gen","perf","coi","health","data"].forEach(k=>{$("w-"+k).value=state.w[k];$("wv-"+k).textContent=state.w[k]});$("tWarn").value=state.t.warn;$("tMax").value=state.t.max;
   const h=byId($("mFor").value);if(!h){$("matchOut").innerHTML='<div class="card empty">Kies een hengst of merrie om de best passende partners te zien.</div>';return}
-  const cands=state.horses.filter(x=>x.geslacht!==h.geslacht&&x.id!==h.id&&!x.ruin);
+  const cands=state.horses.filter(x=>x.geslacht===(h.geslacht==="hengst"?"merrie":"hengst")&&!x.ruin);
   if(!cands.length){$("matchOut").innerHTML=`<div class="card empty">Er staan nog geen ${h.geslacht==="hengst"?"merries":"hengsten"} in de database.</div>`;return}
   const res=cands.map(c=>h.geslacht==="hengst"?match(h,c):match(c,h));
   const ok=res.filter(r=>!r.excluded).sort((a,b)=>b.total-a.total),bad=res.filter(r=>r.excluded);
