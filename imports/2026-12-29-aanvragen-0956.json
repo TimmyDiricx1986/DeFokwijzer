@@ -1,0 +1,16 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-29",
+ "collecties": {
+  "aanvragen": {
+   "1bed1887eccc23a12a32": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2026-12-29T08:56:40+00:00",
+    "verwerkt_voor": "1bed1887eccc23a12a32|2026-12-29T08:42:51.838Z",
+    "agent_notitie": "Tweede poging. De Horsetelex-link van de gebruiker (horsetelex.nl, pedigree 2466550) kon opnieuw niet gelezen worden: het ophaalprogramma van de agent kreeg geen toestemming om de pagina te openen (geen foutmelding van Horsetelex zelf). Nieuwe zoekopdrachten op 'Shanti Nova', 'Shanty Nova' en 'Shantinova' gaven geen bron over dit paard, enkel paarden met een andere naam. Er is dus niets bevestigd en er zijn geen kandidaten. Het paard staat niet op de site. Nog eens opnieuw proberen met enkel deze link levert waarschijnlijk hetzelfde op: stuur het paard opnieuw met bewijs van beheer (printscreen of PDF van de Horsetelex-stamboom, of de gegevens zelf ingevuld).",
+    "kandidaten": []
+   }
+  }
+ }
+}
