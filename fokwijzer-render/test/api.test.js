@@ -583,6 +583,15 @@ test("app (PWA): manifest, service worker en offline-pagina", async () => {
   assert.match(html, /apple-touch-icon/);
 });
 
+test("de privépagina toont zonder sleutel niets en is niet indexeerbaar", async () => {
+  const r = await fetch(base + "/voorstel/");
+  assert.equal(r.status, 200);
+  assert.match(await r.text(), /noindex/);
+  const inhoud = Buffer.from(await (await fetch(base + "/voorstel/inhoud.bin")).arrayBuffer());
+  assert.ok(inhoud.length > 1000);
+  assert.ok(!inhoud.includes("<section"), "inhoud is versleuteld");
+});
+
 test("mail naar de aanvrager enkel als een paardaanvraag goedgekeurd is (één mail per gebruiker, niet bij afkeuren of eigen afhandeling)", async () => {
   const mail = require("../server/mail");
   const am = require("../server/aanvraagmail");
