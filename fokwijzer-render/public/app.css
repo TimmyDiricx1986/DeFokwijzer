@@ -88,6 +88,8 @@ header.top #count{color:var(--brand-muted);opacity:1}
 :root[data-theme="dark"] .ad-tag{background:#3A2C22;color:#E2B48E}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ad-tag{background:#3A2C22;color:#E2B48E}}
 .ad-logo{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:6px;background:var(--accent);color:var(--accent-ink,#fff);font-weight:700;overflow:hidden;font-size:.75rem;letter-spacing:.02em}
+#vbBar{position:static;padding:4px 12px;flex-wrap:nowrap;font-size:.875rem;box-shadow:none}#vbBar .btn{min-height:36px;padding:4px 12px}#vbBar[hidden]{display:none}
+.vb-logo{display:block;width:auto;max-width:180px;object-fit:contain;background:#fff;border-radius:4px}
 .ad-logo img{width:100%;height:100%;object-fit:contain;background:#FBFAF7}
 a.ad{color:inherit;text-decoration:none}
 a.ad:hover .ad-cta{text-decoration:underline}

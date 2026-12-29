@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="Fokwijzer">
 <meta name="application-name" content="Fokwijzer">
 <link rel="stylesheet" href="/fonts/fonts.css?v=f5c0fd48a2">
-<link rel="stylesheet" href="/app.css?v=934ff882e1">
+<link rel="stylesheet" href="/app.css?v=943f7c4fad">
 <link rel="alternate" hreflang="nl" href="/?lang=nl">
 <link rel="alternate" hreflang="en" href="/?lang=en">
 <script src="/i18n-en.js?v=966cd5f3fd"></script>
@@ -48,6 +48,7 @@
     <button role="tab" id="tab-partners" aria-selected="false" data-tab="partners" class="tab-xtra">Partners</button>
   </nav>
   <div id="simBar" class="sim-bar" role="status" hidden></div>
+  <div id="vbBar" class="sim-bar" role="status" hidden></div>
   <div id="banner"></div>
 
   <!-- INFO -->
@@ -242,6 +243,21 @@
     </div>
     <div id="adminExtra"></div>
     <div class="card" id="poCard" style="margin-bottom:12px"><div class="po-head"><h3 style="margin:0" id="poTitle">Partners</h3><button class="btn ghost" type="button" id="poNew">Partner toevoegen</button></div><p class="small muted" style="margin:6px 0 10px" id="poSum">Overzicht van je partners, met hun contact- en betaalgegevens. Alleen beheerders zien deze gegevens.</p><div class="fw-users-wrap" id="poList"></div></div>
+    <div class="card" id="vbCard" style="margin-bottom:12px">
+      <h3 style="margin:0">Voorbeeld voor een mogelijke partner</h3>
+      <p class="small muted" style="margin:6px 0 10px">Toon hoe De Fokwijzer eruitziet met een partner erbij: in de kop, bij Beste matches en onderaan. Enkel jij ziet dit, op je eigen scherm. Voor bezoekers verandert er niets.</p>
+      <div class="grid3">
+        <div class="field"><label class="label" for="vbNaam">Naam</label><input id="vbNaam" maxlength="80"></div>
+        <div class="field"><label class="label" for="vbUrl">Website</label><input id="vbUrl" type="url" placeholder="https://"></div>
+        <div class="field"><label class="label" for="vbKleur">Kleur van het label</label><input id="vbKleur" type="color" value="#1e4639" style="height:42px;padding:4px"></div>
+        <div class="field"><label class="label" for="vbTitel">Titel bij Beste matches</label><input id="vbTitel" maxlength="80"></div>
+        <div class="field"><label class="label" for="vbTekst">Tekst bij Beste matches</label><input id="vbTekst" maxlength="140"></div>
+        <div class="field"><label class="label" for="vbKnop">Knop bij Beste matches</label><input id="vbKnop" maxlength="40"></div>
+      </div>
+      <div class="row" style="margin-top:10px;gap:8px;align-items:center"><label class="btn ghost" for="vbLogo" style="display:inline-block">Logo kiezen</label><input type="file" id="vbLogo" accept="image/png,image/jpeg,image/webp" hidden><span id="vbLogoZien"></span></div>
+      <div class="row" style="margin-top:12px;gap:8px"><button class="btn" type="button" id="vbToon">Voorbeeld tonen</button><button class="btn ghost" type="button" id="vbBewaar">Bewaren</button><button class="btn ghost" type="button" id="vbWis">Wissen</button></div>
+      <div class="status" id="vbStatus" role="status"></div>
+    </div>
     <div class="card" id="bkCard">
       <h3 style="margin:0">Back-up en verhuizen</h3>
       <p class="small muted" style="margin:8px 0">Exporteer alle gegevens (paarden, veilingen, aanvragen, council-adviezen, wachtrij) naar één JSON-bestand, of importeer zo'n bestand in deze Fokwijzer. Importeren voegt toe en overschrijft documenten met hetzelfde id; niets wordt verwijderd.</p>
@@ -385,7 +401,7 @@
   <footer class="sitefoot"><span id="adVoet"></span><span>Powered by DiLie BV</span><span class="fw-links"><a href="/over.html" target="_top">Over</a><a href="/privacy.html" target="_top">Privacy</a></span></footer>
 </div>
 <script src="/fokwijzer-api.js?v=b34c85c778"></script>
-<script src="/app.js?v=6614e27dad"></script>
+<script src="/app.js?v=9ad00e0c2e"></script>
 <script src="/pwa.js?v=09b6f57438"></script>
 </body>
 </html>

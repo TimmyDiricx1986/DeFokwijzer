@@ -93,6 +93,8 @@ header.top #count{color:var(--brand-muted);opacity:1}
 :root[data-theme="dark"] .ad-tag{background:#3A2C22;color:#E2B48E}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ad-tag{background:#3A2C22;color:#E2B48E}}
 .ad-logo{display:inline-flex;align-items:center;justify-content:center;flex:none;border-radius:6px;background:var(--accent);color:var(--accent-ink,#fff);font-weight:700;overflow:hidden;font-size:.75rem;letter-spacing:.02em}
+#vbBar{position:static;padding:4px 12px;flex-wrap:nowrap;font-size:.875rem;box-shadow:none}#vbBar .btn{min-height:36px;padding:4px 12px}#vbBar[hidden]{display:none}
+.vb-logo{display:block;width:auto;max-width:180px;object-fit:contain;background:#fff;border-radius:4px}
 .ad-logo img{width:100%;height:100%;object-fit:contain;background:#FBFAF7}
 a.ad{color:inherit;text-decoration:none}
 a.ad:hover .ad-cta{text-decoration:underline}
@@ -766,6 +768,7 @@ nav.tabs button[aria-selected=true]{font-weight:600}
     <button role="tab" id="tab-partners" aria-selected="false" data-tab="partners" class="tab-xtra">Partners</button>
   </nav>
   <div id="simBar" class="sim-bar" role="status" hidden></div>
+  <div id="vbBar" class="sim-bar" role="status" hidden></div>
   <div id="banner"></div>
 
   <!-- INFO -->
@@ -960,6 +963,21 @@ nav.tabs button[aria-selected=true]{font-weight:600}
     </div>
     <div id="adminExtra"></div>
     <div class="card" id="poCard" style="margin-bottom:12px"><div class="po-head"><h3 style="margin:0" id="poTitle">Partners</h3><button class="btn ghost" type="button" id="poNew">Partner toevoegen</button></div><p class="small muted" style="margin:6px 0 10px" id="poSum">Overzicht van je partners, met hun contact- en betaalgegevens. Alleen beheerders zien deze gegevens.</p><div class="fw-users-wrap" id="poList"></div></div>
+    <div class="card" id="vbCard" style="margin-bottom:12px">
+      <h3 style="margin:0">Voorbeeld voor een mogelijke partner</h3>
+      <p class="small muted" style="margin:6px 0 10px">Toon hoe De Fokwijzer eruitziet met een partner erbij: in de kop, bij Beste matches en onderaan. Enkel jij ziet dit, op je eigen scherm. Voor bezoekers verandert er niets.</p>
+      <div class="grid3">
+        <div class="field"><label class="label" for="vbNaam">Naam</label><input id="vbNaam" maxlength="80"></div>
+        <div class="field"><label class="label" for="vbUrl">Website</label><input id="vbUrl" type="url" placeholder="https://"></div>
+        <div class="field"><label class="label" for="vbKleur">Kleur van het label</label><input id="vbKleur" type="color" value="#1e4639" style="height:42px;padding:4px"></div>
+        <div class="field"><label class="label" for="vbTitel">Titel bij Beste matches</label><input id="vbTitel" maxlength="80"></div>
+        <div class="field"><label class="label" for="vbTekst">Tekst bij Beste matches</label><input id="vbTekst" maxlength="140"></div>
+        <div class="field"><label class="label" for="vbKnop">Knop bij Beste matches</label><input id="vbKnop" maxlength="40"></div>
+      </div>
+      <div class="row" style="margin-top:10px;gap:8px;align-items:center"><label class="btn ghost" for="vbLogo" style="display:inline-block">Logo kiezen</label><input type="file" id="vbLogo" accept="image/png,image/jpeg,image/webp" hidden><span id="vbLogoZien"></span></div>
+      <div class="row" style="margin-top:12px;gap:8px"><button class="btn" type="button" id="vbToon">Voorbeeld tonen</button><button class="btn ghost" type="button" id="vbBewaar">Bewaren</button><button class="btn ghost" type="button" id="vbWis">Wissen</button></div>
+      <div class="status" id="vbStatus" role="status"></div>
+    </div>
     <div class="card" id="bkCard">
       <h3 style="margin:0">Back-up en verhuizen</h3>
       <p class="small muted" style="margin:8px 0">Exporteer alle gegevens (paarden, veilingen, aanvragen, council-adviezen, wachtrij) naar één JSON-bestand, of importeer zo'n bestand in deze Fokwijzer. Importeren voegt toe en overschrijft documenten met hetzelfde id; niets wordt verwijderd.</p>
@@ -1796,7 +1814,7 @@ const PA_PER={maand:"per maand",jaar:"per jaar",eenmalig:"eenmalig"};
 const AD_PLEK_KORT={kop:"Kop",hengst:"Hengst",voet:"Voet",veiling:"Veiling",matches:"Matches"};
 let paSub=null;
 function paColl(){return state.site?"partner_admin":"beheerdata/partners/gegevens"}
-function paListen(){if(paSub||!db||!state.isAdmin)return;try{paSub=db.collection(paColl()).onSnapshot(snap=>{state.pAdmin={};snap.docs.forEach(d=>{state.pAdmin[d.id]=d.data()});state.pAdminErr=false;if(state.tab==="admin")renderPartnerOverview()},err=>{state.pAdminErr=true;if(state.tab==="admin")renderPartnerOverview()})}catch(_){state.pAdminErr=true}}
+function paListen(){if(paSub||!db||!state.isAdmin)return;try{paSub=db.collection(paColl()).onSnapshot(snap=>{state.pAdmin={};snap.docs.forEach(d=>{state.pAdmin[d.id]=d.data()});state.pAdminErr=false;if(state.tab==="admin"){renderPartnerOverview();renderVb()}},err=>{state.pAdminErr=true;if(state.tab==="admin")renderPartnerOverview()})}catch(_){state.pAdminErr=true}}
 function adZicht(p){const t=new Date().toISOString().slice(0,10);if(p.actief===false)return["Uit","demo"];if(p.van&&p.van>t)return["Vanaf "+p.van,"warn"];if(p.tot&&p.tot<t)return["Verlopen "+p.tot,"bad"];return[p.tot?"Tot "+p.tot:"Actief","good"]}
 function paEuro(n){const v=num(n);return v==null?"":"€ "+v.toLocaleString("nl-BE",{minimumFractionDigits:0,maximumFractionDigits:2})}
 function renderPartnerOverview(){if(!$("poList"))return;paListen();
@@ -1839,7 +1857,7 @@ function renderPartnersNote(){const ready=state.dbState==="ready";const adm=!!st
   else if(!state.site&&!state.platformWrite)n='<div class="banner"><strong>Alleen lezen.</strong> Je mag deze Fokwijzer bekijken maar niet bewerken. Vraag de eigenaar om bewerkrechten als je partner wilt worden.</div>';
   else n=`<div class="card pb-cta"><h3 style="margin:0">Word partner</h3><p style="margin:6px 0 12px">${uitleg} Je account blijft verder hetzelfde.</p><div class="row"><button class="btn" type="button" data-acct="word-partner">Word partner</button></div><div class="status" role="status" id="ptStatus"></div></div>`;
   $("partnersNote").innerHTML=n;$("adCard").style.display=adm||pt?"":"none"}
-function renderAdmin(){renderLeden();renderPartnerOverview();renderSa();const al=$("adminLink");if(al)al.setAttribute("aria-current",state.tab==="admin"?"page":"false")}
+function renderAdmin(){renderLeden();renderPartnerOverview();renderVb();renderSa();const al=$("adminLink");if(al)al.setAttribute("aria-current",state.tab==="admin"?"page":"false")}
 function renderAll(){const adm=state.site?state.isAdmin:(state.dbState==="ready"?!!state.isAdmin:true);document.documentElement.classList.toggle("fw-ro",!adm);if(!adm&&state.tab==="admin")state.tab="info";renderWho();renderBanner();fillSelects();renderTab();renderAds()}
 const P_COLL="partners";
 // Tijdelijk logo voor de voorbeeldpartner; vervang door het echte logo van De Diliehoeve.
@@ -1852,16 +1870,31 @@ const AD_DEMO=[
  {id:"vb-match",type:"matches",naam:"De Diliehoeve",titel:"Fokkerijkliniek De Diliehoeve",logo:FW_DDH,tekst:"Inseminatie, embryotransfer en drachtigheidscontrole voor jouw gekozen combinatie",knop:"Afspraak maken",url:""}
 ].map(x=>Object.assign(x,{voorbeeld:true}));
 function adActive(p){const t=new Date().toISOString().slice(0,10);return p.actief!==false&&(!p.van||p.van<=t)&&(!p.tot||p.tot>=t)}
-function adsAll(){const real=(state.partners||[]);if(real.length)return real.filter(adActive);return state.adDemo===false?[]:AD_DEMO}
+function adsAll(){if(vbAan)return vbAds();const real=(state.partners||[]);if(real.length)return real.filter(adActive);return state.adDemo===false?[]:AD_DEMO}
 function adsOf(t){return adsAll().filter(p=>p.type===t)}
 function adInit(n){const w=String(n||"?").replace(/\b(voorbeeld|bv|bvba|nv)\b/ig,"").trim().split(/\s+/).filter(Boolean);return ((w[0]||"?")[0]+(w[1]?w[1][0]:"")).toUpperCase()}
 function adLogo(p,w,h){return `<span class="ad-logo" style="width:${w}px;height:${h}px">${p.logo&&/^data:image\//.test(p.logo)?`<img src="${esc(p.logo)}" alt="">`:esc(adInit(p.naam))}</span>`}
 function adWrap(p,inner,cls){const u=p.url&&/^https?:\/\//.test(p.url)?p.url:"";return u?`<a class="ad ${cls||""}" href="${esc(u)}" target="_blank" rel="sponsored noopener" title="${esc(p.naam)}">${inner}</a>`:`<div class="ad ${cls||""}" title="${esc(p.naam)}">${inner}</div>`}
 function sponsorOf(h){if(!h||h.geslacht!=="hengst")return null;const ks=hKeys(h);return adsOf("hengst").find(p=>(p.hengst_id&&p.hengst_id===h.id)||(p.hengst_naam&&ks.has(keyL(p.hengst_naam))))||null}
-function adKopHtml(k){return adWrap(k,`<span class="ad-tag">Partner</span>${adLogo(k,32,32)}<span class="ad-txt"><b>${esc(k.naam)}</b>${k.tekst?`<span>${esc(k.tekst)}</span>`:""}</span>`,"ad-kop")}
-function adVoetHtml(v){return `<div class="ad-strip"><div class="ad-strip-head"><span class="ad-tag">Partners</span><span class="ad-strip-note">Zij maken De Fokwijzer gratis mogelijk${v.some(p=>p.voorbeeld)?" (voorbeeld)":""}</span></div><div class="ad-voet-row">${v.slice(0,6).map(p=>adWrap(p,`${adLogo(p,34,34)}<span class="ad-vt"><b>${esc(p.titel||p.naam)}</b>${p.titel?`<span>${esc(p.naam)}</span>`:""}</span>`,"ad-voet")).join("")}</div></div>`}
+// ---------- voorbeeld voor een mogelijke partner (enkel op het scherm van de beheerder) ----------
+// Bewaard als document "voorbeeld" bij de partnergegevens; die collectie is enkel leesbaar voor beheerders.
+const VB_ID="voorbeeld";let vbAan=null,vbLogo="",vbVuil=false;
+const vbKleurOk=(k)=>/^#[0-9a-f]{6}$/i.test(k||"");
+function vbTag(p,t){if(!p.vb||!vbKleurOk(p.kleur))return `<span class="ad-tag">${t}</span>`;const c=[1,3,5].map(i=>parseInt(p.kleur.slice(i,i+2),16));const licht=(c[0]*299+c[1]*587+c[2]*114)/1000>150;return `<span class="ad-tag" style="background:${p.kleur};color:${licht?"#1c2724":"#fff"}">${t}</span>`}
+function vbLogoHtml(p,h){return p.logo&&/^data:image\//.test(p.logo)?`<img class="vb-logo" src="${esc(p.logo)}" alt="${esc(p.naam)}" style="height:${h}px">`:`<b>${esc(p.naam)}</b>`}
+function vbAds(){return ["kop","voet","matches"].map(t=>Object.assign({},vbAan,{id:"vb-"+t,type:t,vb:true,voorbeeld:true}))}
+function vbLees(){return{naam:$("vbNaam").value.trim(),url:$("vbUrl").value.trim(),kleur:$("vbKleur").value,titel:$("vbTitel").value.trim(),tekst:$("vbTekst").value.trim(),knop:$("vbKnop").value.trim(),logo:vbLogo}}
+function vbVul(d){d=d||{};[["Naam","naam"],["Url","url"],["Titel","titel"],["Tekst","tekst"],["Knop","knop"]].forEach(([k,v])=>$("vb"+k).value=d[v]||"");$("vbKleur").value=vbKleurOk(d.kleur)?d.kleur:"#1e4639";vbLogo=d.logo||"";vbLogoZien()}
+function vbLogoZien(){$("vbLogoZien").innerHTML=vbLogo?vbLogoHtml({logo:vbLogo,naam:""},34):'<span class="small muted">Nog geen logo</span>'}
+function vbMeld(t,ok){$("vbStatus").className="status "+(ok?"ok":"err");$("vbStatus").textContent=t}
+function renderVb(){if(!vbVuil)vbVul((state.pAdmin||{})[VB_ID])}
+function vbBalk(){const b=$("vbBar");b.hidden=!vbAan;b.innerHTML=vbAan?`<span><b>Voorbeeld</b> · enkel jij ziet dit, bezoekers niet.</span><button class="btn" type="button" id="vbStop">Stoppen</button>`:""}
+function vbStart(d){vbAan=d;vbBalk();renderAds();setTab("info");window.scrollTo({top:0})}
+function vbStoppen(){vbAan=null;vbBalk();renderAds();setTab(state.isAdmin?"admin":"info")}
+function adKopHtml(k){if(k.vb)return adWrap(k,vbTag(k,"Partner")+vbLogoHtml(k,36),"ad-kop");return adWrap(k,`<span class="ad-tag">Partner</span>${adLogo(k,32,32)}<span class="ad-txt"><b>${esc(k.naam)}</b>${k.tekst?`<span>${esc(k.tekst)}</span>`:""}</span>`,"ad-kop")}
+function adVoetHtml(v){return `<div class="ad-strip"><div class="ad-strip-head">${vbTag(v[0]||{},"Partners")}<span class="ad-strip-note">Zij maken De Fokwijzer gratis mogelijk${v.some(p=>p.voorbeeld)?" (voorbeeld)":""}</span></div><div class="ad-voet-row">${v.slice(0,6).map(p=>p.vb?adWrap(p,vbLogoHtml(p,34),"ad-voet"):adWrap(p,`${adLogo(p,34,34)}<span class="ad-vt"><b>${esc(p.titel||p.naam)}</b>${p.titel?`<span>${esc(p.naam)}</span>`:""}</span>`,"ad-voet")).join("")}</div></div>`}
 function adVeilHtml(vb){return adWrap(vb,`${adLogo(vb,96,48)}<div class="ad-body"><div><span class="ad-tag">Partner</span> <b style="font-size:1.02rem">${esc(vb.titel||vb.naam)}</b></div>${vb.tekst?`<div class="ad-sub">${esc(vb.tekst)}</div>`:""}</div>${vb.knop?`<span class="btn">${esc(vb.knop)}</span>`:""}`,"ad-banner")}
-function adMatchHtml(mc){return adWrap(mc,`<span class="ad-tag">Partner</span>${adLogo(mc,40,40)}<div class="ad-body"><b>${esc(mc.titel||mc.naam)}</b>${mc.tekst?`<div class="ad-sub">${esc(mc.tekst)}</div>`:""}</div>${mc.knop?`<span class="btn ghost">${esc(mc.knop)}</span>`:""}`,"ad-card")}
+function adMatchHtml(mc){return adWrap(mc,`${vbTag(mc,"Partner")}${mc.vb?vbLogoHtml(mc,36):adLogo(mc,40,40)}<div class="ad-body"><b>${esc(mc.titel||mc.naam)}</b>${mc.tekst?`<div class="ad-sub">${esc(mc.tekst)}</div>`:""}</div>${mc.knop?`<span class="btn ghost">${esc(mc.knop)}</span>`:""}`,"ad-card")}
 function adDekHtml(sp){return adWrap(sp,`<span class="ad-tag">Partner</span><span class="ad-msg">Dekt bij <b>${esc(sp.naam)}</b> · ${esc(sp.dekinfo)}</span>${sp.url?'<span class="ad-cta">Bekijk</span>':""}`,"ad-dek")}
 function renderAds(){
   const k=adsOf("kop")[0];$("adKop").innerHTML=k?adKopHtml(k):"";
@@ -3703,6 +3736,16 @@ function adPreview(){const t=$("adType").value,info=AD_PLEK[t]||{};if(!$("adWire
 }
 function adFill(p){adEdit=p?p.id:null;adLogoData=p&&p.logo||null;$("adType").value=p?p.type:"kop";["Naam","Url","Titel","Tekst","Knop","Van","Tot"].forEach(k=>$("ad"+k).value=p&&p[k.toLowerCase()]||"");$("adHengst").value=p&&p.hengst_naam||"";$("adDek").value=p&&p.dekinfo||"";$("adLogo").value="";$("adFormTitle").textContent=p?"Partner bewerken":"Partner toevoegen";$("adNew").hidden=!p;adTypeUi()}
 $("adType").addEventListener("change",adTypeUi);
+["Naam","Url","Kleur","Titel","Tekst","Knop"].forEach(k=>$("vb"+k).addEventListener("input",()=>{vbVuil=true}));
+$("vbLogo").addEventListener("change",async e=>{const f=e.target.files[0];e.target.value="";if(!f)return;
+  try{const src=await new Promise((ok,nee)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=nee;fr.readAsDataURL(f)});const img=new Image();img.src=src;await img.decode();
+    let sc=Math.min(1,480/img.width,160/img.height),uit="";
+    for(let i=0;i<5;i++){const c=document.createElement("canvas");c.width=Math.max(1,Math.round(img.width*sc));c.height=Math.max(1,Math.round(img.height*sc));c.getContext("2d").drawImage(img,0,0,c.width,c.height);uit=c.toDataURL("image/png");if(uit.length<40000)break;sc*=.7}
+    vbLogo=uit;vbVuil=true;vbLogoZien();vbMeld("Logo gekozen.",true)}catch(_){vbMeld("Deze afbeelding kon niet gelezen worden. Kies een PNG, JPG of WebP.")}});
+$("vbToon").addEventListener("click",()=>{const d=vbLees();if(!d.naam)return vbMeld("Vul eerst de naam in.");vbStart(d)});
+$("vbBewaar").addEventListener("click",async()=>{const d=vbLees();if(!d.naam)return vbMeld("Vul eerst de naam in.");try{await db.collection(paColl()).doc(VB_ID).set(d);vbVuil=false;vbMeld("Bewaard. Enkel beheerders kunnen dit openen.",true)}catch(err){vbMeld("Bewaren lukte niet: "+(err&&err.message||"onbekende fout"))}});
+$("vbWis").addEventListener("click",async()=>{try{if((state.pAdmin||{})[VB_ID])await db.collection(paColl()).doc(VB_ID).delete();vbVuil=false;vbVul(null);vbMeld("Voorbeeld gewist.",true)}catch(err){vbMeld("Wissen lukte niet: "+(err&&err.message||"onbekende fout"))}});
+$("vbBar").addEventListener("click",e=>{if(e.target.closest("#vbStop"))vbStoppen()});
 $("adNew").addEventListener("click",()=>adFill(null));
 $("adLogo").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;const src=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result);fr.onerror=()=>r("");fr.readAsDataURL(f)});const img=new Image();img.src=src;const ok=await img.decode().then(()=>true,()=>false);if(!ok||!img.width){adLogoData="";$("adStatus").className="status err";$("adStatus").textContent="Deze afbeelding kon niet gelezen worden. Kies een PNG, JPG of WebP.";e.target.value="";return}const sc=Math.min(1,240/Math.max(img.width,img.height));const c=document.createElement("canvas");c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);c.getContext("2d").drawImage(img,0,0,c.width,c.height);adLogoData=c.toDataURL("image/png")});
 $("adDemo").addEventListener("change",async e=>{try{await db.doc("systeem/advertenties").set({voorbeelden:e.target.checked})}catch(_){}});
