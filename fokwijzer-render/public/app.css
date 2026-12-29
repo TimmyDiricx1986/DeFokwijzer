@@ -655,6 +655,14 @@ dialog.fw-dlg.fw-wide{width:min(880px,96vw)}
 .pk-lijst{max-height:360px;overflow-y:auto}
 .pk-lijst .item{flex:none}
 .pk-lijst .empty{border:0}
+.pk-leeg{flex:1;min-height:56px;padding:8px 12px;border:0;background:none;color:var(--accent);font:inherit;font-weight:600;text-align:left;cursor:pointer}
+.pk-keuze:has(.pk-leeg){border-style:dashed;padding-right:0}
+.hc-picks{align-items:start}
+.hc-picks .pk.open{grid-column:1/-1}
+.hc-picks .pk-keuze:has(.item){flex-wrap:wrap;padding:0 12px 12px}
+.hc-picks .pk-keuze .item{flex:1 1 100%;padding-left:0;padding-right:0}
+.hc-picks .pk-keuze .btn{padding:4px 10px;min-height:36px;font-size:.875rem}
+.hc-merrie{margin-top:16px}
 .pk-meer{flex:none;padding:12px 16px;text-align:center}
 .az button{min-width:30px;height:30px;padding:0 8px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--fg);font:inherit;font-size:.875rem;font-weight:600;cursor:pointer}
 .az button:hover:not(:disabled){border-color:var(--accent);color:var(--accent)}

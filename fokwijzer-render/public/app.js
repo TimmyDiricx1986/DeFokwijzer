@@ -783,7 +783,7 @@ function fillSelects(){const fs=$("fStb"),cur=fs.value;fs.innerHTML='<option val
    $("hcM").innerHTML=opt(sorted.filter(h=>h.geslacht==="merrie"),hm,"Geen merrie")}
   $("mFor").innerHTML=opt(sorted,mf,"Kies een hengst of merrie");
   if(state.demo){if(!$("cS").value&&byId("demo-astor"))$("cS").value="demo-astor";if(!$("cM").value&&byId("demo-aria"))$("cM").value="demo-aria";if(!$("mFor").value&&byId("demo-aria"))$("mFor").value="demo-aria"}
-  if(state.tab==="vergelijken"){pkSync("cS");pkSync("cM")}else if(state.tab==="matches")pkSync("mFor")}
+  if(state.tab==="vergelijken"){pkSync("cS");pkSync("cM")}else if(state.tab==="matches")pkSync("mFor");else if(state.tab==="hengsten")HC_PK.forEach(pkSync)}
 
 const AZ="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""),CIJFERS="0123456789".split("");
 const letterVan=(h)=>{const c=norm(h&&h.naam).charAt(0).toUpperCase();return (c>="A"&&c<="Z")||(c>="0"&&c<="9")?c:"#"};
@@ -821,6 +821,11 @@ const PK={
   cS:{titel:"Hengst",kies:"Kies een hengst",bron:()=>state.horses.filter(h=>h.geslacht==="hengst"&&!h.ruin),verder:()=>$("cM").value?"cmpOut":"pk-cM"},
   cM:{titel:"Merrie",kies:"Kies een merrie",bron:()=>state.horses.filter(h=>h.geslacht==="merrie"),verder:()=>$("cS").value?"cmpOut":"pk-cS"},
   mFor:{titel:"Zoek de beste partner voor",kies:"Kies een hengst of merrie",sex:true,bron:()=>state.horses,verder:()=>"matchOut"}};
+// Hengsten vergelijken: zelfde zoekvak, maar ingeklapt (los) en de keuze kan ook weer weg.
+const HC_PK=["hc0","hc1","hc2","hc3","hcM"];
+[0,1,2,3].forEach(i=>{PK["hc"+i]={titel:"Hengst "+(i+1),kies:i<2?"Kies een hengst":"Kies een hengst (optioneel)",los:true,verder:()=>i===0&&!$("hc1").value?"pk-hc1":"hcOut",
+  bron:()=>{const bezet=[0,1,2,3].filter(j=>j!==i).map(j=>$("hc"+j).value);return state.horses.filter(h=>h.geslacht==="hengst"&&!h.ruin&&!bezet.includes(h.id))}}});
+PK.hcM={titel:"Met merrie (optioneel)",kies:"Kies een merrie",los:true,bron:()=>state.horses.filter(h=>h.geslacht==="merrie"),verder:()=>"hcOut"};
 Object.values(PK).forEach(p=>{p.open=false;p.letter="";p.lim=PK_STAP});
 function pkBouw(k){const p=PK[k],box=$("pk-"+k);if(box.firstElementChild)return;
   box.innerHTML=`<div class="pk-kop"><span class="label">${p.titel}</span><button type="button" class="linkbtn" id="${k}-sluit">Annuleren</button></div>
@@ -842,7 +847,8 @@ function pkBouw(k){const p=PK[k],box=$("pk-"+k);if(box.firstElementChild)return;
   $(k+"-lijst").addEventListener("click",e=>{const l=$(k+"-lijst");
     if(e.target.closest("[data-pkmeer]")){const st=l.scrollTop,n=l.querySelectorAll(".item").length;p.lim+=PK_STAP;pkLijst(k);l.scrollTop=st;const f=l.querySelectorAll(".item")[n];if(f)f.focus({preventScroll:true});return}
     const b=e.target.closest(".item");if(b)pkKies(k,b.dataset.id)});
-  $(k+"-keuze").addEventListener("click",e=>{if(!e.target.closest("[data-pkopen]"))return;p.open=true;pkSync(k);$(k+"-q").focus()});
+  $(k+"-keuze").addEventListener("click",e=>{if(e.target.closest("[data-pkweg]")){$(k).value="";p.open=false;$(k).dispatchEvent(new Event("change",{bubbles:true}));pkDicht(k);return}
+    if(!e.target.closest("[data-pkopen]"))return;if(p.los)HC_PK.forEach(x=>{if(x!==k&&PK[x].open){PK[x].open=false;pkSync(x)}});p.open=true;pkSync(k);$(k+"-q").focus()});
   $(k+"-sluit").addEventListener("click",()=>pkDicht(k))}
 function pkDicht(k){PK[k].open=false;pkSync(k);const w=$(k+"-keuze").querySelector("[data-pkopen]");if(w)w.focus({preventScroll:true})}
 function pkKies(k,id){const p=PK[k],sel=$(k);sel.value=id;if(sel.value!==id){fillSelects();sel.value=id}
@@ -855,9 +861,9 @@ function pkLijst(k){const p=PK[k],bron=p.bron(),sb=$(k+"-stb"),cur=sb.value;
   p.letter=r.letter;$(k+"-az").innerHTML=azHtml(r.basis,p.letter);const nu=$(k).value;
   $(k+"-lijst").innerHTML=r.list.length?(r.fuzzy?FUZZY_HTML:"")+r.list.slice(0,p.lim).map(h=>paardRij(h,h.id===nu)).join("")+(r.list.length>p.lim?'<button type="button" class="linkbtn pk-meer" data-pkmeer>Toon meer</button>':""):geenPaardHtml()}
 // Toont het gekozen paard, of het zoekpaneel als er nog niets gekozen is of de gebruiker op Wijzigen tikte.
-function pkSync(k){pkBouw(k);const p=PK[k],h=byId($(k).value),open=!h||p.open;
-  $(k+"-paneel").hidden=!open;$(k+"-sluit").hidden=!(h&&p.open);
-  $(k+"-keuze").innerHTML=h?paardRij(h,false,"div")+`<button type="button" class="btn ghost" data-pkopen aria-label="${p.kies}">Wijzigen</button>`:"";
+function pkSync(k){pkBouw(k);const p=PK[k],h=byId($(k).value),open=p.open||(!h&&!p.los);$("pk-"+k).classList.toggle("open",open);
+  $(k+"-paneel").hidden=!open;$(k+"-sluit").hidden=!(p.open&&(h||p.los));
+  $(k+"-keuze").innerHTML=h?paardRij(h,false,"div")+`<button type="button" class="btn ghost" data-pkopen aria-label="${p.kies}">Wijzigen</button>${p.los?'<button type="button" class="btn ghost" data-pkweg>Weghalen</button>':""}`:p.los&&!open?`<button type="button" class="pk-leeg" data-pkopen>${p.kies}</button>`:"";
   if(open){const l=$(k+"-lijst"),st=l.scrollTop;pkLijst(k);l.scrollTop=st}}
 
 function pedHtml(h){const s=pedOf(h);const cell=(k,cls,col,row)=>{const v=s[k];return `<div class="${cls} ${v?"":"unk"}" style="grid-column:${col};grid-row:${row}"><b>${(PED_LABEL[k]||k.toUpperCase())}</b>${v?esc(v):"onbekend"}</div>`};
@@ -1934,7 +1940,7 @@ function stalKnopDet(){const b=document.querySelector('#detail [data-act="stal"]
   const eigen=h&&state.meId&&h.eigenaar_id!=null&&String(h.eigenaar_id)===state.meId;b.disabled=!!eigen;if(eigen)b.title="Eigen paarden staan altijd in je stal."}
 function stalKnopCmp(){const b=$("vvBewaar");if(!b)return;const s=$("cS").value,m=$("cM").value;const ja=state.stal.veulens.some(v=>v.s===s&&v.m===m);b.textContent=ja?"Bewaard in Combinaties ✓":"Bewaar in Combinaties";b.disabled=ja}
 // ---------- hengsten naast elkaar ----------
-function renderHengsten(){const out=$("hcOut");if(!out)return;
+function renderHengsten(){const out=$("hcOut");if(!out)return;HC_PK.forEach(pkSync);
   const hs=[...new Set([0,1,2,3].map(i=>$("hc"+i).value).filter(Boolean))].map(byId).filter(Boolean),m=byId($("hcM").value);
   if(hs.length<2){out.innerHTML='<div class="card empty">Kies minstens twee hengsten om ze naast elkaar te zetten.</div>';return}
   const rs=m?hs.map(s=>match(s,m)):null,n=hs.length,o=(h)=>h.nakomelingen||{},unk='<span class="muted">onbekend</span>';
