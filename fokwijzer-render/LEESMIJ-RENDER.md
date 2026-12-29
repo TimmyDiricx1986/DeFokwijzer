@@ -80,7 +80,7 @@ Je hebt Python 3 nodig op je computer (op een Mac is het meestal al aanwezig).
 
 ## Goed om te weten
 
-- **Tijdens een nieuwe versie:** bij elke nieuwe versie is de site een paar seconden onbereikbaar. Dat komt doordat een dienst met een schijf niet zonder onderbreking kan wisselen.
+- **Tijdens een nieuwe versie:** bij elke nieuwe versie is de site een paar seconden onbereikbaar. Dat komt doordat een dienst met een schijf niet zonder onderbreking kan wisselen. Wie de site al eerder bezocht, ziet dan de eigen storingspagina (`src/storing.html`, voorbeeld op `/storing.html`), die vanzelf herlaadt. Bij een eerste bezoek toont Render nog zijn eigen 502-pagina.
 - **Shell in Render:** gebruik je de **Shell** in Render toch voor de scripts, start ze dan als gebruiker `node`, bv.
   `setpriv --reuid=node --regid=node --init-groups node scripts/create-admin.js jij@mail.be "Jouw Naam"`.
   Anders krijgen de databasebestanden de verkeerde eigenaar.

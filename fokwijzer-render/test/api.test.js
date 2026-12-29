@@ -575,6 +575,9 @@ test("app (PWA): manifest, service worker en offline-pagina", async () => {
   assert.match(csp, /manifest-src 'self'/);
   const off = await fetch(base + "/offline.html");
   assert.match(await off.text(), /Opnieuw proberen/);
+  const st = await fetch(base + "/storing.html");
+  assert.match(await st.text(), /We zijn zo terug/);
+  assert.match(await (await fetch(base + "/sw.js")).text(), /VOORAF = \[[^\]]*"\/storing\.html"/, "storingspagina staat vooraf in de cache");
   const html = await (await fetch(base + "/")).text();
   assert.match(html, /<link rel="manifest" href="\/manifest.webmanifest">/);
   assert.match(html, /apple-touch-icon/);
