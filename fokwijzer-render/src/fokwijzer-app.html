@@ -3379,7 +3379,7 @@ $("aForm").addEventListener("submit",async e=>{e.preventDefault();const st=$("aS
   catch(err){if(err&&err.code==="daglimiet"&&state.aLimiet){state.aLimiet.resterend=0;renderLimiet()}fout(err&&err.code==="daglimiet"?err.message:"Aanvragen lukte niet: "+(err&&err.message||"onbekende fout"))}
   finally{$("aBtn").disabled=!state.canWrite}});
 // ---------- verwerking starten ----------
-const RUN_TRIGGER="trig_01AL2SjY6EXibhkDRsX5bZgy";const RUN_SERVER="Claude Code Remote";const RUN_COOLDOWN=10*60*1000;
+const RUN_TRIGGER="trig_011Su3kgXAu1AErdTS22NpuF";const RUN_SERVER="Claude Code Remote";const RUN_COOLDOWN=10*60*1000;
 let mcpNs=null,mcpChecked=false;state.run=null;let runMsg="";
 function renderRun(){const btn=$("runBtn"),info=$("runInfo");const wacht=state.aanvragen.filter(a=>a.status==="wachtrij").length;const bezig=state.aanvragen.filter(a=>a.status==="bezig").length;
   const last=state.run&&state.run.gestart_op?Date.parse(state.run.gestart_op):0;const recent=last&&(Date.now()-last<RUN_COOLDOWN);
