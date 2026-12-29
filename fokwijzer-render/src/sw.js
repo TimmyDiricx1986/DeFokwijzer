@@ -1,6 +1,7 @@
 /* Service worker van De Fokwijzer.
    - Statische bestanden (CSS, JS, iconen, lettertypes): eerst de cache.
    - Pagina's: eerst het netwerk, anders de cache, anders de offline-pagina.
+   - Pagina's terwijl de server onbereikbaar is (502, 503 of 504 van Render, bv. tijdens een nieuwe versie): de storingspagina.
    - Openbare lijsten (paarden, veilingen, adviezen, fokkersprofielen): eerst het netwerk, anders de cache,
      zodat eerder bekeken paarden offline te zien zijn. Deze lijsten zijn voor iedereen gelijk.
    - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
@@ -41,10 +42,25 @@ async function cacheEerst(req) {
   return res;
 }
 
+// Render antwoordt zelf met deze codes als de server niet draait.
+const onbereikbaar = (res) => res.status === 502 || res.status === 503 || res.status === 504;
+
+async function storing(res) {
+  const p = await caches.match("/storing.html", { ignoreSearch: true });
+  if (!p) return res;
+  const h = new Headers(p.headers);
+  h.set("Cache-Control", "no-store");
+  return new Response(p.body, { status: 503, statusText: "Service Unavailable", headers: h });
+}
+
 async function netwerkEerst(req, naam, offline) {
   const c = await caches.open(naam);
   try {
     const res = await fetch(req);
+    if (onbereikbaar(res)) {
+      if (offline) return storing(res);
+      return (await c.match(req)) || res;
+    }
     if (res.ok && res.status === 200 && res.type === "basic") c.put(req, res.clone());
     return res;
   } catch (err) {
@@ -68,7 +84,7 @@ self.addEventListener("fetch", (e) => {
   }
   if (req.mode === "navigate") {
     if (PAGINA_PADEN.includes(p)) e.respondWith(netwerkEerst(req, PAGINAS, true));
-    else e.respondWith(fetch(req).catch(async () => (await caches.match("/offline.html", { ignoreSearch: true })) || Response.error()));
+    else e.respondWith(fetch(req).then((res) => (onbereikbaar(res) ? storing(res) : res)).catch(async () => (await caches.match("/offline.html", { ignoreSearch: true })) || Response.error()));
     return;
   }
   if (statisch(p)) e.respondWith(cacheEerst(req));

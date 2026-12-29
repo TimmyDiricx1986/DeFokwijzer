@@ -129,15 +129,15 @@ def main():
     shutil.copy(SRC / "fokwijzer-api.js", PUB / "fokwijzer-api.js")
     for f in ["i18n.js", "i18n-en.js"]:
         shutil.copy(SRC / f, PUB / f)
-    for f in ["robots.txt", "favicon.png", "manifest.webmanifest", "offline.js", "pwa.js"]:
+    for f in ["robots.txt", "favicon.png", "manifest.webmanifest", "offline.js", "storing.js", "pwa.js"]:
         shutil.copy(SRC / f, PUB / f)
     shutil.copytree(SRC / "icons", PUB / "icons")
     shutil.copytree(SRC / "jm", PUB / "jm")
     shutil.copytree(SRC / "mail", PUB / "mail")  # beelden van de handtekening onder de mails
-    for f in ["privacy.html", "over.html", "404.html", "offline.html", "jm.html", "veiling.html"]:
+    for f in ["privacy.html", "over.html", "404.html", "offline.html", "storing.html", "jm.html", "veiling.html"]:
         page = (SRC / f).read_text(encoding="utf-8")
         page = rep(page, "</head>", PWA_HEAD + I18N + "</head>")
-        if f != "offline.html":
+        if f not in ("offline.html", "storing.html"):
             page = rep(page, "</body>", '<script src="/pwa.js"></script>\n</body>')
         (PUB / f).write_text(page, encoding="utf-8")
     for p in sorted((SRC / "jm-proeven").glob("*.html")):
@@ -170,7 +170,7 @@ def main():
 """
     page = versioned(page)
     (PUB / "index.html").write_text(page, encoding="utf-8")
-    for f in ["privacy.html", "over.html", "404.html", "offline.html", "jm.html", "veiling.html"]:
+    for f in ["privacy.html", "over.html", "404.html", "offline.html", "storing.html", "jm.html", "veiling.html"]:
         (PUB / f).write_text(versioned((PUB / f).read_text(encoding="utf-8")), encoding="utf-8")
     for p in sorted((PUB / "jm").glob("*.html")):
         p.write_text(versioned(p.read_text(encoding="utf-8")), encoding="utf-8")
@@ -181,8 +181,8 @@ def main():
 def build_sw():
     """Service worker: versie = hash van alle bestanden, en de lijst van bestanden die vooraf in de cache gaan."""
     import hashlib, json
-    vooraf = ["/offline.html", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"]
-    for f in ["index.html", "offline.html"]:
+    vooraf = ["/offline.html", "/storing.html", "/icons/icon-maskable-512.png", "/manifest.webmanifest", "/favicon.png", "/icons/icon-192.png", "/icons/icon-512.png", "/icons/apple-touch-icon.png"]
+    for f in ["index.html", "offline.html", "storing.html"]:
         for m in re.finditer(r'(?:src|href)="(/[^"]+\.(?:css|js)(?:\?v=[0-9a-f]+)?)"', (PUB / f).read_text(encoding="utf-8")):
             if m.group(1) not in vooraf:
                 vooraf.append(m.group(1))
@@ -207,7 +207,7 @@ def versioned(html):
             return m.group(0)
         v = hashlib.sha256(f.read_bytes()).hexdigest()[:10]
         return f'{m.group(1)}{m.group(2)}?v={v}"'
-    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js|jm/jm\.css|jm/proef\.js|jm/uitslagen\.js|jm/dagen\.js))"', sub, html)
+    return re.sub(r'((?:src|href)=")(/(?:app\.js|app\.css|fokwijzer-api\.js|i18n\.js|i18n-en\.js|fonts/fonts\.css|pwa\.js|offline\.js|storing\.js|jm/jm\.css|jm/proef\.js|jm/uitslagen\.js|jm/dagen\.js))"', sub, html)
 
 
 # Taalkeuze: vóór de pagina geladen, zodat Engelse bezoekers geen Nederlandse tekst zien flitsen.

@@ -806,6 +806,12 @@ html:not([data-rol="paardenbeheerder"]):not([data-rol="beheerder"]) [data-act="e
 .fw-ios-tip img{border-radius:8px;flex:none}.fw-ios-tip span{flex:1}
 .fw-ios-x{flex:none;width:32px;height:32px;border:0;border-radius:8px;background:var(--sunk);color:var(--fg);font-size:1.125rem;line-height:1;cursor:pointer}
 .fw-offline{text-align:center;max-width:520px;margin:12vh auto 0}.fw-offline img{border-radius:12px;margin-bottom:8px}
+/* Storingspagina (Render geeft 502 tijdens een nieuwe versie) */
+.fw-storing{text-align:center;max-width:520px;padding-top:6vh}
+.fw-storing img{display:block;clear:both;width:200px;height:200px;margin:0 auto 20px;border-radius:50%}
+.fw-storing p{margin:0 0 16px;text-wrap:balance}
+.fw-storing .fw-storing-knipoog{font-family:var(--f-display);font-weight:600;color:var(--accent)}
+.fw-storing .btn{min-height:44px}
 
 /* Opfrisbeurt (Hallmark polish, december 2026) */
 html,body{overflow-x:clip}
