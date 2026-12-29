@@ -601,6 +601,13 @@ app.get("/jm/:proef", (req, res, next) => {
 });
 // Veilingpaarden Auction Mechelen: fokwijzer.onrender.com/Auction-JM (ook /veiling en /auction)
 app.get(["/Auction-JM", "/Auction-JM/", "/auction-jm", "/auction-jm/", "/veiling", "/veiling/", "/auction"], (req, res) => res.redirect(302, "/veiling.html"));
+// Privépagina met korte link: /voorstel/<naam>. De pagina zelf controleert of de naam klopt.
+app.get("/voorstel/:naam", (req, res, next) => {
+  if (!/^[a-z0-9-]{1,40}$/i.test(req.params.naam)) return next();
+  res.setHeader("Cache-Control", "no-cache");
+  res.setHeader("X-Robots-Tag", "noindex, nofollow");
+  res.sendFile(path.join(PUB, "voorstel", "index.html"));
+});
 // Beelden in de mails: webmail moet ze vanaf een ander adres mogen tonen.
 app.use("/mail", express.static(path.join(PUB, "mail"), { index: false, maxAge: "7d", setHeaders: (res) => res.setHeader("Cross-Origin-Resource-Policy", "cross-origin") }));
 app.use(express.static(PUB, {

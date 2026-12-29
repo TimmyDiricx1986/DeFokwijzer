@@ -587,6 +587,10 @@ test("de privépagina toont zonder sleutel niets en is niet indexeerbaar", async
   const r = await fetch(base + "/voorstel/");
   assert.equal(r.status, 200);
   assert.match(await r.text(), /noindex/);
+  const kort = await fetch(base + "/voorstel/een-naam");
+  assert.equal(kort.status, 200);
+  assert.match(kort.headers.get("x-robots-tag") || "", /noindex/);
+  assert.equal((await fetch(base + "/voorstel/kort.json")).status, 200);
   const inhoud = Buffer.from(await (await fetch(base + "/voorstel/inhoud.bin")).arrayBuffer());
   assert.ok(inhoud.length > 1000);
   assert.ok(!inhoud.includes("<section"), "inhoud is versleuteld");
