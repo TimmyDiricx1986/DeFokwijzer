@@ -1877,8 +1877,46 @@ function renderBanner(){const n=state.horses.length;const h=state.horses.filter(
   if(state.demo){msg=`<div class="banner"><strong>Voorbeeldmodus.</strong> Je ziet fictieve paarden (gemarkeerd met "demo") zodat je kunt uittesten hoe zoeken, het virtuele veulen en matchen werken. Zodra je zelf een paard toevoegt of importeert, verdwijnen de voorbeelden.${state.dbState==="none"?" De gedeelde opslag is in deze weergave niet beschikbaar, dus toevoegen kan hier niet.":""}</div>`}
   $("banner").innerHTML=msg}
 
-function stamboeken(){return[...new Set(state.horses.map(h=>h.stamboek).filter(Boolean))].sort()}
-function fillSelects(){const fs=$("fStb"),cur=fs.value;fs.innerHTML='<option value="">Alle</option>'+stamboeken().map(s=>`<option ${s===cur?"selected":""}>${esc(s)}</option>`).join("");
+// Stamboekfilter: verschillende schrijfwijzen van hetzelfde stamboek onder één naam ("Holst", "Holstein" en "Holsteiner Verband"
+// worden "Holsteiner (Holst)"). Enkel voor het filter: de gegevens van het paard blijven zoals ze zijn.
+// Wat we niet zeker herkennen, blijft apart staan. De volgorde telt: Oldenburg International (OS) komt voor Oldenburg.
+const STB_REGELS=[
+  ["BWP",/^(bwp|belgi(an|sch) warmbl|belgisches warmblut)/],
+  ["sBs (Cheval de Sport Belge)",/^(sbs|(le )?cheval de sport belge)/],
+  ["Zangersheide (Z)",/^(z|zang|zangersheide)\b/],
+  ["KWPN",/^kwpn/],
+  ["Holsteiner (Holst)",/^holst/],
+  ["Hannoveraner (Hann)",/^hann/],
+  ["Oldenburg International (OS)",/^(os\b|oldenburg(er)?\b.*(\(os\)|international|springpferd))/],
+  ["Oldenburg (OL)",/^(ol|old|oldbg|oldenburg(er)?)\b/],
+  ["Westfalen (Westf)",/^westf/],
+  ["Rheinland (Rhein)",/^(rhein|rijnlands)/],
+  ["Selle Français (SF)",/^(sf|sfa|sfo|selle francais|stud-?book selle francais)\b/],
+  ["Anglo-Arabier (AA)",/^(aa|aac|aacr|xo|anglo-arab|halfbloed anglo-arab)/,/^aafe/],
+  ["Demi-sang (DS)",/^ds\b/],
+  ["AES (Anglo European Studbook)",/^(aes\b|anglo european)/],
+  ["Volbloed (xx)",/^(tb|xx|volbloed|engels volbloed|thoroughbred)\b/],
+  ["Irish Sport Horse (ISH)",/^(ish\b|irish sport horse|horse sport ireland)/],
+  ["Connemara",/^conn(emara|\.|$)/],
+  ["Mecklenburger (Meckl)",/^meckl/],
+  ["Trakehner (Trak)",/^trak/],
+  ["DSP (Deutsches Sportpferd)",/^dsp\b/],
+  ["Bayern (Bavar)",/^\(?(bavar|bayern)/],
+  ["Baden-Württemberg",/^\(?(bad-wu|baden-wurtt|wurtt)/],
+  ["Brandenburg (Brand)",/^\(?brand/],
+  ["Zweibrücker (Zw)",/^(zw|zweib\w*)\b/],
+  ["SCSL (Luxemburg)",/^(scsl\b|stud-?book du cheval de selle lux)/],
+  ["SLS (La Silla, Mexico)",/^sls\b/],
+  ["MASAF (Italië)",/^(masaf|mipaaf)\b/],
+  ["British Warmblood Society (BWBS)",/^(bwbs\b|british warmblood)/],
+  ["PZHK (Polen)",/^pzhk\b/]];
+const _stbC=new Map();
+function stbVan(h){const ruw=String(h&&h.stamboek||"").trim();if(!ruw)return"";let v=_stbC.get(ruw);if(v!==undefined)return v;
+  const k=ruw.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().split(";")[0].trim();
+  const r=STB_REGELS.find(x=>x[1].test(k)&&!(x[2]&&x[2].test(k)));v=r?r[0]:ruw;_stbC.set(ruw,v);return v}
+const boekenVan=(lijst)=>[...new Set(lijst.map(stbVan).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"nl",{sensitivity:"base"}));
+function stamboeken(){return boekenVan(state.horses)}
+function fillSelects(){const fs=$("fStb"),cur=fs.value;fs.innerHTML='<option value="">Alle</option>'+stamboeken().map(s=>`<option value="${esc(s)}" ${s===cur?"selected":""}>${esc(s)}</option>`).join("");
   const sorted=[...state.horses].sort((a,b)=>String(a.naam).localeCompare(String(b.naam)));
   const opt=(arr,cur,ph)=>`<option value="">${ph}</option>`+arr.map(h=>`<option value="${esc(h.id)}" ${h.id===cur?"selected":""}>${esc(h.naam)}${h.geboortejaar?" ("+esc(h.geboortejaar)+")":""}</option>`).join("");
   const cs=$("cS").value,cm=$("cM").value,mf=$("mFor").value;
@@ -1898,7 +1936,7 @@ function azHtml(basis,L){const heeft=new Set(basis.map(letterVan));
   const knop=(k,t,lbl)=>`<button type="button" data-az="${k}" aria-pressed="${L===k}"${k&&!heeft.has(k)?" disabled":""}${lbl?` aria-label="${lbl}"`:""}>${t}</button>`;
   return `<div class="az-g">${knop("","Alle","Alle beginletters")+AZ.map(c=>knop(c,c)).join("")}</div><div class="az-g">${CIJFERS.map(c=>knop(c,c,"Begint met "+c)).join("")+(heeft.has("#")?knop("#","#","Begint met een ander teken"):"")}</div>`}
 // Zoeken, filteren en sorteren: gedeeld door de pagina Zoeken en de zoekvelden bij Beste matches en Virtueel veulen.
-function zoekPaarden(bron,f){const q=norm(f.q);const basis=bron.filter(h=>(!f.sx||h.geslacht===f.sx)&&(!f.sb||h.stamboek===f.sb));
+function zoekPaarden(bron,f){const q=norm(f.q);const basis=bron.filter(h=>(!f.sx||h.geslacht===f.sx)&&(!f.sb||stbVan(h)===f.sb));
   const lt=f.letter&&basis.some(h=>letterVan(h)===f.letter)?f.letter:"";
   let list=basis.filter(h=>{if(lt&&letterVan(h)!==lt)return false;if(!q)return true;
     const hay=[h.naam,h.ueln,h.fei_id,h.stamboom&&h.stamboom.v,h.stamboom&&h.stamboom.m,h.stamboom&&h.stamboom.mv].map(norm).join("|");return hay.includes(q)});
@@ -1960,8 +1998,8 @@ function pkKies(k,id){const p=PK[k],sel=$(k);sel.value=id;if(sel.value!==id){fil
   p.open=false;p.letter="";p.lim=PK_STAP;$(k+"-q").value="";sel.dispatchEvent(new Event("change",{bubbles:true}));pkDicht(k);
   if(window.matchMedia("(max-width:820px)").matches)requestAnimationFrame(()=>{const d=$(p.verder());if(d)d.scrollIntoView({behavior:"smooth",block:"start"})})}
 function pkLijst(k){const p=PK[k],bron=p.bron(),sb=$(k+"-stb"),cur=sb.value;
-  const boeken=[...new Set(bron.map(h=>h.stamboek).filter(Boolean))].sort();
-  sb.innerHTML='<option value="">Alle</option>'+boeken.map(s=>`<option ${s===cur?"selected":""}>${esc(s)}</option>`).join("");
+  const boeken=boekenVan(bron);
+  sb.innerHTML='<option value="">Alle</option>'+boeken.map(s=>`<option value="${esc(s)}" ${s===cur?"selected":""}>${esc(s)}</option>`).join("");
   const r=zoekPaarden(bron,{q:$(k+"-q").value,sx:p.sex?$(k+"-sex").value:"",sb:sb.value,so:$(k+"-sort").value,letter:p.letter});
   p.letter=r.letter;$(k+"-az").innerHTML=azHtml(r.basis,p.letter);const nu=$(k).value;
   $(k+"-lijst").innerHTML=r.list.length?(r.fuzzy?FUZZY_HTML:"")+r.list.slice(0,p.lim).map(h=>paardRij(h,h.id===nu)).join("")+(r.list.length>p.lim?'<button type="button" class="linkbtn pk-meer" data-pkmeer>Toon meer</button>':""):geenPaardHtml()}
