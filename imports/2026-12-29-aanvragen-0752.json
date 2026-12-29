@@ -1,0 +1,16 @@
+{
+  "formaat": "fokwijzer-export",
+  "modus": "aanvragen",
+  "datum": "2026-12-29",
+  "collecties": {
+    "aanvragen": {
+      "1bed1887eccc23a12a32": {
+        "status": "niet_gevonden",
+        "verwerkt_op": "2026-12-29T06:52:17+00:00",
+        "verwerkt_voor": "1bed1887eccc23a12a32|2026-12-29T06:03:01.981Z",
+        "agent_notitie": "De Horsetelex-link van de gebruiker (horsetelex.nl, pedigree 2466550) kon in deze run niet gelezen worden: het ophaalprogramma weigerde de pagina, net als de Horsetelex-zoekpagina. Zoekopdrachten op 'Shanti Nova' (ook met merrie/hengst, Hippomundo, Horsetelex) gaven geen enkele bron over dit paard, dus er is niets bevestigd. Het paard staat niet op de site (geen gelijke of bijna-gelijke naam in de paardenlijst). Graag de stamboom manueel overnemen van de Horsetelex-pagina of opnieuw indienen met een printscreen van de stamboom of bewijs van beheer.",
+        "kandidaten": []
+      }
+    }
+  }
+}
