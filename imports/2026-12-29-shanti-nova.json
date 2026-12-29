@@ -1,0 +1,55 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2026-12-29",
+ "collecties": {
+  "paarden": {
+   "shanti-nova-2022": {
+    "naam": "Shanti Nova",
+    "geslacht": "merrie",
+    "geboortejaar": 2022,
+    "stamboek": "Anglo European Studbook",
+    "ueln": "528036202200222",
+    "stamboom": {
+     "v": "Blondi Boy",
+     "m": "Frienova",
+     "vv": "Baccardi",
+     "vm": "Lario Branco",
+     "mv": "Manno",
+     "mm": "Trinova",
+     "vmv": "Lissaro van de Helle",
+     "vmm": "Rosalie 25",
+     "mmv": "Nando",
+     "mmm": "Ninova"
+    },
+    "ocd": "onbekend",
+    "wffs": "onbekend",
+    "bronnen": [
+     {
+      "naam": "HorseTelex (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Shanti%20Nova&year=2022",
+      "datum": "2026-12-29"
+     },
+     {
+      "naam": "HorseTelex, moeder Frienova (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Frienova",
+      "datum": "2026-12-29"
+     },
+     {
+      "naam": "HorseTelex, vader Blondi Boy (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Blondi%20Boy",
+      "datum": "2026-12-29"
+     },
+     {
+      "naam": "HorseTelex, vadersmoeder Lario Branco (commerciële bron)",
+      "url": "https://www.horsetelex.com/horses/search?name=Lario%20Branco",
+      "datum": "2026-12-29"
+     }
+    ],
+    "opmerking": "Afstamming volgens HorseTelex, geslacht volgens de beheerder. Geen discipline of sportresultaten gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "HorseTelex, opgezocht op vraag van de beheerder",
+    "bijgewerkt": "2026-12-29"
+   }
+  }
+ }
+}
