@@ -99,8 +99,10 @@ def transform(html, links=('/over.html', '/privacy.html')):
     js = rep(js, 'state.dbState="none";', 'state.dbState="none";if(!state.loaded){state.horses=DEMO;state.demo=true}', count=4)
     js = rep(js, 'state.horses=real.length?real:DEMO;state.demo=!real.length;', 'state.horses=real.length?real:DEMO;state.demo=!real.length;state.loaded=true;')
     js = rep(js, '$("count").innerHTML=`', 'if(!state.loaded&&state.dbState!=="none"){$("count").innerHTML="";$("banner").innerHTML="";return}$("count").innerHTML=`')
-    js = rep(js, 'if(!list.length){$("results").innerHTML=`<div class="empty">Geen paarden gevonden.',
-             'if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML=\'<div class="empty">Paarden worden geladen...</div>\';$("detail").innerHTML="";return}if(!list.length){$("results").innerHTML=`<div class="empty">Geen paarden gevonden.')
+    js = rep(js, '  $("results").innerHTML=list.length?',
+             '  if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML=geenPaardHtml();$("detail").innerHTML="";return}\n  $("results").innerHTML=list.length?')
+    js = rep(js, 'const geenPaardHtml=()=>`',
+             'const geenPaardHtml=()=>!state.loaded&&state.dbState!=="none"?\'<div class="empty">Paarden worden geladen...</div>\':`')
     # Stamboomkaart (afbeelding en PDF) in de gekozen taal.
     js = rep(js, 'c=cv.getContext("2d");c.scale(S,S)}', 'c=cv.getContext("2d");c.scale(S,S)}if(window.fwI18n)c=window.fwI18n.wrapCtx(c);')
     if re.search(r"Claude|in de chat|claude\.ai", js.replace("Claude Code Remote", "")):

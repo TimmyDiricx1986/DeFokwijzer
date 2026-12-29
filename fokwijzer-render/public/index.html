@@ -16,7 +16,7 @@
 <meta name="apple-mobile-web-app-title" content="Fokwijzer">
 <meta name="application-name" content="Fokwijzer">
 <link rel="stylesheet" href="/fonts/fonts.css?v=f5c0fd48a2">
-<link rel="stylesheet" href="/app.css?v=44f4359283">
+<link rel="stylesheet" href="/app.css?v=5570f25b29">
 <link rel="alternate" hreflang="nl" href="/?lang=nl">
 <link rel="alternate" hreflang="en" href="/?lang=en">
 <script src="/i18n-en.js?v=62ea8c77db"></script>
@@ -86,10 +86,11 @@
 
   <!-- VERGELIJKEN -->
   <section class="panel" id="p-vergelijken" role="tabpanel" aria-labelledby="tab-vergelijken" hidden>
-    <div class="row">
-      <div class="field grow"><label class="label" for="cS">Hengst</label><select id="cS"></select></div>
-      <div class="field grow"><label class="label" for="cM">Merrie</label><select id="cM"></select></div>
+    <div class="pk-duo">
+      <div class="pk" id="pk-cS" role="group" aria-label="Hengst"></div>
+      <div class="pk" id="pk-cM" role="group" aria-label="Merrie"></div>
     </div>
+    <div class="sr-only" aria-hidden="true"><select id="cS" tabindex="-1"></select><select id="cM" tabindex="-1"></select></div>
     <div id="cmpOut" style="margin-top:16px"></div>
     <div id="councilOut" style="margin-top:20px"></div>
   </section>
@@ -139,9 +140,8 @@
 
   <!-- MATCHES -->
   <section class="panel" id="p-matches" role="tabpanel" aria-labelledby="tab-matches" hidden>
-    <div class="row">
-      <div class="field grow"><label class="label" for="mFor">Zoek de beste partner voor</label><select id="mFor"></select></div>
-    </div>
+    <div class="pk" id="pk-mFor" role="group" aria-label="Zoek de beste partner voor"></div>
+    <div class="sr-only" aria-hidden="true"><select id="mFor" tabindex="-1"></select></div>
     <div id="adMatch"></div>
     <details class="card" style="margin-top:14px" id="wDetails">
       <summary>Gewichten en drempels aanpassen</summary>
@@ -384,7 +384,7 @@
   <footer class="sitefoot"><span id="adVoet"></span><span>Powered by DiLie BV</span><span class="fw-links"><a href="/over.html" target="_top">Over</a><a href="/privacy.html" target="_top">Privacy</a></span></footer>
 </div>
 <script src="/fokwijzer-api.js?v=b34c85c778"></script>
-<script src="/app.js?v=c237abdc03"></script>
+<script src="/app.js?v=cea72047f2"></script>
 <script src="/pwa.js?v=09b6f57438"></script>
 </body>
 </html>

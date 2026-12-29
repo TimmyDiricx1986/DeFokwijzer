@@ -782,29 +782,83 @@ function fillSelects(){const fs=$("fStb"),cur=fs.value;fs.innerHTML='<option val
    [0,1,2,3].forEach(i=>{$("hc"+i).innerHTML=opt(st,hv[i],i<2?"Kies een hengst":"Kies een hengst (optioneel)")});
    $("hcM").innerHTML=opt(sorted.filter(h=>h.geslacht==="merrie"),hm,"Geen merrie")}
   $("mFor").innerHTML=opt(sorted,mf,"Kies een hengst of merrie");
-  if(state.demo){if(!$("cS").value&&byId("demo-astor"))$("cS").value="demo-astor";if(!$("cM").value&&byId("demo-aria"))$("cM").value="demo-aria";if(!$("mFor").value&&byId("demo-aria"))$("mFor").value="demo-aria"}}
+  if(state.demo){if(!$("cS").value&&byId("demo-astor"))$("cS").value="demo-astor";if(!$("cM").value&&byId("demo-aria"))$("cM").value="demo-aria";if(!$("mFor").value&&byId("demo-aria"))$("mFor").value="demo-aria"}
+  if(state.tab==="vergelijken"){pkSync("cS");pkSync("cM")}else if(state.tab==="matches")pkSync("mFor")}
 
 const AZ="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split(""),CIJFERS="0123456789".split("");
 const letterVan=(h)=>{const c=norm(h&&h.naam).charAt(0).toUpperCase();return (c>="A"&&c<="Z")||(c>="0"&&c<="9")?c:"#"};
-function renderAz(basis){const box=$("az");if(!box)return;const heeft=new Set(basis.map(letterVan));const L=state.letter||"";
+function renderAz(basis){const box=$("az");if(box)box.innerHTML=azHtml(basis,state.letter||"")}
+function azHtml(basis,L){const heeft=new Set(basis.map(letterVan));
   const knop=(k,t,lbl)=>`<button type="button" data-az="${k}" aria-pressed="${L===k}"${k&&!heeft.has(k)?" disabled":""}${lbl?` aria-label="${lbl}"`:""}>${t}</button>`;
-  box.innerHTML=`<div class="az-g">${knop("","Alle","Alle beginletters")+AZ.map(c=>knop(c,c)).join("")}</div><div class="az-g">${CIJFERS.map(c=>knop(c,c,"Begint met "+c)).join("")+(heeft.has("#")?knop("#","#","Begint met een ander teken"):"")}</div>`}
-function renderSearch(){const q=norm($("q").value),sx=$("fSex").value,sb=$("fStb").value,so=$("fSort").value;
-  const basis=state.horses.filter(h=>(!sx||h.geslacht===sx)&&(!sb||h.stamboek===sb));
-  if(state.letter&&!basis.some(h=>letterVan(h)===state.letter))state.letter="";renderAz(basis);const lt=state.letter||"";
-  let list=state.horses.filter(h=>{if(sx&&h.geslacht!==sx)return false;if(sb&&h.stamboek!==sb)return false;if(lt&&letterVan(h)!==lt)return false;if(!q)return true;
+  return `<div class="az-g">${knop("","Alle","Alle beginletters")+AZ.map(c=>knop(c,c)).join("")}</div><div class="az-g">${CIJFERS.map(c=>knop(c,c,"Begint met "+c)).join("")+(heeft.has("#")?knop("#","#","Begint met een ander teken"):"")}</div>`}
+// Zoeken, filteren en sorteren: gedeeld door de pagina Zoeken en de zoekvelden bij Beste matches en Virtueel veulen.
+function zoekPaarden(bron,f){const q=norm(f.q);const basis=bron.filter(h=>(!f.sx||h.geslacht===f.sx)&&(!f.sb||h.stamboek===f.sb));
+  const lt=f.letter&&basis.some(h=>letterVan(h)===f.letter)?f.letter:"";
+  let list=basis.filter(h=>{if(lt&&letterVan(h)!==lt)return false;if(!q)return true;
     const hay=[h.naam,h.ueln,h.fei_id,h.stamboom&&h.stamboom.v,h.stamboom&&h.stamboom.m,h.stamboom&&h.stamboom.mv].map(norm).join("|");return hay.includes(q)});
-  const key={naam:(h)=>String(h.naam).toLowerCase(),niveau:(h)=>-(num(h.hoogste_niveau_cm)||0),fok:(h)=>-(zOf(h)==null?-99:zOf(h)),jaar:(h)=>-(num(h.geboortejaar)||0)}[so];
+  const key={naam:(h)=>String(h.naam).toLowerCase(),niveau:(h)=>-(num(h.hoogste_niveau_cm)||0),fok:(h)=>-(zOf(h)==null?-99:zOf(h)),jaar:(h)=>-(num(h.geboortejaar)||0)}[f.so||"naam"];
   let fuzzy=false;
-  if(!list.length&&q){list=closeMatches($("q").value,state.horses.filter(h=>(!sx||h.geslacht===sx)&&(!sb||h.stamboek===sb)));fuzzy=list.length>0}
+  if(!list.length&&q){list=closeMatches(f.q,basis);fuzzy=list.length>0}
   // Bij typen: eerst namen die met de zoekterm beginnen, dan een woord in de naam, dan de rest van de naam, dan afstamming of nummers.
   const rang=(h)=>{if(!q)return 0;const n=norm(h.naam);if(n.startsWith(q))return 0;if(String(h.naam||"").split(/[\s\-'.&]+/).some(w=>{const x=norm(w);return x&&x.startsWith(q)}))return 1;if(n.includes(q))return 2;return 3};
   if(!fuzzy)list.sort((a,b)=>{const ra=rang(a),rb=rang(b);if(ra!==rb)return ra-rb;const x=key(a),y=key(b);return x<y?-1:x>y?1:0});
-  if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML='<div class="empty">Paarden worden geladen...</div>';$("detail").innerHTML="";return}if(!list.length){$("results").innerHTML=`<div class="empty">Geen paarden gevonden. Pas je zoekterm of filters aan${state.demo?"":", of voeg een paard toe via Mijn Fokwijzer"}.</div>`}
-  else $("results").innerHTML=(fuzzy?`<div class="small muted" style="padding:8px 14px;border-bottom:1px solid var(--line)">Geen exacte treffer. Deze namen lijken erop:</div>`:"")+list.map(h=>{const z=zOf(h);const tc=tcZien(h);return `<button class="item ritem${tc?" flag":""}" data-id="${esc(h.id)}" aria-current="${h.id===state.sel}">${sexChip(h)}
-    <span style="min-width:0"><span class="nl"><span class="name">${esc(h.naam)}</span>${num(h.hoogste_niveau_cm)!=null?`<span class="lvl" title="Hoogste niveau">${fmtH(h.hoogste_niveau_cm)}</span>`:""}${z!=null?`<span class="lvl sd ${z>=.5?"good":""}" title="Fokwaarde t.o.v. gemiddelde">${fz(z)} SD</span>`:""}${(()=>{const sp=sponsorOf(h);return sp?`<span class="ad-badge" title="Gesponsord door ${esc(sp.naam)}">${adLogo(sp,16,16)}<span class="ad-tag" style="padding:2px 4px">Gesponsord</span></span>`:""})()}</span><span class="small muted sub">${esc(h.stamboom&&h.stamboom.v||"?")} x ${esc(h.stamboom&&h.stamboom.mv||"?")}, ${esc(h.stamboek||"stamboek onbekend")}${h.geboortejaar?", "+esc(h.geboortejaar):""}</span></span>${tc?'<span class="rflag" title="De gegevens van dit paard moeten nog gecontroleerd worden">Te controleren</span>':""}</button>`}).join("");
+  return{list,fuzzy,basis,letter:lt}}
+const FUZZY_HTML='<div class="small muted" style="padding:8px 14px;border-bottom:1px solid var(--line)">Geen exacte treffer. Deze namen lijken erop:</div>';
+const geenPaardHtml=()=>!state.loaded&&state.dbState!=="none"?'<div class="empty">Paarden worden geladen...</div>':`<div class="empty">Geen paarden gevonden. Pas je zoekterm of filters aan${state.demo?"":", of voeg een paard toe via Mijn Fokwijzer"}.</div>`;
+function paardRij(h,cur,tag="button"){const z=zOf(h);const tc=tcZien(h);return `<${tag} class="item ritem${tc?" flag":""}"${tag==="button"?' type="button"':""} data-id="${esc(h.id)}"${tag==="button"?` aria-current="${!!cur}"`:""}>${sexChip(h)}
+    <span style="min-width:0"><span class="nl"><span class="name">${esc(h.naam)}</span>${num(h.hoogste_niveau_cm)!=null?`<span class="lvl" title="Hoogste niveau">${fmtH(h.hoogste_niveau_cm)}</span>`:""}${z!=null?`<span class="lvl sd ${z>=.5?"good":""}" title="Fokwaarde t.o.v. gemiddelde">${fz(z)} SD</span>`:""}${(()=>{const sp=sponsorOf(h);return sp?`<span class="ad-badge" title="Gesponsord door ${esc(sp.naam)}">${adLogo(sp,16,16)}<span class="ad-tag" style="padding:2px 4px">Gesponsord</span></span>`:""})()}</span><span class="small muted sub">${esc(h.stamboom&&h.stamboom.v||"?")} x ${esc(h.stamboom&&h.stamboom.mv||"?")}, ${esc(h.stamboek||"stamboek onbekend")}${h.geboortejaar?", "+esc(h.geboortejaar):""}</span></span>${tc?'<span class="rflag" title="De gegevens van dit paard moeten nog gecontroleerd worden">Te controleren</span>':""}</${tag}>`}
+function renderSearch(){const r=zoekPaarden(state.horses,{q:$("q").value,sx:$("fSex").value,sb:$("fStb").value,so:$("fSort").value,letter:state.letter});
+  state.letter=r.letter;renderAz(r.basis);const list=r.list;
+  if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML=geenPaardHtml();$("detail").innerHTML="";return}
+  $("results").innerHTML=list.length?(r.fuzzy?FUZZY_HTML:"")+list.map(h=>paardRij(h,h.id===state.sel)).join(""):geenPaardHtml();
   if(!state.sel||!list.some(h=>h.id===state.sel))state.sel=list[0]?list[0].id:null;
   renderDetail()}
+
+// ---------- paard kiezen (Virtueel veulen en Beste matches), met dezelfde zoekmogelijkheden als de pagina Zoeken ----------
+// De keuze zelf blijft in de (onzichtbare) keuzelijst met hetzelfde id staan; de rest van de app leest en zet die.
+const PK_STAP=60;
+const PK={
+  cS:{titel:"Hengst",kies:"Kies een hengst",bron:()=>state.horses.filter(h=>h.geslacht==="hengst"&&!h.ruin),verder:()=>$("cM").value?"cmpOut":"pk-cM"},
+  cM:{titel:"Merrie",kies:"Kies een merrie",bron:()=>state.horses.filter(h=>h.geslacht==="merrie"),verder:()=>$("cS").value?"cmpOut":"pk-cS"},
+  mFor:{titel:"Zoek de beste partner voor",kies:"Kies een hengst of merrie",sex:true,bron:()=>state.horses,verder:()=>"matchOut"}};
+Object.values(PK).forEach(p=>{p.open=false;p.letter="";p.lim=PK_STAP});
+function pkBouw(k){const p=PK[k],box=$("pk-"+k);if(box.firstElementChild)return;
+  box.innerHTML=`<div class="pk-kop"><span class="label">${p.titel}</span><button type="button" class="linkbtn" id="${k}-sluit">Annuleren</button></div>
+   <div class="pk-keuze" id="${k}-keuze"></div>
+   <div id="${k}-paneel">
+    <div class="pk-filters${p.sex?" drie":""}">
+      <div class="field grow"><label class="label" for="${k}-q">Naam, UELN, vader of moeder</label><input id="${k}-q" type="search" autocomplete="off" placeholder="Bv. Astor of 056..."></div>
+      ${p.sex?`<div class="field"><label class="label" for="${k}-sex">Geslacht</label><select id="${k}-sex"><option value="">Alle</option><option value="hengst">Hengsten</option><option value="merrie">Merries</option></select></div>`:""}
+      <div class="field"><label class="label" for="${k}-stb">Stamboek</label><select id="${k}-stb"></select></div>
+      <div class="field"><label class="label" for="${k}-sort">Sorteer op</label><select id="${k}-sort"><option value="naam">Naam</option><option value="niveau">Hoogste niveau</option><option value="fok">Fokwaarde</option><option value="jaar">Geboortejaar</option></select></div>
+    </div>
+    <div class="az" id="${k}-az" role="group" aria-label="Zoek op beginletter"></div>
+    <div class="list pk-lijst" id="${k}-lijst"></div>
+   </div>`;
+  const opnieuw=()=>{p.lim=PK_STAP;pkLijst(k);$(k+"-lijst").scrollTop=0};
+  $(k+"-q").addEventListener("input",()=>{p.letter="";opnieuw()});
+  ["sex","stb","sort"].forEach(x=>{const el=$(k+"-"+x);if(el)el.addEventListener("input",opnieuw)});
+  $(k+"-az").addEventListener("click",e=>{const b=e.target.closest("[data-az]");if(!b||b.disabled)return;const v=b.dataset.az;p.letter=p.letter===v?"":v;if(p.letter)$(k+"-q").value="";opnieuw();const n=$(k+"-az").querySelector(`[data-az="${v}"]`);if(n)n.focus({preventScroll:true})});
+  $(k+"-lijst").addEventListener("click",e=>{const l=$(k+"-lijst");
+    if(e.target.closest("[data-pkmeer]")){const st=l.scrollTop,n=l.querySelectorAll(".item").length;p.lim+=PK_STAP;pkLijst(k);l.scrollTop=st;const f=l.querySelectorAll(".item")[n];if(f)f.focus({preventScroll:true});return}
+    const b=e.target.closest(".item");if(b)pkKies(k,b.dataset.id)});
+  $(k+"-keuze").addEventListener("click",e=>{if(!e.target.closest("[data-pkopen]"))return;p.open=true;pkSync(k);$(k+"-q").focus()});
+  $(k+"-sluit").addEventListener("click",()=>pkDicht(k))}
+function pkDicht(k){PK[k].open=false;pkSync(k);const w=$(k+"-keuze").querySelector("[data-pkopen]");if(w)w.focus({preventScroll:true})}
+function pkKies(k,id){const p=PK[k],sel=$(k);sel.value=id;if(sel.value!==id){fillSelects();sel.value=id}
+  p.open=false;p.letter="";p.lim=PK_STAP;$(k+"-q").value="";sel.dispatchEvent(new Event("change",{bubbles:true}));pkDicht(k);
+  if(window.matchMedia("(max-width:820px)").matches)requestAnimationFrame(()=>{const d=$(p.verder());if(d)d.scrollIntoView({behavior:"smooth",block:"start"})})}
+function pkLijst(k){const p=PK[k],bron=p.bron(),sb=$(k+"-stb"),cur=sb.value;
+  const boeken=[...new Set(bron.map(h=>h.stamboek).filter(Boolean))].sort();
+  sb.innerHTML='<option value="">Alle</option>'+boeken.map(s=>`<option ${s===cur?"selected":""}>${esc(s)}</option>`).join("");
+  const r=zoekPaarden(bron,{q:$(k+"-q").value,sx:p.sex?$(k+"-sex").value:"",sb:sb.value,so:$(k+"-sort").value,letter:p.letter});
+  p.letter=r.letter;$(k+"-az").innerHTML=azHtml(r.basis,p.letter);const nu=$(k).value;
+  $(k+"-lijst").innerHTML=r.list.length?(r.fuzzy?FUZZY_HTML:"")+r.list.slice(0,p.lim).map(h=>paardRij(h,h.id===nu)).join("")+(r.list.length>p.lim?'<button type="button" class="linkbtn pk-meer" data-pkmeer>Toon meer</button>':""):geenPaardHtml()}
+// Toont het gekozen paard, of het zoekpaneel als er nog niets gekozen is of de gebruiker op Wijzigen tikte.
+function pkSync(k){pkBouw(k);const p=PK[k],h=byId($(k).value),open=!h||p.open;
+  $(k+"-paneel").hidden=!open;$(k+"-sluit").hidden=!(h&&p.open);
+  $(k+"-keuze").innerHTML=h?paardRij(h,false,"div")+`<button type="button" class="btn ghost" data-pkopen aria-label="${p.kies}">Wijzigen</button>`:"";
+  if(open){const l=$(k+"-lijst"),st=l.scrollTop;pkLijst(k);l.scrollTop=st}}
 
 function pedHtml(h){const s=pedOf(h);const cell=(k,cls,col,row)=>{const v=s[k];return `<div class="${cls} ${v?"":"unk"}" style="grid-column:${col};grid-row:${row}"><b>${(PED_LABEL[k]||k.toUpperCase())}</b>${v?esc(v):"onbekend"}</div>`};
   let out='<div class="ped">'+cell("v","g1",1,"1 / span 4")+cell("m","g1",1,"5 / span 4");
@@ -1326,7 +1380,7 @@ function kinVak(elId,s,m,key,geldig){const P=population();P.foal=P.foal||new Map
   setTimeout(()=>{if(!geldig())return;const r=foalKin(s,m);P.foal.set(key,r);show(r)},30)}
 function fillFoalKin(s,m){kinVak("fkKin",s,m,s.id+"|"+m.id,()=>$("cS").value===s.id&&$("cM").value===m.id)}
 
-function renderCompare(){const s=byId($("cS").value),m=byId($("cM").value);
+function renderCompare(){pkSync("cS");pkSync("cM");const s=byId($("cS").value),m=byId($("cM").value);
   if(!s||!m){$("cmpOut").innerHTML='<div class="card empty">Kies een hengst en een merrie om ze naast elkaar te zetten.</div>';renderCouncil(null,null);return}
   const r=match(s,m);const row=(l,a,b)=>`<tr><th scope="row">${l}</th><td>${a}</td><td>${b}</td></tr>`;const o=(h)=>h.nakomelingen||{};
   const nk=(h)=>num(o(h).sport)!=null?`<span class="num">${esc(o(h).sport)}</span> / <span class="num">${esc(o(h).m140||0)}</span> / <span class="num">${esc(o(h).m150||0)}</span>`:"onbekend";
@@ -1917,7 +1971,7 @@ function renderHengsten(){const out=$("hcOut");if(!out)return;
    ${row("",rs.map(r=>`<button type="button" class="btn ghost hc-vv" data-hcvv="${esc(r.s.id)}">Virtueel veulen</button>`))}`:""}
   </tbody></table></div>
   <p class="small muted" style="margin-top:10px">Groen gemarkeerd: de beste waarde in die rij. ${m?"":"Kies een merrie om de combinaties te scoren. "}Dekinfo kan veranderen: controleer ze altijd bij het station.</p>`}
-function renderMatches(){["gen","perf","coi","health","data"].forEach(k=>{$("w-"+k).value=state.w[k];$("wv-"+k).textContent=state.w[k]});$("tWarn").value=state.t.warn;$("tMax").value=state.t.max;
+function renderMatches(){pkSync("mFor");["gen","perf","coi","health","data"].forEach(k=>{$("w-"+k).value=state.w[k];$("wv-"+k).textContent=state.w[k]});$("tWarn").value=state.t.warn;$("tMax").value=state.t.max;
   const h=byId($("mFor").value);if(!h){$("matchOut").innerHTML='<div class="card empty">Kies een hengst of merrie om de best passende partners te zien.</div>';return}
   const cands=state.horses.filter(x=>x.geslacht!==h.geslacht&&x.id!==h.id&&!x.ruin);
   if(!cands.length){$("matchOut").innerHTML=`<div class="card empty">Er staan nog geen ${h.geslacht==="hengst"?"merries":"hengsten"} in de database.</div>`;return}
