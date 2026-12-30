@@ -736,6 +736,8 @@ nav.tabs button[aria-selected=true]{font-weight:600}
 .xb-x:hover{background:rgba(246,241,232,.12)}
 @media (max-width:640px){.xb-txt{display:none}.xmas-band a{gap:8px}.xb-x{width:44px;height:44px}}
 @media print{.xmas-band{display:none}}
+.gk-filter{margin:0 0 12px;align-items:flex-end;gap:8px 16px}
+.gk-filter select{min-width:220px}
 
 /* Website */
 .fw-acct{display:flex;align-items:center;gap:4px 12px;flex-wrap:wrap;justify-content:flex-end;font-size:.875rem;line-height:1.3}
