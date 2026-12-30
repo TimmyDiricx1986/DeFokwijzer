@@ -782,7 +782,7 @@ function renderAds(){
 
 const kentGeslacht=(h)=>h.geslacht==="hengst"||h.geslacht==="merrie";
 function renderBanner(){const n=state.horses.length;const h=state.horses.filter(x=>x.geslacht==="hengst").length,mr=state.horses.filter(x=>x.geslacht==="merrie").length;
-  if(!state.loaded&&state.dbState!=="none"){$("count").innerHTML="";$("banner").innerHTML="";return}$("count").innerHTML=`<span class="num">${n}</span> paarden, <span class="num">${h}</span> hengsten, <span class="num">${mr}</span> merries${n>h+mr?`, <span class="num">${n-h-mr}</span> geslacht onbekend`:""}`;
+  if(!state.loaded&&state.dbState!=="none"){$("count").innerHTML="";$("banner").innerHTML="";return}$("count").innerHTML=`<span class="num">${n}</span> paarden, waarvan <span class="num">${h}</span> hengsten en <span class="num">${mr}</span> merries`;
   let msg="";
   if(state.demo){msg=`<div class="banner"><strong>Voorbeeldmodus.</strong> Je ziet fictieve paarden (gemarkeerd met "demo") zodat je kunt uittesten hoe zoeken, het virtuele veulen en matchen werken. Zodra je zelf een paard toevoegt of importeert, verdwijnen de voorbeelden.${state.dbState==="none"?" De gedeelde opslag is in deze weergave niet beschikbaar, dus toevoegen kan hier niet.":""}</div>`}
   $("banner").innerHTML=msg}
