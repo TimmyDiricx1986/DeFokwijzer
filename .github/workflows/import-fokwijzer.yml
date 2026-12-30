@@ -61,6 +61,7 @@ jobs:
               *-samenvoegen-*) python3 .github/wachtrij/samenvoegen.py "$SITE" "$f" ;;
               *-council-*) python3 .github/wachtrij/resultaat_uploaden.py "$SITE" "$f" ;;
               *-dekinfo-*) python3 .github/wachtrij/dekinfo_uploaden.py "$SITE" "$f" ;;
+              *-goedkeuring-*) python3 .github/wachtrij/goedkeuring_uploaden.py "$SITE" "$f" ;;
               *) python3 .github/scripts/upload_ontbrekend.py "$SITE" "$f" ;;
             esac
           done < lijst.txt
