@@ -224,6 +224,8 @@
     "Over": "About",
     "Privacy": "Privacy",
     "paarden": "horses",
+    "paarden, waarvan": "horses, including",
+    "hengsten en": "stallions and",
     "paard": "horse",
     "hengsten": "stallions",
     "merries": "mares",
