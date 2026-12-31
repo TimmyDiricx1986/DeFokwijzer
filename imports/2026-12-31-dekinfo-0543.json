@@ -1,0 +1,120 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2026-12-31",
+ "collecties": {
+  "paarden": {
+   "big-arthur-2011": {
+    "dek": {
+     "dekgeld": "¥ 1,2 miljoen (dekseizoen 2027)",
+     "seizoen": "2027",
+     "toelichting": "Volbloed, staat bij Arrow Stud (Japan).",
+     "station": "Arrow Stud",
+     "bron": {
+      "naam": "Thoroughbred Daily News",
+      "url": "https://www.thoroughbreddailynews.com/t-o-keynes-leads-arrow-stud-roster-at-%c2%a52-5m/"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-31"
+    }
+   },
+   "bingo-sainte-hermelle-2011": {
+    "dek": {
+     "dekgeld": "Technische kosten € 400 + veulengeld € 1.200, excl. btw",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Diepvriessperma volgens France Etalons; seizoen niet vermeld. Dekstation volgens BWP: Sporthorses Pieter Goyvaerts BV, Putte.",
+     "station": "Sporthorses Pieter Goyvaerts",
+     "url": "https://www.belgian-warmblood.com/nl/hengst/bingo-ste-hermelle",
+     "bron": {
+      "naam": "France Etalons",
+      "url": "https://france-etalons.com/en/stallions/BINGO%20STE%20HERMELLE-groomy-33035"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-31"
+    }
+   },
+   "bingo-ste-hermelle-2011": {
+    "dek": {
+     "dekgeld": "Technische kosten € 400 + veulengeld € 1.200, excl. btw",
+     "sperma": [
+      "diepvries"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Diepvriessperma volgens France Etalons; seizoen niet vermeld. Dekstation volgens BWP: Sporthorses Pieter Goyvaerts BV, Putte.",
+     "station": "Sporthorses Pieter Goyvaerts",
+     "url": "https://www.belgian-warmblood.com/nl/hengst/bingo-ste-hermelle",
+     "bron": {
+      "naam": "France Etalons",
+      "url": "https://france-etalons.com/en/stallions/BINGO%20STE%20HERMELLE-groomy-33035"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-31"
+    }
+   },
+   "carrasca-2010": {
+    "dek": {
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Info uit advertentie van 2025 (Chronicle of the Horse): gekoeld en diepvries vermeld. Vermelde prijs $1500, niet aangeduid als dekgeld.",
+     "station": "AliBoo Farm Inc.",
+     "bron": {
+      "naam": "Chronicle of the Horse (advertentie)",
+      "url": "https://chronofhorse.com/classifieds/carrasca-z-2"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-31"
+    }
+   },
+   "kasper-van-het-hellehof-2010": {
+    "dek": {
+     "dekgeld": "€1.250 (VDL Stud, diepvries); Elite Stallions UK: £1000 excl. btw per merrie per seizoen (gekoeld, 2026)",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "VDL vermeldt diepvries en een Zweedse vlag (standplaats Zweden). Elite Stallions vermeldt gekoeld sperma; online bestellen was daar niet mogelijk.",
+     "station": "VDL Stud",
+     "url": "https://www.vdlstud.com/en/paarden/Kasper-van-het-Hellehof-Emerald-van-t-Ruytershof-x-Nabab-de-Reve",
+     "bron": {
+      "naam": "VDL Stud",
+      "url": "https://www.vdlstud.com/en/paarden/Kasper-van-het-Hellehof-Emerald-van-t-Ruytershof-x-Nabab-de-Reve"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2026-12-31"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "e-t-cryozootech-2006": "niet_gevonden",
+  "aimar-van-het-polderhof-2006": "niet_gevonden",
+  "solidat-2012": "niet_gevonden",
+  "berlux-2011": "niet_gevonden",
+  "big-arthur-2011": "gevonden",
+  "bingo-del-tondou-2011": "niet_gevonden",
+  "bingo-du-parc-2011": "niet_gevonden",
+  "bingo-sainte-hermelle-2011": "gevonden",
+  "bingo-ste-hermelle-2011": "gevonden",
+  "blood-diamond-du-pont-2011": "niet_gevonden",
+  "bracadabra-2011": "niet_gevonden",
+  "castlefield-cornelious-2011": "niet_gevonden",
+  "hunter-2011": "niet_gevonden",
+  "le-coultre-de-muze-2011": "niet_gevonden",
+  "levis-de-muze-2011": "niet_gevonden",
+  "oak-grove-s-laith-2011": "niet_gevonden",
+  "aldo-du-plessis-2010": "niet_gevonden",
+  "carrasca-2010": "gevonden",
+  "checker-47-2010": "niet_gevonden",
+  "diachron-2010": "niet_gevonden",
+  "for-quality-2010": "niet_gevonden",
+  "ghost-2010": "niet_gevonden",
+  "guidam-s-willow-the-second-2010": "niet_gevonden",
+  "kasper-van-het-hellehof-2010": "gevonden",
+  "king-creole-van-het-harteveld-2010": "niet_gevonden"
+ }
+}
