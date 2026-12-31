@@ -1,0 +1,145 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2026-12-31",
+ "collecties": {
+  "aanvragen": {
+   "c27be10d0b4f1da3d73b": {
+    "status": "klaar",
+    "verwerkt_op": "2026-12-31T06:54:21Z",
+    "verwerkt_voor": "c27be10d0b4f1da3d73b|2026-12-31T06:50:02.220Z",
+    "voorstel": {
+     "naam": "Noor v/h Stuyvenberghof",
+     "naam_varianten": [
+      "Noor vh Stuyvenberghof",
+      "Noor van het Stuyvenberghof"
+     ],
+     "geslacht": "merrie",
+     "geboortejaar": 2013,
+     "stamboek": "BWP",
+     "stamboom": {
+      "v": "Galisco van Paemel",
+      "m": "Argentina D",
+      "vv": "Cicero Z van Paemel",
+      "vm": "Querida Mia van Paemel",
+      "mv": "Thunder van de Zuuthoeve",
+      "mm": "Altesse du Meslier",
+      "vvv": "Carthago",
+      "vvm": "Rendez-Vous van Paemel",
+      "vmv": "Feinschnitt I van de Richter",
+      "vmm": "Carmen",
+      "mvv": "Argentinus",
+      "mvm": "Jura van St Maarten",
+      "mmv": "Starter",
+      "mmm": "Odysee du Meslier"
+     },
+     "hoogste_niveau_cm": 140,
+     "niveau_label": "1.40m",
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "bronnen": [
+      {
+       "naam": "Horsetelex, stamboom Noor v/h Stuyvenberghof (link van gebruiker), niet leesbaar",
+       "url": "https://www.horsetelex.nl/horses/pedigree/2190024/noor-v-h-stuyvenberghof",
+       "datum": "2026-12-31"
+      },
+      {
+       "naam": "Hippomundo, Noor v/h Stuyvenberghof",
+       "url": "https://www.hippomundo.com/nl/pedigree/performance/387761-noor-vh-stuyvenberghof",
+       "datum": "2026-12-31"
+      },
+      {
+       "naam": "Equi-score, paardenlijst Hasselt 2021",
+       "url": "https://results.equi-score.com/horses/2021/14647/en",
+       "datum": "2026-12-31"
+      },
+      {
+       "naam": "Horsetelex, familie van Timbre Gold R.T. Z",
+       "url": "https://www.horsetelex.nl/horses/family/2495207",
+       "datum": "2026-12-31"
+      },
+      {
+       "naam": "Rimondo, Izzy vh Stuyvenberghof (zelfde moederlijn via Argentina D)",
+       "url": "https://rimondo.com/en/pedigree/1161326/izzy-vh-stuyvenberghof",
+       "datum": "2026-12-31"
+      },
+      {
+       "naam": "Eqify, uitslag L110",
+       "url": "https://online.eqify.horse/competition/29fc9520-e885-4abf-85c6-07758d902656/activity/faa33d31-70b0-4ccb-a958-6245ee2bd3a2",
+       "datum": "2026-12-31"
+      }
+     ],
+     "herkomst": {
+      "naam": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "geslacht": [
+       1,
+       2,
+       5
+      ],
+      "geboortejaar": [
+       1,
+       2
+      ],
+      "stamboek": [
+       1,
+       2
+      ],
+      "hoogste_niveau_cm": 3,
+      "niveau_label": 3,
+      "stamboom.v": [
+       1,
+       2,
+       3,
+       5
+      ],
+      "stamboom.m": 1,
+      "stamboom.vv": 1,
+      "stamboom.vm": 1,
+      "stamboom.mv": [
+       1,
+       2
+      ],
+      "stamboom.mm": [
+       1,
+       4
+      ],
+      "stamboom.vvv": 1,
+      "stamboom.vvm": 1,
+      "stamboom.vmv": 1,
+      "stamboom.vmm": 1,
+      "stamboom.mvv": [
+       1,
+       4
+      ],
+      "stamboom.mvm": [
+       1,
+       4
+      ],
+      "stamboom.mmv": [
+       1,
+       4
+      ],
+      "stamboom.mmm": [
+       1,
+       4
+      ]
+     },
+     "opmerking": "Volle zus van Obilix v/h Stuyvenberghof (1.50m) volgens Hippomundo.",
+     "record_status": "te_controleren"
+    },
+    "conflicten": [
+     "De Horsetelex-link van de gebruiker was niet leesbaar (de site weigerde de pagina). Het paard is geïdentificeerd via de Horsetelex-familiepagina, die naar precies deze link verwijst, en via Hippomundo.",
+     "Hippomundo benoemt de posities in de stamboom niet; ze zijn afgeleid uit de volgorde op de pagina. Vader en moedersvader zijn bevestigd door Equi-score, de afstamming van moeder Argentina D door Rimondo. Dat Argentina D de moeder is, staat enkel op Hippomundo.",
+     "Vachtkleur verschilt: donkerbruin op Hippomundo, schimmel op Equi-score. Geboortejaar, vader en moedersvader komen wel overeen.",
+     "Niveau 1.40m staat enkel op de Horsetelex-familiepagina.",
+     "Schrijfwijze van de site overgenomen: Carthago (bron: Carthago Z) en Jura van St Maarten (bron: Jura van Sint-Maarten)."
+    ]
+   }
+  }
+ }
+}
