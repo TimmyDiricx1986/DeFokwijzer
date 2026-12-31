@@ -7,7 +7,7 @@
    - Nooit gecachet: al de rest van /api (inloggen, account, Beheer, Mijn Fokwijzer, aanvragen, mail,
      verslagen, ...), links uit mails, en alle verzoeken die geen GET zijn.
    Een nieuwe versie wacht tot de gebruiker op "Vernieuwen" klikt. */
-const VERSIE = "2bc54360ebbf";
+const VERSIE = "7425d3b866e0";
 const STATISCH = "fw-statisch-" + VERSIE;
 const PAGINAS = "fw-paginas-" + VERSIE;
 const DATA = "fw-data-" + VERSIE;
