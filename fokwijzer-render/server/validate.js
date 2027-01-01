@@ -34,6 +34,8 @@ const COLLS = table({
 // Uitzonderingen voor losse systeemdocumenten.
 const SYS_DOCS = table({
   instellingen: { read: 3 },
+  // Uitkomst van de wekelijkse beveiligingscontrole: nooit zichtbaar voor anderen dan beheerders.
+  beveiliging: { read: 3 },
   verwerking: { create: 2, update: 2 },
 });
 const isColl = (c) => typeof c === "string" && Object.hasOwn(COLLS, c);
