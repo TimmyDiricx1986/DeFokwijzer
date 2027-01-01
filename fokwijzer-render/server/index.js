@@ -1,6 +1,7 @@
 "use strict";
 // De Fokwijzer: webserver met API, rechten en beveiliging.
 const path = require("path");
+const fs = require("fs");
 const crypto = require("crypto");
 const express = require("express");
 const helmet = require("helmet");
@@ -340,6 +341,11 @@ function guard(req, res, op) {
   }
   return true;
 }
+const zonderAanvrager = (req, data) => {
+  if (!data || data.aanvrager_id == null || req.actor.level >= LEVEL.beheerder || String(data.aanvrager_id) === String(req.actor.userId)) return data;
+  const { aanvrager_id, ...rest } = data;
+  return rest;
+};
 // Bezoekers en lezers mogen grote lijsten minder vaak opvragen.
 const anonListLimit = rateLimit({ windowMs: 60e3, limit: 40, skip: (req) => req.actor.level >= 2, standardHeaders: "draft-7", legacyHeaders: false, message: { fout: "Te veel verzoeken. Wacht even." } });
 app.get("/api/c/:coll", anonListLimit, (req, res) => {
@@ -348,6 +354,8 @@ app.get("/api/c/:coll", anonListLimit, (req, res) => {
   if (coll === "systeem") {
     return res.json(store.listDocs(coll).filter((d) => req.actor.level >= rule(coll, d.id, "read")));
   }
+  // Wie een paard aanvroeg, is enkel voor de beheerder en voor de aanvrager zelf.
+  if (coll === "aanvragen" && req.actor.level < LEVEL.beheerder) return res.json(store.listDocs(coll).map((d) => ({ id: d.id, data: zonderAanvrager(req, d.data) })));
   // Lijst als kant-en-klare JSON met ETag: de browser krijgt 304 als er niets veranderde.
   const { etag, body } = store.listJson(coll);
   res.setHeader("Cache-Control", "private, no-cache");
@@ -364,7 +372,7 @@ app.get("/api/c/:coll/:id", (req, res) => {
   }
   if (!guard(req, res, "read")) return;
   const d = store.getDoc(req.params.coll, req.params.id);
-  res.json({ id: req.params.id, data: d ? d.data : null });
+  res.json({ id: req.params.id, data: d ? (req.params.coll === "aanvragen" ? zonderAanvrager(req, d.data) : d.data) : null });
 });
 // Gebruikers (niveau 1) mogen bij een paard alleen de wiki-onderdelen aanpassen.
 const WIKI_FIELDS = new Set(["opmerking", "bronnen"]);
@@ -398,6 +406,8 @@ function save(req, res, id, data, cur) {
     data.afgehandeld_op = new Date().toISOString();
     data.afgehandeld_door = req.actor.userId != null ? req.actor.userId : null;
   }
+  // De aanvrager van een bestaande aanvraag blijft bewaard, ook als de bewerker hem niet te zien kreeg.
+  if (coll === "aanvragen" && cur && cur.data && cur.data.aanvrager_id != null && req.actor.level < LEVEL.beheerder && data && typeof data === "object" && !Array.isArray(data)) data.aanvrager_id = cur.data.aanvrager_id;
   const err = validDoc(coll, data);
   if (err) return res.status(400).json({ fout: err });
   store.writeDoc(coll, id, data, req.actor);
@@ -479,7 +489,7 @@ app.post("/api/bulk", (req, res) => {
 app.get("/api/history/:coll/:id", auth.need("paardenbeheerder"), (req, res) => {
   if (!guard(req, res, "read")) return;
   // E-mailadressen van andere bijdragers niet doorgeven.
-  res.json(store.history(req.params.coll, req.params.id).map((h) => Object.assign(h, { actor: String(h.actor).replace(/\s*<[^>]*>$/, "") })));
+  res.json(store.history(req.params.coll, req.params.id).map((h) => Object.assign(h, { actor: String(h.actor).replace(/\s*<[^>]*>$/, "") }, req.params.coll === "aanvragen" ? { before: zonderAanvrager(req, h.before), after: zonderAanvrager(req, h.after) } : {})));
 });
 
 // ---------------------------------------------------------------- live updates
@@ -610,6 +620,13 @@ app.get("/voorstel/:naam", (req, res, next) => {
 });
 // Beelden in de mails: webmail moet ze vanaf een ander adres mogen tonen.
 app.use("/mail", express.static(path.join(PUB, "mail"), { index: false, maxAge: "7d", setHeaders: (res) => res.setHeader("Cross-Origin-Resource-Policy", "cross-origin") }));
+// Bestanden met hun versie in het adres (?v=hash) veranderen nooit: een jaar bewaren. Enkel als de hash klopt met het
+// bestand, zodat een oud of fout adres nooit een jaar lang de verkeerde inhoud vasthoudt.
+const hashes = new Map();
+const hashVan = (file) => {
+  if (!hashes.has(file)) hashes.set(file, crypto.createHash("sha256").update(fs.readFileSync(file)).digest("hex").slice(0, 10));
+  return hashes.get(file);
+};
 app.use(express.static(PUB, {
   index: "index.html",
   dotfiles: "deny",
@@ -617,6 +634,7 @@ app.use(express.static(PUB, {
     // De service worker en het manifest altijd opnieuw controleren, zodat een nieuwe versie meteen gevonden wordt.
     if (file.endsWith(".html") || /[\\/]sw\.js$/.test(file) || file.endsWith(".webmanifest")) res.setHeader("Cache-Control", "no-cache");
     else if (/[\\/]fonts[\\/]/.test(file)) res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+    else if (res.req.query.v && res.req.query.v === hashVan(file)) res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
     else res.setHeader("Cache-Control", "public, max-age=300");
   },
 }));

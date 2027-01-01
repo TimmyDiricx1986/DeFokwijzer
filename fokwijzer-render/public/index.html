@@ -15,12 +15,15 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Fokwijzer">
 <meta name="application-name" content="Fokwijzer">
+<link rel="preload" href="/fonts/spectral-sc-latin-700-normal.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bitter-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=f5c0fd48a2">
-<link rel="stylesheet" href="/app.css?v=86b36ff574">
+<link rel="stylesheet" href="/app.css?v=385aaf4fbb">
 <link rel="alternate" hreflang="nl" href="/?lang=nl">
 <link rel="alternate" hreflang="en" href="/?lang=en">
-<script src="/i18n-en.js?v=dd78baca68"></script>
-<script src="/i18n.js?v=9ac66b6965"></script>
+<script src="/i18n-en.js?v=d4cbc2ad96"></script>
+<script src="/i18n.js?v=301df30a56"></script>
 </head>
 <body>
 <div class="wrap">
@@ -37,6 +40,7 @@
   </header>
   <nav class="tabs" role="tablist" aria-label="Onderdelen">
     <button role="tab" id="tab-info" aria-selected="true" data-tab="info">Info</button>
+    <button role="tab" id="tab-zoeken" aria-selected="false" data-tab="zoeken">Zoeken</button>
     <button role="tab" id="tab-beheer" aria-selected="false" data-tab="beheer">Mijn Fokwijzer <span class="count-badge" id="reqBadge" hidden></span></button>
     <button role="tab" id="tab-matches" aria-selected="false" data-tab="matches">Beste matches</button>
     <button type="button" class="tab-more" id="tabMore" aria-expanded="false" aria-label="Meer onderdelen"><span class="tm-txt">Meer </span><span aria-hidden="true">&#9662;</span></button>
@@ -44,7 +48,6 @@
     <button role="tab" id="tab-hengsten" aria-selected="false" data-tab="hengsten" class="tab-xtra">Hengsten vergelijken</button>
     <button role="tab" id="tab-stam" aria-selected="false" data-tab="stam" class="tab-xtra">Stamlijnen</button>
     <button role="tab" id="tab-veilingen" aria-selected="false" data-tab="veilingen" class="tab-xtra">Veilingen</button>
-    <button role="tab" id="tab-zoeken" aria-selected="false" data-tab="zoeken" class="tab-xtra">Zoeken</button>
     <button role="tab" id="tab-partners" aria-selected="false" data-tab="partners" class="tab-xtra">Partners</button>
     <button type="button" class="tab-sec" id="secBtn" aria-expanded="false" aria-controls="secBar" hidden>Beveiliging <span class="count-badge" aria-hidden="true">!</span></button>
   </nav>
@@ -56,8 +59,13 @@
   <!-- INFO -->
   <section class="panel" id="p-info" role="tabpanel" aria-labelledby="tab-info">
     <div class="info-hero">
-      <h2 class="info-title">Welkom bij De Fokwijzer</h2>
+      <h2 class="info-title"><span>Welkom bij</span> <span>De Fokwijzer</span></h2>
       <p class="info-lead">Afstamming, sport, fokwaarden en gezondheid van elk sportpaard, met bron.</p>
+      <form class="info-zoek" id="infoZoek" role="search">
+        <label class="sr-only" for="infoQ">Zoek een paard</label>
+        <input id="infoQ" type="search" autocomplete="off" enterkeyhint="search" placeholder="Naam van een paard">
+        <button class="btn" type="submit">Zoek een paard</button>
+      </form>
       <button class="btn primary info-cta" type="button" data-goto="beheer">Start met je eigen Fokwijzer</button>
     </div>
     <div class="info-grid">
@@ -403,7 +411,7 @@
   <footer class="sitefoot"><span id="adVoet"></span><span>Powered by DiLie BV</span><span class="fw-links"><a href="/over.html" target="_top">Over</a><a href="/privacy.html" target="_top">Privacy</a></span></footer>
 </div>
 <script src="/fokwijzer-api.js?v=d7a8586891"></script>
-<script src="/app.js?v=50908f80ed"></script>
+<script src="/app.js?v=5ee275db06"></script>
 <script src="/pwa.js?v=09b6f57438"></script>
 </body>
 </html>

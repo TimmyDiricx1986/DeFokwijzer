@@ -158,7 +158,7 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>De Fokwijzer</title>
 <meta name="description" content="De Fokwijzer: een wikigids voor en door paardenfokkers. Zoek springpaarden, vergelijk combinaties, bekijk stamlijnen en veilingprijzen.">
-{PWA_HEAD}<link rel="stylesheet" href="/fonts/fonts.css">
+{PWA_HEAD}{FONT_VOORAF}<link rel="stylesheet" href="/fonts/fonts.css">
 <link rel="stylesheet" href="/app.css">
 <link rel="alternate" hreflang="nl" href="/?lang=nl">
 <link rel="alternate" hreflang="en" href="/?lang=en">
@@ -228,6 +228,9 @@ PWA_HEAD = """<meta name="theme-color" content="#1E4639">
 <meta name="application-name" content="Fokwijzer">
 """
 
+# Lettertypes die meteen in beeld staan: vooraf laden, zodat de startpagina niet verspringt als ze binnenkomen.
+FONT_VOORAF = "".join(f'<link rel="preload" href="/fonts/{f}" as="font" type="font/{f.rsplit(".", 1)[1]}" crossorigin>\n'
+                      for f in ("spectral-sc-latin-700-normal.woff", "source-sans-3-latin-400-normal.woff2", "bitter-latin-500-normal.woff2"))
 FONTS = [("spectral-sc", "Spectral SC", [500, 600, 700]), ("bitter", "Bitter", [500, 600, 700]), ("source-sans-3", "Source Sans 3", [400, 600, 700])]
 RANGES = {
     "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD",

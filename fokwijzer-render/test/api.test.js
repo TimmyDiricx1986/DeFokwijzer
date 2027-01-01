@@ -337,7 +337,10 @@ test("aanvraag als pakket: max 5 paarden, max 3 aanvragen per dag voor gebruiker
   assert.equal(d.data.pakket, j.pakket);
   assert.equal(d.data.pakket_grootte, 5);
   assert.equal(d.data.link, "https://horsetelex.com/horses/1");
-  assert.ok(d.data.aanvrager_id);
+  // De aanvrager staat in het document, maar enkel een beheerder (of de aanvrager zelf) krijgt hem te zien.
+  assert.equal(d.data.aanvrager_id, undefined);
+  const bh = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  assert.ok((await (await fetch(base + `/api/c/aanvragen/${j.ids[0]}`, { headers: { cookie: bh } })).json()).data.aanvrager_id);
 
   // Paarden-beheerders zijn vrijgesteld van de daglimiet, maar niet van het maximum per aanvraag.
   for (let i = 0; i < 4; i++) assert.equal((await dien(p(1, `Beheer${i}`), b)).status, 200);
@@ -858,4 +861,40 @@ test("overzicht van de mails (/beheer/mails) enkel voor beheerders, met elke mai
   assert.equal((html.match(/<iframe /g) || []).length, LIJST.length);
   assert.doesNotMatch(html, /undefined|\[object/);
   for (const x of LIJST) { const m = x.maak("An <b>"); assert.ok(m.titel && /Hoofdwijzer/.test(m.html) && /Hoofdwijzer/.test(m.text), x.id); assert.doesNotMatch(m.html, /An <b>/); }
+});
+
+// ---------------------------------------------------------------- sitecontrole januari 2027
+const appJs = fs.readFileSync(path.join(__dirname, "..", "public", "app.js"), "utf8");
+const stuk = (van, tot) => { const i = appJs.indexOf(van), j = appJs.indexOf(tot, i); assert.ok(i >= 0 && j > i, van); return appJs.slice(i, j); };
+
+test("Combineren: een rij met een goedgekeurde hengst tekent zonder fout", () => {
+  const maak = new Function("state", "esc", "pct", "gkLijst", stuk("function combRij(", "function combKaart") + "return combRij;");
+  const combRij = maak({ stal: { veulens: [] } }, String, (x) => x + "%", (h) => (h.id === "s1" ? [{ stb: "BWP" }] : []));
+  const rij = (id) => combRij({ s: { id, naam: "Hengst " + id, geslacht: "hengst" }, coi: { F: 1 }, conf: "middel", warnings: [], total: 84.4, excluded: false }, { id: "m1", naam: "Merrie" }, 0, true);
+  assert.match(rij("s1"), /goedgekeurd:<\/span> BWP/);
+  assert.match(rij("s2"), /Hengst s2/); assert.doesNotMatch(rij("s2"), /goedgekeurd/);
+});
+
+test("aanvragen: wie een paard aanvroeg, ziet enkel de beheerder en de aanvrager zelf", async () => {
+  const store = require("../server/store");
+  store.writeDoc("aanvragen", "van-iemand", { naam: "Testpaard", status: "wachtrij", aanvrager_id: 987654 }, { label: "test", userId: null, ip: null });
+  const lijst = async (c) => (await (await fetch(base + "/api/c/aanvragen", { headers: { cookie: c } })).json()).find((d) => d.id === "van-iemand").data;
+  const bij = await login("bij@test.be", "Sterk-wachtwoord-456"), beheer = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  assert.equal((await lijst(bij)).aanvrager_id, undefined);
+  assert.equal((await lijst(bij)).naam, "Testpaard");
+  assert.equal((await lijst(beheer)).aanvrager_id, 987654);
+  assert.equal((await (await fetch(base + "/api/c/aanvragen/van-iemand", { headers: { cookie: bij } })).json()).data.aanvrager_id, undefined);
+  // Ook na een volledige wijziging door wie de aanvrager niet ziet, blijft die bewaard.
+  const r = await fetch(base + "/api/c/aanvragen/van-iemand", { method: "PUT", headers: { cookie: bij, "content-type": "application/json", "x-fokwijzer": "1" }, body: JSON.stringify({ data: { naam: "Testpaard 2", status: "wachtrij" } }) });
+  assert.equal(r.status, 200, await r.text());
+  assert.equal(store.getDoc("aanvragen", "van-iemand").data.aanvrager_id, 987654);
+  store.deleteDoc("aanvragen", "van-iemand", { label: "test", userId: null, ip: null });
+});
+
+test("bestanden met hun versie in het adres worden een jaar bewaard, andere niet", async () => {
+  const html = await (await fetch(base + "/")).text();
+  const adres = html.match(/\/app\.js\?v=[0-9a-f]+/)[0];
+  assert.match((await fetch(base + adres)).headers.get("cache-control"), /max-age=31536000, immutable/);
+  assert.equal((await fetch(base + "/app.js?v=0000000000")).headers.get("cache-control"), "public, max-age=300");
+  assert.equal((await fetch(base + "/app.js")).headers.get("cache-control"), "public, max-age=300");
 });
