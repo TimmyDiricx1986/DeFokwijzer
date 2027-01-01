@@ -250,6 +250,8 @@
 
   // ------------------------------------------------------------ taalknop NL / EN
   function onReady(f) { if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", f); else f(); }
+  // Zelfde plaats in de andere taal: de rest van het adres (onderdeel, gekozen paarden) blijft staan.
+  function adres(l) { var q = new URLSearchParams(location.search); q.set("lang", l); return location.pathname + "?" + q.toString(); }
   function addSwitch() {
     if (document.getElementById("fwLang")) return;
     var box = document.createElement("div");
@@ -264,13 +266,13 @@
       a.lang = x[0];
       a.hreflang = x[0];
       a.title = x[2];
-      a.href = location.pathname + "?lang=" + x[0];
+      a.href = adres(x[0]);
       if (x[0] === lang) a.setAttribute("aria-current", "true");
       a.addEventListener("click", function (ev) {
         ev.preventDefault();
         if (x[0] === lang) return;
         store(x[0]);
-        location.href = location.pathname + "?lang=" + x[0] + location.hash;
+        location.href = adres(x[0]) + location.hash;
       });
       box.appendChild(a);
     });

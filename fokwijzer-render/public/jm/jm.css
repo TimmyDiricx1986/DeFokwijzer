@@ -2,7 +2,7 @@
 .jm{max-width:760px;margin:0 auto;padding:20px 16px 40px;line-height:1.55}
 .jm-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:8px}
 .jm-top a{color:var(--accent)}
-.jm-kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:700;color:#B08A5A;margin:0}
+.jm-kicker{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;font-weight:700;color:#85632F;margin:0}
 .jm h1{font-family:var(--f-display);color:var(--accent);margin:4px 0 2px;font-size:1.7rem;line-height:1.15}
 .jm-slogan{font-weight:700;margin:0 0 12px}
 .jm-nav{position:sticky;top:0;z-index:5;background:var(--bg,#F3F2EE);display:flex;gap:8px;overflow-x:auto;padding:10px 0;margin:0 0 6px;border-bottom:1px solid rgba(176,138,90,.35);scrollbar-width:none}
