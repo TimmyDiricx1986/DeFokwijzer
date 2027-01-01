@@ -13,6 +13,11 @@
   function many(n, one, more) { return (String(n) === "1" ? one : more); }
 
   var text = {
+    "Beveiliging": "Security",
+    "Beveiliging: jouw actie is nodig": "Security: your action is needed",
+    "Beveiliging: probleem gevonden en opgelost": "Security: problem found and fixed",
+    "Gelezen": "Mark as read",
+    "Lukte niet, probeer opnieuw": "That did not work, try again",
     "Goedgekeurd bij": "Approved by",
     "Enkel hengsten goedgekeurd bij": "Only stallions approved by",
     "niet bekend": "not known",

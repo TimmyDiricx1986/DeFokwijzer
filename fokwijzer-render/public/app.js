@@ -653,6 +653,12 @@ document.addEventListener("change",e=>{if(e.target.id==="simSel")startSim(e.targ
 // Tijdens de simulatie: accountknoppen (inloggen, partner worden, ...) niet echt uitvoeren.
 window.addEventListener("click",e=>{if(!state.sim)return;const ai=e.target.closest(SIM_AI_BTNS);const t=ai||e.target.closest("[data-acct],[data-myp],.fw-hist .btn");if(!t)return;e.preventDefault();e.stopImmediatePropagation();
   const m=document.createElement("div");m.className="sim-toast";m.textContent=ai?"Simulatie: AI en geplande taken worden niet gestart. Voor een echte bezoeker werkt deze knop wel.":"Simulatie: deze knop werkt voor een echte bezoeker, maar nu wordt niets uitgevoerd.";document.body.appendChild(m);setTimeout(()=>m.remove(),3500)},true);
+// Melding van de wekelijkse beveiligingscontrole (systeem/beveiliging): enkel voor beheerders, tot ze op Gelezen klikken.
+function renderSec(){const d=state.sec,btn=$("secBtn"),bar=$("secBar");const toon=!!(state.isAdmin&&!state.sim&&d&&(d.status==="opgelost"||d.status==="actie")&&!d.gelezen_op);
+  btn.hidden=!toon;if(!toon)state.secOpen=false;btn.setAttribute("aria-expanded",String(!!state.secOpen));bar.hidden=!state.secOpen;if(bar.hidden){bar.innerHTML="";return}
+  bar.innerHTML=`<div><b>${d.status==="actie"?"Beveiliging: jouw actie is nodig":"Beveiliging: probleem gevonden en opgelost"}</b>${d.datum?` <span class="small muted">${esc(d.datum)}</span>`:""}<p>${esc(d.tekst||"")}</p></div><button class="btn" type="button" id="secOk">Gelezen</button>`}
+document.addEventListener("click",async e=>{if(e.target.closest("#secBtn")){state.secOpen=!state.secOpen;renderSec();return}
+  const ok=e.target.closest("#secOk");if(!ok||!db)return;ok.disabled=true;try{await db.doc("systeem/beveiliging").update({gelezen_op:new Date().toISOString()});state.sec=Object.assign({},state.sec,{gelezen_op:"ja"});renderSec()}catch(_){ok.disabled=false;ok.textContent="Lukte niet, probeer opnieuw"}});
 function renderWho(){if(state.site)return;if(state.dbState!=="ready"){$("artWho").innerHTML="";$("adminAcct").innerHTML="";return}const nm=state.meName||(state.isOwner?"Eigenaar":"Jij");const rl=ROL_NAAM[state.rol]||"Lezer";
   const ro=state.dbState==="ready"&&!state.platformWrite;
   const lab=state.sim?`<b>Simulatie</b> - ${esc(SIM[state.sim].l)}`:`<b>${esc(nm)}</b> - ${ro?"Lezer":esc(rl)}${state.isPartner&&!state.isAdmin?" · Partner":""}`;
@@ -734,7 +740,7 @@ function renderPartnersNote(){const ready=state.dbState==="ready";const adm=!!st
   else n=`<div class="card pb-cta"><h3 style="margin:0">Word partner</h3><p style="margin:6px 0 12px">${uitleg} Je account blijft verder hetzelfde.</p><div class="row"><button class="btn" type="button" data-acct="word-partner">Word partner</button></div><div class="status" role="status" id="ptStatus"></div></div>`;
   $("partnersNote").innerHTML=n;$("adCard").style.display=adm||pt?"":"none"}
 function renderAdmin(){renderLeden();renderPartnerOverview();renderVb();renderSa();const al=$("adminLink");if(al)al.setAttribute("aria-current",state.tab==="admin"?"page":"false")}
-function renderAll(){const adm=state.site?state.isAdmin:(state.dbState==="ready"?!!state.isAdmin:true);document.documentElement.classList.toggle("fw-ro",!adm);if(!adm&&state.tab==="admin")state.tab="info";renderWho();renderBanner();fillSelects();renderTab();renderAds()}
+function renderAll(){const adm=state.site?state.isAdmin:(state.dbState==="ready"?!!state.isAdmin:true);document.documentElement.classList.toggle("fw-ro",!adm);if(!adm&&state.tab==="admin")state.tab="info";renderWho();renderSec();renderBanner();fillSelects();renderTab();renderAds()}
 const P_COLL="partners";
 // Tijdelijk logo voor de voorbeeldpartner; vervang door het echte logo van De Diliehoeve.
 const FW_DDH="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTIiIGZpbGw9IiMxMzMwMkEiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQjA4QTVBIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIzMiIgeT0iMzkiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJHZW9yZ2lhLHNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjRTlEM0FFIiBsZXR0ZXItc3BhY2luZz0iMSI+REg8L3RleHQ+PC9zdmc+";
@@ -2720,6 +2726,7 @@ buildPedInputs();$("dekFields").innerHTML=dekFormHtml("h");$("h-geslacht").addEv
   db.collection(P_COLL).onSnapshot(snap=>{state.partners=snap.docs.map(d=>Object.assign({},d.data(),{id:d.id}));renderAds();if(state.tab==="zoeken")renderSearch()},err=>{});
   db.doc("systeem/advertenties").onSnapshot(s=>{state.adDemo=s.exists?s.data().voorbeelden!==false:true;renderAds();if(state.tab==="zoeken")renderSearch()},err=>{});
   db.doc("systeem/instellingen").onSnapshot(s=>{state.inst=s.exists?s.data():null;if(state.inst){$("inRun").value=state.inst.run_trigger||"";$("inVm").value=state.inst.vm_trigger||""}},err=>{});
+  db.doc("systeem/beveiliging").onSnapshot(s=>{state.sec=s.exists?s.data():null;renderSec()},err=>{});
   db.doc("systeem/veilingmeester").onSnapshot(s=>{state.vm=s.exists?s.data():null;if(state.tab==="veilingen")renderVeilingen()},err=>{});
   window.claude.use("sample").then(sm=>{sampleNs=sm;sampleChecked=true;if(state.tab==="vergelijken")renderCompare()}).catch(()=>{sampleChecked=true});
   db.doc("systeem/verwerking").onSnapshot(s=>{state.run=s.exists?s.data():null;if(state.tab==="aanvragen")renderRun()},err=>{});

@@ -737,6 +737,21 @@ test("uitslagen van Jumping Mechelen: iedereen leest, enkel de importtaak schrij
   assert.deepEqual((await (await fetch(url)).json()).data, data);
 });
 
+test("beveiligingsmelding: enkel beheerders lezen ze en zetten ze op gelezen", async () => {
+  const data = { status: "opgelost", datum: "2027-01-03", tekst: "1 probleem opgelost." }, url = base + "/api/c/systeem/beveiliging";
+  const r = await fetch(base + "/api/bulk", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + "t".repeat(40) }, body: JSON.stringify({ docs: [{ coll: "systeem", id: "beveiliging", data }] }) });
+  assert.equal((await r.json()).resultaat[0].ok, true);
+  assert.equal((await fetch(url)).status, 401);
+  assert.ok(!(await (await fetch(base + "/api/c/systeem")).json()).some((d) => d.id === "beveiliging"), "niet in de openbare lijst");
+  const pb = await login("bij@test.be", "Sterk-wachtwoord-456");
+  assert.equal((await fetch(url, { headers: { cookie: pb } })).status, 403);
+  assert.equal((await fetch(base + "/api/history/systeem/beveiliging", { headers: { cookie: pb } })).status, 403);
+  const c = await login("beheer@test.be", "Sterk-wachtwoord-123");
+  assert.deepEqual((await (await fetch(url, { headers: { cookie: c } })).json()).data, data);
+  const p = await fetch(url, { method: "PATCH", headers: Object.assign({ cookie: c }, H), body: JSON.stringify({ data: { gelezen_op: "2027-01-03T10:00:00Z" } }) });
+  assert.equal(p.status, 200);
+});
+
 // ---------------------------------------------------------------- mails over het account
 const wacht = async (fn) => { for (let i = 0; i < 100; i++) { const r = fn(); if (r) return r; await new Promise((k) => setTimeout(k, 20)); } return null; };
 const post = (url, body, cookie) => fetch(base + url, { method: "POST", headers: Object.assign({}, H, cookie ? { cookie } : {}), body: JSON.stringify(body) });
