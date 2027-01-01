@@ -51,7 +51,9 @@ def main():
         if not cur:
             print(f"  {id_}: aanvraag bestaat niet meer (geannuleerd)"); overgeslagen += 1; continue
         sleutel = id_ + "|" + str(cur.get("vorige_poging") or cur.get("aangevraagd_op") or "")
-        if cur.get("status") not in ("wachtrij", "bezig") or r.get("verwerkt_voor") != sleutel:
+        # "herzoek": true = met de hand opnieuw opgezocht (bv. via HorseTelex): mag ook een "niet_gevonden" aanvullen.
+        mag = ("wachtrij", "bezig") + (("niet_gevonden",) if r.get("herzoek") is True and r["status"] == "klaar" else ())
+        if cur.get("status") not in mag or r.get("verwerkt_voor") != sleutel:
             print(f"  {id_}: intussen gewijzigd ({cur.get('status')}), niet overschreven"); overgeslagen += 1; continue
         patch = neutralize({k: v for k, v in r.items() if k in VELDEN})
         res = req("PATCH", f"{site}/api/c/aanvragen/{id_}", token, {"data": patch})

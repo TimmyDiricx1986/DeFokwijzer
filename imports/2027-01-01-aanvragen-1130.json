@@ -1,0 +1,72 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2027-01-01",
+ "collecties": {
+  "aanvragen": {
+   "04d0cc9a4018cf093679": {
+    "status": "klaar",
+    "herzoek": true,
+    "verwerkt_op": "2027-01-01T10:30:36Z",
+    "verwerkt_voor": "04d0cc9a4018cf093679|2027-01-01T09:43:53.766Z",
+    "voorstel": {
+     "naam": "Vipke JV van de Korenmolen",
+     "naam_varianten": [
+      "Vipke JV vd Korenmolen"
+     ],
+     "geboortejaar": 2021,
+     "stamboek": "BWP",
+     "ueln": "056002W00329061",
+     "stamboom": {
+      "v": "Komme Casall TN",
+      "m": "Hawai",
+      "vv": "Comme Il Faut",
+      "vm": "Arielle VI",
+      "mv": "Lupicor",
+      "mm": "Chablis",
+      "vvv": "Cornet Obolensky",
+      "vvm": "Ratina Z",
+      "vmv": "Casall",
+      "vmm": "Upstream",
+      "mvv": "Lux Z",
+      "mvm": "Jourdette S",
+      "mmv": "Codex",
+      "mmm": "Maziana van de Moeren"
+     },
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "record_status": "te_controleren",
+     "bronnen": [
+      {
+       "naam": "HorseTelex, stamboom Vipke JV van de Korenmolen (link van gebruiker)",
+       "url": "https://www.horsetelex.de/horses/pedigree/2217999/vipke-jv-van-de-korenmolen",
+       "datum": "2027-01-01"
+      },
+      {
+       "naam": "HorseTelex, zoekresultaat Vipke JV van de Korenmolen",
+       "url": "https://www.horsetelex.com/horses/search?name=vipke+jv&year=2021",
+       "datum": "2027-01-01"
+      },
+      {
+       "naam": "HorseTelex, zoekresultaten Komme Casall TN, Arielle VI, Hawai en Chablis",
+       "url": "https://www.horsetelex.com/horses/search?name=komme+casall",
+       "datum": "2027-01-01"
+      },
+      {
+       "naam": "De Fokwijzer, stambomen van Comme Il Faut en Lupicor",
+       "url": "https://fokwijzer.onrender.com",
+       "datum": "2027-01-01"
+      }
+     ],
+     "opmerking": "Gegevens uit de zoekresultaten van HorseTelex; zelfde HorseTelex-nummer (2217999) als in de link van de aanvrager."
+    },
+    "conflicten": [
+     "Het geslacht staat niet in het zoekresultaat van HorseTelex: vul het zelf in voor je goedkeurt.",
+     "Volle zus of broer op HorseTelex: Wipke JV van de Korenmolen (2022, zelfde ouders)."
+    ],
+    "agent_notitie": "",
+    "kandidaten": []
+   }
+  }
+ }
+}
