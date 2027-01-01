@@ -1332,7 +1332,7 @@ function renderDetail(){const h=byId(state.sel);if(!h){$("detail").innerHTML='<d
     body=`<p class="small muted" style="margin:0 0 4px">Berekend uit de stamboom van ${esc(h.naam)}, aangevuld met de stambomen van de voorouders op de site.</p>
     ${foalFactsHtml(af.s,af.m,"detKin",dam?dam.id:"")}${coiHtml(c,"Inteelt van dit paard")}`;
     const key="det|"+h.id;setTimeout(()=>kinVak("detKin",af.s,af.m,key,()=>state.sel===h.id&&state.detTab==="afstamming"&&!!$("detKin")),0)}
-  else if(t==="dek")body=dekHtml(h)+(state.canWrite&&!isDemo&&db?`<details class="dek-edit"${dekLeeg(dekOf(h))?" open":""}><summary>Dekinfo aanpassen</summary><form class="wiki-form" data-wiki="dek" data-id="${esc(h.id)}">${dekFormHtml("wd")}<div class="row" style="margin-top:8px"><button class="btn" type="submit">Dekinfo bewaren</button></div><div class="status" role="status"></div></form></details>`
+  else if(t==="dek")body=gkHtml(h)+dekHtml(h)+(state.canWrite&&!isDemo&&db?`<details class="dek-edit"${dekLeeg(dekOf(h))?" open":""}><summary>Dekinfo aanpassen</summary><form class="wiki-form" data-wiki="dek" data-id="${esc(h.id)}">${dekFormHtml("wd")}<div class="row" style="margin-top:8px"><button class="btn" type="submit">Dekinfo bewaren</button></div><div class="status" role="status"></div></form></details>`
     :state.canWiki&&!isDemo?'<p class="small muted" style="margin:10px 0 0">Klopt dit niet meer? Laat het weten bij Opmerkingen, met een bron.</p>':"");
   else if(t==="gegevens")body=`<dl class="facts two">
     ${(()=>{const fp=profielVan(h.eigenaar_id);return fp?`<dt>Fokker</dt><dd class="wide"><button type="button" class="linkbtn" data-fokker="${esc(String(h.eigenaar_id))}">${esc(fp.stalnaam)}</button></dd>`:""})()}
@@ -1401,6 +1401,18 @@ function dekHtml(h,compact){const d=dekOf(h)||{};const unk='<span class="muted">
    <dt>Beschikbaarheid</dt><dd class="wide">${b?`<span class="chip ${b[1]}">${b[0]}</span>`:unk}${d.seizoen?` <span class="small muted">dekseizoen ${esc(d.seizoen)}</span>`:""}${d.toelichting?`<div class="small" style="margin-top:4px">${esc(d.toelichting)}</div>`:""}</dd>
    <dt>Station</dt><dd class="wide">${stationHtml(d)}</dd>
   </dl>${compact?"":`<p class="small muted" style="margin:10px 0 0">${d.herkomst==="automatisch"?`<span>Automatisch opgezocht</span>${d.bron&&okUrl(d.bron.url)?` <span>(bron:</span> <a href="${esc(d.bron.url)}" target="_blank" rel="noopener">${esc(d.bron.naam||"bron")}</a>)`:""}. `:""}${d.bijgewerkt?`<span>Laatst bijgewerkt:</span> <span>${esc(dagTxt(d.bijgewerkt))}</span>. `:""}Controleer dekgeld en beschikbaarheid altijd bij het station.</p>`}`}
+// Goedkeuring bij stamboeken (enkel hengsten). h.goedkeuring = {lijst:[{stamboek, status:"goedgekeurd"|"voorlopig", sinds, bron:{naam,url}}], bijgewerkt, herkomst}
+// Komt uit de officiële hengstenlijsten van de stamboeken (data-agent). Ontbreekt een stamboek, dan is het "niet bekend", niet "afgekeurd".
+const GK_STATUS={goedgekeurd:["goedgekeurd","good"],voorlopig:["voorlopig goedgekeurd","warn"]};
+function gkOf(h){const g=h&&h.geslacht==="hengst"&&!h.ruin&&h.goedkeuring;return g&&Array.isArray(g.lijst)?g:null}
+function gkLijst(h){const g=gkOf(h);return g?g.lijst.filter(x=>x&&x.stamboek&&GK_STATUS[x.status]).map(x=>Object.assign({},x,{stb:stbVan({stamboek:x.stamboek})})):[]}
+function gkBij(h,stb){return !!stb&&gkLijst(h).some(x=>x.stb===stb)}
+const gkChips=(h)=>gkLijst(h).map(x=>`<span class="chip ${GK_STATUS[x.status][1]}" title="${esc(GK_STATUS[x.status][0])}${x.sinds?" sinds "+esc(x.sinds):""}">${esc(x.stb)}${x.status==="voorlopig"?" <span>(voorlopig)</span>":""}</span>`).join("");
+function gkHtml(h){if(!h||h.geslacht!=="hengst"||h.ruin)return"";const g=gkOf(h),l=gkLijst(h);
+  const bron=g&&g.herkomst==="automatisch"?`<span>Uit de officiële hengstenlijsten</span>${(g.lijst.find(x=>x.bron&&okUrl(x.bron.url))||{}).bron?` <span>(bron:</span> ${g.lijst.filter(x=>x.bron&&okUrl(x.bron.url)).slice(0,3).map(x=>`<a href="${esc(x.bron.url)}" target="_blank" rel="noopener">${esc(x.bron.naam||x.stamboek)}</a>`).join(", ")})`:""}. `:"";
+  return `<dl class="facts two gk"><dt>Goedgekeurd bij</dt><dd class="wide">${l.length?`<span class="chips">${gkChips(h)}</span>`:'<span class="muted">niet bekend</span>'}</dd></dl>
+  <p class="small muted" style="margin:6px 0 12px">${bron}${g&&g.bijgewerkt?`<span>Laatst bijgewerkt:</span> <span>${esc(dagTxt(g.bijgewerkt))}</span>. `:""}<span>Een veulen kan enkel ingeschreven worden in een stamboek dat de hengst aanvaardt: check dat altijd bij je stamboek.</span></p>`}
+const GK_ZIN="Of een veulen papieren krijgt, hangt af van je stamboek en of het de hengst aanvaardt: check dat altijd bij je stamboek.";
 // Invulvelden voor de dekinfo (formulier Mijn Fokwijzer en snel aanpassen bij de hengst). p = voorvoegsel van de id's.
 function dekFormHtml(p){return `<div class="grid3">
    <div class="field"><label class="label" for="${p}-dekgeld">Dekgeld</label><input id="${p}-dekgeld" maxlength="160" placeholder="bv. € 1.500 + € 500 bij dracht"></div>
@@ -1489,7 +1501,7 @@ function renderCompare(){pkSync("cS");pkSync("cM");const s=byId($("cS").value),m
     ${r.reasons.length?`<h3 style="margin-top:16px">Sterke punten</h3><ul class="plain">${r.reasons.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
     ${r.weak.length?`<h3 style="margin-top:12px">Aandachtspunten</h3><ul class="plain">${r.weak.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}
     ${coiHtml(r.coi)}
-    <p class="small muted" style="margin-top:12px">Deze score is een hulpmiddel en vervangt geen advies van stamboek, dierenarts of fokker.</p>
+    <p class="small muted" style="margin-top:12px">Deze score is een hulpmiddel en vervangt geen advies van stamboek, dierenarts of fokker. <span>${esc(GK_ZIN)}</span></p>
    </div></div>${(()=>{const f=foalOf(s,m);state.cmpFoal=f;return `<section class="card pc-foal"><div class="label">Stamboom van het veulen</div><h3 style="margin:2px 0 0">${esc(s.naam)} x ${esc(m.naam)}</h3>${foalFactsHtml(s,m)}<div class="pc-wrap">${pedCardSlot(f)}</div></section>`})()}`;renderCouncil(s,m);requestAnimationFrame(paintPedSlots);fillFoalKin(s,m);ensureStal();stalKnopCmp()}
 
 // ---------- Mijn Fokwijzer: werkplek van een Fokwijzer-profiel ----------
@@ -1551,7 +1563,7 @@ let _combC={src:null,map:new Map()};
 function combRij(r,m,i,extra){const bew=state.stal.veulens.some(v=>v.s===r.s.id&&v.m===m.id);
   return `<div class="comb-row"><span class="rank num">${r.excluded?"&ndash;":i+1}</span>
      <span style="min-width:0"><b>${esc(r.s.naam)}</b> <span class="small muted">x ${esc(m.naam)}</span>
-      <span class="chips" style="margin-top:4px"><span class="chip">inteelt ${pct(r.coi.F)}</span>${r.excluded?'<span class="chip bad">Uitgesloten</span>':`<span class="chip">betrouwbaarheid ${esc(r.conf)}</span>`}${r.warnings.map(w=>`<span class="chip ${w.lvl}">${esc(w.t)}</span>`).join("")}</span>
+      <span class="chips" style="margin-top:4px"><span class="chip">inteelt ${pct(r.coi.F)}</span>${p.geslacht==="hengst"&&gkLijst(p).length?`<span class="chip good"><span>goedgekeurd:</span> ${esc(gkLijst(p).map(x=>x.stb).join(", "))}</span>`:""}${r.excluded?'<span class="chip bad">Uitgesloten</span>':`<span class="chip">betrouwbaarheid ${esc(r.conf)}</span>`}${r.warnings.map(w=>`<span class="chip ${w.lvl}">${esc(w.t)}</span>`).join("")}</span>
       ${r.excluded?"":`<div class="minibar"><div class="fill" style="width:${r.total}%"></div></div>`}</span>
      <span class="mscore num">${r.excluded?"&ndash;":Math.round(r.total)}</span>
      <span class="comb-acties">${extra?`<button type="button" class="btn ghost" data-staladd="${esc(r.s.id)}">+ In mijn stal</button>`:""}<button type="button" class="btn ghost" data-vvopen="${esc(r.s.id)}|${esc(m.id)}">Virtueel veulen</button><button type="button" class="btn${bew?" ghost":""}" data-vvbewaar="${esc(r.s.id)}|${esc(m.id)}"${bew?" disabled":""}>${bew?"Bewaard":"Bewaar veulen"}</button></span></div>`}
@@ -2037,6 +2049,7 @@ function renderHengsten(){const out=$("hcOut");if(!out)return;HC_PK.forEach(pkSy
    ${row("Gezondheid",map(h=>wffsChip(h.wffs)+" "+ocdChip(h)))}
    ${beheerZiet()?row("Datavolledigheid",map(h=>Math.round(completeOf(h))+"%"),map(h=>Math.round(completeOf(h)))):""}
    ${sec("Dekinfo")}
+   ${row("Goedgekeurd bij",map(h=>{const c=gkChips(h);return c?`<span class="chips">${c}</span>`:unk}))}
    ${row("Dekgeld",map(h=>dk(h,d=>d.dekgeld&&esc(d.dekgeld))))}
    ${row("Sperma",map(h=>dk(h,d=>spermaTxt(d).map(esc).join("<br>"))))}
    ${row("Beschikbaarheid",map(h=>dk(h,d=>{const b=BESCHIK[d.beschikbaar];return (b?`<span class="chip ${b[1]}">${b[0]}</span>`:"")+(d.seizoen?` <span class="small muted">dekseizoen ${esc(d.seizoen)}</span>`:"")+(d.toelichting?`<div class="small">${esc(d.toelichting)}</div>`:"")})))}
@@ -2049,11 +2062,17 @@ function renderHengsten(){const out=$("hcOut");if(!out)return;HC_PK.forEach(pkSy
    ${row("Sterke punten",rs.map(r=>r.reasons.length?`<ul class="plain small">${r.reasons.slice(0,4).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:'<span class="muted">geen</span>'))}
    ${row("",rs.map(r=>`<button type="button" class="btn ghost hc-vv" data-hcvv="${esc(r.s.id)}">Virtueel veulen</button>`))}`:""}
   </tbody></table></div>
-  <p class="small muted" style="margin-top:10px">Groen gemarkeerd: de beste waarde in die rij. ${m?"":"Kies een merrie om de combinaties te scoren. "}Dekinfo kan veranderen: controleer ze altijd bij het station.</p>`}
+  <p class="small muted" style="margin-top:10px">Groen gemarkeerd: de beste waarde in die rij. ${m?"":"Kies een merrie om de combinaties te scoren. "}Dekinfo kan veranderen: controleer ze altijd bij het station. <span>${esc(GK_ZIN)}</span></p>`}
 function renderMatches(){pkSync("mFor");["gen","perf","coi","health","data"].forEach(k=>{$("w-"+k).value=state.w[k];$("wv-"+k).textContent=state.w[k]});$("tWarn").value=state.t.warn;$("tMax").value=state.t.max;
   const h=byId($("mFor").value);if(!h){$("matchOut").innerHTML='<div class="card empty">Kies een hengst of merrie om de best passende partners te zien.</div>';return}
-  const cands=state.horses.filter(x=>x.geslacht===(h.geslacht==="hengst"?"merrie":"hengst")&&!x.ruin);
-  if(!cands.length){$("matchOut").innerHTML=`<div class="card empty">Er staan nog geen ${h.geslacht==="hengst"?"merries":"hengsten"} in de database.</div>`;return}
+  let cands=state.horses.filter(x=>x.geslacht===(h.geslacht==="hengst"?"merrie":"hengst")&&!x.ruin);
+  // Filter: enkel hengsten die goedgekeurd zijn bij het stamboek van de fokker (enkel als er goedkeuringen gekend zijn).
+  const gkBoeken=h.geslacht==="merrie"?[...new Set(cands.flatMap(x=>gkLijst(x).map(y=>y.stb)))].sort((a,b)=>a.localeCompare(b,"nl",{sensitivity:"base"})):[];
+  if(state.mStb===undefined){try{state.mStb=localStorage.getItem("fw-mijn-stamboek")||""}catch(_){state.mStb=""}}
+  const mStb=gkBoeken.includes(state.mStb)?state.mStb:"";let gkVerborgen=0;
+  if(mStb){const voor=cands.length;cands=cands.filter(x=>gkBij(x,mStb));gkVerborgen=voor-cands.length}
+  const gkFilter=gkBoeken.length?`<div class="row gk-filter"><div class="field"><label class="label" for="mStb">Enkel hengsten goedgekeurd bij</label><select id="mStb"><option value="">Alle hengsten</option>${gkBoeken.map(b=>`<option value="${esc(b)}"${b===mStb?" selected":""}>${esc(b)}</option>`).join("")}</select></div>${mStb?`<p class="small muted" style="margin:0;align-self:end">${gkVerborgen} hengsten zonder gekende goedkeuring bij ${esc(mStb)} staan er niet bij.</p>`:""}</div>`:"";
+  if(!cands.length){$("matchOut").innerHTML=gkFilter+(mStb?`<div class="card empty">Nog geen hengsten met een gekende goedkeuring bij ${esc(mStb)}.</div>`:`<div class="card empty">Er staan nog geen ${h.geslacht==="hengst"?"merries":"hengsten"} in de database.</div>`);return}
   const res=cands.map(c=>h.geslacht==="hengst"?match(h,c):match(c,h));
   const ok=res.filter(r=>!r.excluded).sort((a,b)=>b.total-a.total),bad=res.filter(r=>r.excluded);
   const other=(r)=>h.geslacht==="hengst"?r.m:r.s;
@@ -2063,11 +2082,11 @@ function renderMatches(){pkSync("mFor");["gen","perf","coi","health","data"].for
      ${r.reasons.length?`<span class="small muted" style="display:block;margin-top:4px">${esc(r.reasons.slice(0,3).join(", "))}</span>`:""}
      ${r.excluded?"":`<div class="minibar"><div class="fill" style="width:${r.total}%"></div></div>`}</span>
     <span class="mscore num">${r.excluded?"&ndash;":Math.round(r.total)}</span></button>`};
-  $("matchOut").innerHTML=`<div class="label" style="margin-bottom:6px">Beste ${h.geslacht==="hengst"?"merries":"hengsten"} voor ${esc(h.naam)}</div>
+  $("matchOut").innerHTML=`${gkFilter}${h.geslacht==="hengst"&&gkLijst(h).length?`<p class="small" style="margin:0 0 8px"><span class="muted"><span>${esc(h.naam)}</span> <span>is goedgekeurd bij</span></span> <span class="chips">${gkChips(h)}</span></p>`:""}<div class="label" style="margin-bottom:6px">Beste ${h.geslacht==="hengst"?"merries":"hengsten"} voor ${esc(h.naam)}</div>
    ${h.geslacht==="merrie"&&ok.length>=2?`<button type="button" class="btn ghost" id="mTop4" data-ids="${esc(ok.slice(0,4).map(r=>r.s.id).join(","))}" data-m="${esc(h.id)}" style="margin:0 0 10px">Vergelijk de beste ${Math.min(4,ok.length)} hengsten naast elkaar</button>`:""}
    <div class="list">${ok.length?ok.slice(0,15).map((r,i)=>line(r,i)).join(""):'<div class="empty">Alle combinaties zijn uitgesloten.</div>'}</div>
    ${bad.length?`<details class="card" style="margin-top:14px"><summary>Uitgesloten combinaties (${bad.length})</summary><div class="list" style="margin-top:10px">${bad.map(r=>line(r,null)).join("")}</div></details>`:""}
-   <p class="small muted" style="margin-top:12px">Klik op een combinatie om ze naast elkaar te zetten. De score is een hulpmiddel en vervangt geen advies van stamboek, dierenarts of fokker.</p>`}
+   <p class="small muted" style="margin-top:12px">Klik op een combinatie om ze naast elkaar te zetten. De score is een hulpmiddel en vervangt geen advies van stamboek, dierenarts of fokker. <span>${esc(GK_ZIN)}</span></p>`}
 
 // ---------- beheer ----------
 function buildPedInputs(){$("pedInputs").innerHTML=PED_KEYS.map(k=>`<div class="field"><label class="label" for="ped-${k}">${PED_LABEL[k]||k.toUpperCase()}</label><input id="ped-${k}"></div>`).join("")}
@@ -2140,6 +2159,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".subtabs [data-s
   if(k==="toevoegen"){if(state.tab==="aanvragen"||state.tab==="beheer")return;setTab(!$("reqBadge").hidden?"aanvragen":state.lastToev||"aanvragen");return}
   if(k==="aanvragen"||k==="beheer")state.lastToev=k;setTab(k)});
 ["fSex","fStb","fSort"].forEach(id=>$(id).addEventListener("input",renderSearch));
+$("matchOut").addEventListener("change",e=>{if(e.target.id!=="mStb")return;state.mStb=e.target.value;try{localStorage.setItem("fw-mijn-stamboek",state.mStb)}catch(_){}renderMatches()});
 $("q").addEventListener("input",()=>{state.letter="";renderSearch();const r=$("results");if(r)r.scrollTop=0});
 $("az").addEventListener("click",e=>{const b=e.target.closest("[data-az]");if(!b||b.disabled)return;const k=b.dataset.az;state.letter=state.letter===k?"":k;if(state.letter)$("q").value="";renderSearch();const r=$("results");if(r)r.scrollTop=0});
 $("results").addEventListener("click",e=>{const b=e.target.closest(".item");if(!b)return;state.sel=b.dataset.id;state.detTab="overzicht";if(state.sel!==fwLastHorse&&!String(state.sel).startsWith("demo-")){fwLastHorse=state.sel;fwTrack("paard",state.sel)}selectieTonen();renderDetail();if(window.matchMedia("(max-width:820px)").matches)requestAnimationFrame(()=>{const d=$("detail");if(d)d.scrollIntoView({behavior:"smooth",block:"start"})})});

@@ -13,6 +13,16 @@
   function many(n, one, more) { return (String(n) === "1" ? one : more); }
 
   var text = {
+    "Goedgekeurd bij": "Approved by",
+    "Enkel hengsten goedgekeurd bij": "Only stallions approved by",
+    "niet bekend": "not known",
+    "Uit de officiële hengstenlijsten": "From the official stallion lists",
+    "voorlopig goedgekeurd": "provisionally approved",
+    "(voorlopig)": "(provisional)",
+    "is goedgekeurd bij": "is approved by",
+    "goedgekeurd:": "approved:",
+    "Een veulen kan enkel ingeschreven worden in een stamboek dat de hengst aanvaardt: check dat altijd bij je stamboek.": "A foal can only be registered in a studbook that accepts the stallion: always check this with your studbook.",
+    "Of een veulen papieren krijgt, hangt af van je stamboek en of het de hengst aanvaardt: check dat altijd bij je stamboek.": "Whether a foal gets papers depends on your studbook and whether it accepts the stallion: always check this with your studbook.",
     "Open in Safari": "Open in Safari",
     "Open in Chrome": "Open in Chrome",
     // ---- Jumping Mechelen (/jm)
@@ -1535,7 +1545,7 @@
     "als je ons mailt: je e-mailadres en wat je schrijft, om je te kunnen antwoorden.": "if you email us: your email address and what you write, so we can reply.",
     "Cookies en opslag op je toestel": "Cookies and storage on your device",
     "We gebruiken één functionele cookie om je ingelogd te houden. Ze blijft hoogstens 14 dagen geldig en verdwijnt als je uitlogt. Er zijn geen trackingcookies, geen advertentienetwerken en geen analysediensten van derden. Lettertypen worden van onze eigen server geladen.": "We use one functional cookie to keep you logged in. It is valid for at most 14 days and is removed when you log out. There are no tracking cookies, no advertising networks and no third-party analytics. Fonts are loaded from our own server.",
-    "Je browser onthoudt verder je taalkeuze en of je de tip over de app op je beginscherm wegklikte. Installeer je De Fokwijzer als app, dan bewaart je toestel openbare pagina's en paardenlijsten om ze ook offline te tonen. Je eigen stal en merriedossier worden niet op die manier bewaard.": "Your browser also remembers your language choice and whether you dismissed the tip about the app on your home screen. If you install De Fokwijzer as an app, your device stores public pages and horse lists to show them offline too. Your own stable and mare file are not stored that way.",
+    "Je browser onthoudt verder je taalkeuze, het stamboek dat je kiest bij Beste matches en of je een tip of banner wegklikte. Installeer je De Fokwijzer als app, dan bewaart je toestel openbare pagina's en paardenlijsten om ze ook offline te tonen. Je eigen stal en merriedossier worden niet op die manier bewaard.": "Your browser also remembers your language choice, the studbook you choose under Best matches and whether you dismissed a tip or banner. If you install De Fokwijzer as an app, your device stores public pages and horse lists to show them offline too. Your own stable and mare file are not stored that way.",
     "Met wie we gegevens delen": "Who we share data with",
     "We verkopen je gegevens nooit. We werken met deze dienstverleners, die enkel doen wat nodig is voor De Fokwijzer:": "We never sell your data. We work with these service providers, who only do what De Fokwijzer needs:",
     "Render": "Render",
@@ -1594,6 +1604,8 @@
     return null;
   }
   var patterns = [
+    [/^(\d+) hengsten zonder gekende goedkeuring bij (.+) staan er niet bij\.$/, "$1 stallions without a known approval by $2 are not listed."],
+    [/^Nog geen hengsten met een gekende goedkeuring bij (.+)\.$/, "No stallions with a known approval by $1 yet."],
     [/^Je bekijkt De Fokwijzer in (.+)\. Wil je de app op je beginscherm\? Open de site in Safari \(via ··· en 'Openen in externe browser'\) en kies Deel, 'Zet op beginscherm'\.$/, "You're viewing De Fokwijzer in $1. Want the app on your home screen? Open the site in Safari (via ··· and 'Open in external browser'), then tap Share, 'Add to Home Screen'."],
     [/^Je bekijkt De Fokwijzer in (.+)\. Wil je de app installeren\? Open de site in Chrome \(via ⋮ en 'Openen in Chrome' of 'Openen in browser'\)\.$/, "You're viewing De Fokwijzer in $1. Want to install the app? Open the site in Chrome (via ⋮ and 'Open in Chrome' or 'Open in browser')."],
     // Jumping Mechelen (/jm)
