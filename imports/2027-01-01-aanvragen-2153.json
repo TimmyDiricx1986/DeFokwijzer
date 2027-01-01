@@ -1,0 +1,32 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2027-01-01",
+ "collecties": {
+  "aanvragen": {
+   "2b691d698069e1f25e55": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2027-01-01T20:53:08Z",
+    "verwerkt_voor": "2b691d698069e1f25e55|2027-01-01T20:04:31.805Z",
+    "agent_notitie": "Geen paard met de naam Jessa Fortuna gevonden, ook niet onder Yessa, Jessy, Jesse of Jessavsca Fortuna. Gezocht via zoekmachine, ook gericht op Hippomundo, HorseTelex, KWPN, FEI, Rimondo en AES, en op de site van fokker Eickenrode (niet alle pagina's waren leesbaar). De zoekfunctie van HorseTelex en de KWPN-database waren niet te openen, dus het paard kan daar wel staan. De kandidaten zijn enkel paarden met een gelijkende naam en achtervoegsel Fortuna, geen bevestigde match. Een geboortejaar, de ouders, een link of een foto van het paspoort helpt om het juiste paard te vinden.",
+    "kandidaten": [
+     {
+      "naam": "Jamile Fortuna",
+      "jaar": 2014,
+      "vader": "Durango VDL",
+      "moedersvader": "Vingino",
+      "bron": "https://www.eickenrode.nl/en/horses/debutante-fortuna/"
+     },
+     {
+      "naam": "Je t'adore Fortuna (hengst)",
+      "jaar": 2014,
+      "vader": "Comfortuna VDL",
+      "moedersvader": "Dark Quality Time",
+      "stamboek": "AES",
+      "bron": "https://angloeuropeanstudbook.co.uk/database/528003201407778-je-t-adore-fortuna"
+     }
+    ]
+   }
+  }
+ }
+}
