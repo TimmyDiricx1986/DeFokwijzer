@@ -1,0 +1,54 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2027-01-01",
+ "collecties": {
+  "paarden": {
+   "chac-boy-2008": {
+    "dek": {
+     "dekgeld": "€750 inseminatiegeld + €750 drachtgeld, excl. btw",
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Volgens stationpagina weer beschikbaar in vers sperma; totaal dekgeld €1.500 excl. btw. Seizoen niet vermeld.",
+     "station": "Deckstation Schockemöhle, Mühlen",
+     "url": "https://schockemoehle.com/en/Chac-Boy/DE418181359408",
+     "bron": {
+      "naam": "Schockemöhle shop",
+      "url": "https://shop.schockemoehle.com/en/Chac-Boy/DE418181359408"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2027-01-01"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "astronomic-vh-legitahof-2017": "niet_gevonden",
+  "cavalo-z-2009": "niet_gevonden",
+  "chac-boy-2008": "gevonden",
+  "chaleureux-2007": "niet_gevonden",
+  "aerobic-proosthof-2024": "niet_gevonden",
+  "b-jay-van-de-roosten": "niet_gevonden",
+  "bakayoko-vd-paepehoeve-z-2024": "niet_gevonden",
+  "balthazar-d-ona-van-de-roosten": "niet_gevonden",
+  "bastille-van-de-calaigne-2024": "niet_gevonden",
+  "be-happy-jc": "niet_gevonden",
+  "believe-van-de-kruishoeve": "niet_gevonden",
+  "bento-a": "niet_gevonden",
+  "berlin-c": "niet_gevonden",
+  "big-surprise-van-de-heidehoeve-2024": "niet_gevonden",
+  "bon-ton-de-regor": "niet_gevonden",
+  "bonheur-van-de-pitsemburg": "niet_gevonden",
+  "boris-n-2024": "niet_gevonden",
+  "boston-van-de-zeshoek": "niet_gevonden",
+  "bowy-mds": "niet_gevonden",
+  "bushido-de-regor": "niet_gevonden",
+  "explosive-z-2024": "niet_gevonden",
+  "jaxon-de-leau-z-2024": "niet_gevonden",
+  "koulibaly-bvh-z-2024": "niet_gevonden",
+  "sonik-des-petits-buissons-2024": "niet_gevonden",
+  "tiberi-van-de-huffelen-2024": "niet_gevonden"
+ }
+}
