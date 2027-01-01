@@ -234,6 +234,8 @@
     "Over": "About",
     "Privacy": "Privacy",
     "paarden": "horses",
+    "Nog": "Another",
+    "paarden, scroll verder": "horses, keep scrolling",
     "paarden, waarvan": "horses, including",
     "hengsten en": "stallions and",
     "paard": "horse",

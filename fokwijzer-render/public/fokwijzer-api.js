@@ -115,7 +115,15 @@
           }, function (e) { if (alive && onErr) onErr(e); });
         };
         load();
-        var un = sub(coll, function () { clearTimeout(t); t = setTimeout(load, 300); });
+        // Grote collecties (paarden) pas opnieuw ophalen als een reeks wijzigingen voorbij is, met hoogstens
+        // één keer per 5 s tijdens een lange import. Zo blijft de browser licht tijdens imports.
+        var groot = coll === "paarden", eerste = 0;
+        var un = sub(coll, function () {
+          clearTimeout(t);
+          var nu = Date.now(); if (!eerste) eerste = nu;
+          var wacht = groot ? (nu - eerste > 5000 ? 0 : 1500) : 300;
+          t = setTimeout(function () { eerste = 0; load(); }, wacht);
+        });
         return function () { alive = false; un(); };
       },
     };

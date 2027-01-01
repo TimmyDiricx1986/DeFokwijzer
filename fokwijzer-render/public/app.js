@@ -863,10 +863,29 @@ function paardRij(h,cur,tag="button"){const z=zOf(h);const tc=tcZien(h);return `
     <span style="min-width:0"><span class="nl"><span class="name">${esc(h.naam)}</span>${num(h.hoogste_niveau_cm)!=null?`<span class="lvl" title="Hoogste niveau">${fmtH(h.hoogste_niveau_cm)}</span>`:""}${z!=null?`<span class="lvl sd ${z>=.5?"good":""}" title="Fokwaarde t.o.v. gemiddelde">${fz(z)} SD</span>`:""}${(()=>{const sp=sponsorOf(h);return sp?`<span class="ad-badge" title="Gesponsord door ${esc(sp.naam)}">${adLogo(sp,16,16)}<span class="ad-tag" style="padding:2px 4px">Gesponsord</span></span>`:""})()}</span><span class="small muted sub">${esc(h.stamboom&&h.stamboom.v||"?")} x ${esc(h.stamboom&&h.stamboom.mv||"?")}, ${esc(h.stamboek||"stamboek onbekend")}${h.geboortejaar?", "+esc(h.geboortejaar):""}</span></span>${tc?'<span class="rflag" title="De gegevens van dit paard moeten nog gecontroleerd worden">Te controleren</span>':""}</${tag}>`}
 function renderSearch(){const r=zoekPaarden(state.horses,{q:$("q").value,sx:$("fSex").value,sb:$("fStb").value,so:$("fSort").value,letter:state.letter});
   state.letter=r.letter;renderAz(r.basis);const list=r.list;
-  if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML=geenPaardHtml();$("detail").innerHTML="";return}
-  $("results").innerHTML=list.length?(r.fuzzy?FUZZY_HTML:"")+list.map(h=>paardRij(h,h.id===state.sel)).join(""):geenPaardHtml();
   if(!state.sel||!list.some(h=>h.id===state.sel))state.sel=list[0]?list[0].id:null;
+  // De lijst kan duizenden paarden tellen: we tonen ze per stuk van LIJST_STAP en vullen aan tijdens het scrollen.
+  // Zo blijft de pagina licht (geen 100.000+ elementen in één keer) en reageert een klik meteen.
+  const idx=state.sel?list.findIndex(h=>h.id===state.sel):-1;
+  // Zelfde zoekopdracht (bv. nieuwe gegevens binnen): evenveel rijen houden, zodat de lijst niet verspringt.
+  const zKey=[$("q").value,$("fSex").value,$("fStb").value,$("fSort").value,state.letter].join("|"),vorig=state.zKey===zKey?state.zN||0:0;state.zKey=zKey;
+  state.zLijst=list;state.zN=Math.min(list.length,Math.max(LIJST_STAP,idx+40,vorig));
+  if(!list.length&&!state.loaded&&state.dbState!=="none"){$("results").innerHTML=geenPaardHtml();$("detail").innerHTML="";return}
+  $("results").innerHTML=list.length?(r.fuzzy?FUZZY_HTML:"")+list.slice(0,state.zN).map(h=>paardRij(h,h.id===state.sel)).join("")+lijstRest():geenPaardHtml();
+  lijstBewaken();
   renderDetail()}
+const LIJST_STAP=120;
+const lijstRest=()=>state.zN<state.zLijst.length?`<div class="lijst-meer" id="lijstMeer"><span class="small muted"><span>Nog</span> <span class="num">${state.zLijst.length-state.zN}</span> <span>paarden, scroll verder</span></span></div>`:"";
+let lijstObs=null;
+function lijstBewaken(){const el=$("lijstMeer");if(!el)return;
+  if(!("IntersectionObserver" in window)){el.remove();$("results").insertAdjacentHTML("beforeend",state.zLijst.slice(state.zN).map(h=>paardRij(h,h.id===state.sel)).join(""));state.zN=state.zLijst.length;return}
+  if(!lijstObs)lijstObs=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting))lijstMeer()},{root:$("results"),rootMargin:"600px 0px"});
+  lijstObs.disconnect();lijstObs.observe(el)}
+function lijstMeer(){const el=$("lijstMeer");if(!el)return;const van=state.zN,tot=Math.min(state.zLijst.length,van+LIJST_STAP);
+  el.insertAdjacentHTML("beforebegin",state.zLijst.slice(van,tot).map(h=>paardRij(h,h.id===state.sel)).join(""));state.zN=tot;
+  if(tot>=state.zLijst.length){lijstObs&&lijstObs.disconnect();el.remove()}else{el.outerHTML=lijstRest();lijstBewaken()}}
+function selectieTonen(){const r=$("results");r.querySelectorAll('.item[aria-current="true"]').forEach(x=>x.setAttribute("aria-current","false"));
+  const x=state.sel&&r.querySelector(`.item[data-id="${CSS.escape(state.sel)}"]`);if(x)x.setAttribute("aria-current","true")}
 
 // ---------- paard kiezen (Virtueel veulen en Beste matches), met dezelfde zoekmogelijkheden als de pagina Zoeken ----------
 // De keuze zelf blijft in de (onzichtbare) keuzelijst met hetzelfde id staan; de rest van de app leest en zet die.
@@ -2143,7 +2162,7 @@ document.addEventListener("click",e=>{const b=e.target.closest(".subtabs [data-s
 $("matchOut").addEventListener("change",e=>{if(e.target.id!=="mStb")return;state.mStb=e.target.value;try{localStorage.setItem("fw-mijn-stamboek",state.mStb)}catch(_){}renderMatches()});
 $("q").addEventListener("input",()=>{state.letter="";renderSearch();const r=$("results");if(r)r.scrollTop=0});
 $("az").addEventListener("click",e=>{const b=e.target.closest("[data-az]");if(!b||b.disabled)return;const k=b.dataset.az;state.letter=state.letter===k?"":k;if(state.letter)$("q").value="";renderSearch();const r=$("results");if(r)r.scrollTop=0});
-$("results").addEventListener("click",e=>{const b=e.target.closest(".item");if(!b)return;const r=$("results"),st=r.scrollTop;state.sel=b.dataset.id;state.detTab="overzicht";if(state.sel!==fwLastHorse&&!String(state.sel).startsWith("demo-")){fwLastHorse=state.sel;fwTrack("paard",state.sel)}renderSearch();r.scrollTop=st;if(window.matchMedia("(max-width:820px)").matches)requestAnimationFrame(()=>{const d=$("detail");if(d)d.scrollIntoView({behavior:"smooth",block:"start"})})});
+$("results").addEventListener("click",e=>{const b=e.target.closest(".item");if(!b)return;state.sel=b.dataset.id;state.detTab="overzicht";if(state.sel!==fwLastHorse&&!String(state.sel).startsWith("demo-")){fwLastHorse=state.sel;fwTrack("paard",state.sel)}selectieTonen();renderDetail();if(window.matchMedia("(max-width:820px)").matches)requestAnimationFrame(()=>{const d=$("detail");if(d)d.scrollIntoView({behavior:"smooth",block:"start"})})});
 let armTimer=null;
 $("detail").addEventListener("click",e=>{const tb=e.target.closest("[data-dtab]");if(tb){state.detTab=tb.dataset.dtab;renderDetail();return}if(e.target.closest("#detMore"))openDetDialog()});
 $("detail").addEventListener("submit",async e=>{const f=e.target.closest("form.wiki-form");if(!f)return;e.preventDefault();const h=byId(f.dataset.id);if(!h||!db)return;const st=f.querySelector(".status");const btn=f.querySelector("button[type=submit]");
