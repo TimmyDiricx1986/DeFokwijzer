@@ -1,0 +1,12 @@
+{
+  "frames": "/home/claude/frames-2027-01-01",
+  "scenes": [
+    {"id": "s1", "tekst": "Start 2027: je merrie erin, meteen haar beste hengsten."},
+    {"id": "s2", "tekst": "1. Typ de naam van je merrie"},
+    {"id": "s3", "tekst": "2. Haar dossier, het hele jaar"}
+  ],
+  "eindbeeld": "marketing/2027-01-01/reel-cover.png",
+  "eind_s": 3.5,
+  "uit": "marketing/2027-01-01/fokwijzer-reel-2027-01-01.mp4",
+  "deuntje": true
+}
