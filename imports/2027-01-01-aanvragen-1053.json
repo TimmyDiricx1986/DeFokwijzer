@@ -1,0 +1,16 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2027-01-01",
+ "collecties": {
+  "aanvragen": {
+   "04d0cc9a4018cf093679": {
+    "status": "niet_gevonden",
+    "verwerkt_op": "2027-01-01T09:53:07Z",
+    "verwerkt_voor": "04d0cc9a4018cf093679|2027-01-01T09:43:53.766Z",
+    "agent_notitie": "De Horsetelex-link van de gebruiker (horsetelex.de, pedigree 2217999) kon niet gelezen worden: het ophaalprogramma van de agent weigerde de pagina, net als de Horsetelex-zoekpagina (geen foutmelding van Horsetelex zelf). Zoekopdrachten op 'Vipke JV van de Korenmolen', 'Vipke' en 'van de Korenmolen' (ook met vd en v/d) gaven geen enkele bron over dit paard. Er is dus niets bevestigd en het paard staat niet op de site. Wel gevonden met dezelfde naamuitgang: Dior JV van de Korenmolen (merrie, 2013, Dimension AT x Dressman) op Rimondo. Dat is een rijpony uit de dressuur, dus mogelijk is Vipke ook een pony; dit is niet bevestigd. Advies: dien het paard opnieuw in met een printscreen van de stamboom of met bewijs van beheer (geboortejaar, vader, moeder, moedersvader).",
+    "kandidaten": []
+   }
+  }
+ }
+}
