@@ -1,0 +1,2117 @@
+{
+ "formaat": "fokwijzer-export",
+ "datum": "2027-01-01",
+ "collecties": {
+  "paarden": {
+   "sterling-1868": {
+    "naam": "Sterling",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Oxford",
+     "m": "Whisper",
+     "vv": "Birdcatcher",
+     "vm": "Honey Dear",
+     "mv": "Flatcatcher",
+     "mm": "Silence",
+     "vvv": "Sir Hercules",
+     "vmv": "Plenipotentiary",
+     "vmm": "My Dear",
+     "mvv": "Touchstone",
+     "mmv": "Melbourne",
+     "mmm": "Secret"
+    },
+    "geboortejaar": 1868,
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Sterling (horse)",
+      "url": "https://en.wikipedia.org/wiki/Sterling_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "stockwell-1849": {
+    "naam": "Stockwell",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "The Baron",
+     "m": "Pocahontas",
+     "vv": "Birdcatcher",
+     "mv": "Glencoe",
+     "mm": "Marpessa",
+     "mvv": "Sultan",
+     "mvm": "Trampoline",
+     "mmv": "Muley",
+     "mmm": "Clare"
+    },
+    "geboortejaar": 1849,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Samengesteld uit meerdere pagina's (ouders: Donovan; moederlijn: King Tom, zoon van Pocahontas).",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Bona Vista",
+      "url": "https://en.wikipedia.org/wiki/Bona_Vista",
+      "datum": "2027-01-01"
+     },
+     {
+      "naam": "Wikipedia, Donovan (horse)",
+      "url": "https://en.wikipedia.org/wiki/Donovan_(horse)",
+      "datum": "2027-01-01"
+     },
+     {
+      "naam": "Wikipedia, King Tom (horse)",
+      "url": "https://en.wikipedia.org/wiki/King_Tom_(horse)",
+      "datum": "2027-01-01"
+     },
+     {
+      "naam": "Pedigreequery, Mineral",
+      "url": "https://pedigreequery.com/mineral",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "akribori-1996": {
+    "naam": "Akribori",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Acord II",
+     "mv": "Laval I"
+    },
+    "geboortejaar": 1996,
+    "stamboek": "Holsteiner",
+    "stokmaat_cm": 171,
+    "opmerking": "Stokmaat omgerekend van 16.3 1/4 hands. Alleen vader en moedersvader leesbaar op de pagina.",
+    "bronnen": [
+     {
+      "naam": "Superior Equine Sires, Akribori",
+      "url": "https://www.superiorequinesires.com/stallions_archive/akribori.htm",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "bona-vista-1889": {
+    "naam": "Bona Vista",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Bend Or",
+     "m": "Vista",
+     "vv": "Doncaster",
+     "vm": "Rouge Rose",
+     "mv": "Macaroni",
+     "mm": "Verdure",
+     "vvv": "Stockwell",
+     "vvm": "Marigold",
+     "vmv": "Thormanby",
+     "vmm": "Ellen Horne",
+     "mvv": "Sweetmeat",
+     "mvm": "Jocose",
+     "mmv": "King Tom",
+     "mmm": "May Bloom"
+    },
+    "geboortejaar": 1889,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Bona Vista",
+      "url": "https://en.wikipedia.org/wiki/Bona_Vista",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "arcadia": {
+    "naam": "Arcadia",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Isonomy"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cyllene, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "bonnie-scotland-1853": {
+    "naam": "Bonnie Scotland",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Iago",
+     "vv": "Don John"
+    },
+    "geboortejaar": 1853,
+    "bronnen": [
+     {
+      "naam": "Thoroughbred Heritage, Hanover",
+      "url": "https://tbheritage.com/Portraits/Hanover.html",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "bourbon-belle-1869": {
+    "naam": "Bourbon Belle",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Bonnie Scotland",
+     "m": "Ella D.",
+     "vv": "Iago",
+     "mv": "Vandal"
+    },
+    "geboortejaar": 1869,
+    "bronnen": [
+     {
+      "naam": "Thoroughbred Heritage, Hanover",
+      "url": "https://tbheritage.com/Portraits/Hanover.html",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "carentan": {
+    "naam": "Carentan",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Carina van de Helle, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "flugel-van-la-roche": {
+    "naam": "Flugel Van La Roche",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Inschalla, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "hermit-1864": {
+    "naam": "Hermit",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Newminster",
+     "m": "Seclusion",
+     "vv": "Touchstone",
+     "vm": "Beeswing",
+     "mv": "Tadmor",
+     "mm": "Miss Sellon",
+     "vvv": "Camel",
+     "vvm": "Banter",
+     "vmv": "Dr Syntax",
+     "mvv": "Ion",
+     "mvm": "Palmyra",
+     "mmv": "Cowl",
+     "mmm": "Belle Dame"
+    },
+    "geboortejaar": 1864,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Hermit (horse)",
+      "url": "https://en.wikipedia.org/wiki/Hermit_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "mineral-1863": {
+    "naam": "Mineral",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Rataplan",
+     "vv": "The Baron"
+    },
+    "geboortejaar": 1863,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Moederzijde niet leesbaar op de bronpagina.",
+    "bronnen": [
+     {
+      "naam": "Pedigreequery, Mineral",
+      "url": "https://pedigreequery.com/mineral",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "mourne-1954": {
+    "naam": "Mourne",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Vieux Manoir",
+     "m": "Vieille Maison",
+     "vv": "Brantome",
+     "vm": "Vitamine",
+     "mv": "Finglas",
+     "mm": "Vieille Canaille"
+    },
+    "geboortejaar": 1954,
+    "stamboek": "Thoroughbred",
+    "bronnen": [
+     {
+      "naam": "Pedigreequery, Boran",
+      "url": "https://www.pedigreequery.com/boran",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "petrarch-1873": {
+    "naam": "Petrarch",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Lord Clifden",
+     "m": "Laura",
+     "vv": "Newminster",
+     "vm": "The Slave",
+     "mv": "Orlando",
+     "mm": "Torment",
+     "vvv": "Touchstone",
+     "vvm": "Beeswing",
+     "vmv": "Melbourne",
+     "vmm": "Volley",
+     "mvv": "Touchstone",
+     "mvm": "Vulture",
+     "mmv": "Alarm"
+    },
+    "geboortejaar": 1873,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Busybody (horse)",
+      "url": "https://en.wikipedia.org/wiki/Busybody_(horse)",
+      "datum": "2027-01-01"
+     },
+     {
+      "naam": "Wikipedia, Hermit (horse)",
+      "url": "https://en.wikipedia.org/wiki/Hermit_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "busybody-1881": {
+    "naam": "Busybody",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Petrarch",
+     "m": "Spinaway",
+     "vv": "Lord Clifden",
+     "vm": "Laura",
+     "mv": "Macaroni",
+     "mm": "Queen Bertha",
+     "mvv": "Sweetmeat",
+     "mvm": "Jocose",
+     "mmv": "Kingston",
+     "mmm": "Flax"
+    },
+    "geboortejaar": 1881,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Busybody (horse)",
+      "url": "https://en.wikipedia.org/wiki/Busybody_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "sir-angel": {
+    "naam": "Sir Angel Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Bide van de Kleitte, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "st-angela": {
+    "naam": "St. Angela",
+    "naam_varianten": [
+     "St Angela"
+    ],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "King Tom",
+     "vv": "Harkaway",
+     "vm": "Pocahontas"
+    },
+    "bronnen": [
+     {
+      "naam": "Wikipedia, King Tom (horse)",
+      "url": "https://en.wikipedia.org/wiki/King_Tom_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "king-tom-1851": {
+    "naam": "King Tom",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Harkaway",
+     "m": "Pocahontas",
+     "vv": "Economist",
+     "vm": "Fanny Dawson",
+     "mv": "Glencoe",
+     "mm": "Marpessa",
+     "vvv": "Whisker",
+     "vvm": "Floranthe",
+     "vmv": "Nabocklish",
+     "vmm": "Miss Tooley",
+     "mvv": "Sultan",
+     "mvm": "Trampoline",
+     "mmv": "Muley",
+     "mmm": "Clare"
+    },
+    "geboortejaar": 1851,
+    "stamboek": "Thoroughbred",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, King Tom (horse)",
+      "url": "https://en.wikipedia.org/wiki/King_Tom_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "stimulus-1922": {
+    "naam": "Stimulus",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ultimus",
+     "vv": "Commando",
+     "vvv": "Domino"
+    },
+    "geboortejaar": 1922,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Moederzijde niet leesbaar op de bronpagina.",
+    "bronnen": [
+     {
+      "naam": "Pedigreequery, Stimulus",
+      "url": "https://pedigreequery.com/stimulus",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "urquelle-deux-vh-polderhof-1997": {
+    "naam": "Urquelle Deux vh Polderhof",
+    "naam_varianten": [
+     "Urquelle Deux Vh Polderhof"
+    ],
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Nabab de Reve",
+     "m": "Fines van Kameren",
+     "vv": "Quidam de Revel",
+     "vm": "Melodie en Fa",
+     "mv": "Tenor Manciais",
+     "mm": "Gotha"
+    },
+    "geboortejaar": 1997,
+    "stamboek": "BWP",
+    "opmerking": "Verschil: de kaarten in De Fokwijzer geven Tenor Manciais als vader; Hippomundo geeft Nabab de Reve als vader en Tenor Manciais als vader van de moeder. Hippomundo gevolgd; graag nakijken (ook mv van Bleu de Toi).",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, Gigi van het Polderhof",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/108776-gigi-van-het-polderhof_/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "plebeian": {
+    "naam": "Plebeian",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Matchmaker, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "donovan-1886": {
+    "naam": "Donovan",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Galopin",
+     "m": "Mowerina",
+     "vv": "Vedette",
+     "vm": "Flying Duchess",
+     "mv": "Scottish Chief",
+     "mm": "Stockings",
+     "vvv": "Voltigeur",
+     "vvm": "Mrs Ridgway",
+     "vmv": "The Flying Dutchman",
+     "vmm": "Merope",
+     "mvv": "Lord of the Isles",
+     "mvm": "Miss Ann",
+     "mmv": "Stockwell",
+     "mmm": "Go-Ahead"
+    },
+    "geboortejaar": 1886,
+    "stamboek": "Thoroughbred",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Donovan (horse)",
+      "url": "https://en.wikipedia.org/wiki/Donovan_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "thormanby-1857": {
+    "naam": "Thormanby",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Windhound",
+     "m": "Alice Hawthorn",
+     "vv": "Pantaloon",
+     "vm": "Phryne",
+     "mv": "Muley Moloch",
+     "mm": "Rebecca",
+     "vvv": "Castrel",
+     "vvm": "Idalia",
+     "vmv": "Touchstone",
+     "vmm": "Decoy",
+     "mvv": "Muley",
+     "mvm": "Nancy",
+     "mmv": "Lottery"
+    },
+    "geboortejaar": 1857,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Thormanby (horse)",
+      "url": "https://en.wikipedia.org/wiki/Thormanby_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "doncaster-1870": {
+    "naam": "Doncaster",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Stockwell",
+     "m": "Marigold",
+     "vv": "The Baron",
+     "vm": "Pocahontas",
+     "mv": "Teddington"
+    },
+    "geboortejaar": 1870,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Bona Vista",
+      "url": "https://en.wikipedia.org/wiki/Bona_Vista",
+      "datum": "2027-01-01"
+     },
+     {
+      "naam": "Wikipedia, Donovan (horse)",
+      "url": "https://en.wikipedia.org/wiki/Donovan_(horse)",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "alizier": {
+    "naam": "Alizier",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cecropia, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "argentina-d": {
+    "naam": "Argentina D",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Thunder van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Noor v/h Stuyvenberghof, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "atomicz": {
+    "naam": "Atomicz",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Aqua du Chateau Hollogne Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "aughrim-1883": {
+    "naam": "Aughrim",
+    "geslacht": "hengst",
+    "geboortejaar": 1883,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Identiteit op naam en periode; de pagina vermeldt Count Schomberg niet. Ouders niet leesbaar.",
+    "bronnen": [
+     {
+      "naam": "Pedigreequery, Aughrim",
+      "url": "https://pedigreequery.com/aughrim",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "clonavarn": {
+    "naam": "Clonavarn",
+    "geslacht": "merrie",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Count Schomberg, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "ballynash-1946": {
+    "naam": "Ballynash",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Nasrullah",
+     "m": "Ballywellbroke",
+     "vv": "Nearco",
+     "vm": "Mumtaz Begum",
+     "mv": "Ballyferis",
+     "mm": "The Beggar",
+     "vvv": "Pharos",
+     "vvm": "Nogara",
+     "vmv": "Blenheim",
+     "vmm": "Mumtaz Mahal"
+    },
+    "geboortejaar": 1946,
+    "stamboek": "Thoroughbred",
+    "bronnen": [
+     {
+      "naam": "Wikipedia, Montaval",
+      "url": "https://en.wikipedia.org/wiki/Montaval",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "black-queen-1930": {
+    "naam": "Black Queen",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Pompey",
+     "m": "Black Maria"
+    },
+    "geboortejaar": 1930,
+    "stamboek": "Thoroughbred",
+    "bronnen": [
+     {
+      "naam": "Stud Book Argentino, Black Polly",
+      "url": "https://www.studbook.org.ar/ejemplares/perfil-pdf/50482/black-polly",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "brahmaan-st-simeon": {
+    "naam": "Brahmaan St-Simeon",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Et Hop H, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "cassanova": {
+    "naam": "Cassanova",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Lady, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chaito-f": {
+    "naam": "Chaito F Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Comme Dolly Fernantes Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chellana-vh-roelhof": {
+    "naam": "Chellana vh Roelhof Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Chellano Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van First Lady Htw, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chianti-2002": {
+    "naam": "Chianti PS Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Canabis Z",
+     "m": "Faedra du Genet",
+     "vv": "Contender",
+     "vm": "Eileen III",
+     "mv": "Urous",
+     "mm": "Une Perle II"
+    },
+    "geboortejaar": 2002,
+    "stamboek": "Z",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, Comme Elle Faut ODTH Z",
+      "url": "https://www.hippomundo.com/en/pedigree/performance/728918-comme-elle-faut-odth-z",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "chicago-seventy-two": {
+    "naam": "Chicago Seventy Two Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van C(S)Urprise Seventy Two Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chicca-asborne": {
+    "naam": "Chicca Asborne Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Calvaro Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Libelle Asborne Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chika-s-way": {
+    "naam": "Chika's Way",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Caretino"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van T-Cassina, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chillax-willi-van": {
+    "naam": "Chillax Willi Van",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Con-Amora Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chippison": {
+    "naam": "Chippison",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Gypsy Chip, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chloris": {
+    "naam": "Chloris",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Cassius"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Rozelle, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chopin-van-het-moleneind-2002": {
+    "naam": "Chopin van het Moleneind",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Quick Star",
+     "m": "Vasnura van het Moleneind D'05",
+     "vv": "Galoubet A",
+     "vm": "Stella",
+     "mv": "Darco",
+     "mm": "Nura D'07",
+     "vvv": "Almé Z",
+     "vvm": "Viti",
+     "vmv": "Nithard",
+     "vmm": "Flora",
+     "mvv": "Lugano van la Roche",
+     "mvm": "Ocoucha",
+     "mmv": "Codexco",
+     "mmm": "Jura"
+    },
+    "geboortejaar": 2002,
+    "stamboek": "BWP",
+    "opmerking": "Posities van de overgrootouders afgeleid uit de volgorde op de pagina.",
+    "bronnen": [
+     {
+      "naam": "Hippomundo, Chopin van het Moleneind",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/74841-chopin-van-het-moleneind/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "chorus": {
+    "naam": "Chorus",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Breissand"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Couceorous, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "chou-chou-ter-linden": {
+    "naam": "Chou Chou Ter Linden Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Ceasar Ter Linden"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Massimo Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "christa": {
+    "naam": "Christa",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Lambada van Berkenbroeck"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Caramel V.d. Dresseling, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "ciline-de-darco": {
+    "naam": "Ciline de Darco",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Darco"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Ciline vh Kapelhof Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "cipollini-second-life": {
+    "naam": "Cipollini Second Life Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Waquita ID, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "clara-d-1875": {
+    "naam": "Clara D",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Glenelg",
+     "m": "The Nun",
+     "vv": "Citadel",
+     "mv": "Lexington",
+     "mm": "Novice",
+     "vvv": "Stockwell",
+     "mmv": "Glencoe"
+    },
+    "geboortejaar": 1875,
+    "stamboek": "Thoroughbred",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde. Moeder van Glenelg niet opgenomen (Sortie/Babta onduidelijk).",
+    "bronnen": [
+     {
+      "naam": "Thoroughbred Heritage, Americus",
+      "url": "https://tbheritage.com/Portraits/Americus.html",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "clarion": {
+    "naam": "Clarion",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Bethora, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "clear-evidence": {
+    "naam": "Clear Evidence",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Tracery"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Artist's Proof, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "coco-ii": {
+    "naam": "Coco II 714",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Monarque, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "coco-m-2012": {
+    "naam": "Coco M",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Comte",
+     "m": "Etienne",
+     "mm": "Weichsel"
+    },
+    "geboortejaar": 2012,
+    "stamboek": "Hannover",
+    "stokmaat_cm": 168,
+    "bronnen": [
+     {
+      "naam": "BWP, G-Top",
+      "url": "https://www.belgian-warmblood.com/nl/hengst/g-top-314601317",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "colmar-2010": {
+    "naam": "Colmar",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Colestus",
+     "m": "Piritta",
+     "vv": "Cornet Obolensky",
+     "vm": "Spice Girl R",
+     "mv": "Quidam's Rubin",
+     "mm": "Pysella Z",
+     "vvv": "Clinton",
+     "vvm": "Rabanna van Costersveld",
+     "vmv": "Stakkato",
+     "vmm": "Pepita",
+     "mvv": "Quidam de Revel",
+     "mvm": "Helvecia",
+     "mmv": "Pythagoras Z",
+     "mmm": "Sacamena"
+    },
+    "geboortejaar": 2010,
+    "stokmaat_cm": 168,
+    "hoogste_niveau_cm": 160,
+    "niveau_label": "1.60m Grand Prix",
+    "opmerking": "Stamboom uit een platgeslagen tabel op de bronpagina; posities afgeleid uit de volgorde.",
+    "bronnen": [
+     {
+      "naam": "StallionAI, Colmar",
+      "url": "https://stallionai.co.uk/animals/stallion/colmar",
+      "datum": "2027-01-01"
+     }
+    ],
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "coltaire": {
+    "naam": "Coltaire Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Eleven, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "comdero-i-van-beek": {
+    "naam": "Comdero I van Beek Z",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Aïsha van de Heyveldhoeve, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "conquerant-1858": {
+    "naam": "Conquérant",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Kapirat",
+     "m": "Élisa",
+     "vv": "Voltaire",
+     "vm": "La Pilot",
+     "mv": "Corsair",
+     "mm": "Élise",
+     "vvv": "Impérieux",
+     "vmv": "Pilot",
+     "mvv": "Knox's Corsair"
+    },
+    "geboortejaar": 1858,
+    "stamboek": "Franse draver",
+    "stokmaat_cm": 159,
+    "bronnen": [
+     {
+      "naam": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Conqu%C3%A9rant",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Vader van Reynolds volgens de pagina. De afkomst van zijn moeder Élisa is betwist; de verdere voorouders staan onvolledig op de pagina.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "coriana": {
+    "naam": "Coriana",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Buster II"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Corlaet, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "corlanda-van-t-russellhof": {
+    "naam": "Corlanda Van T Russellhof",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "CANADIAN RIVER"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Horta van 't Russellhof, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "corlou-b": {
+    "naam": "Corlou PS B",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Babette Van De Kloosterbos, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "corrado-ii": {
+    "naam": "Corrado II",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cosima, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "critoka-2008": {
+    "naam": "Critoka",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Catoki",
+     "m": "Crimana Z",
+     "vv": "Cambridge",
+     "vm": "Bilda",
+     "mv": "Coriano Z",
+     "mm": "Primera"
+    },
+    "geboortejaar": 2008,
+    "stamboek": "OS",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1069369-elmo-de-bo-z_/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Stamboek op de pagina als 'Old' (Oldenburg).",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "crumble": {
+    "naam": "Crumble",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Camilla van de Helle, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "cybelle-v-t-heuvelland": {
+    "naam": "Cybelle v't Heuvelland Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Cassini II"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Coquelicot vh Heuvelland Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "d-arcy-yellow-turk-1670": {
+    "naam": "D'Arcy Yellow Turk",
+    "geslacht": "hengst",
+    "geboortejaar": 1670,
+    "stamboek": "Thoroughbred (stamvader)",
+    "bronnen": [
+     {
+      "naam": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/D%27Arcy_Yellow_Turk",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Geboortejaar omstreeks 1670. Vader van Brimmer; ouders niet vermeld.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "d-jasmine-vd-callo-meerschen": {
+    "naam": "D'Jasmine vd Callo Meerschen",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Nabab de Rêve"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Oddetje van de Callo Meerschen, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "d-madelon-vhs": {
+    "naam": "D-Madelon VHS",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Zirocco Blue VDL"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Lola VHS, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "dabelle-2009": {
+    "naam": "Dabelle",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Nabab de Rêve",
+     "m": "Ta Belle van Sombeke",
+     "vv": "Quidam de Revel",
+     "vm": "Melodie en Fa",
+     "mv": "Chin Chin",
+     "mm": "La Belle van Sombeke",
+     "vvv": "Jalisco B",
+     "vvm": "Dirka",
+     "vmv": "Artichaut",
+     "vmm": "Caravelle",
+     "mvv": "Constant",
+     "mvm": "Larese",
+     "mmv": "Goliath II Z",
+     "mmm": "Verina"
+    },
+    "geboortejaar": 2009,
+    "stamboek": "sBs",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/735248-dabelle/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Schimmelmerrie. Posities afgeleid uit de standaardopmaak van de Hippomundo-stamboom.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "daho-du-paradis": {
+    "naam": "Daho du Paradis",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Whitney van de Goorhoeve, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "daimonds-billy-2003": {
+    "naam": "Daimonds Billy",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Diamant de Semilly",
+     "m": "Quassia de la Bonnette",
+     "vv": "Le Tot de Semilly",
+     "vm": "Venise des Cresles",
+     "mv": "Heartbreaker",
+     "mm": "Midway de la Bonnette"
+    },
+    "geboortejaar": 2003,
+    "stamboek": "BWP",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/734532-cote-dor-z/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de standaardopmaak van de Hippomundo-stamboom.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "dakota-g": {
+    "naam": "Dakota G",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Heartbreaker"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Galice SSB, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "daliena-van-het-gildenhof": {
+    "naam": "Daliena van het Gildenhof",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Darco"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Kinky Boy van het Gildenhof, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "dalocia-s": {
+    "naam": "Dalocia S",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Veron"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Mylocia-S, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "dame-vannetaise": {
+    "naam": "Dame Vannetaise",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Galoubet A"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Kapitol d'Argonne, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "darina-2008": {
+    "naam": "Darina",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Vegas VDL",
+     "m": "Narina",
+     "vv": "Broere VDL Atlantic",
+     "vm": "Nellandra",
+     "mv": "Indoctro",
+     "mm": "Harlekino"
+    },
+    "geboortejaar": 2008,
+    "stamboek": "KWPN",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1197235-kolman-vdp_/6",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Moeder van Narina staat op de pagina als 'Harlekino'.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "daskia": {
+    "naam": "Daskia",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Canadian River"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sevilla DW, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "dead-lock": {
+    "naam": "Dead Lock",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Wenlock"
+    },
+    "bronnen": [
+     {
+      "naam": "Thoroughbred Heritage",
+      "url": "https://tbheritage.com/Portraits/Isinglass.html",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Gestorven in 1893; geboortejaar en moeder niet vermeld.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "deauville-van-t-l": {
+    "naam": "Deauville van T&L",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Mercedes van 't Hof ter Doorn, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "definitief": {
+    "naam": "Definitief",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Joly s Etoile, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "delandra": {
+    "naam": "Delandra",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Canturano"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van One and Only W, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "delphine-red-wine": {
+    "naam": "Delphine Red Wine",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Cornet Obolensky"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Urocco Red Wine, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "diktator-van-de-boslandhoeve": {
+    "naam": "Diktator van de Boslandhoeve",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Indigo van de Gasthoeve, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "disaura": {
+    "naam": "Disaura",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Thunder van de Zuuthoeve"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Mayden van het Avenhof, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "diva-derick": {
+    "naam": "Diva Derick",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Taquin de l'Extase"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Jalisca Derick, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "diva-vd-withoeve-2015": {
+    "naam": "Diva vd Withoeve Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Sea Coast Don't Touch Tiji Hero",
+     "m": "Chellana I Z",
+     "vv": "Diamant de Semilly",
+     "vm": "China Touch Hero",
+     "mv": "Chellano Z",
+     "mm": "Repelsteeltje",
+     "vvv": "Le Tot de Semilly",
+     "vvm": "Venise des Cresles",
+     "vmv": "Chin Chin",
+     "vmm": "Laska III",
+     "mvv": "Contender",
+     "mvm": "Fayence",
+     "mmv": "Feinschnitt I van de Richter",
+     "mmm": "Lady van 't Smidshof"
+    },
+    "geboortejaar": 2015,
+    "stamboek": "Zangersheide",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/733986-diva-vd-withoeve-z/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Bruine merrie. Posities afgeleid uit de standaardopmaak van de Hippomundo-stamboom.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "djindjin-2003": {
+    "naam": "Djindjin",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Chin Chin"
+    },
+    "geboortejaar": 2003,
+    "stamboek": "BWP",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1172620-the-lewis-van-het-heidehof_/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Verdere voorouders staan op de pagina zonder posities en zijn niet overgenomen.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "doctrine": {
+    "naam": "Doctrine",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Ayrshire"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Sun Worship, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "dollar-de-fremis-2009": {
+    "naam": "Dollar de Fremis",
+    "geslacht": "hengst",
+    "stamboom": {
+     "v": "Ugano Sitte",
+     "m": "C-Zeflien de Fremis",
+     "vv": "Clinton",
+     "vm": "Ialta Sitte",
+     "mv": "Orlando",
+     "mm": "Arnica Houssoi Z",
+     "vvv": "Corrado I",
+     "vvm": "Urte I",
+     "vmv": "Avontuur",
+     "vmm": "Insel Sitte",
+     "mvv": "Heartbreaker",
+     "mvm": "Nefista vd Ruitershoeve",
+     "mmv": "Aramis de la Cense",
+     "mmm": "Javotte du Houssoit"
+    },
+    "geboortejaar": 2009,
+    "stamboek": "sBs",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/616261-dollar-de-fremis/5",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Voshengst. Posities afgeleid uit de standaardopmaak van de Hippomundo-stamboom.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "naam_varianten": [
+     "Dollar du Fremis"
+    ]
+   },
+   "dolores-van-het-hemeldonk": {
+    "naam": "Dolores van het Hemeldonk",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Flemmingh"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Ginger van 't Hemeldonk, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "don-degas": {
+    "naam": "Don Degas",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Don Again, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "don-t-touch": {
+    "naam": "Don't Touch",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Blaire Ter Doorn, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "donatella-de-nike-s-hof-2003": {
+    "naam": "Donatella de Nike's Hof",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Sire Major de la Cour",
+     "m": "Madonna van de Grundeval",
+     "vv": "Major de la Cour",
+     "vm": "Candy",
+     "mv": "Skippy II",
+     "mm": "Ursula"
+    },
+    "geboortejaar": 2003,
+    "stamboek": "BWP",
+    "bronnen": [
+     {
+      "naam": "Hippomundo",
+      "url": "https://www.hippomundo.com/en/pedigree/genealogy/1086492-hoki-doki-d-udine-z_/7",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Posities afgeleid uit de standaardopmaak van de Hippomundo-stamboom.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "doncella-eh": {
+    "naam": "Doncella Eh Z",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Don VHP Z"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Comme Celle-là, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "donna-carmella": {
+    "naam": "Donna Carmella",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Quavaroti"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Diva van de Langendijk Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "donna-casalla-de-poteau": {
+    "naam": "Donna Casalla de Poteau",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Casall"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Alice de Poteau Z, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "donna-du-lys": {
+    "naam": "Donna Du Lys",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Don Diarado"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Cardhu Thor, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "dora-van-de-veldhoeve": {
+    "naam": "Dora Van De Veldhoeve",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Ugano Sitte"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Joker Ask, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "doremi-1894": {
+    "naam": "Doremi",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Bend Or",
+     "vv": "Doncaster",
+     "vm": "Rouge Rose"
+    },
+    "geboortejaar": 1894,
+    "stamboek": "Thoroughbred",
+    "bronnen": [
+     {
+      "naam": "Thoroughbred Heritage",
+      "url": "https://tbheritage.com/Portraits/Teddy.html",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Vosmerrie. Afgelezen uit een afgevlakte stamboomtabel; moeder niet leesbaar.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01"
+   },
+   "ducati-vh-schuttershof": {
+    "naam": "Ducati vh Schuttershof",
+    "geslacht": "hengst",
+    "bronnen": [
+     {
+      "naam": "Stamboom van Starlina de Tiji, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   },
+   "duchesse-de-la-tour-vidal": {
+    "naam": "Duchesse De La Tour Vidal",
+    "geslacht": "merrie",
+    "stamboom": {
+     "v": "Sisley De La Tour Vidal"
+    },
+    "bronnen": [
+     {
+      "naam": "Stamboom van Corleone Tour Vidal, De Fokwijzer",
+      "url": "https://fokwijzer.onrender.com",
+      "datum": "2027-01-01"
+     }
+    ],
+    "opmerking": "Alleen gegevens uit stambomen in De Fokwijzer; geen andere bron gevonden.",
+    "record_status": "te_controleren",
+    "herkomst": "stamboom (voorouders)",
+    "bijgewerkt": "2027-01-01",
+    "verrijken": true
+   }
+  },
+  "systeem": {
+   "voorouders": {
+    "laatste_run": "2027-01-01T06:01:38+00:00",
+    "kandidaten_totaal": 686,
+    "toegevoegd": 99,
+    "met_online_bron": 38,
+    "enkel_uit_kaarten": 61,
+    "alias": 16,
+    "nog_te_doen": 586,
+    "samenvatting": "Run 2027-01-01: 99 voorouders toegevoegd (38 met online bron, 61 enkel uit stambomen), 16 aliassen overgeslagen. Enkel v, m en mv beschikbaar in paarden.json."
+   }
+  }
+ }
+}
