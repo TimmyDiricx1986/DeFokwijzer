@@ -2,6 +2,7 @@
 """Haalt de wachtrij met paardaanvragen en een lijst van de paarden op van de website,
 voor de geplande Claude-taak die de aanvragen verwerkt. Schrijft naar de map die als argument gegeven wordt:
   aanvragen.json  - aanvragen met status "wachtrij" (zonder wie ze aanvroeg)
+  niet_gevonden.json - aanvragen met status "niet_gevonden", voor de taak die ze via HorseTelex opzoekt
   stamboomtests.json - stamboomtests (Beheer) met status "wachtrij"; afbeelding in bijlagen/st-<id>.<ext>
   paarden.json    - id, naam, naamvarianten, geboortejaar, geslacht en ouders van elk paard
   bewijs (per aanvraag) - wat de beheerder toevoegde bij "opnieuw laten zoeken": toelichting, links,
@@ -74,8 +75,14 @@ def main():
     os.makedirs(uit, exist_ok=True)
     delen = os.environ.get("BIJLAGEN_DELEN", "").lower() == "true"
     aanvragen = []
+    niet_gevonden = []
     for d in get(site + "/api/c/aanvragen", token):
         a = d.get("data") or {}
+        if a.get("status") == "niet_gevonden":
+            x = {k: a[k] for k in ("naam", "link", "aangevraagd_op", "kandidaten") if k in a}
+            x["id"] = d["id"]
+            x["sleutel"] = d["id"] + "|" + str(a.get("vorige_poging") or a.get("aangevraagd_op") or "")
+            niet_gevonden.append(x)
         if a.get("status") != "wachtrij": continue
         x = {k: a[k] for k in VELDEN if k in a}
         x["id"] = d["id"]
@@ -177,12 +184,15 @@ def main():
     paarden.sort(key=lambda x: x["id"])
     with open(os.path.join(uit, "aanvragen.json"), "w", encoding="utf-8") as f:
         json.dump(aanvragen, f, ensure_ascii=False, indent=1)
+    niet_gevonden.sort(key=lambda x: x.get("aangevraagd_op") or "")
+    with open(os.path.join(uit, "niet_gevonden.json"), "w", encoding="utf-8") as f:
+        json.dump(niet_gevonden, f, ensure_ascii=False, indent=1)
     with open(os.path.join(uit, "stamboomtests.json"), "w", encoding="utf-8") as f:
         json.dump(tests, f, ensure_ascii=False, indent=1)
     with open(os.path.join(uit, "paarden.json"), "w", encoding="utf-8") as f:
         json.dump(paarden, f, ensure_ascii=False, separators=(",", ":"))
     met = sum(1 for a in aanvragen if a.get("bijlage", "").startswith("bijlagen/") or a.get("bijlage") == "link")
-    print(f"Wachtrij: {len(aanvragen)} aanvragen ({met} met afbeelding). Paarden op de site: {len(paarden)}."
+    print(f"Wachtrij: {len(aanvragen)} aanvragen ({met} met afbeelding). Niet gevonden: {len(niet_gevonden)}. Paarden op de site: {len(paarden)}."
           + f" Stamboomtests in de wachtrij: {len(tests)}. Expertenraad: {len(raad)}."
           + ("" if delen else f" Repository openbaar: {links} beveiligde downloadlinks in plaats van afbeeldingen."))
 
