@@ -1,0 +1,56 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "aanvragen",
+ "datum": "2027-01-01",
+ "collecties": {
+  "aanvragen": {
+   "2b691d698069e1f25e55": {
+    "status": "klaar",
+    "herzoek": true,
+    "verwerkt_op": "2027-01-01T21:12:57Z",
+    "verwerkt_voor": "2b691d698069e1f25e55|2027-01-01T20:04:31.805Z",
+    "voorstel": {
+     "naam": "Jessa Fortuna",
+     "naam_varianten": [
+      "JESSA FORTUNA"
+     ],
+     "geboortejaar": 2014,
+     "stamboek": "KWPN",
+     "ueln": "528003201406055",
+     "stamboom": {
+      "v": "Gantos",
+      "m": "Prodessa",
+      "vv": "Cantos",
+      "vm": "Uranka H",
+      "mv": "Zirkoon",
+      "mm": "Joriena",
+      "vvv": "Contender",
+      "vvm": "Gabanta",
+      "vmv": "Lux",
+      "vmm": "Laranka",
+      "mvv": "Nurprimus",
+      "mvm": "Waldfee",
+      "mmv": "Ditmar",
+      "mmm": "Flemiena"
+     },
+     "wffs": "onbekend",
+     "ocd": "onbekend",
+     "record_status": "te_controleren",
+     "bronnen": [
+      {
+       "naam": "HorseTelex",
+       "url": "https://www.horsetelex.com/horses/search?name=JESSA%20FORTUNA",
+       "datum": "2027-01-01"
+      }
+     ],
+     "opmerking": "Afstamming overgenomen uit de zoekresultaten van HorseTelex. Vmv staat op HorseTelex als Lux Z (1988, Lord Calando x Ahorn Z) en op de site als Lux."
+    },
+    "conflicten": [
+     "Het geslacht staat niet in het zoekresultaat van HorseTelex: vul het zelf in voor je goedkeurt. Ruinen horen niet op de site."
+    ],
+    "agent_notitie": "",
+    "kandidaten": []
+   }
+  }
+ }
+}
