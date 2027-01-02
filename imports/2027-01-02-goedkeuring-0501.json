@@ -1,0 +1,4363 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "goedkeuring",
+ "datum": "2027-01-02",
+ "collecties": {
+  "paarden": {
+   "056002w00229163": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00259772": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00272677": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00291706": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00293639": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00296771": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00297452": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00310281": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00311101": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00314345": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00314699": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056002w00315268": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056007000d46334": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056015z55725108": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "056015z55766716": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "a-okay-vr-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "a-united-touch-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "abnormal-van-het-peggershof-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "abrek-1984": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "agalord-kcx-berghoeve-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "air-force-vd-heffinck-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "airborne-vd-heffinck-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "alaska-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "alexander-de-muze-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "all-in-van-t-klavertje-vier-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "all-paid-van-de-kampanje-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "all-risk-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "amaretto-van-de-lage-heide-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "amazing-star-de-muze-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ambrosio-tms-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "amerock-v-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "anton-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "aquino-a-van-de-nachtegaele-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "archie-van-t-paradijs-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "argon-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "aron-van-de-padenborre-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ashton-van-de-smeets-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "asti-van-t-zorgvliet-2000": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "athos-de-muze-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "attack-t-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "avici-e-c-h-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "azzaro-van-de-vosberg-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "b-shannon-dale-sarco-st-ghyvan-d-22-2001": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bad-boy-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "baloubet-lampion-van-felox-2006": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bamako-de-muze-2001": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bel002w00184083": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bel015z55724909": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "berlino-by-5c-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bingo-ste-hermelle-2011": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bisquet-balou-vd-mispelaere-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "breemeersen-adorado": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "bremen-plan-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "buster-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cadouch-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "caillou-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "calvino-de-nyze-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "calvino-ii-de-nyze-2014": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cantario-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "carlyle-hero-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "carnero-2004": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "carrasca-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cayvado-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "celangelo-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cha-cha-b-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "chacco-me-biolley-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "chacco-s-touch-srk-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "chaccon-kattenheye-donkhoeve-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cicero-van-de-maltahoeve-2002": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "clarence-c-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "clark-de-will-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "commander-bond-2016": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "conner-de-la-vie-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "contino-quick-ps": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "coolio-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "coriandolo-di-ribano-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "corosino-van-t-langeriethof-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cote-d-or-z": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "crazy-in-love": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cumthago-c-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "cunningham-1998": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "czardas-30-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "dakota-vdl-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "del-piero-p-b-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "diachron-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "diesel-gp-du-bois-madame-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "dolf-van-de-kasteeldreef-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "dollar-juice-2006": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "dominant-van-t-heike-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "don-julio-de-regor-t40-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "don-vhp-z-2004": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "eikon-tsh-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "eiskoenig-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "el-barone-111-z-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "el-cid-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "eldorado-van-de-zeshoek-2004": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "elvaro-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "elvis-ter-putte-2004": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "emerald-van-t-ruytershof-2004": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "excelsior-optimus-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "extreme-d-emma-z": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "fantomas-de-muze-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "faustino-de-tili-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "feromas-van-beek-z": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "fides-du-mas-garnier-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "fliegenfanger-v-d-vosseheuvel-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "foncetti-vd-heffinck": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "for-passion-d-ive-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "for-quality-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "fra00114498350y": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "freedom-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "gaudi-d-ekwi-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "george-z": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ghost-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "gin-flip-de-muze-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "gitano-2006": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "grande-2011": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "guidam-s-willow-the-second-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "h-c-s-r-center-d-18-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "happy-landais-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "hashtag-funky-f": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "havanna-v-d-brouwershoeve-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "hope-2007": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "houdini-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "iceburg-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "iceman-de-muze-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "impress-k-van-t-kattenheye-z-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "istanbul-mvd-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "j-soliste-amb-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "jac-potes-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "jaguar-van-paemel-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "jonsaunier-dwerse-hagen-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "jugano-v-d-vosberg-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "karan-vd-heffinck-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "kassa-de-bitho-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "kastel-s-nintendo-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "kastell-an-taro-dk-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "keep-my-secret-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "keve-535-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "kozinsky-vd-dries-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "lagarder-2001": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "lagraferno-2006": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "lapollo": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "lavallino-ter-klomp-2011": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "le-blue-diamond-van-t-ruytershof-2011": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "leandro-vg": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "les-iles-courcelle-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "lesotho": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "levis-de-muze-2011": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "luigi-d-eclipse-2011": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "m-bandelero-jsf-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "marcus-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "marko-van-spieveld-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "minute-man-2014": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "mithras-de-regor-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "mjt-nevados-s-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "moneymaker-van-t-meulenhof-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "mosito-van-het-hellehof-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "nabeau-dh-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "neil-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "neo-lande-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "never-say-never-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "nintendo-switch-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "nixon-van-t-meulenhof-2013": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "nld003200312838": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "nocturne-2013": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "notting-hill-s-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "nstant-replay-2013": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "obi-wan-b": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "orbetello-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "oviedo-s-2014": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "phantom-el-pino-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "phil-v-d-wezelse-heihoeve-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "picasso-van-den-bruel-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "picco-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "pm-casello-2009": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "poker-de-mariposa-tn-2015": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "potion-magique-si-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "premices-de-kreisker-z": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "qalisto-28-2016": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "quality-gold-van-het-farasohof-2016": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "quatre-mai-l-2016": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "quickly-v-d-kruishoeve-2016": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "quito-de-mariposa-2016": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "racoon-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ragnarok-mff-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ramiro-1994": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "rebozo-ls-la-silla-2000": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "red-bull-33-vdh-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "rio-vd-withoeve-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "rocco-vd-bisschop-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "sambucci-de-muze-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "santiago-de-chili-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "santos-for-a-star-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "senecio-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "silvester-van-t-ameldonk-2017": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "sir-sandro-2006": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "sir-urona-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "soissons-van-de-kattenberg-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "son-et-lumiere-obf-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "sparkling-jw-van-de-moerhoeve-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "spindocter-es-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "spitfire-v-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "stairway-to-heaven-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "stanny-hr-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "stavros-van-de-barlebuis-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "suavecito-svb-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "sunday-jm-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "sunnyboy-van-de-kempenhoeve-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "super-nintendo-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "super-star-van-t-keikelhof-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "szolitaire-swf-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tabasco-111-st": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "talent-van-de-berghoeve-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tamerino-2000": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tangelo-van-de-zuuthoeve-1996": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tartufo-de-muze": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tattoo-h-db-tn-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tennessee-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "theo-v-i-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "thor-van-t-swillenhof-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "thunderflip-de-muze-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tiger-van-t-ruytershof-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "timon-vd-begijnakker-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tjesto-dc-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tomano-tf-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "topgun-ns-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "toscane-s-cornet-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "toulon-1996": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tramonti-2023": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "triomf-van-t-roth-d-22-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "trouble-balou-fdv-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "true-color-van-t-ruytershof-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "true-colors-de-la-liniere-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "true-prince-van-t-heike-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "try-me-k-van-kattenheye-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "tuur-m-2019": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ube-vd-bisschop-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ultra-star-jm-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "un-baron-van-de-zeshoek": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "uncle-joe-van-t-meulenhof": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "under-pressure-van-loheky-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "underscore-vh-bloemenhof-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "unicum-h-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "unicum-vd-donkhoeve-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "united-pele-van-het-netehof-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "united-touch-s-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "united-vd-heffinck-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "uno-de-laubry-1997": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "untouchable-2001": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "uranus-van-t-zorgvliet-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "urbain-vh-eggehoph-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "urbanus-van-d-abelendreef-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "urianto-van-den-dries-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "uricas-van-de-kattevennen-2012": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ustino-vd-bisschop-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "ut-majeur-de-brecey-2008": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "v-lucrative-hm-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "v-unprecedented-hm-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "va-va-voom-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "valencio-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "valente-van-ter-royen-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "valentino-boy-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "van-vivaldi-2010": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vanchacco-dc-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vedet-vd-bisschop-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "velvet-begijnhoeve-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "velvet-k-van-kattenheye-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "versailles-vd-heffinck-d-25-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vertigo-saint-benoit": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vesper-van-t-veer-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vialli-de-kalvarie-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "victoire-jw-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "victus-vd-horne-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "viento-de-muze-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "viking-van-het-bokt-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vinnie-v-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vinnie-van-het-netehof-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vino-d-emma-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vino-for-fun-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "viper-van-huize-ruisdael-2005": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "virtuoso-vh-bloemenhof-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vision-of-love-jw-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vitalis-js-van-het-hagenbroek-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "viva-niro-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vivace-2018": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vlademir-van-de-beuzerik-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "volt-vd-bisschop-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vonthargos-kms-2021": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vooki-du-temple-2020": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "vostok-2002": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "waco-tobaco-tb-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "waloutaire-van-de-looise-heide-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "walt-disney-van-den-bruel-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "wanando-ns-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "watch-me-van-loheky-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "watteau-de-piret-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "wellington-van-het-netehof-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "werner-h-2003": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "what-a-diamond-der-steenakker-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "whiskey-tango-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "white-sox-v-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "willow-van-t-bergske-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "wilson-de-mariposa-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "winnetou-db-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "winnitou-jm-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "winx-van-de-pitsemburg-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "wodka-vd-bisschop-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "wonderboy-blue-v-d-meersarena-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "woody-van-t-roth-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   },
+   "woscaretto-kms-2022": {
+    "goedkeuring": {
+     "lijst": [
+      {
+       "stamboek": "BWP",
+       "status": "goedgekeurd",
+       "bron": {
+        "naam": "BWP hengstenlijst",
+        "url": "https://www.belgian-warmblood.com/en/stallions"
+       }
+      }
+     ]
+    }
+   }
+  }
+ }
+}
