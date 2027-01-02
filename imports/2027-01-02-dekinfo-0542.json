@@ -1,0 +1,100 @@
+{
+ "formaat": "fokwijzer-export",
+ "modus": "dekinfo",
+ "datum": "2027-01-02",
+ "collecties": {
+  "paarden": {
+   "colmar-2010": {
+    "dek": {
+     "dekgeld": "£800 plus btw",
+     "sperma": [
+      "vers",
+      "diepvries"
+     ],
+     "toelichting": "Stallion AI meldde geen voorraad voor levering in het Verenigd Koninkrijk; bestellen kan dan via hun specialistenteam. Seizoen niet vermeld.",
+     "station": "Stallion AI Services",
+     "url": "https://www.stallionai.co.uk/animals/stallion/colmar",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/colmar"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2027-01-02"
+    }
+   },
+   "van-vivaldi-2010": {
+    "dek": {
+     "dekgeld": "€800 excl. btw",
+     "sperma": [
+      "diepvries"
+     ],
+     "toelichting": "Seizoen niet vermeld. Bij een niet-drachtige merrie eind september wordt volgens de voorwaarden €500 + btw terugbetaald.",
+     "station": "Lövsta Stuteri",
+     "url": "https://elitestallions.co.uk/stallion/Van%20Vivaldi",
+     "bron": {
+      "naam": "Elite Stallions",
+      "url": "https://elitestallions.co.uk/stallion/Van%20Vivaldi"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2027-01-02"
+    }
+   },
+   "cadouch-2009": {
+    "dek": {
+     "dekgeld": "1.500 USD",
+     "toelichting": "Prijs vermeld bij Select Breeders Service; seizoen en beschikbaarheid niet vermeld.",
+     "bron": {
+      "naam": "Select Breeders Service",
+      "url": "https://selectbreeders.com/stallions/5559-cadouch-z"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2027-01-02"
+    }
+   },
+   "elvaro-2009": {
+    "dek": {
+     "dekgeld": "£1.608 incl. btw (£1.340 + btw; btw terug na dierenartsverklaring niet drachtig), split terms",
+     "sperma": [
+      "vers"
+     ],
+     "beschikbaar": "beschikbaar",
+     "toelichting": "Aangeboden als H5 Elvaro op Stallion AI met gekoeld sperma vanuit de EU. Seizoen niet vermeld.",
+     "station": "Haras de Clarbec",
+     "bron": {
+      "naam": "Stallion AI",
+      "url": "https://www.stallionai.co.uk/animals/stallion/h5-elvaro"
+     },
+     "herkomst": "automatisch",
+     "bijgewerkt": "2027-01-02"
+    }
+   }
+  }
+ },
+ "gecontroleerd": {
+  "dollar-de-fremis-2009": "niet_gevonden",
+  "colmar-2010": "gevonden",
+  "u-cayetano-s-2024": "niet_gevonden",
+  "udo-h-2024": "niet_gevonden",
+  "ulysses-de-haar-sss-2024": "niet_gevonden",
+  "uniteds-power-2024": "niet_gevonden",
+  "upright-2024": "niet_gevonden",
+  "king-van-essene-2010": "niet_gevonden",
+  "oh-kaptain-underpants-sfs-2010": "niet_gevonden",
+  "rory-tiamo-2010": "niet_gevonden",
+  "van-vivaldi-2010": "gevonden",
+  "amor-d-j-2009": "niet_gevonden",
+  "aughnanure-tom-boy-kl-ii-2009": "niet_gevonden",
+  "bantou-balou-2009": "niet_gevonden",
+  "cadouch-2009": "gevonden",
+  "calvino-de-nyze-2009": "niet_gevonden",
+  "casino-royal-van-de-hunters-2009": "niet_gevonden",
+  "chacco-me-biolley-2009": "niet_gevonden",
+  "colmcille-cashel-2009": "niet_gevonden",
+  "diesel-gp-du-bois-madame-2009": "niet_gevonden",
+  "dm-jan-zonder-vrees-2009": "niet_gevonden",
+  "elvaro-2009": "gevonden",
+  "explosion-w-2009": "niet_gevonden",
+  "j-soliste-amb-2009": "niet_gevonden",
+  "jakedoe-van-het-eikenhof-2009": "niet_gevonden"
+ }
+}
